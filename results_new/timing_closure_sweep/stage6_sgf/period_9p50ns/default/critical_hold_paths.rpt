@@ -1,0 +1,416 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.2 (win64) Build 5239630 Fri Nov 08 22:35:27 MST 2024
+| Date         : Sun Sep 20 00:26:04 2026
+| Host         : PavilionPlus1 running 64-bit major release  (build 9200)
+| Command      : report_timing -delay_type min -max_paths 10 -file V:/stage6_sgf/period_9p50ns/default/critical_hold_paths.rpt
+| Design       : rv32i_pipeline_sgf_top
+| Device       : 7a35t-cpg236
+| Speed File   : -1  PRODUCTION 1.23 2018-06-13
+| Design State : Routed
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Timing Report
+
+Slack (MET) :             0.101ns  (arrival time - required time)
+  Source:                 u_ex2_mem/alu_result_out_reg[6]_rep__3/C
+                            (rising edge-triggered cell FDCE clocked by clk  {rise@0.000ns fall@4.750ns period=9.500ns})
+  Destination:            u_dmem/mem_reg_1280_1535_29_29/RAMS64E_A/ADR4
+                            (rising edge-triggered cell RAMS64E clocked by clk  {rise@0.000ns fall@4.750ns period=9.500ns})
+  Path Group:             clk
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (clk rise@0.000ns - clk rise@0.000ns)
+  Data Path Delay:        0.322ns  (logic 0.141ns (43.735%)  route 0.181ns (56.265%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.022ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    0.432ns
+    Source Clock Delay      (SCD):    0.410ns
+    Clock Pessimism Removal (CPR):    -0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=9457, unset)         0.410     0.410    u_ex2_mem/clk
+    SLICE_X15Y73         FDCE                                         r  u_ex2_mem/alu_result_out_reg[6]_rep__3/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X15Y73         FDCE (Prop_fdce_C_Q)         0.141     0.551 r  u_ex2_mem/alu_result_out_reg[6]_rep__3/Q
+                         net (fo=128, routed)         0.181     0.733    u_dmem/mem_reg_1280_1535_29_29/A4
+    SLICE_X12Y73         RAMS64E                                      r  u_dmem/mem_reg_1280_1535_29_29/RAMS64E_A/ADR4
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=9457, unset)         0.432     0.432    u_dmem/mem_reg_1280_1535_29_29/WCLK
+    SLICE_X12Y73         RAMS64E                                      r  u_dmem/mem_reg_1280_1535_29_29/RAMS64E_A/CLK
+                         clock pessimism              0.000     0.432    
+    SLICE_X12Y73         RAMS64E (Hold_rams64e_CLK_ADR4)
+                                                      0.200     0.632    u_dmem/mem_reg_1280_1535_29_29/RAMS64E_A
+  -------------------------------------------------------------------
+                         required time                         -0.632    
+                         arrival time                           0.733    
+  -------------------------------------------------------------------
+                         slack                                  0.101    
+
+Slack (MET) :             0.101ns  (arrival time - required time)
+  Source:                 u_ex2_mem/alu_result_out_reg[6]_rep__3/C
+                            (rising edge-triggered cell FDCE clocked by clk  {rise@0.000ns fall@4.750ns period=9.500ns})
+  Destination:            u_dmem/mem_reg_1280_1535_29_29/RAMS64E_B/ADR4
+                            (rising edge-triggered cell RAMS64E clocked by clk  {rise@0.000ns fall@4.750ns period=9.500ns})
+  Path Group:             clk
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (clk rise@0.000ns - clk rise@0.000ns)
+  Data Path Delay:        0.322ns  (logic 0.141ns (43.735%)  route 0.181ns (56.265%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.022ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    0.432ns
+    Source Clock Delay      (SCD):    0.410ns
+    Clock Pessimism Removal (CPR):    -0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=9457, unset)         0.410     0.410    u_ex2_mem/clk
+    SLICE_X15Y73         FDCE                                         r  u_ex2_mem/alu_result_out_reg[6]_rep__3/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X15Y73         FDCE (Prop_fdce_C_Q)         0.141     0.551 r  u_ex2_mem/alu_result_out_reg[6]_rep__3/Q
+                         net (fo=128, routed)         0.181     0.733    u_dmem/mem_reg_1280_1535_29_29/A4
+    SLICE_X12Y73         RAMS64E                                      r  u_dmem/mem_reg_1280_1535_29_29/RAMS64E_B/ADR4
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=9457, unset)         0.432     0.432    u_dmem/mem_reg_1280_1535_29_29/WCLK
+    SLICE_X12Y73         RAMS64E                                      r  u_dmem/mem_reg_1280_1535_29_29/RAMS64E_B/CLK
+                         clock pessimism              0.000     0.432    
+    SLICE_X12Y73         RAMS64E (Hold_rams64e_CLK_ADR4)
+                                                      0.200     0.632    u_dmem/mem_reg_1280_1535_29_29/RAMS64E_B
+  -------------------------------------------------------------------
+                         required time                         -0.632    
+                         arrival time                           0.733    
+  -------------------------------------------------------------------
+                         slack                                  0.101    
+
+Slack (MET) :             0.101ns  (arrival time - required time)
+  Source:                 u_ex2_mem/alu_result_out_reg[6]_rep__3/C
+                            (rising edge-triggered cell FDCE clocked by clk  {rise@0.000ns fall@4.750ns period=9.500ns})
+  Destination:            u_dmem/mem_reg_1280_1535_29_29/RAMS64E_C/ADR4
+                            (rising edge-triggered cell RAMS64E clocked by clk  {rise@0.000ns fall@4.750ns period=9.500ns})
+  Path Group:             clk
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (clk rise@0.000ns - clk rise@0.000ns)
+  Data Path Delay:        0.322ns  (logic 0.141ns (43.735%)  route 0.181ns (56.265%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.022ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    0.432ns
+    Source Clock Delay      (SCD):    0.410ns
+    Clock Pessimism Removal (CPR):    -0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=9457, unset)         0.410     0.410    u_ex2_mem/clk
+    SLICE_X15Y73         FDCE                                         r  u_ex2_mem/alu_result_out_reg[6]_rep__3/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X15Y73         FDCE (Prop_fdce_C_Q)         0.141     0.551 r  u_ex2_mem/alu_result_out_reg[6]_rep__3/Q
+                         net (fo=128, routed)         0.181     0.733    u_dmem/mem_reg_1280_1535_29_29/A4
+    SLICE_X12Y73         RAMS64E                                      r  u_dmem/mem_reg_1280_1535_29_29/RAMS64E_C/ADR4
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=9457, unset)         0.432     0.432    u_dmem/mem_reg_1280_1535_29_29/WCLK
+    SLICE_X12Y73         RAMS64E                                      r  u_dmem/mem_reg_1280_1535_29_29/RAMS64E_C/CLK
+                         clock pessimism              0.000     0.432    
+    SLICE_X12Y73         RAMS64E (Hold_rams64e_CLK_ADR4)
+                                                      0.200     0.632    u_dmem/mem_reg_1280_1535_29_29/RAMS64E_C
+  -------------------------------------------------------------------
+                         required time                         -0.632    
+                         arrival time                           0.733    
+  -------------------------------------------------------------------
+                         slack                                  0.101    
+
+Slack (MET) :             0.101ns  (arrival time - required time)
+  Source:                 u_ex2_mem/alu_result_out_reg[6]_rep__3/C
+                            (rising edge-triggered cell FDCE clocked by clk  {rise@0.000ns fall@4.750ns period=9.500ns})
+  Destination:            u_dmem/mem_reg_1280_1535_29_29/RAMS64E_D/ADR4
+                            (rising edge-triggered cell RAMS64E clocked by clk  {rise@0.000ns fall@4.750ns period=9.500ns})
+  Path Group:             clk
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (clk rise@0.000ns - clk rise@0.000ns)
+  Data Path Delay:        0.322ns  (logic 0.141ns (43.735%)  route 0.181ns (56.265%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.022ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    0.432ns
+    Source Clock Delay      (SCD):    0.410ns
+    Clock Pessimism Removal (CPR):    -0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=9457, unset)         0.410     0.410    u_ex2_mem/clk
+    SLICE_X15Y73         FDCE                                         r  u_ex2_mem/alu_result_out_reg[6]_rep__3/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X15Y73         FDCE (Prop_fdce_C_Q)         0.141     0.551 r  u_ex2_mem/alu_result_out_reg[6]_rep__3/Q
+                         net (fo=128, routed)         0.181     0.733    u_dmem/mem_reg_1280_1535_29_29/A4
+    SLICE_X12Y73         RAMS64E                                      r  u_dmem/mem_reg_1280_1535_29_29/RAMS64E_D/ADR4
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=9457, unset)         0.432     0.432    u_dmem/mem_reg_1280_1535_29_29/WCLK
+    SLICE_X12Y73         RAMS64E                                      r  u_dmem/mem_reg_1280_1535_29_29/RAMS64E_D/CLK
+                         clock pessimism              0.000     0.432    
+    SLICE_X12Y73         RAMS64E (Hold_rams64e_CLK_ADR4)
+                                                      0.200     0.632    u_dmem/mem_reg_1280_1535_29_29/RAMS64E_D
+  -------------------------------------------------------------------
+                         required time                         -0.632    
+                         arrival time                           0.733    
+  -------------------------------------------------------------------
+                         slack                                  0.101    
+
+Slack (MET) :             0.118ns  (arrival time - required time)
+  Source:                 u_ex2_mem/jal_out_reg/C
+                            (rising edge-triggered cell FDCE clocked by clk  {rise@0.000ns fall@4.750ns period=9.500ns})
+  Destination:            u_mem_wb/jal_out_reg/D
+                            (rising edge-triggered cell FDCE clocked by clk  {rise@0.000ns fall@4.750ns period=9.500ns})
+  Path Group:             clk
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (clk rise@0.000ns - clk rise@0.000ns)
+  Data Path Delay:        0.210ns  (logic 0.141ns (67.004%)  route 0.069ns (32.996%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.022ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    0.432ns
+    Source Clock Delay      (SCD):    0.410ns
+    Clock Pessimism Removal (CPR):    -0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=9457, unset)         0.410     0.410    u_ex2_mem/clk
+    SLICE_X49Y86         FDCE                                         r  u_ex2_mem/jal_out_reg/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X49Y86         FDCE (Prop_fdce_C_Q)         0.141     0.551 r  u_ex2_mem/jal_out_reg/Q
+                         net (fo=4, routed)           0.069     0.621    u_mem_wb/mem_jal
+    SLICE_X49Y86         FDCE                                         r  u_mem_wb/jal_out_reg/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=9457, unset)         0.432     0.432    u_mem_wb/clk
+    SLICE_X49Y86         FDCE                                         r  u_mem_wb/jal_out_reg/C
+                         clock pessimism              0.000     0.432    
+    SLICE_X49Y86         FDCE (Hold_fdce_C_D)         0.071     0.503    u_mem_wb/jal_out_reg
+  -------------------------------------------------------------------
+                         required time                         -0.503    
+                         arrival time                           0.621    
+  -------------------------------------------------------------------
+                         slack                                  0.118    
+
+Slack (MET) :             0.140ns  (arrival time - required time)
+  Source:                 u_ex2_mem/alu_result_out_reg[2]/C
+                            (rising edge-triggered cell FDCE clocked by clk  {rise@0.000ns fall@4.750ns period=9.500ns})
+  Destination:            u_dmem/mem_reg_1792_2047_24_24/RAMS64E_A/ADR0
+                            (rising edge-triggered cell RAMS64E clocked by clk  {rise@0.000ns fall@4.750ns period=9.500ns})
+  Path Group:             clk
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (clk rise@0.000ns - clk rise@0.000ns)
+  Data Path Delay:        0.471ns  (logic 0.141ns (29.908%)  route 0.330ns (70.092%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.022ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    0.432ns
+    Source Clock Delay      (SCD):    0.410ns
+    Clock Pessimism Removal (CPR):    -0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=9457, unset)         0.410     0.410    u_ex2_mem/clk
+    SLICE_X35Y79         FDCE                                         r  u_ex2_mem/alu_result_out_reg[2]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X35Y79         FDCE (Prop_fdce_C_Q)         0.141     0.551 r  u_ex2_mem/alu_result_out_reg[2]/Q
+                         net (fo=128, routed)         0.330     0.882    u_dmem/mem_reg_1792_2047_24_24/A0
+    SLICE_X34Y79         RAMS64E                                      r  u_dmem/mem_reg_1792_2047_24_24/RAMS64E_A/ADR0
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=9457, unset)         0.432     0.432    u_dmem/mem_reg_1792_2047_24_24/WCLK
+    SLICE_X34Y79         RAMS64E                                      r  u_dmem/mem_reg_1792_2047_24_24/RAMS64E_A/CLK
+                         clock pessimism              0.000     0.432    
+    SLICE_X34Y79         RAMS64E (Hold_rams64e_CLK_ADR0)
+                                                      0.310     0.742    u_dmem/mem_reg_1792_2047_24_24/RAMS64E_A
+  -------------------------------------------------------------------
+                         required time                         -0.742    
+                         arrival time                           0.882    
+  -------------------------------------------------------------------
+                         slack                                  0.140    
+
+Slack (MET) :             0.140ns  (arrival time - required time)
+  Source:                 u_ex2_mem/alu_result_out_reg[2]/C
+                            (rising edge-triggered cell FDCE clocked by clk  {rise@0.000ns fall@4.750ns period=9.500ns})
+  Destination:            u_dmem/mem_reg_1792_2047_24_24/RAMS64E_B/ADR0
+                            (rising edge-triggered cell RAMS64E clocked by clk  {rise@0.000ns fall@4.750ns period=9.500ns})
+  Path Group:             clk
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (clk rise@0.000ns - clk rise@0.000ns)
+  Data Path Delay:        0.471ns  (logic 0.141ns (29.908%)  route 0.330ns (70.092%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.022ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    0.432ns
+    Source Clock Delay      (SCD):    0.410ns
+    Clock Pessimism Removal (CPR):    -0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=9457, unset)         0.410     0.410    u_ex2_mem/clk
+    SLICE_X35Y79         FDCE                                         r  u_ex2_mem/alu_result_out_reg[2]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X35Y79         FDCE (Prop_fdce_C_Q)         0.141     0.551 r  u_ex2_mem/alu_result_out_reg[2]/Q
+                         net (fo=128, routed)         0.330     0.882    u_dmem/mem_reg_1792_2047_24_24/A0
+    SLICE_X34Y79         RAMS64E                                      r  u_dmem/mem_reg_1792_2047_24_24/RAMS64E_B/ADR0
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=9457, unset)         0.432     0.432    u_dmem/mem_reg_1792_2047_24_24/WCLK
+    SLICE_X34Y79         RAMS64E                                      r  u_dmem/mem_reg_1792_2047_24_24/RAMS64E_B/CLK
+                         clock pessimism              0.000     0.432    
+    SLICE_X34Y79         RAMS64E (Hold_rams64e_CLK_ADR0)
+                                                      0.310     0.742    u_dmem/mem_reg_1792_2047_24_24/RAMS64E_B
+  -------------------------------------------------------------------
+                         required time                         -0.742    
+                         arrival time                           0.882    
+  -------------------------------------------------------------------
+                         slack                                  0.140    
+
+Slack (MET) :             0.140ns  (arrival time - required time)
+  Source:                 u_ex2_mem/alu_result_out_reg[2]/C
+                            (rising edge-triggered cell FDCE clocked by clk  {rise@0.000ns fall@4.750ns period=9.500ns})
+  Destination:            u_dmem/mem_reg_1792_2047_24_24/RAMS64E_C/ADR0
+                            (rising edge-triggered cell RAMS64E clocked by clk  {rise@0.000ns fall@4.750ns period=9.500ns})
+  Path Group:             clk
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (clk rise@0.000ns - clk rise@0.000ns)
+  Data Path Delay:        0.471ns  (logic 0.141ns (29.908%)  route 0.330ns (70.092%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.022ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    0.432ns
+    Source Clock Delay      (SCD):    0.410ns
+    Clock Pessimism Removal (CPR):    -0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=9457, unset)         0.410     0.410    u_ex2_mem/clk
+    SLICE_X35Y79         FDCE                                         r  u_ex2_mem/alu_result_out_reg[2]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X35Y79         FDCE (Prop_fdce_C_Q)         0.141     0.551 r  u_ex2_mem/alu_result_out_reg[2]/Q
+                         net (fo=128, routed)         0.330     0.882    u_dmem/mem_reg_1792_2047_24_24/A0
+    SLICE_X34Y79         RAMS64E                                      r  u_dmem/mem_reg_1792_2047_24_24/RAMS64E_C/ADR0
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=9457, unset)         0.432     0.432    u_dmem/mem_reg_1792_2047_24_24/WCLK
+    SLICE_X34Y79         RAMS64E                                      r  u_dmem/mem_reg_1792_2047_24_24/RAMS64E_C/CLK
+                         clock pessimism              0.000     0.432    
+    SLICE_X34Y79         RAMS64E (Hold_rams64e_CLK_ADR0)
+                                                      0.310     0.742    u_dmem/mem_reg_1792_2047_24_24/RAMS64E_C
+  -------------------------------------------------------------------
+                         required time                         -0.742    
+                         arrival time                           0.882    
+  -------------------------------------------------------------------
+                         slack                                  0.140    
+
+Slack (MET) :             0.140ns  (arrival time - required time)
+  Source:                 u_ex2_mem/alu_result_out_reg[2]/C
+                            (rising edge-triggered cell FDCE clocked by clk  {rise@0.000ns fall@4.750ns period=9.500ns})
+  Destination:            u_dmem/mem_reg_1792_2047_24_24/RAMS64E_D/ADR0
+                            (rising edge-triggered cell RAMS64E clocked by clk  {rise@0.000ns fall@4.750ns period=9.500ns})
+  Path Group:             clk
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (clk rise@0.000ns - clk rise@0.000ns)
+  Data Path Delay:        0.471ns  (logic 0.141ns (29.908%)  route 0.330ns (70.092%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.022ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    0.432ns
+    Source Clock Delay      (SCD):    0.410ns
+    Clock Pessimism Removal (CPR):    -0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=9457, unset)         0.410     0.410    u_ex2_mem/clk
+    SLICE_X35Y79         FDCE                                         r  u_ex2_mem/alu_result_out_reg[2]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X35Y79         FDCE (Prop_fdce_C_Q)         0.141     0.551 r  u_ex2_mem/alu_result_out_reg[2]/Q
+                         net (fo=128, routed)         0.330     0.882    u_dmem/mem_reg_1792_2047_24_24/A0
+    SLICE_X34Y79         RAMS64E                                      r  u_dmem/mem_reg_1792_2047_24_24/RAMS64E_D/ADR0
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=9457, unset)         0.432     0.432    u_dmem/mem_reg_1792_2047_24_24/WCLK
+    SLICE_X34Y79         RAMS64E                                      r  u_dmem/mem_reg_1792_2047_24_24/RAMS64E_D/CLK
+                         clock pessimism              0.000     0.432    
+    SLICE_X34Y79         RAMS64E (Hold_rams64e_CLK_ADR0)
+                                                      0.310     0.742    u_dmem/mem_reg_1792_2047_24_24/RAMS64E_D
+  -------------------------------------------------------------------
+                         required time                         -0.742    
+                         arrival time                           0.882    
+  -------------------------------------------------------------------
+                         slack                                  0.140    
+
+Slack (MET) :             0.141ns  (arrival time - required time)
+  Source:                 u_ex2_mem/alu_result_out_reg[2]_rep__4/C
+                            (rising edge-triggered cell FDCE clocked by clk  {rise@0.000ns fall@4.750ns period=9.500ns})
+  Destination:            u_dmem/mem_reg_512_767_22_22/RAMS64E_A/ADR0
+                            (rising edge-triggered cell RAMS64E clocked by clk  {rise@0.000ns fall@4.750ns period=9.500ns})
+  Path Group:             clk
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (clk rise@0.000ns - clk rise@0.000ns)
+  Data Path Delay:        0.472ns  (logic 0.141ns (29.860%)  route 0.331ns (70.140%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.022ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    0.432ns
+    Source Clock Delay      (SCD):    0.410ns
+    Clock Pessimism Removal (CPR):    -0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=9457, unset)         0.410     0.410    u_ex2_mem/clk
+    SLICE_X11Y65         FDCE                                         r  u_ex2_mem/alu_result_out_reg[2]_rep__4/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X11Y65         FDCE (Prop_fdce_C_Q)         0.141     0.551 r  u_ex2_mem/alu_result_out_reg[2]_rep__4/Q
+                         net (fo=128, routed)         0.331     0.882    u_dmem/mem_reg_512_767_22_22/A0
+    SLICE_X10Y65         RAMS64E                                      r  u_dmem/mem_reg_512_767_22_22/RAMS64E_A/ADR0
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=9457, unset)         0.432     0.432    u_dmem/mem_reg_512_767_22_22/WCLK
+    SLICE_X10Y65         RAMS64E                                      r  u_dmem/mem_reg_512_767_22_22/RAMS64E_A/CLK
+                         clock pessimism              0.000     0.432    
+    SLICE_X10Y65         RAMS64E (Hold_rams64e_CLK_ADR0)
+                                                      0.310     0.742    u_dmem/mem_reg_512_767_22_22/RAMS64E_A
+  -------------------------------------------------------------------
+                         required time                         -0.742    
+                         arrival time                           0.882    
+  -------------------------------------------------------------------
+                         slack                                  0.141    
+
+
+
+
