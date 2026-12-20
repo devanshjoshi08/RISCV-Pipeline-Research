@@ -1,0 +1,16 @@
+depthconv 48 instructions 110697 body 105956 branches 13874 9
+depthconv PASS including corruption rejection
+ud 96 instructions 148152 body 140965 branches 22562 21
+ud PASS including corruption rejection
+tarfind 4 instructions 220246 body 191914 branches 42412 18
+tarfind PASS including corruption rejection
+slre 8 instructions 197763 body 196099 branches 34770 99
+slre PASS including corruption rejection
+nsichneu 64 instructions 126090 body 124437 branches 40002 627
+nsichneu PASS including corruption rejection
+picojpeg 1 instructions 583277 body 573487 branches 56332 142
+picojpeg PASS including corruption rejection
+Traceback (most recent call last):
+  File "/Users/satya_anandh/Developer/RISCV-OOO/research/rsd/holdout/prepare.py", line 186, in <module>
+    raise RuntimeError(f'Frozen holdout mismatch in {path}. Check compiler and RSD versions.')
+RuntimeError: Frozen holdout mismatch in reference.csv. Check compiler and RSD versions.

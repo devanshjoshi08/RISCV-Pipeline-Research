@@ -1,0 +1,13 @@
+g6 native call 8, dynamic branch 0x1718 serial 236, 22 overlapping E7/E15 resolutions matched
+  passive: target prediction edge 1353579, used 1, following history 1021, resolved 1353596, 455 writes (edge, retired, forced) [(1353597, 1531667, 0)], call 8, cycles 5196710, backend recoveries 68696
+  correct: target prediction edge 1353579, used 0, following history 1020, resolved 1353594, 455 writes (edge, retired, forced) [(2410161, 2722854, 0)], call 13, cycles 5018070, backend recoveries 67817, prior matching behavior rows 153
+  corrected vs restore agree for 191 behavior rows. First difference is injection at native write +5 cycles, +0 instructions.
+  restore: target prediction edge 1353579, used 0, following history 1020, resolved 1353594, 455 writes (edge, retired, forced) [(1353602, 1531667, 1)], call 8, cycles 5195464, backend recoveries 68518, prior matching behavior rows 153
+  correction minus passive -178640 cycles, restoration minus correction +177394, restoration minus passive -1246
+g10 native call 12, dynamic branch 0x1718 serial 156, 26 overlapping E7/E15 resolutions matched
+  passive: target prediction edge 2191191, used 1, following history 1021, resolved 2191208, 455 writes (edge, retired, forced) [(2191209, 2449778, 0)], call 12, cycles 5100604, backend recoveries 71575
+  correct: target prediction edge 2191191, used 0, following history 1020, resolved 2191207, 455 writes (edge, retired, forced) [(3487450, 3894335, 0)], call 18, cycles 4899883, backend recoveries 71071, prior matching behavior rows 165
+  corrected vs restore agree for 200 behavior rows. First difference is injection at native write -2 cycles, +0 instructions.
+  restore: target prediction edge 2191191, used 0, following history 1020, resolved 2191207, 455 writes (edge, retired, forced) [(2191207, 2449778, 1)], call 12, cycles 5104350, backend recoveries 71698, prior matching behavior rows 165
+  correction minus passive -200721 cycles, restoration minus correction +204467, restoration minus passive +3746
+PASS archive and raw extraction

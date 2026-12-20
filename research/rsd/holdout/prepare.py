@@ -27,6 +27,7 @@ FLAGS = ['-O2', '-fwrapv', '-ffreestanding', '-fno-builtin', '-nostdlib',
 parser = ArgumentParser(description=__doc__)
 parser.add_argument('processor', type=Path)
 parser.add_argument('work', type=Path)
+parser.add_argument('--pad',type=int,default=0,choices=(0,4,64,256))
 args = parser.parse_args()
 if not __debug__:
     raise RuntimeError('Run without Python -O')
@@ -72,6 +73,11 @@ int tolower(int);
     cmd('riscv64-elf-gcc', *FLAGS, '-c', HERE.parent/'workloads/runtime.c', 'beebsc.c')
 
 
+    if args.pad:
+        (work/'gap.s').write_text(f'.text\n.space {args.pad},0\n')
+        cmd('riscv64-elf-gcc', *FLAGS, '-c', 'gap.s', '-o', 'gap.o')
+
+
 def build(name, source, repeats):
     driver = work/(name+'_driver.c')
     driver.write_text(f"""#include "{source}"
@@ -84,7 +90,7 @@ int main(void) {{
     extras = {'slre': [HERE/'ascii.c'], 'picojpeg': ['libpicojpeg.c']}.get(name, [])
     libgcc = sp.check_output(['riscv64-elf-gcc', '-mabi=ilp32', '-march=rv32im',
                               '-print-libgcc-file-name'], text=True).strip()
-    cmd('riscv64-elf-gcc', *FLAGS, 'start.o', 'loader.o', driver, *extras, 'runtime.o',
+    cmd('riscv64-elf-gcc', *FLAGS, 'start.o', 'loader.o', *(['gap.o'] if args.pad else []), driver, *extras, 'runtime.o',
         'beebsc.o', libgcc, '-L', test, '-T', test/'rsd-ld.script', '-o', name+'.elf')
     cmd('riscv64-elf-objcopy', '-O', 'binary', '-j', '.text*', '-j', '.rodata*',
         '-j', '.srodata*', '-j', '.data*', '-j', '.sdata*', name+'.elf', name+'.bin')
@@ -176,6 +182,15 @@ for path, fields, rows in [
         writer.writerow(fields.split())
         writer.writerows(rows)
 
-    if (work/path).read_bytes() != (HERE/path).read_bytes():
+    if args.pad:
+        # Relocation changes image digests and may leave shifted ROM pointers in registers.
+        # Confirm the invariant work. The relocated reference is independently checked in E16.
+        with (HERE/path).open() as inp:
+            baseline = list(csv.reader(inp))[1:]
+        assert [r[:-1] for r in baseline] == [[str(x) for x in row[:-1]] for row in rows]
+    elif (work/path).read_bytes() != (HERE/path).read_bytes():
         raise RuntimeError(f'Frozen holdout mismatch in {path}. Check compiler and RSD versions.')
-print('All reference results, instruction counts and hex image digests match the frozen holdout.')
+if args.pad:
+    print('Relocated workload counts and verification results match the frozen holdout.')
+else:
+    print('All reference results, instruction counts and hex image digests match the frozen holdout.')

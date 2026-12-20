@@ -1,0 +1,6 @@
+6 passive prediction at 1353579 0 resolved 1353596 cycles 5196710 change 0 target request at original edge True writes 512@12256(12724) 452@383717(438962) 455@1353597(1531667)
+6 correct prediction at 1353579 0 resolved 1353594 cycles 5018070 change -178640 target request at original edge False writes 512@12256(12724) 452@383717(438962) 455@2410161(2722854)
+6 restore prediction at 1353579 0 resolved 1353594 cycles 5195464 change -1246 target request at original edge False writes 512@12256(12724) 452@383717(438962) 455@1353602(1531667)*
+10 passive prediction at 2191191 0 resolved 2191208 cycles 5100604 change 0 target request at original edge True writes 512@178995(198847) 452@524085(591508) 455@2191209(2449778)
+10 correct prediction at 2191191 0 resolved 2191207 cycles 4899883 change -200721 target request at original edge False writes 512@178995(198847) 452@524085(591508) 455@3487450(3894335)
+10 restore prediction at 2191191 0 resolved 2191207 cycles 5104350 change 3746 target request at original edge False writes 512@178995(198847) 452@524085(591508) 455@2191207(2449778)*
