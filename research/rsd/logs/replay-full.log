@@ -1,0 +1,1042 @@
+Unicorn 2.1.4
+Working directory /tmp/rsd-dec20/ooo-replay.Zhtq2I5D
+New build and logs will remain in /tmp/rsd-dec20/history-probe.qtDvLJLH
+branch_heavy_1_6_0 17926 9 8 per call [16271]
+branch_heavy_1_6_1 18106 14 14 per call [16451]
+branch_heavy_1_10_1 19335 3 3 per call [17685]
+branch_heavy_1_10_0 19441 2 2 per call [17791]
+compute_heavy_1_10_0 11564 0 0 per call [9983]
+compute_heavy_1_6_0 12026 1 1 per call [10445]
+compute_heavy_1_10_1 11564 0 0 per call [9983]
+compute_heavy_1_6_1 12026 1 1 per call [10445]
+sort_1_6_1 190242 111 108 per call [188590]
+sort_1_6_0 193772 115 112 per call [192120]
+sort_1_10_0 197824 79 78 per call [196172]
+sort_1_10_1 199233 66 65 per call [197581]
+branch_heavy_8_10_0 128114 10 10 per call [17791, 16210, 15265, 15541, 15575, 15450, 15370, 15091]
+branch_heavy_8_6_0 124284 67 65 per call [16271, 15110, 14931, 15109, 15889, 15032, 14434, 15679]
+branch_heavy_8_10_1 128325 17 17 per call [17685, 15928, 15769, 15380, 15625, 15839, 15715, 14554]
+branch_heavy_8_6_1 125469 79 76 per call [16451, 15519, 15639, 15616, 14872, 15190, 15034, 15316]
+compute_heavy_8_10_0 72963 0 0 per call [9983, 8828, 8791, 8729, 8720, 8720, 8720, 8720]
+compute_heavy_8_10_1 72963 0 0 per call [9983, 8828, 8791, 8729, 8720, 8720, 8720, 8720]
+compute_heavy_8_6_0 79726 1 1 per call [10445, 10073, 9630, 9778, 9812, 9828, 9157, 9254]
+compute_heavy_8_6_1 79726 1 1 per call [10445, 10073, 9630, 9778, 9812, 9828, 9157, 9254]
+sort_8_6_1 1501559 942 929 per call [188590, 187307, 187523, 186784, 187823, 187254, 186817, 187638]
+sort_8_10_0 1563608 590 586 per call [196172, 192661, 192223, 195729, 195630, 195787, 196783, 196794]
+sort_8_10_1 1559729 577 575 per call [197581, 195331, 194321, 194912, 193548, 194479, 193836, 193887]
+sort_8_6_0 1579571 993 979 per call [192120, 189445, 193633, 194419, 193725, 193731, 194294, 226374]
+PASS branch_heavy_1_10_0 9105 committed instructions, 32 final GPRs, exit PC, a0 0x361
+PASS branch_heavy_1_6_0 9105 committed instructions, 32 final GPRs, exit PC, a0 0x361
+PASS branch_heavy_1_10_1 9105 committed instructions, 32 final GPRs, exit PC, a0 0x361
+PASS branch_heavy_1_6_1 9105 committed instructions, 32 final GPRs, exit PC, a0 0x361
+PASS compute_heavy_1_10_0 12227 committed instructions, 32 final GPRs, exit PC, a0 0xe466f391
+PASS compute_heavy_1_6_0 12227 committed instructions, 32 final GPRs, exit PC, a0 0xe466f391
+PASS compute_heavy_1_10_1 12227 committed instructions, 32 final GPRs, exit PC, a0 0xe466f391
+PASS compute_heavy_1_6_1 12227 committed instructions, 32 final GPRs, exit PC, a0 0xe466f391
+PASS sort_1_10_0 219817 committed instructions, 32 final GPRs, exit PC, a0 0x5059
+PASS sort_1_6_0 219817 committed instructions, 32 final GPRs, exit PC, a0 0x5059
+PASS sort_1_10_1 219817 committed instructions, 32 final GPRs, exit PC, a0 0x5059
+PASS sort_1_6_1 219817 committed instructions, 32 final GPRs, exit PC, a0 0x5059
+PASS branch_heavy_8_10_0 63913 committed instructions, 32 final GPRs, exit PC, a0 0x361
+PASS branch_heavy_8_6_0 63913 committed instructions, 32 final GPRs, exit PC, a0 0x361
+PASS branch_heavy_8_10_1 63913 committed instructions, 32 final GPRs, exit PC, a0 0x361
+PASS branch_heavy_8_6_1 63913 committed instructions, 32 final GPRs, exit PC, a0 0x361
+PASS compute_heavy_8_10_0 88889 committed instructions, 32 final GPRs, exit PC, a0 0xe466f391
+PASS compute_heavy_8_6_0 88889 committed instructions, 32 final GPRs, exit PC, a0 0xe466f391
+PASS compute_heavy_8_10_1 88889 committed instructions, 32 final GPRs, exit PC, a0 0xe466f391
+PASS compute_heavy_8_6_1 88889 committed instructions, 32 final GPRs, exit PC, a0 0xe466f391
+PASS sort_8_10_0 1749609 committed instructions, 32 final GPRs, exit PC, a0 0x5059
+PASS sort_8_6_0 1749609 committed instructions, 32 final GPRs, exit PC, a0 0x5059
+PASS sort_8_10_1 1749609 committed instructions, 32 final GPRs, exit PC, a0 0x5059
+PASS sort_8_6_1 1749609 committed instructions, 32 final GPRs, exit PC, a0 0x5059
+branch_heavy_1_6_0 17926 9 8 per call [16271]
+branch_heavy_1_6_1 18106 14 14 per call [16451]
+branch_heavy_1_10_1 19335 3 3 per call [17685]
+branch_heavy_1_10_0 19441 2 2 per call [17791]
+compute_heavy_1_10_0 11564 0 0 per call [9983]
+compute_heavy_1_10_1 11564 0 0 per call [9983]
+compute_heavy_1_6_1 12026 1 1 per call [10445]
+compute_heavy_1_6_0 12026 1 1 per call [10445]
+sort_1_6_1 190242 111 108 per call [188590]
+sort_1_6_0 193772 115 112 per call [192120]
+sort_1_10_0 197824 79 78 per call [196172]
+sort_1_10_1 199233 66 65 per call [197581]
+branch_heavy_24_6_0 369351 192 183 per call [16271, 15110, 14931, 15109, 15889, 15032, 14434, 15679, 15570, 15309, 14844, 15416, 14932, 15387, 14990, 15309, 15095, 15696, 15195, 15578, 15095, 15426, 15618, 15363]
+branch_heavy_24_10_0 373729 22 21 per call [17791, 16210, 15265, 15541, 15575, 15450, 15370, 15091, 15594, 15679, 15364, 15842, 15637, 15500, 15757, 14704, 15261, 15263, 15446, 14818, 14869, 14957, 15036, 15608]
+branch_heavy_24_10_1 372866 38 38 per call [17685, 15928, 15769, 15380, 15625, 15839, 15715, 14554, 14746, 15625, 15285, 15339, 15941, 15172, 15215, 14942, 15071, 15234, 15662, 15478, 16191, 15277, 14695, 14346]
+branch_heavy_24_6_1 373487 219 213 per call [16451, 15519, 15639, 15616, 14872, 15190, 15034, 15316, 15395, 15332, 15333, 15323, 15425, 15478, 15802, 15338, 15777, 15339, 16005, 15181, 15605, 15581, 15340, 15526]
+compute_heavy_24_10_0 212707 0 0 per call [9983, 8828, 8791, 8729, 8720, 8720, 8720, 8720, 8720, 8720, 8720, 8720, 8720, 8720, 8720, 8720, 8720, 8720, 8720, 8720, 8720, 8720, 8720, 8720]
+compute_heavy_24_10_1 212707 0 0 per call [9983, 8828, 8791, 8729, 8720, 8720, 8720, 8720, 8720, 8720, 8720, 8720, 8720, 8720, 8720, 8720, 8720, 8720, 8720, 8720, 8720, 8720, 8720, 8720]
+compute_heavy_24_6_0 230819 1 1 per call [10445, 10073, 9630, 9778, 9812, 9828, 9157, 9254, 9324, 9828, 9157, 9324, 9828, 9157, 9324, 9828, 9157, 9324, 9828, 9157, 9324, 9828, 9157, 9324]
+compute_heavy_24_6_1 230819 1 1 per call [10445, 10073, 9630, 9778, 9812, 9828, 9157, 9254, 9324, 9828, 9157, 9324, 9828, 9157, 9324, 9828, 9157, 9324, 9828, 9157, 9324, 9828, 9157, 9324]
+sort_24_6_1 4781748 3378 3342 per call [188590, 187307, 187523, 186784, 187823, 187254, 186817, 187638, 187173, 188097, 187435, 188329, 188115, 187841, 191287, 191064, 198459, 224416, 225172, 224319, 224934, 224306, 224202, 224810]
+sort_24_10_1 4834143 2216 2199 per call [197581, 195331, 194321, 194912, 193548, 194479, 193836, 193887, 193723, 193903, 195256, 194819, 194507, 193294, 194128, 193732, 193638, 193402, 197350, 227027, 226858, 227456, 228189, 226890]
+sort_24_10_0 5100604 2733 2672 per call [196172, 192661, 192223, 195729, 195630, 195787, 196783, 196794, 196098, 195030, 196071, 222692, 228420, 225564, 227064, 225993, 227463, 227269, 227418, 227569, 227842, 227310, 227791, 227166]
+sort_24_6_0 5196710 3870 3799 per call [192120, 189445, 193633, 194419, 193725, 193731, 194294, 226374, 225834, 226924, 225460, 224642, 225701, 226012, 227312, 225752, 226159, 226254, 226464, 226291, 227023, 226288, 225145, 225636]
+PASS branch_heavy_1_10_0 9105 committed instructions, 32 final GPRs, exit PC, a0 0x361
+PASS branch_heavy_1_6_0 9105 committed instructions, 32 final GPRs, exit PC, a0 0x361
+PASS branch_heavy_1_10_1 9105 committed instructions, 32 final GPRs, exit PC, a0 0x361
+PASS branch_heavy_1_6_1 9105 committed instructions, 32 final GPRs, exit PC, a0 0x361
+PASS compute_heavy_1_10_0 12227 committed instructions, 32 final GPRs, exit PC, a0 0xe466f391
+PASS compute_heavy_1_6_0 12227 committed instructions, 32 final GPRs, exit PC, a0 0xe466f391
+PASS compute_heavy_1_10_1 12227 committed instructions, 32 final GPRs, exit PC, a0 0xe466f391
+PASS compute_heavy_1_6_1 12227 committed instructions, 32 final GPRs, exit PC, a0 0xe466f391
+PASS sort_1_10_0 219817 committed instructions, 32 final GPRs, exit PC, a0 0x5059
+PASS sort_1_6_0 219817 committed instructions, 32 final GPRs, exit PC, a0 0x5059
+PASS sort_1_10_1 219817 committed instructions, 32 final GPRs, exit PC, a0 0x5059
+PASS sort_1_6_1 219817 committed instructions, 32 final GPRs, exit PC, a0 0x5059
+PASS branch_heavy_24_10_0 189177 committed instructions, 32 final GPRs, exit PC, a0 0x361
+PASS branch_heavy_24_6_0 189177 committed instructions, 32 final GPRs, exit PC, a0 0x361
+PASS branch_heavy_24_10_1 189177 committed instructions, 32 final GPRs, exit PC, a0 0x361
+PASS branch_heavy_24_6_1 189177 committed instructions, 32 final GPRs, exit PC, a0 0x361
+PASS compute_heavy_24_10_0 264105 committed instructions, 32 final GPRs, exit PC, a0 0xe466f391
+PASS compute_heavy_24_6_0 264105 committed instructions, 32 final GPRs, exit PC, a0 0xe466f391
+PASS compute_heavy_24_10_1 264105 committed instructions, 32 final GPRs, exit PC, a0 0xe466f391
+PASS compute_heavy_24_6_1 264105 committed instructions, 32 final GPRs, exit PC, a0 0xe466f391
+PASS sort_24_10_0 5246265 committed instructions, 32 final GPRs, exit PC, a0 0x5059
+PASS sort_24_6_0 5246265 committed instructions, 32 final GPRs, exit PC, a0 0x5059
+PASS sort_24_10_1 5246265 committed instructions, 32 final GPRs, exit PC, a0 0x5059
+PASS sort_24_6_1 5246265 committed instructions, 32 final GPRs, exit PC, a0 0x5059
+Reproduced both data sets.
+adaptive 5100604 5196710 +1.884%
+fixed-empty 4608298 4555575 -1.144%
+fixed-455 4708470 4642629 -1.398%
+fixed-512 4618204 4558958 -1.283%
+fixed-512_452 4713153 4656883 -1.194%
+fixed-512_452_455 5475295 5428419 -0.856%
+Reproduced all memory controls.
+r8 passed 24 runs and 108 call windows
+r24 passed 24 runs and 300 call windows
+Unicorn 2.1.4 checked 9 unique images
+MDT 452 sole nonzero aligned ROM word at 0x1710, 512880 architectural executions, first ordinal 1882
+MDT 455 sole nonzero aligned ROM word at 0x171c, 484440 architectural executions, first ordinal 1885
+MDT 512 sole nonzero aligned ROM word at 0x1800, 24 architectural executions, first ordinal 219810
+h10 MDT 512 to first fence: 18799 cycles, in-window bound 2380 given 5 tail instructions, max no-commit 33
+h10 MDT 512 raw 178994, monitor 178995, call 1, offset 177373
+h10 MDT 452 raw 524084, monitor 524085, call 3, offset 133541
+h10 MDT 455 raw 2191208, monitor 2191209, call 12, offset 40382
+h6 MDT 512 to first fence: 181486 cycles, in-window bound 2590 given 5 tail instructions, max no-commit 36
+h6 MDT 512 raw 12255, monitor 12256, call 1, offset 10634
+h6 MDT 452 raw 383716, monitor 383717, call 3, offset 441
+h6 MDT 455 raw 1353596, monitor 1353597, call 8, offset 441
+adaptive: h6=5196710, h10=5100604, delta=+96106, +1.8842%
+fixed-empty: h6=4555575, h10=4608298, delta=-52723, -1.1441%
+fixed-455: h6=4642629, h10=4708470, delta=-65841, -1.3984%
+fixed-512: h6=4558958, h10=4618204, delta=-59246, -1.2829%
+fixed-512_452: h6=4656883, h10=4713153, delta=-56270, -1.1939%
+fixed-512_452_455: h6=5428419, h10=5475295, delta=-46876, -0.8561%
+h10 adding 455 alone +100172, atop 512 and 452 +762142, interaction +661970
+h6 adding 455 alone +87054, atop 512 and 452 +771536, interaction +684482
+Adaptive h6 - h10, calls 1-7: -13618
+Adaptive h6 - h10, calls 8-11: +120599
+Adaptive h6 - h10, calls 12-24: -10882
+Outside call windows: +7
+md passed 12 runs and 288 call windows
+edn reference PASS 250566 0x600d0001 in benchmark_body 238997
+matmult-int reference PASS 294636 0x600d0001 in benchmark_body 248818
+statemate reference PASS 171964 0x600d0001 in benchmark_body 169404
+sglib-combined reference PASS 203753 0x600d0001 in benchmark_body 171135
+huffbench reference PASS 246968 0x600d0001 in benchmark_body 216503
+edn corruption rejected 245752 0x0 in benchmark_body 238997
+matmult-int corruption rejected 285038 0x0 in benchmark_body 248818
+statemate corruption rejected 171522 0x0 in benchmark_body 169404
+sglib-combined corruption rejected 201355 0x0 in benchmark_body 171135
+huffbench corruption rejected 243974 0x0 in benchmark_body 216503
+edn_6_0 PASS 172318 5 
+edn_10_0 PASS 172091 5 
+edn_10_1 PASS 183767 516 
+edn_6_1 PASS 184275 521 
+matmult-int_10_0 PASS 260694 0 
+matmult-int_6_0 PASS 260696 0 
+matmult-int_10_1 PASS 260694 0 
+matmult-int_6_1 PASS 260696 0 
+statemate_6_0 PASS 121927 0 
+statemate_10_0 PASS 124750 0 
+statemate_10_1 PASS 124750 0 
+statemate_6_1 PASS 121927 0 
+sglib-combined_6_0 PASS 370835 18 
+sglib-combined_10_0 PASS 405887 18 
+sglib-combined_6_1 PASS 391691 923 
+sglib-combined_10_1 PASS 425724 843 
+huffbench_6_0 PASS 377617 6 
+huffbench_10_0 PASS 377771 5 
+huffbench_6_1 PASS 376981 14 
+huffbench_10_1 PASS 379069 13 
+edn adaptive 172091 172318 +0.1319%
+edn fixed-empty 183767 184275 +0.2764%
+matmult-int adaptive 260694 260696 +0.0008%
+matmult-int fixed-empty 260694 260696 +0.0008%
+statemate adaptive 124750 121927 -2.2629%
+statemate fixed-empty 124750 121927 -2.2629%
+sglib-combined adaptive 405887 370835 -8.6359%
+sglib-combined fixed-empty 425724 391691 -7.9941%
+huffbench adaptive 377771 377617 -0.0408%
+huffbench fixed-empty 379069 376981 -0.5508%
+==== Build Successful ====
+sort_6_at12 5065029 5246265 68087
+sort_10_at12 5109095 5246265 71736
+sort_6_at8 5200162 5246265 68770
+sort_10_at8 5240676 5246265 72543
+sort_6_suppress 4649231 5246265 66403
+sort_10_suppress 4699000 5246265 69888
+sort_10_native 5100604 5246265 71575
+sort_6_native 5196710 5246265 68696
+sort_6_native    5,196,710 cycles, 68,696 branch recoveries, 455 requests=1, writes=1, forced=none
+sort_6_suppress  4,649,231 cycles, 66,403 branch recoveries, 455 requests=3, writes=0, forced=none
+sort_6_at8       5,200,162 cycles, 68,770 branch recoveries, 455 requests=0, writes=1, forced=[(1353157, 1531067, 455)]
+sort_6_at12      5,065,029 cycles, 68,087 branch recoveries, 455 requests=1, writes=1, forced=[(2128472, 2405231, 455)]
+sort_10_native   5,100,604 cycles, 71,575 branch recoveries, 455 requests=1, writes=1, forced=none
+sort_10_suppress 4,699,000 cycles, 69,888 branch recoveries, 455 requests=1, writes=0, forced=none
+sort_10_at8      5,240,676 cycles, 72,543 branch recoveries, 455 requests=0, writes=1, forced=[(1366772, 1531068, 455)]
+sort_10_at12     5,109,095 cycles, 71,736 branch recoveries, 455 requests=0, writes=1, forced=[(2150828, 2405231, 455)]
+h6 at8 minus at12: +135,133 cycles, calls 8-11 +129,505, elsewhere +5,628
+h10 at8 minus at12: +131,581 cycles, calls 8-11 +129,004, elsewhere +2,577
+h6 native minus h10 native: +96,106 cycles (+1.8842%)
+h6 suppress minus h10 suppress: -49,769 cycles (-1.0591%)
+h6 at8 minus h10 at8: -40,514 cycles (-0.7731%)
+h6 at12 minus h10 at12: -44,066 cycles (-0.8625%)
+h6 at8 minus h10 at12: +91,067 cycles (+1.7824%)
+h6 at12 minus h10 at8: -175,647 cycles (-3.3516%)
+Summary matched 8 runs and 192 windows
+h6 MDT 512 after 12,724 retirements: 0 candidate loads, 0 same-address pairs
+h6 MDT 452 after 438,962 retirements: 6 candidate loads, 6 same-address pairs including 0x1724@+7 to load@+19 (0x8001fef4), 0x1730@+10 to load@+27 (0x8001fef0), 0x1724@+24 to load@+41 (0x8001fef8), 0x1724@+7 to load@+49 (0x8001fef4), 0x1730@+32 to load@+49 (0x8001fef4), 0x1724@+46 to load@+63 (0x8001fefc)
+h6 MDT 455 after 1,531,667 retirements: 3 candidate loads, 2 same-address pairs including 0x1724@+7 to load@+22 (0x8001fef4), 0x1724@+24 to load@+44 (0x8001fef8)
+h10 MDT 512 after 198,847 retirements: 0 candidate loads, 0 same-address pairs
+h10 MDT 452 after 591,508 retirements: 6 candidate loads, 5 same-address pairs including 0x1730@+5 to load@+14 (0x8001fef4), 0x1724@+19 to load@+39 (0x8001fef8), 0x1730@+5 to load@+47 (0x8001fef4), 0x1724@+27 to load@+47 (0x8001fef4), 0x1730@+30 to load@+55 (0x8001fef0)
+h10 MDT 455 after 2,449,778 retirements: 3 candidate loads, 2 same-address pairs including 0x1730@+24 to load@+36 (0x8001fef8), 0x1724@+7 to load@+44 (0x8001fef4)
+Simulation finished h10_native
+Simulation finished h6_native
+Simulation finished h10_581
+Simulation finished h6_581
+Simulation finished h10_424
+Simulation finished h6_424
+h10_native PASS 377771 0 suppressed 0
+h6_native PASS 377617 0 suppressed 0
+h10_581 PASS 377771 0 suppressed 0
+h6_581 PASS 376808 -809 suppressed 2
+h10_424 PASS 377771 0 suppressed 0
+h6_424 PASS 377617 0 suppressed 1
+sort_0_sweep 4424534 5246265 58620
+sort_99_sweep 4457740 5246265 61766
+sort_6_sweep 4561613 5246265 66076
+sort_10_sweep 4612301 5246265 69621
+sort_0_native 4424534 5246265 58620
+sort_99_native 4513502 5246265 62529
+edn_0_native 172548 250566 808
+edn_6_native 172318 250566 727
+edn_99_native 172278 250566 762
+edn_10_native 172091 250566 722
+edn_0_sweep 172383 250566 809
+edn_10_sweep 172349 250566 726
+edn_6_sweep 172173 250566 739
+edn_99_sweep 172241 250566 772
+matmult-int_10_native 260694 294636 1337
+matmult-int_6_native 260696 294636 1337
+matmult-int_99_native 261151 294636 1357
+matmult-int_0_native 260722 294636 1334
+matmult-int_6_sweep 260696 294636 1337
+matmult-int_10_sweep 260694 294636 1337
+matmult-int_0_sweep 260722 294636 1334
+matmult-int_99_sweep 261151 294636 1357
+statemate_6_native 121927 171964 575
+statemate_10_native 124750 171964 751
+statemate_99_native 124341 171964 756
+statemate_0_native 130637 171964 1109
+statemate_10_sweep 124750 171964 751
+statemate_6_sweep 121927 171964 575
+statemate_99_sweep 124341 171964 756
+statemate_0_sweep 130637 171964 1109
+sglib-combined_99_native 332833 203753 8468
+sglib-combined_0_native 338193 203753 8553
+sglib-combined_6_native 370835 203753 10870
+sglib-combined_10_native 405887 203753 13404
+sglib-combined_0_sweep 337995 203753 8551
+sglib-combined_6_sweep 371885 203753 10928
+sglib-combined_99_sweep 333684 203753 8478
+sglib-combined_10_sweep 405808 203753 13329
+huffbench_10_native 377771 246968 9787
+huffbench_0_native 368964 246968 8863
+huffbench_6_native 377617 246968 9807
+huffbench_99_native 356361 246968 8254
+huffbench_10_sweep 377771 246968 9787
+huffbench_99_sweep 356361 246968 8254
+huffbench_0_sweep 368964 246968 8863
+huffbench_6_sweep 377617 246968 9807
+12345678 5192073 20707
+31415926 5186721 20429
+9e3779b9 5147577 20639
+27182818 5448705 20626
+12345678_6_sweep 4517159 5192073 65561
+12345678_10_native 4583658 5192073 70042
+12345678_10_sweep 4586229 5192073 70110
+12345678_6_native 4868077 5192073 67534
+31415926_6_native 4562165 5186721 66921
+31415926_6_sweep 4533437 5186721 66539
+31415926_10_native 4660832 5186721 71359
+31415926_10_sweep 4614191 5186721 71625
+9e3779b9_6_sweep 4500673 5147577 66254
+9e3779b9_6_native 4600567 5147577 67138
+9e3779b9_10_native 4600195 5147577 69861
+9e3779b9_10_sweep 4559894 5147577 70131
+27182818_6_sweep 4665839 5448705 64868
+27182818_6_native 5005796 5448705 66559
+27182818_10_sweep 4731609 5448705 69166
+27182818_10_native 5385008 5448705 72749
+==== Build Successful ====
+edn_10_native 172091 250566 722
+edn_6_native 172318 250566 727
+edn_0_native 172548 250566 808
+edn_99_native 172278 250566 762
+edn_10_sweep 172349 250566 726
+edn_6_sweep 172173 250566 739
+edn_0_sweep 172383 250566 809
+edn_99_sweep 172241 250566 772
+matmult-int_6_native 260696 294636 1337
+matmult-int_10_native 260694 294636 1337
+matmult-int_0_native 260722 294636 1334
+matmult-int_99_native 261151 294636 1357
+matmult-int_6_sweep 260696 294636 1337
+matmult-int_10_sweep 260694 294636 1337
+matmult-int_0_sweep 260722 294636 1334
+matmult-int_99_sweep 261151 294636 1357
+statemate_10_native 124750 171964 751
+statemate_6_native 121927 171964 575
+statemate_99_native 124341 171964 756
+statemate_0_native 130637 171964 1109
+statemate_6_sweep 121927 171964 575
+statemate_10_sweep 124750 171964 751
+statemate_99_sweep 124341 171964 756
+statemate_0_sweep 130637 171964 1109
+sglib-combined_6_native 370835 203753 10870
+sglib-combined_10_native 405887 203753 13404
+sglib-combined_0_native 338193 203753 8553
+sglib-combined_99_native 329745 203753 8405
+sglib-combined_6_sweep 371885 203753 10928
+sglib-combined_10_sweep 405808 203753 13329
+sglib-combined_0_sweep 337995 203753 8551
+sglib-combined_99_sweep 330850 203753 8401
+huffbench_6_native 377617 246968 9807
+huffbench_10_native 377771 246968 9787
+sort_99_sweep 4452700 5246265 61541
+huffbench_99_native 356915 246968 8244
+huffbench_0_native 368964 246968 8863
+sort_99_native 4540739 5246265 61665
+huffbench_10_sweep 377771 246968 9787
+huffbench_6_sweep 377617 246968 9807
+huffbench_0_sweep 368964 246968 8863
+huffbench_99_sweep 356915 246968 8244
+sort_6_late 5063777 5246265 68148
+sort_10_late 5100604 5246265 71575
+sort_6_early 5196710 5246265 68696
+sort_10_early 5240676 5246265 72543
+==== Build Successful ====
+PASS
+10
+EV 178994 S 000017ec 317 63 02feec 1 00001800 0 6
+EV 524084 S 00001730 473 24 02fef4 1 00001710 0 2
+EV 2191208 S 00001730 160 56 02fef4 1 0000171c 0 12
+PASS
+6
+EV 12255 S 000017ec 247 52 02feec 1 00001800 0 3
+EV 383716 S 00001730 274 56 02fef4 1 00001710 0 1
+EV 1353596 S 00001730 240 25 02fef4 1 0000171c 0 8
+h6 index 512 at 12255: B17f8#250/55 0->1 S17ec#247/52 L1800#252/57 addr 02feec, branch [56,62) at 12256, store recovery [53,1) at 12267, store commit 12266, gate1=0 gate2=1
+h6 index 452 at 383716: B1718#270/53 1->0 S1730#274/56 L1710#283/1 addr 02fef4, branch [54,15) at 383717, store commit none, gate1=1 gate2=1
+h6 index 455 at 1353596: B1718#236/22 1->0 S1730#240/25 L171c#252/37 addr 02fef4, branch [23,48) at 1353597, store commit none, gate1=1 gate2=1
+h10 index 512 at 178994: B17f8#320/2 0->1 S17ec#317/63 L1800#322/4 addr 02feec, branch [3,9) at 178995, store recovery [0,12) at 179006, store commit 179005, gate1=0 gate2=1
+h10 index 452 at 524084: B1718#469/21 1->1 S1730#473/24 L1710#482/33 addr 02fef4, store recovery [25,51) at 524087, store commit 524105, gate1=0 gate2=0
+h10 index 455 at 2191208: B1718#156/53 1->0 S1730#160/56 L171c#172/4 addr 02fef4, branch [54,15) at 2191209, store commit none, gate1=1 gate2=1
+==== Build Successful ====
+sort_6_selective 4558652 5246265 65924
+sort_6_blind 4635624 5246265 66388
+sort_99_selective 4540739 5246265 61665
+sort_10_selective 4699000 5246265 69888
+sort_10_blind 4613023 5246265 69696
+sort_99_blind 4543861 5246265 61889
+edn_6_selective 172318 250566 727
+edn_10_selective 172091 250566 722
+edn_99_selective 172278 250566 762
+sort_10_native 5100604 5246265 71575
+sort_6_native 5196710 5246265 68696
+edn_6_blind 172318 250566 727
+edn_10_blind 172091 250566 722
+edn_99_blind 172278 250566 762
+edn_6_native 172318 250566 727
+edn_10_native 172091 250566 722
+edn_99_native 172278 250566 762
+matmult-int_6_selective 260696 294636 1337
+matmult-int_10_selective 260694 294636 1337
+matmult-int_99_selective 261151 294636 1357
+matmult-int_6_blind 260696 294636 1337
+matmult-int_10_blind 260694 294636 1337
+matmult-int_99_blind 261151 294636 1357
+matmult-int_6_native 260696 294636 1337
+matmult-int_10_native 260694 294636 1337
+matmult-int_99_native 261151 294636 1357
+statemate_6_selective 121927 171964 575
+statemate_10_selective 124750 171964 751
+statemate_99_selective 124341 171964 756
+statemate_6_blind 121927 171964 575
+statemate_10_blind 124750 171964 751
+statemate_99_blind 124341 171964 756
+statemate_6_native 121927 171964 575
+statemate_10_native 124750 171964 751
+statemate_99_native 124341 171964 756
+sglib-combined_6_selective 370346 203753 10813
+sglib-combined_99_selective 329745 203753 8405
+sglib-combined_10_selective 405887 203753 13404
+sglib-combined_6_blind 370996 203753 10864
+sglib-combined_99_blind 329745 203753 8405
+sglib-combined_10_blind 405887 203753 13404
+sglib-combined_6_native 370835 203753 10870
+sglib-combined_99_native 329745 203753 8405
+sglib-combined_10_native 405887 203753 13404
+huffbench_6_selective 377617 246968 9807
+huffbench_99_selective 356915 246968 8244
+huffbench_10_selective 377771 246968 9787
+huffbench_6_blind 377617 246968 9807
+huffbench_99_blind 356915 246968 8244
+huffbench_10_blind 377771 246968 9787
+huffbench_6_native 377617 246968 9807
+huffbench_99_native 356915 246968 8244
+huffbench_10_native 377771 246968 9787
+sort_99_native 4540739 5246265 61665
+sort g6 native 5196710 delta 0 skips 0
+sort g6 selective 4558652 delta -638058 skips 1
+sort g6 blind 4635624 delta -561086 skips 2
+sort g10 native 5100604 delta 0 skips 0
+sort g10 selective 4699000 delta -401604 skips 1
+sort g10 blind 4613023 delta -487581 skips 1
+sort tagged native 4540739 delta 0 skips 0
+sort tagged selective 4540739 delta 0 skips 0
+sort tagged blind 4543861 delta 3122 skips 3
+edn g6 native 172318 delta 0 skips 0
+edn g6 selective 172318 delta 0 skips 0
+edn g6 blind 172318 delta 0 skips 0
+edn g10 native 172091 delta 0 skips 0
+edn g10 selective 172091 delta 0 skips 0
+edn g10 blind 172091 delta 0 skips 0
+edn tagged native 172278 delta 0 skips 0
+edn tagged selective 172278 delta 0 skips 0
+edn tagged blind 172278 delta 0 skips 0
+matmult-int g6 native 260696 delta 0 skips 0
+matmult-int g6 selective 260696 delta 0 skips 0
+matmult-int g6 blind 260696 delta 0 skips 0
+matmult-int g10 native 260694 delta 0 skips 0
+matmult-int g10 selective 260694 delta 0 skips 0
+matmult-int g10 blind 260694 delta 0 skips 0
+matmult-int tagged native 261151 delta 0 skips 0
+matmult-int tagged selective 261151 delta 0 skips 0
+matmult-int tagged blind 261151 delta 0 skips 0
+statemate g6 native 121927 delta 0 skips 0
+statemate g6 selective 121927 delta 0 skips 0
+statemate g6 blind 121927 delta 0 skips 0
+statemate g10 native 124750 delta 0 skips 0
+statemate g10 selective 124750 delta 0 skips 0
+statemate g10 blind 124750 delta 0 skips 0
+statemate tagged native 124341 delta 0 skips 0
+statemate tagged selective 124341 delta 0 skips 0
+statemate tagged blind 124341 delta 0 skips 0
+sglib-combined g6 native 370835 delta 0 skips 0
+sglib-combined g6 selective 370346 delta -489 skips 2
+sglib-combined g6 blind 370996 delta 161 skips 3
+sglib-combined g10 native 405887 delta 0 skips 0
+sglib-combined g10 selective 405887 delta 0 skips 1
+sglib-combined g10 blind 405887 delta 0 skips 1
+sglib-combined tagged native 329745 delta 0 skips 0
+sglib-combined tagged selective 329745 delta 0 skips 0
+sglib-combined tagged blind 329745 delta 0 skips 0
+huffbench g6 native 377617 delta 0 skips 0
+huffbench g6 selective 377617 delta 0 skips 0
+huffbench g6 blind 377617 delta 0 skips 0
+huffbench g10 native 377771 delta 0 skips 0
+huffbench g10 selective 377771 delta 0 skips 0
+huffbench g10 blind 377771 delta 0 skips 0
+huffbench tagged native 356915 delta 0 skips 0
+huffbench tagged selective 356915 delta 0 skips 0
+huffbench tagged blind 356915 delta 0 skips 0
+Verified 54 simulations and 261 windows
+g6 native Embench geometric mean cycle changes native +0.00000% pc_native +0.90181% tagged_native +3.10118% sweep -0.03970%
+g6 selective Embench geometric mean cycle changes native -0.02639% pc_native +0.87518% tagged_native +3.07398% sweep -0.06608%
+g6 blind Embench geometric mean cycle changes native +0.00868% pc_native +0.91057% tagged_native +3.11013% sweep -0.03103%
+g10 native Embench geometric mean cycle changes native +0.00000% pc_native +3.19347% tagged_native +5.44280% sweep -0.02607%
+g10 selective Embench geometric mean cycle changes native +0.00000% pc_native +3.19347% tagged_native +5.44280% sweep -0.02607%
+g10 blind Embench geometric mean cycle changes native +0.00000% pc_native +3.19347% tagged_native +5.44280% sweep -0.02607%
+tagged native Embench geometric mean cycle changes native +0.00000% pc_native -2.13322% tagged_native +0.00000% sweep -0.06259%
+tagged selective Embench geometric mean cycle changes native +0.00000% pc_native -2.13322% tagged_native +0.00000% sweep -0.06259%
+tagged blind Embench geometric mean cycle changes native +0.00000% pc_native -2.13322% tagged_native +0.00000% sweep -0.06259%
+edn reference PASS 250566 0x600d0001 in benchmark_body 238997
+matmult-int reference PASS 294636 0x600d0001 in benchmark_body 248818
+statemate reference PASS 171964 0x600d0001 in benchmark_body 169404
+sglib-combined reference PASS 203753 0x600d0001 in benchmark_body 171135
+huffbench reference PASS 246968 0x600d0001 in benchmark_body 216503
+edn corruption rejected 245752 0x0 in benchmark_body 238997
+matmult-int corruption rejected 285038 0x0 in benchmark_body 248818
+statemate corruption rejected 171522 0x0 in benchmark_body 169404
+sglib-combined corruption rejected 201355 0x0 in benchmark_body 171135
+huffbench corruption rejected 243974 0x0 in benchmark_body 216503
+edn_0_native 172134 250566 810
+edn_6_native 171834 250566 733
+edn_10_native 171812 250566 722
+edn_99_native 172189 250566 765
+edn_6_selective 171834 250566 733
+edn_10_selective 171812 250566 722
+edn_99_selective 172189 250566 765
+matmult-int_0_native 239189 294636 1334
+matmult-int_10_native 239189 294636 1334
+matmult-int_6_native 239189 294636 1334
+matmult-int_99_native 239721 294636 1356
+matmult-int_6_selective 239189 294636 1334
+statemate_0_native 130778 171964 1111
+statemate_6_native 121983 171964 577
+matmult-int_10_selective 239189 294636 1334
+matmult-int_99_selective 239721 294636 1356
+statemate_10_native 121944 171964 576
+statemate_99_native 124772 171964 759
+statemate_6_selective 121983 171964 577
+statemate_10_selective 121944 171964 576
+statemate_99_selective 124772 171964 759
+sglib-combined_0_native 337943 203753 8509
+sglib-combined_99_native 328704 203753 8207
+sglib-combined_6_native 375614 203753 11067
+sglib-combined_10_native 406699 203753 13224
+sglib-combined_6_selective 373199 203753 10904
+sglib-combined_99_selective 328704 203753 8207
+huffbench_0_native 365040 246968 8778
+sglib-combined_10_selective 406699 203753 13224
+huffbench_6_native 387995 246968 10680
+huffbench_10_native 385400 246968 10562
+huffbench_99_native 356357 246968 8379
+huffbench_6_selective 387995 246968 10680
+huffbench_99_selective 356357 246968 8379
+huffbench_10_selective 385400 246968 10562
+edn reference PASS 250566 0x600d0001 in benchmark_body 238997
+matmult-int reference PASS 294636 0x600d0001 in benchmark_body 248818
+statemate reference PASS 171964 0x600d0001 in benchmark_body 169404
+sglib-combined reference PASS 203753 0x600d0001 in benchmark_body 171135
+huffbench reference PASS 246968 0x600d0001 in benchmark_body 216503
+edn corruption rejected 245752 0x0 in benchmark_body 238997
+matmult-int corruption rejected 285038 0x0 in benchmark_body 248818
+statemate corruption rejected 171522 0x0 in benchmark_body 169404
+sglib-combined corruption rejected 201355 0x0 in benchmark_body 171135
+huffbench corruption rejected 243974 0x0 in benchmark_body 216503
+edn_99_native 172997 250566 762
+edn_10_native 172476 250566 721
+edn_6_native 172704 250566 725
+edn_0_native 172984 250566 808
+edn_10_selective 172476 250566 721
+edn_6_selective 172704 250566 725
+edn_99_selective 172997 250566 762
+matmult-int_0_native 261108 294636 1336
+matmult-int_10_native 261108 294636 1336
+matmult-int_6_native 261056 294636 1337
+matmult-int_99_native 261206 294636 1358
+matmult-int_6_selective 261056 294636 1337
+statemate_0_native 130651 171964 1109
+statemate_6_native 124317 171964 754
+matmult-int_10_selective 261108 294636 1336
+matmult-int_99_selective 261206 294636 1358
+statemate_10_native 124312 171964 752
+statemate_99_native 124352 171964 756
+statemate_10_selective 124312 171964 752
+statemate_6_selective 124317 171964 754
+statemate_99_selective 124352 171964 756
+sglib-combined_0_native 339601 203753 8587
+sglib-combined_99_native 331839 203753 8463
+sglib-combined_6_native 366042 203753 10573
+sglib-combined_10_native 401630 203753 13112
+sglib-combined_6_selective 366042 203753 10573
+sglib-combined_99_selective 331839 203753 8463
+sglib-combined_10_selective 401630 203753 13112
+huffbench_0_native 368987 246968 8865
+huffbench_6_native 379697 246968 9823
+huffbench_10_native 377574 246968 9827
+huffbench_99_native 359310 246968 8496
+huffbench_6_selective 379697 246968 9823
+huffbench_10_selective 377574 246968 9827
+huffbench_99_selective 359310 246968 8496
+edn reference PASS 250566 0x600d0001 in benchmark_body 238997
+matmult-int reference PASS 294636 0x600d0001 in benchmark_body 248818
+statemate reference PASS 171964 0x600d0001 in benchmark_body 169404
+sglib-combined reference PASS 203753 0x600d0001 in benchmark_body 171135
+huffbench reference PASS 246968 0x600d0001 in benchmark_body 216503
+edn corruption rejected 245752 0x0 in benchmark_body 238997
+matmult-int corruption rejected 285038 0x0 in benchmark_body 248818
+statemate corruption rejected 171522 0x0 in benchmark_body 169404
+sglib-combined corruption rejected 201355 0x0 in benchmark_body 171135
+huffbench corruption rejected 243974 0x0 in benchmark_body 216503
+edn_10_native 173120 250566 717
+edn_0_native 173401 250566 808
+edn_99_native 172938 250566 759
+edn_6_native 173093 250566 723
+edn_6_selective 173093 250566 723
+edn_10_selective 173120 250566 717
+edn_99_selective 172938 250566 759
+matmult-int_0_native 261574 294636 1334
+matmult-int_6_native 261818 294636 1338
+matmult-int_10_native 261974 294636 1337
+matmult-int_99_native 262010 294636 1357
+matmult-int_6_selective 261818 294636 1338
+statemate_0_native 130683 171964 1109
+statemate_6_native 121973 171964 575
+matmult-int_10_selective 261974 294636 1337
+matmult-int_99_selective 262010 294636 1357
+statemate_10_native 121638 171964 573
+statemate_99_native 124381 171964 756
+statemate_10_selective 121638 171964 573
+statemate_6_selective 121973 171964 575
+statemate_99_selective 124381 171964 756
+sglib-combined_0_native 337675 203753 8634
+sglib-combined_99_native 329435 203753 8399
+sglib-combined_6_native 365582 203753 10544
+sglib-combined_10_native 397291 203753 12870
+sglib-combined_6_selective 365582 203753 10544
+sglib-combined_99_selective 329273 203753 8397
+sglib-combined_10_selective 398134 203753 12922
+huffbench_0_native 369258 246968 8860
+huffbench_6_native 378586 246968 9858
+huffbench_10_native 380349 246968 9928
+huffbench_99_native 359513 246968 8422
+huffbench_6_selective 378586 246968 9858
+huffbench_10_selective 380349 246968 9928
+huffbench_99_selective 359513 246968 8422
+pad=  4 edn             body=0x1bb4->0x1bb8 main=0x21b4 verify=0x1e9c text symbols fixed=9 shifted=25 instructions=250566 body_instructions=238997 GPR changes vs original={}
+  PASS 7 runs, PC-only 172134 best native 171812 selective minus native cycles (g6, g10, tagged) 0 0 0
+pad=  4 matmult-int     body=0x1750->0x1754 main=0x1bf4 verify=0x1928 text symbols fixed=9 shifted=22 instructions=294636 body_instructions=248818 GPR changes vs original={}
+  PASS 7 runs, PC-only 239189 best native 239189 selective minus native cycles (g6, g10, tagged) 0 0 0
+pad=  4 statemate       body=0x2d70->0x2d74 main=0x3214 verify=0x2e34 text symbols fixed=9 shifted=26 instructions=171964 body_instructions=169404 GPR changes vs original={}
+  PASS 7 runs, PC-only 130778 best native 121944 selective minus native cycles (g6, g10, tagged) 0 0 0
+pad=  4 sglib-combined  body=0x3438->0x343c main=0x41e8 verify=0x3e78 text symbols fixed=9 shifted=95 instructions=203753 body_instructions=171135 GPR changes vs original={11: 4}
+  PASS 7 runs, PC-only 337943 best native 328704 selective minus native cycles (g6, g10, tagged) -2415 0 0
+pad=  4 huffbench       body=0x1d84->0x1d88 main=0x2104 verify=0x1e3c text symbols fixed=9 shifted=19 instructions=246968 body_instructions=216503 GPR changes vs original={11: 4}
+  PASS 7 runs, PC-only 365040 best native 356357 selective minus native cycles (g6, g10, tagged) 0 0 0
+pad= 64 edn             body=0x1bb4->0x1bf4 main=0x21f0 verify=0x1ed8 text symbols fixed=9 shifted=25 instructions=250566 body_instructions=238997 GPR changes vs original={}
+  PASS 7 runs, PC-only 172984 best native 172476 selective minus native cycles (g6, g10, tagged) 0 0 0
+pad= 64 matmult-int     body=0x1750->0x1790 main=0x1c30 verify=0x1964 text symbols fixed=9 shifted=22 instructions=294636 body_instructions=248818 GPR changes vs original={}
+  PASS 7 runs, PC-only 261108 best native 261056 selective minus native cycles (g6, g10, tagged) 0 0 0
+pad= 64 statemate       body=0x2d70->0x2db0 main=0x3250 verify=0x2e70 text symbols fixed=9 shifted=26 instructions=171964 body_instructions=169404 GPR changes vs original={}
+  PASS 7 runs, PC-only 130651 best native 124312 selective minus native cycles (g6, g10, tagged) 0 0 0
+pad= 64 sglib-combined  body=0x3438->0x3478 main=0x4224 verify=0x3eb4 text symbols fixed=9 shifted=95 instructions=203753 body_instructions=171135 GPR changes vs original={11: 64}
+  PASS 7 runs, PC-only 339601 best native 331839 selective minus native cycles (g6, g10, tagged) 0 0 0
+pad= 64 huffbench       body=0x1d84->0x1dc4 main=0x2140 verify=0x1e78 text symbols fixed=9 shifted=19 instructions=246968 body_instructions=216503 GPR changes vs original={11: 64}
+  PASS 7 runs, PC-only 368987 best native 359310 selective minus native cycles (g6, g10, tagged) 0 0 0
+pad=256 edn             body=0x1bb4->0x1cb4 main=0x22b0 verify=0x1f98 text symbols fixed=9 shifted=25 instructions=250566 body_instructions=238997 GPR changes vs original={}
+  PASS 7 runs, PC-only 173401 best native 172938 selective minus native cycles (g6, g10, tagged) 0 0 0
+pad=256 matmult-int     body=0x1750->0x1850 main=0x1cf0 verify=0x1a24 text symbols fixed=9 shifted=22 instructions=294636 body_instructions=248818 GPR changes vs original={}
+  PASS 7 runs, PC-only 261574 best native 261574 selective minus native cycles (g6, g10, tagged) 0 0 0
+pad=256 statemate       body=0x2d70->0x2e70 main=0x3310 verify=0x2f30 text symbols fixed=9 shifted=26 instructions=171964 body_instructions=169404 GPR changes vs original={}
+  PASS 7 runs, PC-only 130683 best native 121638 selective minus native cycles (g6, g10, tagged) 0 0 0
+pad=256 sglib-combined  body=0x3438->0x3538 main=0x42e4 verify=0x3f74 text symbols fixed=9 shifted=95 instructions=203753 body_instructions=171135 GPR changes vs original={11: 256}
+  PASS 7 runs, PC-only 337675 best native 329435 selective minus native cycles (g6, g10, tagged) 0 843 -162
+pad=256 huffbench       body=0x1d84->0x1e84 main=0x2200 verify=0x1f38 text symbols fixed=9 shifted=19 instructions=246968 body_instructions=216503 GPR changes vs original={11: 256}
+  PASS 7 runs, PC-only 369258 best native 359513 selective minus native cycles (g6, g10, tagged) 0 0 0
+Verified 105 runs against per-image Unicorn references and both CSVs
+edn geometric mean cycle changes over completed padded layouts g6=+0.00000% g10=+0.00000% tagged=+0.00000%
+matmult-int geometric mean cycle changes over completed padded layouts g6=+0.00000% g10=+0.00000% tagged=+0.00000%
+statemate geometric mean cycle changes over completed padded layouts g6=+0.00000% g10=+0.00000% tagged=+0.00000%
+sglib-combined geometric mean cycle changes over completed padded layouts g6=-0.21478% g10=+0.07068% tagged=-0.01639%
+huffbench geometric mean cycle changes over completed padded layouts g6=+0.00000% g10=+0.00000% tagged=+0.00000%
+Selective wins/ties/losses against matched native 2 42 1
+Selective wins/ties/losses against best native 1 14 30
+==== Build Successful ====
+0_edn_g10_2 172091 722 47
+0_edn_g10_1 172091 722 47
+0_edn_g10_0 172091 722 47
+0_edn_g6_0 172318 727 47
+0_edn_g6_1 172318 727 47
+0_edn_pc_0 172548 808 47
+0_edn_g6_2 172318 727 47
+0_edn_pc_1 172548 808 47
+0_edn_tagged_1 172278 762 40
+0_edn_pc_2 172548 808 47
+0_edn_tagged_2 172278 762 40
+0_edn_tagged_0 172278 762 40
+0_matmult-int_g10_0 260694 1337 47
+0_matmult-int_g10_1 260697 1337 46
+0_matmult-int_g10_2 260697 1337 46
+0_matmult-int_g6_0 260696 1337 61
+0_matmult-int_pc_0 260722 1334 52
+0_matmult-int_g6_1 260696 1337 61
+0_matmult-int_g6_2 260696 1337 61
+0_matmult-int_pc_1 260722 1334 52
+0_matmult-int_tagged_1 261151 1357 63
+0_matmult-int_tagged_0 261151 1357 63
+0_matmult-int_pc_2 260722 1334 52
+0_matmult-int_tagged_2 261151 1357 63
+0_statemate_g6_0 121927 575 219
+0_statemate_g10_0 124750 751 218
+0_statemate_g10_2 124750 751 218
+0_statemate_g10_1 124750 751 218
+0_statemate_g6_1 121927 575 219
+0_statemate_g6_2 121927 575 219
+0_statemate_pc_0 130637 1109 218
+0_statemate_pc_1 130637 1109 218
+0_statemate_pc_2 130637 1109 218
+0_statemate_tagged_0 124341 756 219
+0_statemate_tagged_1 124341 756 219
+0_statemate_tagged_2 124341 756 219
+0_sglib-combined_g6_0 370835 10870 7185
+0_sglib-combined_g10_1 394060 12672 3731
+0_sglib-combined_g10_0 405887 13404 11688
+0_sglib-combined_g10_2 402902 12983 3775
+0_sglib-combined_pc_0 338193 8553 1692
+0_sglib-combined_pc_1 338193 8553 1692
+0_sglib-combined_g6_1 369370 10785 2776
+0_sglib-combined_g6_2 360012 10119 2567
+0_sglib-combined_tagged_0 329745 8405 2696
+0_sglib-combined_pc_2 338610 8551 1670
+0_sglib-combined_tagged_1 329385 8341 2106
+0_sglib-combined_tagged_2 328753 8346 2253
+0_huffbench_g10_0 377771 9787 3150
+0_huffbench_g10_1 380998 9897 579
+0_huffbench_g6_0 377617 9807 3004
+0_huffbench_g10_2 382250 9979 693
+0_huffbench_pc_0 368964 8863 395
+0_huffbench_pc_1 368964 8863 395
+0_huffbench_g6_1 379024 9864 1316
+0_huffbench_g6_2 377171 9656 639
+0_huffbench_tagged_0 356915 8244 871
+0_huffbench_tagged_1 356309 8264 475
+0_huffbench_pc_2 368964 8863 395
+0_huffbench_tagged_2 356518 8241 476
+4_edn_pc_0 172134 810 52
+4_edn_pc_1 172134 810 52
+4_edn_pc_2 172134 810 52
+4_edn_g6_0 171834 733 51
+4_edn_g6_1 171834 733 51
+4_edn_g6_2 171834 733 51
+4_edn_g10_0 171812 722 51
+4_edn_g10_1 171812 722 51
+4_edn_g10_2 171812 722 51
+4_edn_tagged_0 172189 765 65
+4_edn_tagged_1 172189 765 65
+4_edn_tagged_2 172189 765 65
+4_matmult-int_pc_1 239189 1334 53
+4_matmult-int_pc_0 239189 1334 53
+4_matmult-int_pc_2 239189 1334 53
+4_matmult-int_g6_0 239189 1334 53
+4_matmult-int_g6_2 239189 1334 53
+4_matmult-int_g6_1 239189 1334 53
+4_matmult-int_g10_0 239189 1334 53
+4_matmult-int_g10_1 239189 1334 53
+4_matmult-int_g10_2 239189 1334 53
+4_matmult-int_tagged_0 239721 1356 57
+4_matmult-int_tagged_1 239721 1356 57
+4_matmult-int_tagged_2 239721 1356 57
+4_statemate_pc_0 130778 1111 211
+4_statemate_g6_0 121983 577 327
+4_statemate_pc_1 130778 1111 211
+4_statemate_pc_2 130778 1111 211
+4_statemate_g6_1 121983 577 327
+4_statemate_g6_2 121983 577 327
+4_statemate_g10_0 121944 576 343
+4_statemate_g10_1 121944 576 343
+4_statemate_g10_2 121944 576 343
+4_statemate_tagged_0 124772 759 213
+4_statemate_tagged_2 124772 759 213
+4_statemate_tagged_1 124772 759 213
+4_sglib-combined_pc_0 337943 8509 5000
+4_sglib-combined_pc_2 337943 8509 5000
+4_sglib-combined_pc_1 337943 8509 5000
+4_sglib-combined_g6_0 375614 11067 9290
+4_sglib-combined_g6_1 374287 10919 5242
+4_sglib-combined_g6_2 361890 10152 5308
+4_sglib-combined_g10_0 406699 13224 13541
+4_sglib-combined_g10_1 408476 13291 6497
+4_sglib-combined_tagged_0 328704 8207 5325
+4_sglib-combined_tagged_1 330029 8291 4829
+4_sglib-combined_g10_2 403135 12895 7056
+4_sglib-combined_tagged_2 331931 8365 5041
+4_huffbench_pc_0 365040 8778 486
+4_huffbench_pc_1 365040 8778 486
+4_huffbench_pc_2 365040 8778 486
+4_huffbench_g6_0 387995 10680 5338
+4_huffbench_g6_1 385631 10484 642
+4_huffbench_g6_2 396162 11212 1122
+4_huffbench_g10_0 385400 10562 4238
+4_huffbench_g10_1 384236 10396 829
+4_huffbench_g10_2 389407 10671 571
+4_huffbench_tagged_0 356357 8379 1016
+4_huffbench_tagged_1 358965 8569 506
+4_huffbench_tagged_2 358006 8483 489
+64_edn_pc_0 172984 808 43
+64_edn_pc_1 172984 808 43
+64_edn_pc_2 172984 808 43
+64_edn_g6_0 172704 725 43
+64_edn_g6_1 172704 725 43
+64_edn_g6_2 172704 725 43
+64_edn_g10_0 172476 721 43
+64_edn_g10_1 172476 721 43
+64_edn_g10_2 172476 721 43
+64_edn_tagged_0 172997 762 41
+64_edn_tagged_1 172997 762 41
+64_edn_tagged_2 172997 762 41
+64_matmult-int_pc_0 261108 1336 51
+64_matmult-int_pc_1 261108 1336 51
+64_matmult-int_pc_2 261108 1336 51
+64_matmult-int_g6_0 261056 1337 52
+64_matmult-int_g6_1 261056 1337 52
+64_matmult-int_g6_2 261056 1337 52
+64_matmult-int_g10_0 261108 1336 51
+64_matmult-int_g10_1 261108 1336 51
+64_matmult-int_g10_2 261108 1336 51
+64_matmult-int_tagged_0 261206 1358 49
+64_matmult-int_tagged_1 261206 1358 49
+64_matmult-int_tagged_2 261206 1358 49
+64_statemate_pc_0 130651 1109 218
+64_statemate_pc_1 130651 1109 218
+64_statemate_pc_2 130651 1109 218
+64_statemate_g6_0 124317 754 218
+64_statemate_g6_1 124317 754 218
+64_statemate_g6_2 124317 754 218
+64_statemate_g10_0 124312 752 218
+64_statemate_g10_1 124312 752 218
+64_statemate_g10_2 124312 752 218
+64_statemate_tagged_0 124352 756 219
+64_statemate_tagged_1 124352 756 219
+64_statemate_tagged_2 124352 756 219
+64_sglib-combined_pc_0 339601 8587 1745
+64_sglib-combined_pc_1 339601 8587 1745
+64_sglib-combined_pc_2 339642 8588 1745
+64_sglib-combined_g6_0 366042 10573 7050
+64_sglib-combined_g6_1 368446 10709 2780
+64_sglib-combined_g6_2 358257 9993 2496
+64_sglib-combined_g10_0 401630 13112 11638
+64_sglib-combined_g10_1 393043 12515 3258
+64_sglib-combined_tagged_0 331839 8463 2808
+64_sglib-combined_g10_2 398468 12737 3890
+64_sglib-combined_tagged_1 329071 8301 2149
+64_sglib-combined_tagged_2 329281 8367 2162
+64_huffbench_pc_0 368987 8865 394
+64_huffbench_pc_1 368987 8865 394
+64_huffbench_pc_2 368987 8865 394
+64_huffbench_g6_0 379697 9823 3138
+64_huffbench_g6_1 381004 9913 1295
+64_huffbench_g6_2 382145 9877 915
+64_huffbench_g10_0 377574 9827 3150
+64_huffbench_g10_1 381106 9942 589
+64_huffbench_g10_2 382859 10033 823
+64_huffbench_tagged_0 359310 8496 788
+64_huffbench_tagged_1 362842 8680 533
+64_huffbench_tagged_2 358737 8450 526
+256_edn_pc_0 173401 808 40
+256_edn_pc_1 173401 808 40
+256_edn_pc_2 173401 808 40
+256_edn_g6_0 173093 723 40
+256_edn_g6_1 173093 723 40
+256_edn_g6_2 173093 723 40
+256_edn_g10_0 173120 717 33
+256_edn_g10_1 173120 717 33
+256_edn_g10_2 173120 717 33
+256_edn_tagged_0 172938 759 48
+256_edn_tagged_1 173619 760 44
+256_edn_tagged_2 173318 757 39
+256_matmult-int_pc_0 261574 1334 62
+256_matmult-int_pc_1 261574 1334 62
+256_matmult-int_pc_2 261574 1334 62
+256_matmult-int_g6_0 261818 1338 59
+256_matmult-int_g6_1 261818 1338 59
+256_matmult-int_g6_2 261818 1338 59
+256_matmult-int_g10_0 261974 1337 59
+256_matmult-int_g10_1 261974 1337 59
+256_matmult-int_g10_2 261974 1337 59
+256_matmult-int_tagged_0 262010 1357 63
+256_matmult-int_tagged_1 262010 1357 63
+256_matmult-int_tagged_2 262010 1357 63
+256_statemate_pc_0 130683 1109 211
+256_statemate_pc_1 130683 1109 211
+256_statemate_pc_2 130683 1109 211
+256_statemate_g6_0 121973 575 212
+256_statemate_g6_1 121973 575 212
+256_statemate_g6_2 121973 575 212
+256_statemate_g10_0 121638 573 211
+256_statemate_g10_1 121638 573 211
+256_statemate_g10_2 121638 573 211
+256_statemate_tagged_0 124381 756 212
+256_statemate_tagged_1 124381 756 212
+256_statemate_tagged_2 124381 756 212
+256_sglib-combined_pc_0 337675 8634 1690
+256_sglib-combined_pc_2 337675 8634 1690
+256_sglib-combined_pc_1 337675 8634 1690
+256_sglib-combined_g6_0 365582 10544 7933
+256_sglib-combined_g6_1 362561 10506 2459
+256_sglib-combined_g6_2 355292 9900 2381
+256_sglib-combined_g10_0 397291 12870 10873
+256_sglib-combined_g10_1 396685 12777 3662
+256_sglib-combined_tagged_0 329435 8399 2692
+256_sglib-combined_g10_2 402048 12937 3744
+256_sglib-combined_tagged_1 329822 8400 2143
+256_sglib-combined_tagged_2 329262 8408 2082
+256_huffbench_pc_0 369258 8860 388
+256_huffbench_pc_1 369258 8860 388
+256_huffbench_pc_2 369258 8860 388
+256_huffbench_g6_0 378586 9858 2706
+256_huffbench_g6_1 377258 9732 1120
+256_huffbench_g6_2 383367 10087 1421
+256_huffbench_g10_0 380349 9928 3385
+256_huffbench_g10_1 377761 9723 837
+256_huffbench_g10_2 385026 10113 553
+256_huffbench_tagged_0 359513 8422 915
+256_huffbench_tagged_1 359199 8398 453
+256_huffbench_tagged_2 359747 8408 420
+==== Build Successful ====
+0_edn_g10_2_1 172091 722 47
+0_edn_g10_2_0 172091 722 47
+0_edn_g10_0_0 172091 722 47
+0_edn_g10_0_1 172091 722 47
+0_matmult-int_g10_2_1 260697 1337 46
+0_matmult-int_g10_0_1 260694 1337 47
+0_matmult-int_g10_2_0 260697 1337 46
+0_matmult-int_g10_0_0 260694 1337 47
+0_statemate_g10_2_1 124750 751 218
+0_statemate_g10_0_1 124750 751 218
+0_statemate_g10_2_0 124750 751 218
+0_statemate_g10_0_0 124750 751 218
+0_sglib-combined_g10_2_1 393768 12472 3486
+0_sglib-combined_g10_0_1 402837 13185 11343
+0_sglib-combined_g10_2_0 402902 12983 3775
+0_sglib-combined_g10_0_0 405887 13404 11688
+0_huffbench_g10_0_0 377771 9787 3150
+0_huffbench_g10_0_1 377771 9787 3150
+0_huffbench_g10_2_1 382250 9979 693
+0_huffbench_g10_2_0 382250 9979 693
+4_edn_g10_0_0 171812 722 51
+4_edn_g10_0_1 171812 722 51
+4_edn_g10_2_1 171812 722 51
+4_edn_g10_2_0 171812 722 51
+4_matmult-int_g10_0_0 239189 1334 53
+4_matmult-int_g10_0_1 239189 1334 53
+4_matmult-int_g10_2_1 239189 1334 53
+4_matmult-int_g10_2_0 239189 1334 53
+4_statemate_g10_0_0 121944 576 343
+4_statemate_g10_0_1 121920 575 338
+4_statemate_g10_2_0 121944 576 343
+4_statemate_g10_2_1 121920 575 338
+4_sglib-combined_g10_0_0 406699 13224 13541
+4_sglib-combined_g10_0_1 406374 13176 13583
+4_sglib-combined_g10_2_0 403135 12895 7056
+4_sglib-combined_g10_2_1 399338 12574 6380
+4_huffbench_g10_0_0 385400 10562 4238
+4_huffbench_g10_0_1 383739 10434 4189
+4_huffbench_g10_2_0 389407 10671 571
+4_huffbench_g10_2_1 390521 10775 762
+64_edn_g10_0_0 172476 721 43
+64_edn_g10_0_1 172476 721 43
+64_edn_g10_2_0 172476 721 43
+64_edn_g10_2_1 172476 721 43
+64_matmult-int_g10_0_0 261108 1336 51
+64_matmult-int_g10_0_1 261108 1336 51
+64_matmult-int_g10_2_0 261108 1336 51
+64_matmult-int_g10_2_1 261108 1336 51
+64_statemate_g10_0_0 124312 752 218
+64_statemate_g10_0_1 124312 752 218
+64_statemate_g10_2_0 124312 752 218
+64_statemate_g10_2_1 124312 752 218
+64_sglib-combined_g10_0_0 401630 13112 11638
+64_sglib-combined_g10_0_1 402321 13148 10915
+64_sglib-combined_g10_2_0 398468 12737 3890
+64_sglib-combined_g10_2_1 396867 12606 3720
+64_huffbench_g10_0_0 377574 9827 3150
+64_huffbench_g10_0_1 377574 9827 3150
+64_huffbench_g10_2_1 382859 10033 823
+64_huffbench_g10_2_0 382859 10033 823
+256_edn_g10_0_0 173120 717 33
+256_edn_g10_0_1 173120 717 33
+256_edn_g10_2_0 173120 717 33
+256_edn_g10_2_1 173120 717 33
+256_matmult-int_g10_0_0 261974 1337 59
+256_matmult-int_g10_0_1 261974 1337 59
+256_matmult-int_g10_2_0 261974 1337 59
+256_matmult-int_g10_2_1 261974 1337 59
+256_statemate_g10_0_0 121638 573 211
+256_statemate_g10_0_1 121638 573 211
+256_statemate_g10_2_0 121638 573 211
+256_statemate_g10_2_1 121638 573 211
+256_sglib-combined_g10_0_0 397291 12870 10873
+256_sglib-combined_g10_0_1 396765 12840 10940
+256_sglib-combined_g10_2_1 396077 12622 3927
+256_sglib-combined_g10_2_0 402048 12937 3744
+256_huffbench_g10_0_0 380349 9928 3385
+256_huffbench_g10_0_1 380349 9928 3385
+256_huffbench_g10_2_0 385026 10113 553
+256_huffbench_g10_2_1 385026 10113 553
+==== Build Successful ====
+sort
+PASS
+Num of I$ misses:        112
+Num of D$ load misses:         31
+Num of D$ store misses:         66
+Num of memory dependency prediction misses:          2
+Num of store-load-forwarding misses:          0
+Num of branch prediction misses:      69888
+Num of branch prediction misses detected on decode:        448
+Num of committed RISC-V-ops:              5246265
+Num of committed micro-ops:              5246265
+Elapsed cycles: 4699000
+Simulation result: pc_goal
+edn
+PASS
+Num of I$ misses:        342
+Num of D$ load misses:        478
+Num of D$ store misses:        620
+Num of memory dependency prediction misses:          5
+Num of store-load-forwarding misses:          0
+Num of branch prediction misses:        722
+Num of branch prediction misses detected on decode:         47
+Num of committed RISC-V-ops:               250566
+Num of committed micro-ops:               250566
+Elapsed cycles: 172091
+Simulation result: pc_goal
+matmult-int
+PASS
+Num of I$ misses:        179
+Num of D$ load misses:       1931
+Num of D$ store misses:       3326
+Num of memory dependency prediction misses:          0
+Num of store-load-forwarding misses:          0
+Num of branch prediction misses:       1337
+Num of branch prediction misses detected on decode:         47
+Num of committed RISC-V-ops:               294636
+Num of committed micro-ops:               294636
+Elapsed cycles: 260694
+Simulation result: pc_goal
+statemate
+PASS
+Num of I$ misses:        412
+Num of D$ load misses:         31
+Num of D$ store misses:         76
+Num of memory dependency prediction misses:          0
+Num of store-load-forwarding misses:          0
+Num of branch prediction misses:        751
+Num of branch prediction misses detected on decode:        218
+Num of committed RISC-V-ops:               171964
+Num of committed micro-ops:               171964
+Elapsed cycles: 124750
+Simulation result: pc_goal
+sglib-combined
+PASS
+Num of I$ misses:        867
+Num of D$ load misses:        681
+Num of D$ store misses:       1880
+Num of memory dependency prediction misses:         18
+Num of store-load-forwarding misses:          0
+Num of branch prediction misses:      13404
+Num of branch prediction misses detected on decode:      11688
+Num of committed RISC-V-ops:               203753
+Num of committed micro-ops:               203753
+Elapsed cycles: 405887
+Simulation result: pc_goal
+huffbench
+PASS
+Num of I$ misses:        443
+Num of D$ load misses:        566
+Num of D$ store misses:       2462
+Num of memory dependency prediction misses:          5
+Num of store-load-forwarding misses:          0
+Num of branch prediction misses:       9787
+Num of branch prediction misses detected on decode:       3150
+Num of committed RISC-V-ops:               246968
+Num of committed micro-ops:               246968
+Elapsed cycles: 377771
+Simulation result: pc_goal
+Reproduction complete in /tmp/rsd-dec20/ooo-replay.Zhtq2I5D

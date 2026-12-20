@@ -1,5 +1,7 @@
 # RSD research record · 20 December 2026
 
+This record covers R0 through E11. See the [decision record](DECISION.md) for E12 to E17, including the single-prediction test and comparisons with a conventional tournament predictor.
+
 **Decision.** Retire the proposed filter as a general performance optimization. Keep the single-entry experiment as a reproducible example of how scheduling can reverse a branch predictor comparison. The research goal remains faster out-of-order RISC-V through branch prediction. No novelty or publication claim.
 
 ## What happened on the original sort

@@ -1,0 +1,2 @@
+2085 unique simulator outputs, successful exits and register dump checks
+1396 E12 to E17 input digests, cycle totals and retired instruction totals agree with archived results.

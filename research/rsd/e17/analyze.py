@@ -72,3 +72,16 @@ for p in groups:
     for l in pads:
         xs=[val(l,p,'tagged',2,w)/val(l,p,'hybrid',2,w) for w in (0,1)]
         if (xs[0]-1)*(xs[1]-1)<0:print(p,l,*map(f,xs))
+print('Offline selection bounds for these measured independent runs only')
+for j,w in ((0,0),(2,0),(2,1)):
+    for sample in (('old',),('extra',),('old','extra')):
+        ps=[p for p in groups if groups[p] in sample]
+        opts=('hybrid','tagged')
+        fixed=min(gm(avg(p,h,j,w) for p in ps) for h in opts)
+        choose_program=gm(min(avg(p,h,j,w) for h in opts) for p in ps)
+        choose_image=gm(min(val(l,p,h,j,w) for h in opts) for p in ps for l in pads)
+        print('jump',j,'sweep',w,'/'.join(sample),'one choice per program',f(choose_program/fixed),
+              'one per image',f(choose_image/fixed))
+print('Mode 2 hybrid vs forced global, per-layout cycle change and retired direction error change')
+for p in groups:
+    print(p,*(f(val(l,p,'hybrid')/val(l,p,'global'))+'/'+str(val(l,p,'hybrid',key='direction_miss')-val(l,p,'global',key='direction_miss')) for l in pads))

@@ -1,0 +1,27 @@
+Gshare.sv source comparison passed. The two forced direction choices are the only changes.
+e14 0 verified 55 of 55 summaries 2 anchors 44 peak queue 5 pending 0
+  jump 0 sweep 0 tagged vs hybrid cycles -0.6842%
+e16 4 verified 55 of 55 summaries 2 anchors 0 peak queue 3 pending 0
+  jump 0 sweep 0 tagged vs hybrid cycles -1.0265%
+e16 64 verified 55 of 55 summaries 2 anchors 0 peak queue 4 pending 0
+  jump 0 sweep 0 tagged vs hybrid cycles -0.7197%
+e16 256 verified 55 of 55 summaries 2 anchors 0 peak queue 4 pending 0
+  jump 0 sweep 0 tagged vs hybrid cycles -0.1846%
+e17 0 verified 143 of 143 summaries 2 anchors 22 peak queue 5 pending 0
+  jump 0 sweep 0 tagged vs hybrid cycles -0.6842%
+  jump 2 sweep 0 tagged vs hybrid cycles -0.7881%
+  jump 2 sweep 1 tagged vs hybrid cycles -0.8104%
+e17 4 verified 143 of 143 summaries 2 anchors 22 peak queue 4 pending 0
+  jump 0 sweep 0 tagged vs hybrid cycles -1.0265%
+  jump 2 sweep 0 tagged vs hybrid cycles -1.7111%
+  jump 2 sweep 1 tagged vs hybrid cycles -1.8623%
+e17 64 verified 143 of 143 summaries 2 anchors 22 peak queue 4 pending 0
+  jump 0 sweep 0 tagged vs hybrid cycles -0.7197%
+  jump 2 sweep 0 tagged vs hybrid cycles -0.6829%
+  jump 2 sweep 1 tagged vs hybrid cycles -0.5318%
+e17 256 verified 143 of 143 summaries 2 anchors 22 peak queue 5 pending 0
+  jump 0 sweep 0 tagged vs hybrid cycles -0.1846%
+  jump 2 sweep 0 tagged vs hybrid cycles -1.0935%
+  jump 2 sweep 1 tagged vs hybrid cycles -0.9985%
+Passed 792 of 792 raw jobs
+Direction errors verified against raw retirement totals. No per-branch prediction trace was recorded.

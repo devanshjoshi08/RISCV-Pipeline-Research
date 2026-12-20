@@ -1,3 +1,5 @@
 *.csv -text
 *.patch -text
 *.rom -text
+*.xz binary
+*.log -text

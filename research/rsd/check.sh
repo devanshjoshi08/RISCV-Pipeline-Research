@@ -36,3 +36,7 @@ python3 -B audit/verify_e15.py | cmp - audit/verified-e15.txt
 echo 'E12 to E15 archived analyses match.'
 python3 -B e16/analyze.py | cmp - e16/analysis.txt
 echo 'E16 layout comparisons match.'
+python3 -B e17/analyze.py | cmp - e17/analysis.txt
+echo 'E17 component comparisons match.'
+python3 -B audit/check_archive.py | cmp - audit/verified-output.txt
+echo "Raw output archive matches."

@@ -1,0 +1,12 @@
+R0 60
+replay 629
+e12/data 130
+e12/held 36
+e13/old 180
+e13/extra 216
+e13/sort 36
+e14 55
+e15 6
+e16 165
+e17 572
+2085 raw run records matched after compression

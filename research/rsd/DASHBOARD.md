@@ -1,14 +1,17 @@
 # RSD branch prediction dashboard
 
-**20 December 2026 · R0 and E1–E11 completed · Replay and E12–E15 active · Manuscript on hold**
+**20 December 2026 · Decision for IEEE Transactions on Computers · Manuscript on hold**
 
-| Question | Evidence and decision |
+**Keep the single-branch experiment as a regression test. Stop developing the redirect filter as the lead contribution.** The strongest remaining question is when a chooser selects the wrong source of branch history and whether interference between branches explains it.
+
+| Status | Evidence |
 |---|---|
-| What did we establish? | [A discarded store and load](audit/E7.md) trained persistent memory state on sort. [Matching the write time](RESULTS.md) turned a 96,106-cycle loss for shorter history into a 36,827–43,966-cycle win. |
-| What failed? | The [selective filter](audit/e8.md) saved 12.28% on six-bit sort, yet PC-only won. Across five external programs, four layouts and three predictors, the filter won 3 times, tied 56 and lost once. Only sglib-combined changed. **Stop optimizing this filter.** |
-| What is promising? | [Tagged prediction](audit/jump_analysis.txt) cut cycles by 18.10% on sglib-combined and 5.85% on huffbench relative to stock ten-bit gshare. It lost on average on three other kernels. Existing tagged prediction is a baseline. |
-| What else failed? | [Better jump handling](audit/jump_analysis.txt) removed many decode flushes with little cycle gain. [Masking a discarded fetch slot](audit/lane_analysis.txt) saved 0.062% with stock jump handling. Use both as controls. |
-| What blocks a claim? | Small inputs, idealized tagged timing, limited generality, no second core or independently reproduced novel predictor. The [literature review](literature/literature.md) shows close precedents. |
-| What comes next? | Check [six additional images](holdout/README.md), stronger memory policies, matched training, a tournament baseline and a single-branch intervention. [Earlier hardware](literature/priority.md) already filters some squashed training. |
+| Reproduced | [One corrected direction](e15/README.md) delayed learning by five or six calls on repeated sort. Restoring the wait bit brought execution back within 0.08% of baseline. |
+| Weak generality | [432 memory-policy tests](e13/README.md) found one small filter win in 24 new comparisons. Across 11 programs, 38 of 528 related contrasts reversed a ranking. None cleared 1% on both sides. |
+| Prior art | [XiangShan, gem5 and PHAST](literature/priority.md) already address suppression or timing of memory-predictor training. Priority for the specific ranking experiment remains open. |
+| Stronger lead | [Matched training](e12/README.md) and [forced component tests](e17/README.md) exposed a chooser slowdown on ud and benefits on slre. Switching whole predictors has little room to help. |
+| Completed | [Clean R0 to E11 replay](logs/replay-full.log) and 1,396 further simulations. [Archive check](audit/verified-output.txt) covers all 2,085 records. No experiments running. |
+| Next | Measure which individual branches lose accuracy when sharing counters. Separate address collisions from delayed updates. |
+| Unresolved | Per-branch cause, unseen inputs, realistic timing and second-core validation. No novel deployable predictor established. |
 
-[Plan](PLAN.md) · [Experiment record](RESULTS.md) · [Reproduction](README.md) · [All layout results](audit/analysis.txt)
+[Decision and next test](DECISION.md) · [Plan](PLAN.md) · [Experimental record](RESULTS.md) · [How to reproduce](README.md)

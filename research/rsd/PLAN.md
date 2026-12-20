@@ -66,3 +66,8 @@ Deprioritize memory training suppression. Preserve the interaction as a diagnost
 - [E14](e14/DESIGN.md) challenges the tagged result with a conventional hybrid under the same event arbitration. [E15](e15/DESIGN.md) changes a single dynamic branch prediction and intervenes on the subsequent memory state. Both are post hoc.
 - Independently rebuild the archived experiments end to end. Keep the original data frozen. Reassess whether the evidence supports a general optimization, a narrow causal example, or neither. No FPGA work or manuscript drafting.
 - [E16](e16/DESIGN.md) retests the five E14 direction predictors at all three additional E9 offsets across both cohorts. This tests dependence on code placement without treating layouts as independent programs.
+- [E17](e17/DESIGN.md) tests both hybrid component predictions in isolation while training both, then separates jump treatment and rechecks the hybrid versus tagged choice with finite memory state. This closes the planned decision tests. The current scope is to decide whether an opportunity is supported, with independent hardware replication still required before a journal claim.
+
+## Decision after E17
+
+The original pilot and E1 through E11 passed a clean replay. The [decision record](DECISION.md) closes the interaction study for these workloads. The current filter failed the test on new programs. Preserve the sort as a positive control. Prioritize testing the source of per-branch selection errors over either changing the memory training rule or switching whole predictors by program. The next test requires per-branch instrumentation before claiming a cause. All eleven examined programs are now exploratory.

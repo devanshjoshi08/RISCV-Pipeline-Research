@@ -72,8 +72,11 @@ if banks:
     grid+=[(h,2,0) for h in ('pc','g6','g10')]
     grid+=[(h,2,1) for h in ('hybrid','tagged')]
     anchors={(r['program'],r['predictor']):r for r in read(Path(sys.argv[sys.argv.index('--banks')+1]))}
+# Preserve the original program-major order for E14/E16 and configuration-major order for E17.
+jobs = ([(p,h,j,w) for h,j,w in grid for p in refs] if banks else
+        [(p,h,j,w) for p in refs for h,j,w in grid])
 with ThreadPoolExecutor(int(os.environ.get('JOBS',2))) as pool:
-    data=list(pool.map(test,[(p,h,j,w) for h,j,w in grid for p in refs]))
+    data=list(pool.map(test,jobs))
 with (out/'summary.csv').open('w',newline='') as f:
     w=csv.DictWriter(f,fieldnames=list(data[0]),lineterminator='\n')
     w.writeheader()

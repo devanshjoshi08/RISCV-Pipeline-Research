@@ -1,0 +1,126 @@
+88 unchanged controls match. All 572 rows checked.
+Per-program cycles relative to g10 with jump mode 2. Geometric mean across layouts.
+program local global hybrid tagged pc g6 g10 winner, tagged vs hybrid, tagged vs hybrid with clearing
+edn +0.2274% +0.0669% +0.0474% +0.1861% +0.2274% +0.0653% +0.0000% g10 +0.1386% +0.1524%
+matmult-int -0.0358% +0.0116% -0.0358% +0.1119% -0.0358% -0.0200% +0.0000% local +0.1478% +0.1478%
+statemate +6.1176% +0.9899% +1.0044% +1.0622% +6.1176% -0.4933% +0.0000% g6 +0.0572% +0.0572%
+sglib-combined -16.9371% -1.0636% -17.3108% -17.7834% -16.7409% -10.6233% +0.0000% tagged -0.5715% -0.0926%
+huffbench -4.9520% +5.9765% -6.8547% -6.6339% -4.9520% -0.0206% +0.0000% hybrid +0.2371% +0.2371%
+depthconv +32.2614% +0.1042% -0.0623% +0.1345% +32.2614% +0.5930% +0.0000% hybrid +0.1969% +0.1969%
+ud +38.3915% -0.5937% +6.9055% -3.4440% +38.3915% +29.9436% +0.0000% tagged -9.6810% -9.9743%
+tarfind -0.4481% +0.2019% -0.4923% -0.7955% -0.4481% -0.1514% +0.0000% tagged -0.3047% -0.7069%
+slre -1.2379% +10.9660% -6.6194% -9.1712% -3.8483% -1.9759% +0.0000% tagged -2.7327% -2.4734%
+nsichneu +1.0110% +0.5397% +0.4597% +0.7295% -0.0573% -0.0353% +0.0000% pc +0.2686% +0.2686%
+picojpeg -5.4966% +4.0609% -7.2926% -6.4024% -6.1508% -6.0974% +0.0000% hybrid +0.9603% +1.1279%
+GROUP extra cycle change, program wins/ties/losses, range, leave-one-out range
+jump 0 hybrid vs local -10.0133% 6 0 0 -24.4393% -0.0371% -11.8857% -6.8131%
+jump 0 hybrid vs global -6.2027% 5 0 1 -20.4303% +2.3276% -7.8215% -3.0654%
+jump 0 tagged vs hybrid -1.4868% 3 0 3 -8.1392% +1.5562% -2.0844% -0.0996%
+jump 0 tagged vs local -11.3512% 5 0 1 -29.5336% +0.1666% -13.4907% -7.1865%
+jump 0 tagged vs global -7.5973% 4 0 2 -22.9148% +0.4023% -9.1190% -4.1863%
+jump 0 hybrid vs hindsight best bank -1.0607% 5 0 1 -5.5434% +2.3276% -1.7247% -0.1389%
+jump 2 hybrid vs local -9.8100% 6 0 0 -24.4393% -0.0444% -11.6455% -6.5605%
+jump 2 hybrid vs global -3.6766% 5 0 1 -15.8476% +7.5439% -5.7761% -1.0388%
+jump 2 tagged vs hybrid -1.9536% 3 0 3 -9.6810% +0.9603% -2.5262% -0.3305%
+jump 2 tagged vs local -11.5720% 6 0 0 -30.2298% -0.2787% -13.6723% -7.2799%
+jump 2 tagged vs global -5.5584% 4 0 2 -18.1472% +0.1888% -6.6676% -2.8172%
+jump 2 hybrid vs hindsight best bank -0.0899% 5 0 1 -5.4490% +7.5439% -1.5503% +1.0179%
+local mode 2 vs 0 -0.3902% 3 3 0 -1.6686% +0.0000% -0.4680% -0.1325%
+global mode 2 vs 0 -2.7834% 5 1 0 -6.9306% +0.0000% -3.3307% -1.9320%
+hybrid mode 2 vs 0 -0.1652% 4 1 1 -1.5703% +0.7022% -0.3377% +0.1183%
+tagged mode 2 vs 0 -0.6382% 4 1 1 -1.1743% +0.0034% -0.7660% -0.5307%
+tagged vs g10 -3.2265% 4 0 2 -9.1712% +0.7295% -3.9988% -1.9916%
+tagged vs hindsight best alternative -0.6725% 3 0 3 -2.8674% +0.9603% -0.9959% -0.2276%
+Mode 2, at least 1% fewer cycles than each alternative on all layouts tagged []
+hybrid vs g10 -1.2983% 4 0 2 -7.2926% +6.9055% -2.8619% -0.0537%
+hybrid vs hindsight best alternative +2.1488% 2 0 4 -0.9511% +10.7187% +0.5161% +2.7803%
+Mode 2, at least 1% fewer cycles than each alternative on all layouts hybrid []
+mode 2 tagged vs hybrid after clearing -2.0022% 3 0 3 -9.9743% +1.1279% -2.6165% -0.3249%
+GROUP old cycle change, program wins/ties/losses, range, leave-one-out range
+jump 0 hybrid vs local -1.6009% 4 1 0 -4.8184% +0.0000% -1.9971% -0.7797%
+jump 0 hybrid vs global -5.9379% 5 0 0 -17.1174% -0.0191% -7.3620% -2.9149%
+jump 0 tagged vs hybrid +0.3542% 0 0 5 +0.0572% +0.8838% +0.2222% +0.4286%
+jump 0 tagged vs local -1.2523% 4 0 1 -4.7639% +0.1478% -1.5993% -0.3544%
+jump 0 tagged vs global -5.6047% 3 0 2 -16.6187% +0.1003% -6.9794% -2.6310%
+jump 0 hybrid vs hindsight best bank -0.6071% 4 1 0 -1.9910% +0.0000% -0.7584% -0.2581%
+jump 2 hybrid vs local -1.5068% 4 1 0 -4.8184% +0.0000% -1.8799% -0.6610%
+jump 2 hybrid vs global -5.9924% 4 0 1 -16.4219% +0.0144% -7.4368% -3.1876%
+jump 2 tagged vs hybrid +0.0014% 1 0 4 -0.5715% +0.2371% -0.0574% +0.1452%
+jump 2 tagged vs local -1.5054% 4 0 1 -4.7639% +0.1478% -1.9144% -0.6735%
+jump 2 tagged vs global -5.9910% 2 0 3 -16.8995% +0.1191% -7.4594% -3.0471%
+jump 2 hybrid vs hindsight best bank -0.4944% 3 1 1 -2.0019% +0.0144% -0.6212% -0.1139%
+local mode 2 vs 0 +0.0002% 1 3 1 -0.0004% +0.0017% -0.0001% +0.0004%
+global mode 2 vs 0 +0.1539% 2 2 1 -0.3443% +1.2101% -0.1085% +0.2788%
+hybrid mode 2 vs 0 +0.0959% 2 2 1 -0.0111% +0.4919% -0.0029% +0.1227%
+tagged mode 2 vs 0 -0.2560% 2 2 1 -0.6800% +0.0549% -0.3336% -0.1497%
+tagged vs g10 -4.8944% 2 0 3 -17.7834% +1.0622% -6.3278% -1.3680%
+tagged vs hindsight best alternative +0.3101% 1 0 4 -0.5715% +1.5632% -0.0007% +0.5318%
+Mode 2, at least 1% fewer cycles than each alternative on all layouts tagged []
+hybrid vs g10 -4.8957% 3 0 2 -17.3108% +1.0044% -6.3161% -1.5110%
+hybrid vs hindsight best alternative +0.3762% 1 1 3 -0.2365% +1.5051% +0.0960% +0.5300%
+Mode 2, at least 1% fewer cycles than each alternative on all layouts hybrid []
+mode 2 tagged vs hybrid after clearing +0.1003% 1 0 4 -0.0926% +0.2371% +0.0661% +0.1486%
+GROUP all cycle change, program wins/ties/losses, range, leave-one-out range
+jump 0 hybrid vs local -6.2825% 10 1 0 -24.4393% +0.0000% -6.8886% -4.2424%
+jump 0 hybrid vs global -6.0824% 10 0 1 -20.4303% +2.3276% -6.8844% -4.5124%
+jump 0 tagged vs hybrid -0.6542% 3 0 8 -8.1392% +1.5562% -0.8726% +0.1271%
+jump 0 tagged vs local -6.8956% 9 0 2 -29.5336% +0.1666% -7.5738% -4.2654%
+jump 0 tagged vs global -6.6968% 7 0 4 -22.9148% +0.4023% -7.3785% -4.8982%
+jump 0 hybrid vs hindsight best bank -0.8548% 9 1 1 -5.5434% +2.3276% -1.1675% -0.3733%
+jump 2 hybrid vs local -6.1263% 10 1 0 -24.4393% +0.0000% -6.7179% -4.0669%
+jump 2 hybrid vs global -4.7362% 9 0 2 -16.4219% +7.5439% -5.8843% -3.4813%
+jump 2 tagged vs hybrid -1.0697% 4 0 7 -9.6810% +0.9603% -1.2705% -0.1647%
+jump 2 tagged vs local -7.1305% 10 0 1 -30.2298% +0.1478% -7.8286% -4.4362%
+jump 2 tagged vs global -5.7553% 6 0 5 -18.1472% +0.1888% -6.3299% -4.4173%
+jump 2 hybrid vs hindsight best bank -0.2740% 8 1 2 -5.4490% +7.5439% -1.0238% +0.2589%
+local mode 2 vs 0 -0.2129% 4 6 1 -1.6686% +0.0017% -0.2343% -0.0661%
+global mode 2 vs 0 -1.4591% 7 3 1 -6.9306% +1.2101% -1.7221% -0.8946%
+hybrid mode 2 vs 0 -0.0466% 6 3 2 -1.5703% +0.7022% -0.1212% +0.1071%
+tagged mode 2 vs 0 -0.4647% 6 3 2 -1.1743% +0.0549% -0.5165% -0.3934%
+tagged vs g10 -3.9882% 6 0 5 -17.7834% +1.0622% -4.4792% -2.4873%
+tagged vs hindsight best alternative -0.2270% 4 0 7 -2.8674% +1.5632% -0.4043% +0.0409%
+Mode 2, at least 1% fewer cycles than each alternative on all layouts tagged []
+hybrid vs g10 -2.9500% 7 0 4 -17.3108% +6.9055% -3.8842% -1.3834%
+hybrid vs hindsight best alternative +1.3392% 3 1 7 -0.9511% +10.7187% +0.4461% +1.5711%
+Mode 2, at least 1% fewer cycles than each alternative on all layouts hybrid []
+mode 2 tagged vs hybrid after clearing -1.0520% 4 0 7 -9.9743% +1.1279% -1.2674% -0.1125%
+Mode 2, tagged vs hybrid. Within-program totals for four layouts, native only.
+edn direction_miss 3000/2879 target_miss 0/0 jump_miss_before_goal 46/27 decode_flushes 185/179 memory_recoveries 20/20
+matmult-int direction_miss 5386/5316 target_miss 0/0 jump_miss_before_goal 42/22 decode_flushes 232/218 memory_recoveries 0/0
+statemate direction_miss 2292/2277 target_miss 0/0 jump_miss_before_goal 735/730 decode_flushes 863/858 memory_recoveries 0/0
+sglib-combined direction_miss 28027/27839 target_miss 0/0 jump_miss_before_goal 2729/2544 decode_flushes 11537/10425 memory_recoveries 65/67
+huffbench direction_miss 30357/29975 target_miss 0/0 jump_miss_before_goal 128/132 decode_flushes 2016/1595 memory_recoveries 29/24
+depthconv direction_miss 322/316 target_miss 0/0 jump_miss_before_goal 12/12 decode_flushes 108/108 memory_recoveries 0/0
+ud direction_miss 8291/12611 target_miss 0/0 jump_miss_before_goal 18/14 decode_flushes 109/112 memory_recoveries 1734/1802
+tarfind direction_miss 1662/1636 target_miss 0/0 jump_miss_before_goal 37/26 decode_flushes 321/331 memory_recoveries 15/15
+slre direction_miss 7801/8460 target_miss 0/0 jump_miss_before_goal 2674/3126 decode_flushes 4937/5081 memory_recoveries 7/7
+nsichneu direction_miss 23313/15456 target_miss 0/0 jump_miss_before_goal 4/4 decode_flushes 22791/21901 memory_recoveries 0/0
+picojpeg direction_miss 13533/12817 target_miss 0/0 jump_miss_before_goal 3189/2292 decode_flushes 11162/10597 memory_recoveries 73/72
+Mode 2 tagged vs hybrid rank reversals with clearing, first native then cleared
+sglib-combined 256 -0.7004% +0.1870%
+tarfind 64 -0.0335% +1.3117%
+tarfind 256 -0.1074% +0.0421%
+slre 64 -0.1692% +0.3169%
+picojpeg 256 -0.1138% +1.6488%
+Offline selection bounds for these measured independent runs only
+jump 0 sweep 0 old one choice per program +0.0000% one per image -0.0077%
+jump 0 sweep 0 extra one choice per program -0.4971% one per image -0.4971%
+jump 0 sweep 0 old/extra one choice per program -0.4316% one per image -0.4351%
+jump 2 sweep 0 old one choice per program -0.1146% one per image -0.2179%
+jump 2 sweep 0 extra one choice per program -0.2365% one per image -0.2412%
+jump 2 sweep 0 old/extra one choice per program -0.1817% one per image -0.2313%
+jump 2 sweep 1 old one choice per program -0.0185% one per image -0.0767%
+jump 2 sweep 1 extra one choice per program -0.2641% one per image -0.3331%
+jump 2 sweep 1 old/extra one choice per program -0.1980% one per image -0.2621%
+Mode 2 hybrid vs forced global, per-layout cycle change and retired direction error change
+edn -0.0215%/-3 +0.0175%/-6 -0.0185%/-3 -0.0554%/-8
+matmult-int -0.0690%/-4 -0.0861%/-5 -0.0146%/-3 -0.0199%/-2
+statemate +0.0419%/-1 -0.0954%/-1 +0.0418%/-1 +0.0692%/-2
+sglib-combined -15.6464%/-3403 -17.5836%/-3708 -16.5884%/-3542 -15.8552%/-3430
+huffbench -11.3583%/-2673 -14.5007%/-3614 -11.5159%/-2829 -11.0104%/-2676
+depthconv -0.0443%/1 -0.5971%/-7 +0.0890%/-1 -0.1116%/-1
+ud +4.9647%/597 -1.2304%/-70 +13.7746%/1147 +13.4049%/1205
+tarfind -0.5519%/-94 -1.3542%/-217 -0.4600%/-80 -0.4022%/-67
+slre -14.0554%/-1567 -15.8889%/-1827 -18.3327%/-1993 -15.0532%/-1747
+nsichneu -0.0497%/-58 -0.0761%/-125 -0.0779%/-4 -0.1148%/-51
+picojpeg -11.8812%/-1888 -11.9910%/-2180 -10.5272%/-1812 -9.2138%/-1720

@@ -46,5 +46,6 @@ bash e17/run.sh "$work/banks" "$suite" "$work/extra-input" "$work/layouts" "$wor
 for pad in 0 4 64 256; do
     cmp "$work/e17/$pad/summary.csv" "e17/$pad/summary.csv"
 done
+python3 -B audit/verify_banks.py "$work" --e16 "$work/layouts" --source-check "$work/hybrid" "$work/banks" | cmp - audit/verified-banks.txt
 bash check.sh
 echo 'E12 to E17 reproduced.'
