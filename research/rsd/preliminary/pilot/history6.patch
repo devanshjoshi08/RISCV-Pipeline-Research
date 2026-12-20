@@ -1,0 +1,13 @@
+diff --git a/Processor/Src/FetchUnit/Gshare.sv b/Processor/Src/FetchUnit/Gshare.sv
+index 4fb2e72..b4f9ccf 100644
+--- a/Processor/Src/FetchUnit/Gshare.sv
++++ b/Processor/Src/FetchUnit/Gshare.sv
+@@ -17,7 +17,7 @@ function automatic PHT_IndexPath ToPHT_Index_Global(AddrPath addr, BranchGlobalH
+             PHT_ENTRY_NUM_BIT_WIDTH + INSN_ADDR_BIT_WIDTH - 1: 
+             INSN_ADDR_BIT_WIDTH
+         ];
+-    phtIndex[PHT_ENTRY_NUM_BIT_WIDTH - 1 : PHT_ENTRY_NUM_BIT_WIDTH - BRANCH_GLOBAL_HISTORY_BIT_WIDTH] ^= gh;
++    phtIndex[PHT_ENTRY_NUM_BIT_WIDTH - 1 : PHT_ENTRY_NUM_BIT_WIDTH - BRANCH_GLOBAL_HISTORY_BIT_WIDTH] ^= (gh & BranchGlobalHistoryPath'(6'h3f));
+     return phtIndex;
+ endfunction
+ 

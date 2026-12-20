@@ -1,0 +1,549 @@
+
+sort.elf:     file format elf32-littleriscv
+
+
+Disassembly of section .text:
+
+00001000 <_start>:
+    1000:	0140006f          	j	1014 <_init>
+
+00001004 <_end>:
+    1004:	0000006f          	j	1004 <_end>
+
+00001008 <_call_main>:
+    1008:	680000ef          	jal	1688 <main>
+    100c:	0ff0000f          	fence
+    1010:	ff5ff06f          	j	1004 <_end>
+
+00001014 <_init>:
+    1014:	00000517          	auipc	a0,0x0
+    1018:	0ac50513          	addi	a0,a0,172 # 10c0 <trap_vector>
+    101c:	30551073          	csrw	mtvec,a0
+    1020:	30102573          	csrr	a0,misa
+    1024:	02057513          	andi	a0,a0,32
+    1028:	00050663          	beqz	a0,1034 <_init+0x20>
+    102c:	00002537          	lui	a0,0x2
+    1030:	30052073          	csrs	mstatus,a0
+    1034:	80020137          	lui	sp,0x80020
+    1038:	5f4000ef          	jal	162c <_load>
+    103c:	00000093          	li	ra,0
+    1040:	00000113          	li	sp,0
+    1044:	00000193          	li	gp,0
+    1048:	00000213          	li	tp,0
+    104c:	00000293          	li	t0,0
+    1050:	00000313          	li	t1,0
+    1054:	00000393          	li	t2,0
+    1058:	00000413          	li	s0,0
+    105c:	00000493          	li	s1,0
+    1060:	00000513          	li	a0,0
+    1064:	00000593          	li	a1,0
+    1068:	00000613          	li	a2,0
+    106c:	00000693          	li	a3,0
+    1070:	00000713          	li	a4,0
+    1074:	00000793          	li	a5,0
+    1078:	00000813          	li	a6,0
+    107c:	00000893          	li	a7,0
+    1080:	00000913          	li	s2,0
+    1084:	00000993          	li	s3,0
+    1088:	00000a13          	li	s4,0
+    108c:	00000a93          	li	s5,0
+    1090:	00000b13          	li	s6,0
+    1094:	00000b93          	li	s7,0
+    1098:	00000c13          	li	s8,0
+    109c:	00000c93          	li	s9,0
+    10a0:	00000d13          	li	s10,0
+    10a4:	00000d93          	li	s11,0
+    10a8:	00000e13          	li	t3,0
+    10ac:	00000e93          	li	t4,0
+    10b0:	00000f13          	li	t5,0
+    10b4:	00000f93          	li	t6,0
+    10b8:	80020137          	lui	sp,0x80020
+    10bc:	f4dff06f          	j	1008 <_call_main>
+
+000010c0 <trap_vector>:
+    10c0:	f8010113          	addi	sp,sp,-128 # 8001ff80 <RSD_PC_GOAL+0x1ef7c>
+    10c4:	00012023          	sw	zero,0(sp)
+    10c8:	00112223          	sw	ra,4(sp)
+    10cc:	00212423          	sw	sp,8(sp)
+    10d0:	00312623          	sw	gp,12(sp)
+    10d4:	00412823          	sw	tp,16(sp)
+    10d8:	00512a23          	sw	t0,20(sp)
+    10dc:	00612c23          	sw	t1,24(sp)
+    10e0:	00712e23          	sw	t2,28(sp)
+    10e4:	02812023          	sw	s0,32(sp)
+    10e8:	02912223          	sw	s1,36(sp)
+    10ec:	02a12423          	sw	a0,40(sp)
+    10f0:	02b12623          	sw	a1,44(sp)
+    10f4:	02c12823          	sw	a2,48(sp)
+    10f8:	02d12a23          	sw	a3,52(sp)
+    10fc:	02e12c23          	sw	a4,56(sp)
+    1100:	02f12e23          	sw	a5,60(sp)
+    1104:	05012023          	sw	a6,64(sp)
+    1108:	05112223          	sw	a7,68(sp)
+    110c:	05212423          	sw	s2,72(sp)
+    1110:	05312623          	sw	s3,76(sp)
+    1114:	05412823          	sw	s4,80(sp)
+    1118:	05512a23          	sw	s5,84(sp)
+    111c:	05612c23          	sw	s6,88(sp)
+    1120:	05712e23          	sw	s7,92(sp)
+    1124:	07812023          	sw	s8,96(sp)
+    1128:	07912223          	sw	s9,100(sp)
+    112c:	07a12423          	sw	s10,104(sp)
+    1130:	07b12623          	sw	s11,108(sp)
+    1134:	07c12823          	sw	t3,112(sp)
+    1138:	07d12a23          	sw	t4,116(sp)
+    113c:	07e12c23          	sw	t5,120(sp)
+    1140:	07f12e23          	sw	t6,124(sp)
+    1144:	7ffff517          	auipc	a0,0x7ffff
+    1148:	ebc50513          	addi	a0,a0,-324 # 80000000 <RSD_RAM_BASE>
+    114c:	00050293          	mv	t0,a0
+    1150:	0002c503          	lbu	a0,0(t0)
+    1154:	00128293          	addi	t0,t0,1
+    1158:	02050263          	beqz	a0,117c <trap_vector+0xbc>
+    115c:	40002337          	lui	t1,0x40002
+    1160:	00430313          	addi	t1,t1,4 # 40002004 <RSD_SERIAL_STATUS>
+    1164:	00032303          	lw	t1,0(t1)
+    1168:	00137313          	andi	t1,t1,1
+    116c:	fe0318e3          	bnez	t1,115c <trap_vector+0x9c>
+    1170:	40002337          	lui	t1,0x40002
+    1174:	00a32023          	sw	a0,0(t1) # 40002000 <RSD_SERIAL_BASE>
+    1178:	fd9ff06f          	j	1150 <trap_vector+0x90>
+    117c:	7ffff517          	auipc	a0,0x7ffff
+    1180:	ea450513          	addi	a0,a0,-348 # 80000020 <RSD_RAM_BASE+0x20>
+    1184:	00050293          	mv	t0,a0
+    1188:	0002c503          	lbu	a0,0(t0)
+    118c:	00128293          	addi	t0,t0,1
+    1190:	02050263          	beqz	a0,11b4 <trap_vector+0xf4>
+    1194:	40002337          	lui	t1,0x40002
+    1198:	00430313          	addi	t1,t1,4 # 40002004 <RSD_SERIAL_STATUS>
+    119c:	00032303          	lw	t1,0(t1)
+    11a0:	00137313          	andi	t1,t1,1
+    11a4:	fe0318e3          	bnez	t1,1194 <trap_vector+0xd4>
+    11a8:	40002337          	lui	t1,0x40002
+    11ac:	00a32023          	sw	a0,0(t1) # 40002000 <RSD_SERIAL_BASE>
+    11b0:	fd9ff06f          	j	1188 <trap_vector+0xc8>
+    11b4:	34202573          	csrr	a0,mcause
+    11b8:	7ffff297          	auipc	t0,0x7ffff
+    11bc:	e7828293          	addi	t0,t0,-392 # 80000030 <RSD_RAM_BASE+0x30>
+    11c0:	0012a023          	sw	ra,0(t0)
+    11c4:	00a2a223          	sw	a0,4(t0)
+    11c8:	00b2a423          	sw	a1,8(t0)
+    11cc:	00050513          	mv	a0,a0
+    11d0:	00050593          	mv	a1,a0
+    11d4:	01855513          	srli	a0,a0,0x18
+    11d8:	00050513          	mv	a0,a0
+    11dc:	3e4000ef          	jal	15c0 <rsd_write_hex_byte>
+    11e0:	00058513          	mv	a0,a1
+    11e4:	01055513          	srli	a0,a0,0x10
+    11e8:	00050513          	mv	a0,a0
+    11ec:	3d4000ef          	jal	15c0 <rsd_write_hex_byte>
+    11f0:	00058513          	mv	a0,a1
+    11f4:	00855513          	srli	a0,a0,0x8
+    11f8:	00050513          	mv	a0,a0
+    11fc:	3c4000ef          	jal	15c0 <rsd_write_hex_byte>
+    1200:	00058513          	mv	a0,a1
+    1204:	00050513          	mv	a0,a0
+    1208:	3b8000ef          	jal	15c0 <rsd_write_hex_byte>
+    120c:	7ffff297          	auipc	t0,0x7ffff
+    1210:	e2428293          	addi	t0,t0,-476 # 80000030 <RSD_RAM_BASE+0x30>
+    1214:	0002a083          	lw	ra,0(t0)
+    1218:	0042a503          	lw	a0,4(t0)
+    121c:	0082a583          	lw	a1,8(t0)
+    1220:	7ffff517          	auipc	a0,0x7ffff
+    1224:	e2050513          	addi	a0,a0,-480 # 80000040 <RSD_RAM_BASE+0x40>
+    1228:	00050293          	mv	t0,a0
+    122c:	0002c503          	lbu	a0,0(t0)
+    1230:	00128293          	addi	t0,t0,1
+    1234:	02050263          	beqz	a0,1258 <trap_vector+0x198>
+    1238:	40002337          	lui	t1,0x40002
+    123c:	00430313          	addi	t1,t1,4 # 40002004 <RSD_SERIAL_STATUS>
+    1240:	00032303          	lw	t1,0(t1)
+    1244:	00137313          	andi	t1,t1,1
+    1248:	fe0318e3          	bnez	t1,1238 <trap_vector+0x178>
+    124c:	40002337          	lui	t1,0x40002
+    1250:	00a32023          	sw	a0,0(t1) # 40002000 <RSD_SERIAL_BASE>
+    1254:	fd9ff06f          	j	122c <trap_vector+0x16c>
+    1258:	34102573          	csrr	a0,mepc
+    125c:	7ffff297          	auipc	t0,0x7ffff
+    1260:	df428293          	addi	t0,t0,-524 # 80000050 <RSD_RAM_BASE+0x50>
+    1264:	0012a023          	sw	ra,0(t0)
+    1268:	00a2a223          	sw	a0,4(t0)
+    126c:	00b2a423          	sw	a1,8(t0)
+    1270:	00050513          	mv	a0,a0
+    1274:	00050593          	mv	a1,a0
+    1278:	01855513          	srli	a0,a0,0x18
+    127c:	00050513          	mv	a0,a0
+    1280:	340000ef          	jal	15c0 <rsd_write_hex_byte>
+    1284:	00058513          	mv	a0,a1
+    1288:	01055513          	srli	a0,a0,0x10
+    128c:	00050513          	mv	a0,a0
+    1290:	330000ef          	jal	15c0 <rsd_write_hex_byte>
+    1294:	00058513          	mv	a0,a1
+    1298:	00855513          	srli	a0,a0,0x8
+    129c:	00050513          	mv	a0,a0
+    12a0:	320000ef          	jal	15c0 <rsd_write_hex_byte>
+    12a4:	00058513          	mv	a0,a1
+    12a8:	00050513          	mv	a0,a0
+    12ac:	314000ef          	jal	15c0 <rsd_write_hex_byte>
+    12b0:	7ffff297          	auipc	t0,0x7ffff
+    12b4:	da028293          	addi	t0,t0,-608 # 80000050 <RSD_RAM_BASE+0x50>
+    12b8:	0002a083          	lw	ra,0(t0)
+    12bc:	0042a503          	lw	a0,4(t0)
+    12c0:	0082a583          	lw	a1,8(t0)
+    12c4:	7ffff517          	auipc	a0,0x7ffff
+    12c8:	d9c50513          	addi	a0,a0,-612 # 80000060 <RSD_RAM_BASE+0x60>
+    12cc:	00050293          	mv	t0,a0
+    12d0:	0002c503          	lbu	a0,0(t0)
+    12d4:	00128293          	addi	t0,t0,1
+    12d8:	02050263          	beqz	a0,12fc <trap_vector+0x23c>
+    12dc:	40002337          	lui	t1,0x40002
+    12e0:	00430313          	addi	t1,t1,4 # 40002004 <RSD_SERIAL_STATUS>
+    12e4:	00032303          	lw	t1,0(t1)
+    12e8:	00137313          	andi	t1,t1,1
+    12ec:	fe0318e3          	bnez	t1,12dc <trap_vector+0x21c>
+    12f0:	40002337          	lui	t1,0x40002
+    12f4:	00a32023          	sw	a0,0(t1) # 40002000 <RSD_SERIAL_BASE>
+    12f8:	fd9ff06f          	j	12d0 <trap_vector+0x210>
+    12fc:	34302573          	csrr	a0,mtval
+    1300:	7ffff297          	auipc	t0,0x7ffff
+    1304:	d7028293          	addi	t0,t0,-656 # 80000070 <RSD_RAM_BASE+0x70>
+    1308:	0012a023          	sw	ra,0(t0)
+    130c:	00a2a223          	sw	a0,4(t0)
+    1310:	00b2a423          	sw	a1,8(t0)
+    1314:	00050513          	mv	a0,a0
+    1318:	00050593          	mv	a1,a0
+    131c:	01855513          	srli	a0,a0,0x18
+    1320:	00050513          	mv	a0,a0
+    1324:	29c000ef          	jal	15c0 <rsd_write_hex_byte>
+    1328:	00058513          	mv	a0,a1
+    132c:	01055513          	srli	a0,a0,0x10
+    1330:	00050513          	mv	a0,a0
+    1334:	28c000ef          	jal	15c0 <rsd_write_hex_byte>
+    1338:	00058513          	mv	a0,a1
+    133c:	00855513          	srli	a0,a0,0x8
+    1340:	00050513          	mv	a0,a0
+    1344:	27c000ef          	jal	15c0 <rsd_write_hex_byte>
+    1348:	00058513          	mv	a0,a1
+    134c:	00050513          	mv	a0,a0
+    1350:	270000ef          	jal	15c0 <rsd_write_hex_byte>
+    1354:	7ffff297          	auipc	t0,0x7ffff
+    1358:	d1c28293          	addi	t0,t0,-740 # 80000070 <RSD_RAM_BASE+0x70>
+    135c:	0002a083          	lw	ra,0(t0)
+    1360:	0042a503          	lw	a0,4(t0)
+    1364:	0082a583          	lw	a1,8(t0)
+    1368:	7ffff517          	auipc	a0,0x7ffff
+    136c:	d1850513          	addi	a0,a0,-744 # 80000080 <RSD_RAM_BASE+0x80>
+    1370:	00050293          	mv	t0,a0
+    1374:	0002c503          	lbu	a0,0(t0)
+    1378:	00128293          	addi	t0,t0,1
+    137c:	02050263          	beqz	a0,13a0 <trap_vector+0x2e0>
+    1380:	40002337          	lui	t1,0x40002
+    1384:	00430313          	addi	t1,t1,4 # 40002004 <RSD_SERIAL_STATUS>
+    1388:	00032303          	lw	t1,0(t1)
+    138c:	00137313          	andi	t1,t1,1
+    1390:	fe0318e3          	bnez	t1,1380 <trap_vector+0x2c0>
+    1394:	40002337          	lui	t1,0x40002
+    1398:	00a32023          	sw	a0,0(t1) # 40002000 <RSD_SERIAL_BASE>
+    139c:	fd9ff06f          	j	1374 <trap_vector+0x2b4>
+    13a0:	00000393          	li	t2,0
+    13a4:	08000e13          	li	t3,128
+
+000013a8 <trap_dump_registers>:
+    13a8:	0023d513          	srli	a0,t2,0x2
+    13ac:	7ffff297          	auipc	t0,0x7ffff
+    13b0:	ce428293          	addi	t0,t0,-796 # 80000090 <RSD_RAM_BASE+0x90>
+    13b4:	0012a023          	sw	ra,0(t0)
+    13b8:	00a2a223          	sw	a0,4(t0)
+    13bc:	00b2a423          	sw	a1,8(t0)
+    13c0:	00050513          	mv	a0,a0
+    13c4:	00050593          	mv	a1,a0
+    13c8:	01855513          	srli	a0,a0,0x18
+    13cc:	00050513          	mv	a0,a0
+    13d0:	1f0000ef          	jal	15c0 <rsd_write_hex_byte>
+    13d4:	00058513          	mv	a0,a1
+    13d8:	01055513          	srli	a0,a0,0x10
+    13dc:	00050513          	mv	a0,a0
+    13e0:	1e0000ef          	jal	15c0 <rsd_write_hex_byte>
+    13e4:	00058513          	mv	a0,a1
+    13e8:	00855513          	srli	a0,a0,0x8
+    13ec:	00050513          	mv	a0,a0
+    13f0:	1d0000ef          	jal	15c0 <rsd_write_hex_byte>
+    13f4:	00058513          	mv	a0,a1
+    13f8:	00050513          	mv	a0,a0
+    13fc:	1c4000ef          	jal	15c0 <rsd_write_hex_byte>
+    1400:	7ffff297          	auipc	t0,0x7ffff
+    1404:	c9028293          	addi	t0,t0,-880 # 80000090 <RSD_RAM_BASE+0x90>
+    1408:	0002a083          	lw	ra,0(t0)
+    140c:	0042a503          	lw	a0,4(t0)
+    1410:	0082a583          	lw	a1,8(t0)
+    1414:	7ffff517          	auipc	a0,0x7ffff
+    1418:	c8c50513          	addi	a0,a0,-884 # 800000a0 <RSD_RAM_BASE+0xa0>
+    141c:	00050293          	mv	t0,a0
+    1420:	0002c503          	lbu	a0,0(t0)
+    1424:	00128293          	addi	t0,t0,1
+    1428:	02050263          	beqz	a0,144c <trap_dump_registers+0xa4>
+    142c:	40002337          	lui	t1,0x40002
+    1430:	00430313          	addi	t1,t1,4 # 40002004 <RSD_SERIAL_STATUS>
+    1434:	00032303          	lw	t1,0(t1)
+    1438:	00137313          	andi	t1,t1,1
+    143c:	fe0318e3          	bnez	t1,142c <trap_dump_registers+0x84>
+    1440:	40002337          	lui	t1,0x40002
+    1444:	00a32023          	sw	a0,0(t1) # 40002000 <RSD_SERIAL_BASE>
+    1448:	fd9ff06f          	j	1420 <trap_dump_registers+0x78>
+    144c:	00238533          	add	a0,t2,sp
+    1450:	00052503          	lw	a0,0(a0)
+    1454:	7ffff297          	auipc	t0,0x7ffff
+    1458:	c5c28293          	addi	t0,t0,-932 # 800000b0 <RSD_RAM_BASE+0xb0>
+    145c:	0012a023          	sw	ra,0(t0)
+    1460:	00a2a223          	sw	a0,4(t0)
+    1464:	00b2a423          	sw	a1,8(t0)
+    1468:	00050513          	mv	a0,a0
+    146c:	00050593          	mv	a1,a0
+    1470:	01855513          	srli	a0,a0,0x18
+    1474:	00050513          	mv	a0,a0
+    1478:	148000ef          	jal	15c0 <rsd_write_hex_byte>
+    147c:	00058513          	mv	a0,a1
+    1480:	01055513          	srli	a0,a0,0x10
+    1484:	00050513          	mv	a0,a0
+    1488:	138000ef          	jal	15c0 <rsd_write_hex_byte>
+    148c:	00058513          	mv	a0,a1
+    1490:	00855513          	srli	a0,a0,0x8
+    1494:	00050513          	mv	a0,a0
+    1498:	128000ef          	jal	15c0 <rsd_write_hex_byte>
+    149c:	00058513          	mv	a0,a1
+    14a0:	00050513          	mv	a0,a0
+    14a4:	11c000ef          	jal	15c0 <rsd_write_hex_byte>
+    14a8:	7ffff297          	auipc	t0,0x7ffff
+    14ac:	c0828293          	addi	t0,t0,-1016 # 800000b0 <RSD_RAM_BASE+0xb0>
+    14b0:	0002a083          	lw	ra,0(t0)
+    14b4:	0042a503          	lw	a0,4(t0)
+    14b8:	0082a583          	lw	a1,8(t0)
+    14bc:	7ffff517          	auipc	a0,0x7ffff
+    14c0:	c0450513          	addi	a0,a0,-1020 # 800000c0 <RSD_RAM_BASE+0xc0>
+    14c4:	00050293          	mv	t0,a0
+    14c8:	0002c503          	lbu	a0,0(t0)
+    14cc:	00128293          	addi	t0,t0,1
+    14d0:	02050263          	beqz	a0,14f4 <trap_dump_registers+0x14c>
+    14d4:	40002337          	lui	t1,0x40002
+    14d8:	00430313          	addi	t1,t1,4 # 40002004 <RSD_SERIAL_STATUS>
+    14dc:	00032303          	lw	t1,0(t1)
+    14e0:	00137313          	andi	t1,t1,1
+    14e4:	fe0318e3          	bnez	t1,14d4 <trap_dump_registers+0x12c>
+    14e8:	40002337          	lui	t1,0x40002
+    14ec:	00a32023          	sw	a0,0(t1) # 40002000 <RSD_SERIAL_BASE>
+    14f0:	fd9ff06f          	j	14c8 <trap_dump_registers+0x120>
+    14f4:	00438393          	addi	t2,t2,4
+    14f8:	ebc398e3          	bne	t2,t3,13a8 <trap_dump_registers>
+    14fc:	7ffff517          	auipc	a0,0x7ffff
+    1500:	bd450513          	addi	a0,a0,-1068 # 800000d0 <RSD_RAM_BASE+0xd0>
+    1504:	00050293          	mv	t0,a0
+    1508:	0002c503          	lbu	a0,0(t0)
+    150c:	00128293          	addi	t0,t0,1
+    1510:	02050263          	beqz	a0,1534 <abort>
+    1514:	40002337          	lui	t1,0x40002
+    1518:	00430313          	addi	t1,t1,4 # 40002004 <RSD_SERIAL_STATUS>
+    151c:	00032303          	lw	t1,0(t1)
+    1520:	00137313          	andi	t1,t1,1
+    1524:	fe0318e3          	bnez	t1,1514 <trap_dump_registers+0x16c>
+    1528:	40002337          	lui	t1,0x40002
+    152c:	00a32023          	sw	a0,0(t1) # 40002000 <RSD_SERIAL_BASE>
+    1530:	fd9ff06f          	j	1508 <trap_dump_registers+0x160>
+
+00001534 <abort>:
+    1534:	ad9ff06f          	j	100c <_call_main+0x4>
+    1538:	00012003          	lw	zero,0(sp)
+    153c:	00412083          	lw	ra,4(sp)
+    1540:	00812103          	lw	sp,8(sp)
+    1544:	00c12183          	lw	gp,12(sp)
+    1548:	01012203          	lw	tp,16(sp)
+    154c:	01412283          	lw	t0,20(sp)
+    1550:	01812303          	lw	t1,24(sp)
+    1554:	01c12383          	lw	t2,28(sp)
+    1558:	02012403          	lw	s0,32(sp)
+    155c:	02412483          	lw	s1,36(sp)
+    1560:	02812503          	lw	a0,40(sp)
+    1564:	02c12583          	lw	a1,44(sp)
+    1568:	03012603          	lw	a2,48(sp)
+    156c:	03412683          	lw	a3,52(sp)
+    1570:	03812703          	lw	a4,56(sp)
+    1574:	03c12783          	lw	a5,60(sp)
+    1578:	04012803          	lw	a6,64(sp)
+    157c:	04412883          	lw	a7,68(sp)
+    1580:	04812903          	lw	s2,72(sp)
+    1584:	04c12983          	lw	s3,76(sp)
+    1588:	05012a03          	lw	s4,80(sp)
+    158c:	05412a83          	lw	s5,84(sp)
+    1590:	05812b03          	lw	s6,88(sp)
+    1594:	05c12b83          	lw	s7,92(sp)
+    1598:	06012c03          	lw	s8,96(sp)
+    159c:	06412c83          	lw	s9,100(sp)
+    15a0:	06812d03          	lw	s10,104(sp)
+    15a4:	06c12d83          	lw	s11,108(sp)
+    15a8:	07012e03          	lw	t3,112(sp)
+    15ac:	07412e83          	lw	t4,116(sp)
+    15b0:	07812f03          	lw	t5,120(sp)
+    15b4:	07c12f83          	lw	t6,124(sp)
+    15b8:	08010113          	addi	sp,sp,128
+    15bc:	30200073          	mret
+
+000015c0 <rsd_write_hex_byte>:
+    15c0:	00050313          	mv	t1,a0
+    15c4:	00435513          	srli	a0,t1,0x4
+    15c8:	00f57513          	andi	a0,a0,15
+    15cc:	00000297          	auipc	t0,0x0
+    15d0:	25c28293          	addi	t0,t0,604 # 1828 <rsd_hex_digits>
+    15d4:	00a282b3          	add	t0,t0,a0
+    15d8:	0002c503          	lbu	a0,0(t0)
+    15dc:	400022b7          	lui	t0,0x40002
+    15e0:	00428293          	addi	t0,t0,4 # 40002004 <RSD_SERIAL_STATUS>
+    15e4:	0002a283          	lw	t0,0(t0)
+    15e8:	0012f293          	andi	t0,t0,1
+    15ec:	fe0298e3          	bnez	t0,15dc <rsd_write_hex_byte+0x1c>
+    15f0:	400022b7          	lui	t0,0x40002
+    15f4:	00a2a023          	sw	a0,0(t0) # 40002000 <RSD_SERIAL_BASE>
+    15f8:	00f37513          	andi	a0,t1,15
+    15fc:	00000297          	auipc	t0,0x0
+    1600:	22c28293          	addi	t0,t0,556 # 1828 <rsd_hex_digits>
+    1604:	00a282b3          	add	t0,t0,a0
+    1608:	0002c503          	lbu	a0,0(t0)
+    160c:	400022b7          	lui	t0,0x40002
+    1610:	00428293          	addi	t0,t0,4 # 40002004 <RSD_SERIAL_STATUS>
+    1614:	0002a283          	lw	t0,0(t0)
+    1618:	0012f293          	andi	t0,t0,1
+    161c:	fe0298e3          	bnez	t0,160c <rsd_write_hex_byte+0x4c>
+    1620:	400022b7          	lui	t0,0x40002
+    1624:	00a2a023          	sw	a0,0(t0) # 40002000 <RSD_SERIAL_BASE>
+    1628:	00008067          	ret
+
+0000162c <_load>:
+    162c:	800006b7          	lui	a3,0x80000
+    1630:	80000737          	lui	a4,0x80000
+    1634:	00068693          	mv	a3,a3
+    1638:	0f470713          	addi	a4,a4,244 # 800000f4 <__bss_end>
+    163c:	800005b7          	lui	a1,0x80000
+    1640:	800007b7          	lui	a5,0x80000
+    1644:	40d70533          	sub	a0,a4,a3
+    1648:	0f458593          	addi	a1,a1,244 # 800000f4 <__bss_end>
+    164c:	0f478793          	addi	a5,a5,244 # 800000f4 <__bss_end>
+    1650:	02d70263          	beq	a4,a3,1674 <_load+0x48>
+    1654:	00002737          	lui	a4,0x2
+    1658:	83870713          	addi	a4,a4,-1992 # 1838 <__data_load_start>
+    165c:	00e50533          	add	a0,a0,a4
+    1660:	00074603          	lbu	a2,0(a4)
+    1664:	00170713          	addi	a4,a4,1
+    1668:	00168693          	addi	a3,a3,1 # 80000001 <RSD_RAM_BASE+0x1>
+    166c:	fec68fa3          	sb	a2,-1(a3)
+    1670:	fea718e3          	bne	a4,a0,1660 <_load+0x34>
+    1674:	00f58863          	beq	a1,a5,1684 <_load+0x58>
+    1678:	00078023          	sb	zero,0(a5)
+    167c:	00178793          	addi	a5,a5,1
+    1680:	fef59ce3          	bne	a1,a5,1678 <_load+0x4c>
+    1684:	00008067          	ret
+
+Disassembly of section .text.startup:
+
+00001688 <main>:
+    1688:	ee010113          	addi	sp,sp,-288
+    168c:	10812e23          	sw	s0,284(sp)
+    1690:	10912c23          	sw	s1,280(sp)
+    1694:	11212a23          	sw	s2,276(sp)
+    1698:	deadc6b7          	lui	a3,0xdeadc
+    169c:	00196e37          	lui	t3,0x196
+    16a0:	3c6ef337          	lui	t1,0x3c6ef
+    16a4:	00012623          	sw	zero,12(sp)
+    16a8:	01010613          	addi	a2,sp,16
+    16ac:	01410293          	addi	t0,sp,20
+    16b0:	00c10e93          	addi	t4,sp,12
+    16b4:	eef68693          	addi	a3,a3,-273 # deadbeef <RSD_PLIC_END+0x1e8d9ef0>
+    16b8:	60de0e13          	addi	t3,t3,1549 # 19660d <RSD_UNCACHABLE_PHYSICAL_END+0x13660e>
+    16bc:	35f30313          	addi	t1,t1,863 # 3c6ef35f <RSD_PLIC_PHYSICAL_END+0x3c4dd360>
+    16c0:	01400393          	li	t2,20
+    16c4:	04000f93          	li	t6,64
+    16c8:	03f00f13          	li	t5,63
+    16cc:	00000793          	li	a5,0
+    16d0:	03c686b3          	mul	a3,a3,t3
+    16d4:	00279713          	slli	a4,a5,0x2
+    16d8:	00e60733          	add	a4,a2,a4
+    16dc:	00178793          	addi	a5,a5,1
+    16e0:	006686b3          	add	a3,a3,t1
+    16e4:	0086d593          	srli	a1,a3,0x8
+    16e8:	3ff5f593          	andi	a1,a1,1023
+    16ec:	00b72023          	sw	a1,0(a4)
+    16f0:	fff790e3          	bne	a5,t6,16d0 <main+0x48>
+    16f4:	00400413          	li	s0,4
+    16f8:	00000893          	li	a7,0
+    16fc:	00289793          	slli	a5,a7,0x2
+    1700:	00f287b3          	add	a5,t0,a5
+    1704:	0007a803          	lw	a6,0(a5)
+    1708:	00040793          	mv	a5,s0
+    170c:	00fe8733          	add	a4,t4,a5
+    1710:	00072583          	lw	a1,0(a4)
+    1714:	00f60533          	add	a0,a2,a5
+    1718:	10b85463          	bge	a6,a1,1820 <main+0x198>
+    171c:	00072703          	lw	a4,0(a4)
+    1720:	ffc78793          	addi	a5,a5,-4
+    1724:	00e52023          	sw	a4,0(a0)
+    1728:	fe0792e3          	bnez	a5,170c <main+0x84>
+    172c:	00060793          	mv	a5,a2
+    1730:	0107a023          	sw	a6,0(a5)
+    1734:	00188893          	addi	a7,a7,1
+    1738:	00440413          	addi	s0,s0,4
+    173c:	fde890e3          	bne	a7,t5,16fc <main+0x74>
+    1740:	00000593          	li	a1,0
+    1744:	00000793          	li	a5,0
+    1748:	00158593          	addi	a1,a1,1
+    174c:	00f60533          	add	a0,a2,a5
+    1750:	00259793          	slli	a5,a1,0x2
+    1754:	00f60733          	add	a4,a2,a5
+    1758:	00052503          	lw	a0,0(a0)
+    175c:	00072703          	lw	a4,0(a4)
+    1760:	00a75863          	bge	a4,a0,1770 <main+0xe8>
+    1764:	00c12703          	lw	a4,12(sp)
+    1768:	c1870713          	addi	a4,a4,-1000
+    176c:	00e12623          	sw	a4,12(sp)
+    1770:	fde59ce3          	bne	a1,t5,1748 <main+0xc0>
+    1774:	01012783          	lw	a5,16(sp)
+    1778:	10c12503          	lw	a0,268(sp)
+    177c:	00c12703          	lw	a4,12(sp)
+    1780:	00a00913          	li	s2,10
+    1784:	00a787b3          	add	a5,a5,a0
+    1788:	00e787b3          	add	a5,a5,a4
+    178c:	00f12623          	sw	a5,12(sp)
+    1790:	03c686b3          	mul	a3,a3,t3
+    1794:	00058813          	mv	a6,a1
+    1798:	00000513          	li	a0,0
+    179c:	006686b3          	add	a3,a3,t1
+    17a0:	0086d893          	srli	a7,a3,0x8
+    17a4:	3ff8f893          	andi	a7,a7,1023
+    17a8:	01050733          	add	a4,a0,a6
+    17ac:	01f75793          	srli	a5,a4,0x1f
+    17b0:	00e787b3          	add	a5,a5,a4
+    17b4:	4017d793          	srai	a5,a5,0x1
+    17b8:	00279713          	slli	a4,a5,0x2
+    17bc:	00e60733          	add	a4,a2,a4
+    17c0:	00072403          	lw	s0,0(a4)
+    17c4:	00078493          	mv	s1,a5
+    17c8:	00888c63          	beq	a7,s0,17e0 <main+0x158>
+    17cc:	00072703          	lw	a4,0(a4)
+    17d0:	05175263          	bge	a4,a7,1814 <main+0x18c>
+    17d4:	00178513          	addi	a0,a5,1
+    17d8:	fca858e3          	bge	a6,a0,17a8 <main+0x120>
+    17dc:	fff00493          	li	s1,-1
+    17e0:	00c12783          	lw	a5,12(sp)
+    17e4:	fff90913          	addi	s2,s2,-1
+    17e8:	009787b3          	add	a5,a5,s1
+    17ec:	00f12623          	sw	a5,12(sp)
+    17f0:	fa0910e3          	bnez	s2,1790 <main+0x108>
+    17f4:	fff38393          	addi	t2,t2,-1
+    17f8:	ec039ae3          	bnez	t2,16cc <main+0x44>
+    17fc:	11c12403          	lw	s0,284(sp)
+    1800:	00c12503          	lw	a0,12(sp)
+    1804:	11812483          	lw	s1,280(sp)
+    1808:	11412903          	lw	s2,276(sp)
+    180c:	12010113          	addi	sp,sp,288
+    1810:	00008067          	ret
+    1814:	fff78813          	addi	a6,a5,-1
+    1818:	f8a858e3          	bge	a6,a0,17a8 <main+0x120>
+    181c:	fc1ff06f          	j	17dc <main+0x154>
+    1820:	00050793          	mv	a5,a0
+    1824:	f0dff06f          	j	1730 <main+0xa8>

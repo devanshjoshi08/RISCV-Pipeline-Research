@@ -1,0 +1,57 @@
+diff --git a/Processor/Src/Scheduler/MemoryDependencyPredictor.sv b/Processor/Src/Scheduler/MemoryDependencyPredictor.sv
+index 797ce8f..8ae20ff 100644
+--- a/Processor/Src/Scheduler/MemoryDependencyPredictor.sv
++++ b/Processor/Src/Scheduler/MemoryDependencyPredictor.sv
+@@ -15,6 +15,34 @@ module MemoryDependencyPredictor(
+     LoadStoreUnitIF.MemoryDependencyPredictor loadStoreUnit
+ );
+ 
++    // Diagnostics only. Pin selected table indices at reset and optionally
++    // freeze learning, leaving memory ordering checks and recovery active.
++    int fixedMD, aMD, bMD, cMD, dMD;
++    int mdCycle, mdSeen;
++    initial begin
++        if (!$value$plusargs("FIXEDMD=%d",fixedMD)) fixedMD=0;
++        if (!$value$plusargs("AM=%d",aMD)) aMD=-1;
++        if (!$value$plusargs("BM=%d",bMD)) bMD=-1;
++        if (!$value$plusargs("CM=%d",cMD)) cMD=-1;
++        if (!$value$plusargs("DM=%d",dMD)) dMD=-1;
++        $display("MDMODE %0d PRESET %0d %0d %0d %0d",fixedMD,aMD,bMD,cMD,dMD);
++    end
++    always_ff @(posedge port.clk) begin
++        if (port.rst) begin
++            mdCycle<=0;
++            mdSeen<=0;
++        end else begin
++            mdCycle<=mdCycle+1;
++            for (int j=0; j<STORE_ISSUE_WIDTH; j++) begin
++                if (learnValid[j]) begin
++                    mdSeen<=mdSeen+1;
++                    if (mdSeen<20)
++                        $display("MD_EVENT %0d index %0d",mdCycle,learnIndex[j]);
++                end
++            end
++        end
++    end
++
+     logic mdtWE[STORE_ISSUE_WIDTH];
+     MDT_IndexPath mdtWA[STORE_ISSUE_WIDTH];
+     MDT_Entry mdtWV[STORE_ISSUE_WIDTH];
+@@ -91,7 +119,7 @@ module MemoryDependencyPredictor(
+         // Process write request
+         for (int i = 0; i < STORE_ISSUE_WIDTH; i++) begin
+             // Apply the training request accepted in the previous cycle.
+-            mdtWE[i] = learnValid[i];
++            mdtWE[i] = learnValid[i] && fixedMD==0;
+ 
+             // Learn memory order violation
+             mdtWA[i] = learnIndex[i];
+@@ -104,7 +132,7 @@ module MemoryDependencyPredictor(
+             for (int i = 0; i < STORE_ISSUE_WIDTH; i++) begin
+                 mdtWE[i] = (i == 0);
+                 mdtWA[i] = resetIndex;
+-                mdtWV[i].counter = FALSE;
++                mdtWV[i].counter = (int'(resetIndex)==aMD || int'(resetIndex)==bMD || int'(resetIndex)==cMD || int'(resetIndex)==dMD);
+             end
+ 
+             // To avoid writing to the same bank (avoid error message)

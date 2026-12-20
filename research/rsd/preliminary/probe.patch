@@ -1,0 +1,106 @@
+diff --git a/Processor/Src/FetchUnit/Gshare.sv b/Processor/Src/FetchUnit/Gshare.sv
+index 4fb2e72..0e55ea6 100644
+--- a/Processor/Src/FetchUnit/Gshare.sv
++++ b/Processor/Src/FetchUnit/Gshare.sv
+@@ -27,6 +27,53 @@ module Gshare(
+     ControllerIF.BranchPredictor ctrl
+ );
+ 
++    // Simulation diagnostics only. No latency/area cost for the extra read.
++    int historyBits, reread;
++    BranchGlobalHistoryPath indexMask;
++    initial begin
++        if (!$value$plusargs("HBITS=%d",historyBits)) historyBits=10;
++        if (!$value$plusargs("REREAD=%d",reread)) reread=0;
++        indexMask=BranchGlobalHistoryPath'((1 << historyBits)-1);
++        $display("PROBE bits %0d reread %0d",historyBits,reread);
++    end
++
++    PHT_EntryPath written[PHT_ENTRY_NUM];
++    logic queuedDir[PHT_QUEUE_SIZE];
++    logic writeDir[INT_ISSUE_WIDTH];
++    PHT_EntryPath stored[INT_ISSUE_WIDTH];
++    int numWr, numDiff, numCross, numPop;
++
++    function automatic PHT_EntryPath applyOutcome(PHT_EntryPath old,logic taken);
++        if (taken) return (old==PHT_ENTRY_MAX) ? old : old+1;
++        else return (old==0) ? old : old-1;
++    endfunction
++
++    always_ff @(posedge port.clk) begin
++        if (port.rst) begin
++            numWr<=0; numDiff<=0; numCross<=0; numPop<=0;
++        end else begin
++            if (pushPhtQueue) begin
++                assert(!full);
++                queuedDir[tailPtr]<=port.brResult[INT_ISSUE_WIDTH-1].execTaken;
++            end
++            if (popPhtQueue) numPop<=numPop+1;
++            assert(!(phtWE[0] && phtWE[1]));
++        end
++        for (int j=0; j<INT_ISSUE_WIDTH; j++) begin
++            if (phtWE[j]) begin
++                if (!port.rst) begin
++                    numWr<=numWr+1;
++                    if (stored[j]!=applyOutcome(written[phtWA[j]],writeDir[j]))
++                        numDiff<=numDiff+1;
++                    if ((stored[j]>=2)!=(applyOutcome(written[phtWA[j]],writeDir[j])>=2))
++                        numCross<=numCross+1;
++                end
++                written[phtWA[j]]<=phtWV[j];
++            end
++        end
++    end
++    final $display("UPDATES %0d DIFF %0d CROSS %0d QUEUED %0d",numWr,numDiff,numCross,numPop);
++
+     logic stall, clear;
+     PC_Path pcIn;
+ 
+@@ -176,7 +223,7 @@ module Gshare(
+             phtPrevValue[i] = port.brResult[i].phtPrevValue; 
+             phtWA[i] = ToPHT_Index_Global(
+                 port.brResult[i].brAddr,
+-                port.brResult[i].globalHistory
++                port.brResult[i].globalHistory & indexMask
+             );
+         end
+ 
+@@ -221,7 +268,7 @@ module Gshare(
+             // Read PHT entry for next cycle (use PC ^ brGlobalHistory).
+             phtRA[i] = ToPHT_Index_Global(
+                 pcIn + i*INSN_BYTE_WIDTH,
+-                nextBrGlobalHistory
++                nextBrGlobalHistory & indexMask
+             );
+         end
+ 
+@@ -236,6 +283,15 @@ module Gshare(
+             popPhtQueue = FALSE;
+         end
+ 
++        // Replace only the data for a physical write. Preserve admission,
++        // port scheduling, FIFO order, speculation and recovery.
++        for (int i=0; i<INT_ISSUE_WIDTH; i++) begin
++            stored[i]=phtWV[i];
++            writeDir[i]=(popPhtQueue && (i==0)) ? queuedDir[headPtr] : port.brResult[i].execTaken;
++            if (reread!=0 && phtWE[i])
++                phtWV[i]=applyOutcome(written[phtWA[i]],writeDir[i]);
++        end
++
+         // In reset sequence, the write port 0 is used for initializing, and 
+         // the other write ports are disabled.
+         if (port.rst) begin
+diff --git a/Processor/Src/Verification/TestMain.sv b/Processor/Src/Verification/TestMain.sv
+index 0cd57b8..88621f0 100644
+--- a/Processor/Src/Verification/TestMain.sv
++++ b/Processor/Src/Verification/TestMain.sv
+@@ -347,6 +347,9 @@ parameter HOLD_PLUS_WAIT = HOLD + WAIT;
+                     if ( main.main.core.cmStage.alReadData[i].last ) begin
+ `endif
+                         numCommittedRISCV_Op += 1;
++                        if (main.main.core.cmStage.alReadData[i].pc == 'h1008 ||
++                            main.main.core.cmStage.alReadData[i].pc == 'h100c)
++                            $display("MARKER %08x %0d %0d", main.main.core.cmStage.alReadData[i].pc,elapsedCycles,numCommittedRISCV_Op);
+                     end
+                 end
+             end
