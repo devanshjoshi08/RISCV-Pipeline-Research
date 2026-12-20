@@ -1,6 +1,6 @@
 # RSD branch prediction dashboard
 
-**20 December 2026 · R0 and E1–E11 completed · No active simulations · Manuscript on hold**
+**20 December 2026 · R0 and E1–E11 completed · Replay and E12–E15 active · Manuscript on hold**
 
 | Question | Evidence and decision |
 |---|---|
@@ -9,6 +9,6 @@
 | What is promising? | [Tagged prediction](audit/jump_analysis.txt) cut cycles by 18.10% on sglib-combined and 5.85% on huffbench relative to stock ten-bit gshare. It lost on average on three other kernels. Existing tagged prediction is a baseline. |
 | What else failed? | [Better jump handling](audit/jump_analysis.txt) removed many decode flushes with little cycle gain. [Masking a discarded fetch slot](audit/lane_analysis.txt) saved 0.062% with stock jump handling. Use both as controls. |
 | What blocks a claim? | Small inputs, idealized tagged timing, limited generality, no second core or independently reproduced novel predictor. The [literature review](literature/literature.md) shows close precedents. |
-| What comes next? | Separate history selection, counter freshness and training bandwidth with matched update timing. Test unseen programs before choosing a mechanism. |
+| What comes next? | Check [six additional images](holdout/README.md), stronger memory policies, matched training, a tournament baseline and a single-branch intervention. [Earlier hardware](literature/priority.md) already filters some squashed training. |
 
 [Plan](PLAN.md) · [Experiment record](RESULTS.md) · [Reproduction](README.md) · [All layout results](audit/analysis.txt)
