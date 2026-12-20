@@ -1,0 +1,7 @@
+# E18 · Reconstructing the chooser
+
+[Registered question](DESIGN.md) · [Per-site counts](sites.csv) · [Collision test](collision.csv) · [Follow-up](../e19/README.md)
+
+All 11 E17 hybrid anchors reproduced the original cycles and retirement and service totals. For every dynamic conditional we matched PC and outcome in retirement order to Unicorn. The raw table outputs differ from the final prediction if the BTB forces fallthrough. Neither the PC bank nor global bank columns in programs.csv include that override. B18 cannot identify which bank was selected in all cases. Use E19 for those results.
+
+The sequential diagnostic uses actual RV32 control flow and immediate feedback or a queue that delays writes by 1, 3 or 6 more conditional predictions. A bit mask independently eliminates cross-PC interference in the PC table (1), global table (2) and chooser (4) using unbounded state, holding the ten history bits fixed. Mode 8 hashes the chooser with higher PC bits. In the immediate case, removing global collisions drops the total from 23,712 to 19,451 misses over the eleven images. Removing only chooser collisions yields 23,296 and changing only its hash yields 24,063. On ud, removing global collisions reduces 1,708 to 1,138. Removing chooser collisions changes nothing. This diagnostic includes every conditional, even those without targets in the RSD BTB. It cannot predict cycle changes by itself.

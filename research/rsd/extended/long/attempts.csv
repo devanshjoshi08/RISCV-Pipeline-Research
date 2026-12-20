@@ -1,0 +1,8 @@
+program,single_body,repetitions,status,error
+dijkstra,517767,4,PASS,
+levenshtein,39281,36,PASS,
+fdct,2026,692,PASS,
+aha-compress,13640,104,PASS,
+strstr,616,2272,PASS,
+tarai,438,3196,PASS,
+cnt,1916,732,PASS,

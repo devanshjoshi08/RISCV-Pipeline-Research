@@ -1,0 +1,3 @@
+%Error: /private/tmp/rsd-e18/e19core/Processor/Src/Pipeline/FetchStage/FetchStage.sv:126:39: Can't find definition of 'btbHit' in dotted variable/method: 'port.btbHit'
+%Error: /private/tmp/rsd-e18/e19core/Processor/Src/Pipeline/FetchStage/FetchStage.sv:126:54: Can't find definition of 'readIsCondBr' in dotted variable/method: 'port.readIsCondBr'
+%Error: Exiting due to 2 error(s)

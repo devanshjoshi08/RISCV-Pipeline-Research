@@ -71,3 +71,11 @@ Deprioritize memory training suppression. Preserve the interaction as a diagnost
 ## Decision after E17
 
 The original pilot and E1 through E11 passed a clean replay. The [decision record](DECISION.md) closes the interaction study for these workloads. The current filter failed the test on new programs. Preserve the sort as a positive control. Prioritize testing the source of per-branch selection errors over either changing the memory training rule or switching whole predictors by program. The next test requires per-branch instrumentation before claiming a cause. All eleven examined programs are now exploratory.
+
+## Autonomous discovery after the assessment
+
+The [prior decision](DECISION.md) closes the interaction assessment only. The new goal is to establish a novel, practically useful branch predictor. Continue testing alternatives after negative results. Preserve failures, separate discovery from transfer tests, use cost-matched designs and independently verified functional checks, then challenge survivors on an independent model. Do not draft a manuscript while the evidence is exploratory.
+
+- [E18](e18/DESIGN.md) and [E19](e19/README.md) reconstruct the two component banks at lookup, attribute apparent chooser harm on identical versus differing execution streams and test cross-PC collision controls.
+- [E20](e20/README.md) rejected sparse tagless exception votes. [E21](e21/README.md) tests whether the checkpoint can represent longer histories at fixed width. [E22](e22/DESIGN.md) deploys the selected transition in the RSD speculative path. Include conventional loop and longer-history controls.
+- The eleven initial programs are development data. [Seven additional RISC-V workloads](extended/SELECTION.md) and [six CBP windows](external/SELECTION.md) are reserved for the first frozen mechanism. Once used, treat them as exploratory for subsequent designs. Further validation needs new programs or trace segments.

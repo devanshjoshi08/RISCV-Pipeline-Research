@@ -1,0 +1,5 @@
+# E20 · Rejected
+
+The observed error count was higher than compact TAGE. Of 144 requested settings, some are functionally redundant because a switch has no effect when an override requires unanimity. The lowest pooled immediate-feedback total was 26,984 versus 21,067 for ten-bit compact TAGE and 17,210 with 30-bit history. The 16-instruction delay hurt the correction tables further. No unseen cohort or full-core evaluation was spent on this proposal. The longer history gap points to recurrence and phase as the next target.
+
+Build fast.cpp with C++17 and run with warm-up 0 followed by the sorted trace0/*.br paths from E19. The [grid](screen.csv) includes misses across all eleven programs. A write occurs before the next prediction whose ordinal is strictly greater than the training ordinal plus the delay. Prediction is at the architectural PC on the correct path and does not depend on a BTB. At service, counters and eligibility are read again with the saved context. E20 and later serial runs remain screening diagnostics.

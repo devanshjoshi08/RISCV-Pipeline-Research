@@ -1,0 +1,12 @@
+program,different_history,different_btb,direct,other_history,same_history
+depthconv,228,0,0,4,-3
+edn,201,0,-2,-1,0
+huffbench,25595,12,-2295,-435,57
+matmult-int,3627,0,-4,0,0
+nsichneu,0,43,-61,0,3
+picojpeg,9517,2,-1341,-506,-41
+sglib-combined,26737,278,-3020,-451,68
+slre,11747,169,-1201,-349,-17
+statemate,0,0,-1,0,0
+tarfind,558,19,-71,-27,4
+ud,8575,0,-111,577,131
