@@ -21,4 +21,18 @@ for name in analyze jump_analysis lane_analysis; do
     if [[ $name == analyze ]]; then target=analysis; fi
     cmp "$work/out" "audit/$target.txt"
 done
-echo 'All archived analyses match.'
+echo 'E1 to E11 archived analyses match.'
+python3 -B e12/analyze.py | cmp - e12/analysis.txt
+python3 -B e12/holdout.py | cmp - e12/held-results.txt
+python3 -B e13/analyze.py e13 "$work" > "$work/out"
+cmp "$work/out" e13/analysis.txt
+for table in ranking gaps pairwise effects; do
+    cmp "$work/$table.csv" "e13/$table.csv"
+    rm "$work/$table.csv"
+done
+python3 -B e14/analyze.py | cmp - e14/analysis.txt
+python3 -B e15/analyze.py | cmp - e15/analysis.txt
+python3 -B audit/verify_e15.py | cmp - audit/verified-e15.txt
+echo 'E12 to E15 archived analyses match.'
+python3 -B e16/analyze.py | cmp - e16/analysis.txt
+echo 'E16 layout comparisons match.'

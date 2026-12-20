@@ -19,27 +19,28 @@ for g,source,art,stats in [('old',old,'workloads','branch_reference'),('extra',e
         p=r['program']
         refs[p]=(g,source/(p+'.hex'),checks[p],r)
 
+banks='--banks' in sys.argv
 def test(arg):
-    p,h=arg
+    p,h,jump,sweep=arg
     group,image,stats,r=refs[p]
-    d=out/f'{p}_{h}'
-    hybrid=int(h=='hybrid')
-    tagged=int(h in ('hybrid','tagged'))
+    d=out/(f'{p}_{h}' + (f'_{jump}_{sweep}' if banks else ''))
+    hybrid={'hybrid':1,'local':2,'global':3}.get(h,0)
+    tagged=int(bool(hybrid) or h=='tagged')
     saved=int(h=='tagged')
-    bits=dict(g10=10,pc=0,g6=6,tagged=10,hybrid=10)[h]
+    bits={'pc':0,'g6':6}.get(h,10)
     if not resume or not (d/'reg.out.hex').exists():
         d.mkdir()
         shutil.copyfile(image,d/'code.hex')
         with (d/'sim.log').open('w') as f:
             subprocess.run([proc/'Project/Verilator/obj_dir/VTestMain', f'+TEST_CODE={d}',
                 f'+HBITS={bits}',f'+REREAD={1-tagged}','+SERVICE=1',f'+PROVIDER={saved}',
-                f'+TAGGED={tagged}',f'+HYBRID={hybrid}','+JUMP=0','+SWEEP=0',
+                f'+TAGGED={tagged}',f'+HYBRID={hybrid}',f'+JUMP={jump}',f'+SWEEP={sweep}',
                 '+MAX_TEST_CYCLES=3000000','+MAX_NO_COMMIT_CYCLES=5000','+ENABLE_PC_GOAL=1'],
                 cwd=proc/'Src',stdout=f,stderr=subprocess.STDOUT,check=True)
     text=(d/'sim.log').read_text()
     assert hashlib.sha256((d/'code.hex').read_bytes()).hexdigest()==stats['sha256']
     assert [int(x,16) for x in (d/'reg.out.hex').read_text().split()]==[int(x,16) for x in r['x0_through_x31'].split()]+[0x1004]+[0]*32
-    for key in (f'E12 1 {saved}','SETTING -1 455 0','JUMP 0',f'PROBE bits {bits} reread {1-tagged}',
+    for key in (f'E12 1 {saved}',f'SETTING -1 455 {sweep}',f'JUMP {jump}',f'PROBE bits {bits} reread {1-tagged}',
                 f'HYBRID {hybrid}','Simulation result: pc_goal'):
         assert key in text.splitlines(),(d,key)
     def vector(key):
@@ -56,12 +57,23 @@ def test(arg):
     assert record['instructions']==int(r['instructions'])==int(stats['instructions'])
     assert record['conditional']==int(stats['conditional']) and record['jumps_before_goal']==int(stats['jal_before_goal'])+int(stats['jalr_before_goal'])
     assert record['unmatched']==record['overflow']==0 and record['accepted']==record['serviced']+record['pending']
-    assert record['updates']==hybrid*record['serviced'] and record['updates']>=record['disagreements']>=record['global_correct']
-    assert vector('TAGSTATS')[0]==tagged and vector('ERASED')==[0]
-    print(p,h,record['cycles'],record['direction_miss'],flush=True)
+    assert record['updates']==int(bool(hybrid))*record['serviced'] and record['updates']>=record['disagreements']>=record['global_correct']
+    assert vector('TAGSTATS')[0]==tagged and bool(vector('ERASED')[0])==bool(sweep)
+    if banks:
+        record.update(jump=jump,sweep=sweep)
+        if jump==0 and h in ('tagged','hybrid'):
+            baseline=anchors[p,h]
+            assert all(str(record[k])==v for k,v in baseline.items()),d
+    print(d.name,record['cycles'],record['direction_miss'],flush=True)
     return record
+grid=[(h,0,0) for h in ('hybrid','pc','g6','g10','tagged')]
+if banks:
+    grid=[(h,j,0) for j in (0,2) for h in ('hybrid','tagged','local','global')]
+    grid+=[(h,2,0) for h in ('pc','g6','g10')]
+    grid+=[(h,2,1) for h in ('hybrid','tagged')]
+    anchors={(r['program'],r['predictor']):r for r in read(Path(sys.argv[sys.argv.index('--banks')+1]))}
 with ThreadPoolExecutor(int(os.environ.get('JOBS',2))) as pool:
-    data=list(pool.map(test,[(p,h) for p in refs for h in ('hybrid','pc','g6','g10','tagged')]))
+    data=list(pool.map(test,[(p,h,j,w) for h,j,w in grid for p in refs]))
 with (out/'summary.csv').open('w',newline='') as f:
     w=csv.DictWriter(f,fieldnames=list(data[0]),lineterminator='\n')
     w.writeheader()

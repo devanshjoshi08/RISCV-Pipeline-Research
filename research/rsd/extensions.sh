@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Reproduce E12 to E16 from the two paths printed at the start of replay.sh.
+# Reproduce E12 to E17 from the two paths printed at the start of replay.sh.
 set -euo pipefail
 cd "$(dirname "$0")"
 prior=$1
@@ -41,5 +41,10 @@ for pad in 4 64 256; do
         cmp "$work/layouts/$g$pad/reference.csv" "e16/$pad/$g-reference.csv"
     done
 done
+bash e17/build.sh "$work/banks"
+bash e17/run.sh "$work/banks" "$suite" "$work/extra-input" "$work/layouts" "$work/e17"
+for pad in 0 4 64 256; do
+    cmp "$work/e17/$pad/summary.csv" "e17/$pad/summary.csv"
+done
 bash check.sh
-echo 'E12 to E16 reproduced.'
+echo 'E12 to E17 reproduced.'

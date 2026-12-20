@@ -91,3 +91,26 @@ for g,names in programs.items():
 table('ranking.csv',ranks)
 table('gaps.csv',gaps)
 table('effects.csv',effects)
+
+# Post hoc sensitivity. Use the smaller percentage change across the two
+# denominator conventions so the test is independent of predictor order.
+pairwise=[]
+for g,names in programs.items():
+    for p in names:
+        for a,b in itertools.combinations(predictors,2):
+            def gap(m):
+                x,y=cycles(p,a,m),cycles(p,b,m)
+                return 100*(x-y)/max(x,y)
+            x=gap('native')
+            for m in policies[1:]:
+                y=gap(m)
+                reversal=score(x)*score(y)==-1
+                pairwise.append(dict(group=g,program=p,first=a,second=b,memory=m,
+                    native_pct=margin(x),alternate_pct=margin(y),reversal=int(reversal),
+                    strong=int(reversal and min(abs(x),abs(y))>=1)))
+    print('All six unordered pairs vs native for',g)
+    for m in policies[1:]:
+        rs=[v for v in pairwise if v['memory']==m and v['group']==g]
+        print(m,'contrasts',len(rs),'flips',sum(v['reversal'] for v in rs),
+              'flips with both margins >=1%',sum(v['strong'] for v in rs))
+table('pairwise.csv',pairwise)

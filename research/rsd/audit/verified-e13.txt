@@ -1,0 +1,10 @@
+old: 180/180 raw runs checked, 180 windows, 65 prior conditions (90 archived comparisons). All CSV fields match.
+  Detailed prefixes cover 1508 of 7866 requests and 1110 of 1736 writes.
+  Retired-request vs memory-recovery count differences: 20 ('huffbench', 'g10', 'commit') ('huffbench', 'g10', 'empty') ('huffbench', 'g6', 'empty') ('huffbench', 'pc', 'empty')
+extra: 216/216 raw runs checked, 216 windows, 0 prior conditions (0 archived comparisons). All CSV fields match.
+  Detailed prefixes cover 2879 of 21085 requests and 2307 of 15314 writes.
+  Retired-request vs memory-recovery count differences: 23 ('picojpeg', 'g10', 'empty') ('picojpeg', 'g10', 'sweep') ('picojpeg', 'g6', 'empty') ('picojpeg', 'g6', 'sweep')
+sort: 36/36 raw runs checked, 864 windows, 13 prior conditions (18 archived comparisons). All CSV fields match.
+  Detailed prefixes cover 93 of 93 requests and 65 of 65 writes.
+  Retired-request vs memory-recovery count differences: 0
+Complete logs audited: 432

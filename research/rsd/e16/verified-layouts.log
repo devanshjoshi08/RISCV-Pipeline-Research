@@ -1,0 +1,237 @@
+depthconv 48 instructions 110697 body 105956 branches 13874 9
+depthconv PASS including corruption rejection
+ud 96 instructions 148152 body 140965 branches 22562 21
+ud PASS including corruption rejection
+tarfind 4 instructions 220246 body 191914 branches 42412 18
+tarfind PASS including corruption rejection
+slre 8 instructions 197763 body 196099 branches 34770 99
+slre PASS including corruption rejection
+nsichneu 64 instructions 126090 body 124437 branches 40002 627
+nsichneu PASS including corruption rejection
+picojpeg 1 instructions 583277 body 573487 branches 56332 142
+picojpeg PASS including corruption rejection
+Relocated workload counts and verification results match the frozen holdout.
+edn 4 0x1bb4 0x1bb8 instruction delta 0 changed registers []
+matmult-int 4 0x1750 0x1754 instruction delta 0 changed registers []
+statemate 4 0x2d70 0x2d74 instruction delta 0 changed registers []
+sglib-combined 4 0x3438 0x343c instruction delta 0 changed registers [11]
+huffbench 4 0x1d84 0x1d88 instruction delta 0 changed registers [11]
+depthconv 4 0x17c8 0x17cc instruction delta 0 changed registers []
+ud 4 0x1990 0x1994 instruction delta 0 changed registers []
+tarfind 4 0x1688 0x168c instruction delta 0 changed registers []
+slre 4 0x25c0 0x25c4 instruction delta 0 changed registers [30]
+nsichneu 4 0x1688 0x168c instruction delta 0 changed registers []
+picojpeg 4 0x16f8 0x16fc instruction delta 0 changed registers [11]
+depthconv 48 instructions 110697 body 105956 branches 13874 9
+depthconv PASS including corruption rejection
+ud 96 instructions 148152 body 140965 branches 22562 21
+ud PASS including corruption rejection
+tarfind 4 instructions 220246 body 191914 branches 42412 18
+tarfind PASS including corruption rejection
+slre 8 instructions 197763 body 196099 branches 34770 99
+slre PASS including corruption rejection
+nsichneu 64 instructions 126090 body 124437 branches 40002 627
+nsichneu PASS including corruption rejection
+picojpeg 1 instructions 583277 body 573487 branches 56332 142
+picojpeg PASS including corruption rejection
+Relocated workload counts and verification results match the frozen holdout.
+edn 64 0x1bb4 0x1bf4 instruction delta 0 changed registers []
+matmult-int 64 0x1750 0x1790 instruction delta 0 changed registers []
+statemate 64 0x2d70 0x2db0 instruction delta 0 changed registers []
+sglib-combined 64 0x3438 0x3478 instruction delta 0 changed registers [11]
+huffbench 64 0x1d84 0x1dc4 instruction delta 0 changed registers [11]
+depthconv 64 0x17c8 0x1808 instruction delta 0 changed registers []
+ud 64 0x1990 0x19d0 instruction delta 0 changed registers []
+tarfind 64 0x1688 0x16c8 instruction delta 0 changed registers []
+slre 64 0x25c0 0x2600 instruction delta 0 changed registers [30]
+nsichneu 64 0x1688 0x16c8 instruction delta 0 changed registers []
+picojpeg 64 0x16f8 0x1738 instruction delta 0 changed registers [11]
+depthconv 48 instructions 110697 body 105956 branches 13874 9
+depthconv PASS including corruption rejection
+ud 96 instructions 148152 body 140965 branches 22562 21
+ud PASS including corruption rejection
+tarfind 4 instructions 220246 body 191914 branches 42412 18
+tarfind PASS including corruption rejection
+slre 8 instructions 197763 body 196099 branches 34770 99
+slre PASS including corruption rejection
+nsichneu 64 instructions 126090 body 124437 branches 40002 627
+nsichneu PASS including corruption rejection
+picojpeg 1 instructions 583277 body 573487 branches 56332 142
+picojpeg PASS including corruption rejection
+Relocated workload counts and verification results match the frozen holdout.
+edn 256 0x1bb4 0x1cb4 instruction delta 0 changed registers []
+matmult-int 256 0x1750 0x1850 instruction delta 0 changed registers []
+statemate 256 0x2d70 0x2e70 instruction delta 0 changed registers []
+sglib-combined 256 0x3438 0x3538 instruction delta 0 changed registers [11]
+huffbench 256 0x1d84 0x1e84 instruction delta 0 changed registers [11]
+depthconv 256 0x17c8 0x18c8 instruction delta 0 changed registers []
+ud 256 0x1990 0x1a90 instruction delta 0 changed registers []
+tarfind 256 0x1688 0x1788 instruction delta 0 changed registers []
+slre 256 0x25c0 0x26c0 instruction delta 0 changed registers [30]
+nsichneu 256 0x1688 0x1788 instruction delta 0 changed registers []
+picojpeg 256 0x16f8 0x17f8 instruction delta 0 changed registers [11]
+edn hybrid 171937 722
+edn pc 172134 801
+edn g6 171834 725
+edn g10 171812 714
+edn tagged 172189 751
+matmult-int hybrid 239189 1329
+matmult-int pc 239189 1329
+matmult-int g6 239189 1329
+matmult-int g10 239189 1329
+matmult-int tagged 239721 1345
+statemate hybrid 124619 570
+statemate pc 130778 927
+statemate g6 121983 393
+statemate g10 121944 392
+statemate tagged 124772 573
+sglib-combined hybrid 328387 6831
+sglib-combined pc 333562 7076
+sglib-combined g6 378215 9620
+sglib-combined g10 407219 11263
+sglib-combined tagged 332360 7093
+huffbench hybrid 357146 7610
+huffbench pc 360262 7658
+huffbench g6 385766 9361
+huffbench g10 384972 9515
+depthconv hybrid 68092 82
+huffbench tagged 360152 7827
+depthconv pc 89690 1596
+depthconv g6 69900 197
+depthconv g10 68093 82
+depthconv tagged 68154 79
+ud hybrid 157387 3166
+ud pc 201353 6636
+ud g10 155487 2834
+ud g6 199533 5799
+ud tagged 141546 2057
+tarfind hybrid 295682 414
+tarfind pc 295765 421
+tarfind g6 298141 558
+tarfind g10 297391 610
+tarfind tagged 292678 404
+slre hybrid 188737 2291
+slre pc 192548 2309
+slre g6 203841 2945
+slre g10 208087 3427
+slre tagged 181180 1989
+nsichneu hybrid 1140696 3567
+nsichneu pc 1140725 3501
+nsichneu g6 1139894 3375
+nsichneu g10 1138913 3375
+picojpeg hybrid 481976 3262
+nsichneu tagged 1155496 5625
+picojpeg pc 484430 3448
+picojpeg g6 505470 3848
+picojpeg g10 544947 5039
+picojpeg tagged 484170 3263
+edn pc 172984 800
+edn hybrid 172568 715
+edn g6 172704 718
+edn g10 172476 714
+edn tagged 172997 750
+matmult-int hybrid 261108 1329
+matmult-int pc 261108 1329
+matmult-int g6 261056 1330
+matmult-int g10 261108 1329
+matmult-int tagged 261206 1347
+statemate hybrid 124308 569
+statemate pc 130651 927
+statemate g6 124317 572
+statemate g10 124312 570
+statemate tagged 124352 573
+sglib-combined hybrid 329818 6869
+sglib-combined pc 334440 7104
+sglib-combined g6 368423 9211
+sglib-combined g10 402960 11187
+sglib-combined tagged 330321 7051
+huffbench hybrid 358182 7509
+huffbench pc 365469 7814
+huffbench g6 379385 8872
+huffbench g10 378473 8876
+depthconv hybrid 65250 78
+huffbench tagged 361681 7787
+depthconv pc 86586 1596
+depthconv g6 65446 74
+depthconv g10 65435 82
+depthconv tagged 65452 81
+ud hybrid 165417 3366
+ud pc 211165 6634
+ud g6 208049 6404
+ud g10 151238 2312
+ud tagged 146861 1956
+tarfind hybrid 295171 406
+tarfind pc 295299 421
+tarfind g6 296137 467
+tarfind g10 295765 497
+tarfind tagged 295032 419
+slre hybrid 186126 2217
+slre pc 188834 2305
+slre g6 194213 2591
+slre g10 204937 3182
+slre tagged 183350 2118
+nsichneu hybrid 999699 3848
+nsichneu pc 1001414 3776
+nsichneu g6 1000784 3595
+nsichneu g10 998893 3600
+picojpeg hybrid 486809 3324
+nsichneu tagged 1012635 5439
+picojpeg pc 495100 3494
+picojpeg g6 506322 3796
+picojpeg g10 544149 4946
+picojpeg tagged 498945 3542
+edn pc 173401 800
+edn hybrid 173206 722
+edn g6 173093 716
+edn g10 173120 713
+edn tagged 172938 749
+matmult-int hybrid 261574 1329
+matmult-int pc 261574 1329
+matmult-int g6 261818 1331
+matmult-int g10 261974 1330
+matmult-int tagged 262010 1347
+statemate hybrid 124340 569
+statemate pc 130683 927
+statemate g6 121973 393
+statemate g10 121638 391
+statemate tagged 124381 573
+sglib-combined hybrid 329297 6884
+sglib-combined pc 333299 7106
+sglib-combined g6 367004 9186
+sglib-combined g10 397806 11044
+sglib-combined tagged 330334 7104
+huffbench hybrid 357239 7485
+huffbench pc 365841 7814
+huffbench g6 375394 8681
+huffbench g10 376279 8718
+depthconv hybrid 65336 77
+huffbench tagged 358986 7584
+depthconv g6 65464 70
+depthconv pc 86586 1596
+depthconv g10 65435 82
+depthconv tagged 65452 81
+ud hybrid 157975 2918
+ud pc 211165 6634
+ud g6 211266 6670
+ud g10 145486 1890
+ud tagged 150988 2324
+tarfind hybrid 295171 406
+tarfind pc 295299 421
+tarfind g6 296152 481
+tarfind g10 295719 492
+tarfind tagged 294854 414
+slre hybrid 186293 2223
+slre pc 188667 2303
+slre g6 201408 2893
+slre g10 203205 3113
+slre tagged 182799 2140
+nsichneu hybrid 1000368 3721
+nsichneu pc 1003375 3802
+nsichneu g6 1002462 3600
+nsichneu g10 1000761 3606
+picojpeg hybrid 474207 3225
+nsichneu tagged 1012589 5441
+picojpeg pc 481141 3456
+picojpeg g6 514738 4451
+picojpeg g10 533164 4922
+picojpeg tagged 485012 3585
