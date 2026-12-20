@@ -1,0 +1,92 @@
+Passed 130 rows, including 40 exact archived controls.
+Maximum queue depth 3 of 32
+Total requests pending at termination 0
+Names use the direction predictor followed by service mode and provider mode.
+
+Memory native
+change in cycles, percent. Negative means the right-hand setting was faster.
+from         to                       edn     matmult-int       statemate  sglib-combined       huffbench  geometric mean
+g10/0/0      tagged/0/0            +0.109          +0.175          -0.328         -18.759          -5.521          -5.162
+g10/0/0      g10/1/0               +0.000          +0.000          +0.000          -2.383          -0.314          -0.544
+g10/1/0      g10/2/0               +0.000          +0.000          +0.000          +0.005          +0.000          +0.001
+tagged/0/0   tagged/1/0            +0.000          +0.000          +0.000          +0.780          +0.382          +0.232
+tagged/1/0   tagged/1/1            +0.000          +0.000          +0.000          -0.116          +0.483          +0.073
+tagged/0/0   tagged/2/1            +0.000          +0.000          +0.000          +0.465          +0.867          +0.266
+g10/1/0      tagged/1/0            +0.109          +0.175          -0.328         -16.127          -4.861          -4.422
+g10/1/0      tagged/1/1            +0.109          +0.175          -0.328         -16.224          -4.402          -4.352
+g6/1/0       tagged/1/1            -0.023          +0.175          +1.980         -10.345          -4.133          -2.572
+pc/1/0       tagged/1/1            -0.156          +0.165          -4.819          +0.234          -1.549          -1.244
+g10/2/0      tagged/0/0            +0.109          +0.175          -0.328         -16.780          -5.223          -4.644
+g10/2/0      tagged/2/1            +0.109          +0.175          -0.328         -16.393          -4.402          -4.391
+g6/2/0       tagged/2/1            -0.023          +0.175          +1.980         -11.409          -4.133          -2.805
+pc/2/0       tagged/2/1            -0.156          +0.165          -4.819          +0.052          -1.549          -1.280
+Primary tagged vs g10 ratio after omitting each program
+edn -5.4361%
+matmult-int -5.4518%
+statemate -5.3327%
+sglib-combined -1.1302%
+huffbench -4.3399%
+Tagged (1,1) versus the fastest observed (1,0) direct control per program
+edn g10 172091 172278 +0.109% direction misses 715 752
+matmult-int g10 260694 261151 +0.175% direction misses 1330 1347
+statemate g6 121927 124341 +1.980% direction misses 393 573
+sglib-combined pc 331154 331930 +0.234% direction misses 7071 7208
+huffbench pc 365671 360008 -1.549% direction misses 7817 7651
+Geometric mean +0.184%
+Saved-provider choices changed and evictions among the single-service tests
+edn 3 0 of 28108
+matmult-int 3 0 of 47335
+statemate 0 0 of 23711
+sglib-combined 32 27 of 60500
+huffbench 16 8 of 71254
+Tagged single-service using the saved provider against queued fresh g10
+program, conditional misses per thousand instructions, g10 then tagged
+edn 2.854 3.001
+matmult-int 4.514 4.572
+statemate 3.309 3.332
+sglib-combined 53.452 35.376
+huffbench 35.511 30.980
+
+Memory sweep
+change in cycles, percent. Negative means the right-hand setting was faster.
+from         to                       edn     matmult-int       statemate  sglib-combined       huffbench  geometric mean
+g10/0/0      tagged/0/0            -0.063          +0.175          -0.328         -18.471          -5.521          -5.127
+g10/0/0      g10/1/0               +0.000          +0.000          +0.000          -0.979          -0.314          -0.259
+g10/1/0      g10/2/0               +0.000          +0.000          +0.000          +0.000          +0.000          +0.000
+tagged/0/0   tagged/1/0            +0.000          +0.000          +0.000          -0.102          +0.382          +0.056
+tagged/1/0   tagged/1/1            +0.000          +0.000          +0.000          -0.198          +0.483          +0.057
+tagged/0/0   tagged/2/1            +0.000          +0.000          +0.000          +0.107          +0.867          +0.194
+g10/1/0      tagged/1/0            -0.063          +0.175          -0.328         -17.749          -4.861          -4.827
+g10/1/0      tagged/1/1            -0.063          +0.175          -0.328         -17.912          -4.402          -4.773
+g6/1/0       tagged/1/1            +0.039          +0.175          +1.980         -11.486          -4.133          -2.809
+pc/1/0       tagged/1/1            -0.082          +0.165          -4.819          -0.137          -1.549          -1.303
+g10/2/0      tagged/0/0            -0.063          +0.175          -0.328         -17.665          -5.223          -4.881
+g10/2/0      tagged/2/1            -0.063          +0.175          -0.328         -17.577          -4.402          -4.696
+g6/2/0       tagged/2/1            +0.039          +0.175          +1.980         -11.641          -4.133          -2.843
+pc/2/0       tagged/2/1            -0.082          +0.165          -4.819          +0.232          -1.549          -1.230
+Primary tagged vs g10 ratio after omitting each program
+edn -5.9159%
+matmult-int -5.9719%
+statemate -5.8534%
+sglib-combined -1.1725%
+huffbench -4.8660%
+Tagged (1,1) versus the fastest observed (1,0) direct control per program
+edn g6 172173 172241 +0.039% direction misses 735 761
+matmult-int g10 260694 261151 +0.175% direction misses 1330 1347
+statemate g6 121927 124341 +1.980% direction misses 393 573
+sglib-combined pc 330312 329859 -0.137% direction misses 7048 7100
+huffbench pc 365671 360008 -1.549% direction misses 7817 7651
+Geometric mean +0.095%
+Saved-provider choices changed and evictions among the single-service tests
+edn 3 0 of 28115
+matmult-int 3 0 of 47335
+statemate 0 0 of 23711
+sglib-combined 24 18 of 60424
+huffbench 16 8 of 71254
+Tagged single-service using the saved provider against queued fresh g10
+program, conditional misses per thousand instructions, g10 then tagged
+edn 2.870 3.037
+matmult-int 4.514 4.572
+statemate 3.309 3.332
+sglib-combined 55.150 34.846
+huffbench 35.511 30.980

@@ -1,0 +1,48 @@
+44 controls match E12. Entries below give cycles followed by retired conditional direction errors.
+edn pc 172548/800 g6 172318/720 g10 172091/715 tagged 172278/752 hybrid 172118/720 winner g10
+matmult-int pc 260722/1329 g6 260696/1330 g10 260694/1330 tagged 261151/1347 hybrid 260722/1329 winner g10
+statemate pc 130637/927 g6 121927/393 g10 124750/569 tagged 124341/573 hybrid 124294/569 winner g6
+sglib-combined pc 331154/7071 g6 370229/9387 g10 396213/10891 tagged 331930/7208 hybrid 329515/6900 winner hybrid
+huffbench pc 365671/7817 g6 375530/8682 g10 376585/8770 tagged 360008/7651 hybrid 355637/7403 winner hybrid
+depthconv pc 86601/1596 g6 65563/78 g10 65269/79 tagged 65528/81 hybrid 65391/79 winner g10
+ud pc 211181/6634 g6 184476/4565 g10 149743/2127 tagged 148949/2107 hybrid 159634/2944 winner tagged
+tarfind pc 295496/427 g6 294725/491 g10 296669/514 tagged 295137/423 hybrid 295397/419 winner g6
+slre pc 188830/2304 g6 199641/2801 g10 206789/3263 tagged 178077/1884 hybrid 187594/2245 winner tagged
+nsichneu pc 999219/3776 g6 999557/3599 g10 999258/3604 tagged 1011280/5429 hybrid 999145/3794 winner hybrid
+picojpeg pc 489327/3468 g6 512908/4066 g10 541669/4801 tagged 488966/3400 hybrid 484065/3251 winner hybrid
+GROUP old cycle change (geomean), wins/ties/losses, min/max changes, leave-one-out range
+pc vs g10 -3.1476% 2 0 3 -16.4202% +4.7190% -5.0201% +0.4877%
+g6 vs g10 -1.8271% 3 0 2 -6.5581% +0.1319% -2.3108% -0.6074%
+tagged vs g10 -4.3523% 3 0 2 -16.2244% +0.1753% -5.4518% -1.1302%
+tagged vs pc -1.2439% 3 0 2 -4.8195% +0.2343% -1.6100% -0.3292%
+tagged vs g6 -2.5722% 3 0 2 -10.3447% +1.9799% -3.6781% -0.5260%
+tagged vs best-direct +0.1837% 1 0 4 -1.5487% +1.9799% -0.2604% +0.6215%
+hybrid vs g10 -4.7811% 3 0 2 -16.8339% +0.0157% -5.9440% -1.5043%
+hybrid vs pc -1.6867% 4 1 0 -4.8554% +0.0000% -2.1039% -0.8781%
+hybrid vs g6 -3.0090% 3 0 2 -10.9970% +1.9413% -4.2086% -0.9025%
+hybrid vs best-direct -0.2655% 2 0 3 -2.7440% +1.9413% -0.8097% +0.3639%
+hybrid vs tagged -0.4484% 5 0 0 -1.2141% -0.0378% -0.5508% -0.2560%
+GROUP extra cycle change (geomean), wins/ties/losses, min/max changes, leave-one-out range
+pc vs g10 +7.4317% 4 0 2 -9.6631% +41.0290% +1.7413% +11.2208%
+g6 vs g10 +1.9705% 3 0 3 -5.3097% +23.1951% -1.8137% +3.4924%
+tagged vs g10 -4.0238% 4 0 2 -13.8847% +1.2031% -5.0363% -1.9201%
+tagged vs pc -10.6631% 5 0 1 -29.4686% +1.2070% -12.8645% -6.3386%
+tagged vs g6 -5.8785% 4 0 2 -19.2583% +1.1728% -7.2286% -2.9474%
+tagged vs best-direct -0.7857% 3 0 3 -5.6945% +1.2070% -1.1796% +0.2263%
+hybrid vs g10 -2.4436% 4 0 2 -10.6345% +6.6053% -4.1590% -0.7174%
+hybrid vs pc -9.1921% 6 0 0 -24.4916% -0.0074% -10.9253% -5.7787%
+hybrid vs g6 -4.3288% 5 0 1 -13.4663% +0.2280% -5.2150% -2.3886%
+hybrid vs best-direct +0.8478% 3 0 3 -1.0754% +6.6053% -0.2658% +1.2369%
+hybrid vs tagged +1.6465% 3 0 3 -1.2000% +7.1736% +0.5758% +2.2256%
+GROUP all cycle change (geomean), wins/ties/losses, min/max changes, leave-one-out range
+pc vs g10 +2.4868% 6 0 5 -16.4202% +41.0290% -0.7332% +4.5983%
+g6 vs g10 +0.2265% 6 0 5 -6.5581% +23.1951% -1.8204% +0.9314%
+tagged vs g10 -4.1732% 7 0 4 -16.2244% +1.2031% -4.6949% -2.8766%
+tagged vs pc -6.4985% 8 0 3 -29.4686% +1.2070% -7.2360% -3.8250%
+tagged vs g6 -4.3898% 7 0 4 -19.2583% +1.9799% -5.0044% -2.7600%
+tagged vs best-direct -0.3463% 4 0 7 -5.6945% +1.9799% -0.5759% +0.2050%
+hybrid vs g10 -3.5131% 7 0 4 -16.8339% +6.6053% -4.4706% -2.0689%
+hybrid vs pc -5.8544% 10 1 0 -24.4916% +0.0000% -6.4206% -3.7544%
+hybrid vs g6 -3.7311% 8 0 3 -13.4663% +1.9413% -4.2807% -2.6993%
+hybrid vs best-direct +0.3402% 5 0 6 -2.7440% +6.6053% -0.2657% +0.6540%
+hybrid vs tagged +0.6889% 8 0 3 -1.2141% +7.1736% +0.0624% +0.8812%

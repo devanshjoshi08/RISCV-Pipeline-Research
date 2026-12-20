@@ -12,9 +12,10 @@ out.mkdir(exist_ok=resume)
 def read(path):
     with path.open() as f:return list(csv.DictReader(f))
 refs={}
+relocated='--relocated' in sys.argv
 for g,source,art,stats in [('old',old,'workloads','branch_reference'),('extra',extra,'holdout','branch_holdout')]:
-    checks={r['program']:r for r in read(base/'e12'/(stats+'.csv'))}
-    for r in read(base/art/'reference.csv'):
+    checks={r['program']:r for r in read(source/'branches.csv' if relocated else base/'e12'/(stats+'.csv'))}
+    for r in read((source if relocated else base/art)/'reference.csv'):
         p=r['program']
         refs[p]=(g,source/(p+'.hex'),checks[p],r)
 

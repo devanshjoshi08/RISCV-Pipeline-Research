@@ -1,0 +1,35 @@
+Passed 36 rows. Maximum queue depth 4 of 32.
+Total requests pending at termination 0
+native
+program g10_cycles tagged_cycles change g10_dir_errors tagged_dir_errors g10_jump_errors tagged_jump_errors g10_ic_events tagged_ic_events
+depthconv 65269 65528 +0.3968% 79 81 3 3 123 123
+ud 149743 148949 -0.5302% 2127 2107 5 5 220 208
+tarfind 296669 295137 -0.5164% 514 423 5 10 169 159
+slre 206789 178077 -13.8847% 3263 1884 855 687 1080 720
+nsichneu 999258 1011280 +1.2031% 3604 5429 1 1 69907 72342
+picojpeg 541669 488966 -9.7297% 4801 3400 2021 841 5893 4168
+Tagged wins/ties/losses 4 0 2
+Geometric mean cycle change -4.0238%
+Leave-one-out range -5.0363% -1.9201%
+sweep
+program g10_cycles tagged_cycles change g10_dir_errors tagged_dir_errors g10_jump_errors tagged_jump_errors g10_ic_events tagged_ic_events
+depthconv 65269 65528 +0.3968% 79 81 3 3 123 123
+ud 150377 147320 -2.0329% 2175 2014 5 4 221 207
+tarfind 294044 294209 +0.0561% 495 416 8 10 168 159
+slre 204786 180622 -11.7996% 3155 2009 834 681 1089 745
+nsichneu 999258 1011280 +1.2031% 3604 5429 1 1 69907 72342
+picojpeg 547243 492703 -9.9663% 4935 3452 2037 894 6078 4281
+Tagged wins/ties/losses 3 0 3
+Geometric mean cycle change -3.8346%
+Leave-one-out range -4.8116% -2.1573%
+Native six-program comparison, tagged against each direct model
+pc Tagged wins/ties/losses 5 0 1 geometric mean -10.6631% leave-one-out range -12.8645% -6.3386% at least 1% fewer cycles 3
+g6 Tagged wins/ties/losses 4 0 2 geometric mean -5.8785% leave-one-out range -7.2286% -2.9474% at least 1% fewer cycles 3
+g10 Tagged wins/ties/losses 4 0 2 geometric mean -4.0238% leave-one-out range -5.0363% -1.9201% at least 1% fewer cycles 2
+depthconv g10 65269 65528 +0.3968% direction misses 79 81
+ud g10 149743 148949 -0.5302% direction misses 2127 2107
+tarfind g6 294725 295137 +0.1398% direction misses 491 423
+slre pc 188830 178077 -5.6945% direction misses 2304 1884
+nsichneu pc 999219 1011280 +1.2070% direction misses 3776 5429
+picojpeg pc 489327 488966 -0.0738% direction misses 3468 3400
+fastest Tagged wins/ties/losses 3 0 3 geometric mean -0.7857% leave-one-out range -1.1796% +0.2263% at least 1% fewer cycles 1
