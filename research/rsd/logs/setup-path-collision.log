@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/Users/satya_anandh/Developer/RISCV-OOO/research/rsd/experiments/run.py", line 9, in <module>
+    out.mkdir(parents=True,exist_ok=False)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/pathlib/__init__.py", line 1210, in mkdir
+    os.mkdir(self, mode)
+    ~~~~~~~~^^^^^^^^^^^^
+FileExistsError: [Errno 17] File exists: '/private/tmp/rsd-dec20/E1'

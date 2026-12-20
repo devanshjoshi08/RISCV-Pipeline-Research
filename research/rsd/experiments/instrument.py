@@ -1,5 +1,6 @@
 """Apply simulation controls to pinned RSD with both legacy probe patches."""
 from pathlib import Path
+import os
 def change(path, edits):
     p=Path(path)
     src=p.read_text()
@@ -50,6 +51,8 @@ change('Scheduler/MemoryDependencyPredictor.sv', [
 
         // In reset sequence,""")])
 change('FetchUnit/Gshare.sv',[
-('    PHT_IndexPath resetIndex;', '    PHT_IndexPath resetIndex;\n'+Path(__file__).with_name('tagged.svh').read_text()),
+('    PHT_IndexPath resetIndex;', '    PHT_IndexPath resetIndex;\n'+Path(__file__).with_name(os.environ.get("TAG_SOURCE","tagged.svh")).read_text()),
 ('phtRV[i][PHT_ENTRY_WIDTH - 1] && next.btbHit[i];',
  '(useTagged!=0 ? taggedDir[i] : phtRV[i][PHT_ENTRY_WIDTH - 1]) && next.btbHit[i];')])
+if os.environ.get('EVENTS')=='1':
+    change('Verification/TestMain.sv', [('endmodule',Path(__file__).with_name('events.svh').read_text()+'\nendmodule')])

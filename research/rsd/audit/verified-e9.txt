@@ -1,0 +1,38 @@
+pad=  4 edn             body=0x1bb4->0x1bb8 main=0x21b4 verify=0x1e9c text symbols fixed=9 shifted=25 instructions=250566 body_instructions=238997 GPR changes vs original={}
+  PASS 7 runs, PC-only 172134 best native 171812 selective minus native cycles (g6, g10, tagged) 0 0 0
+pad=  4 matmult-int     body=0x1750->0x1754 main=0x1bf4 verify=0x1928 text symbols fixed=9 shifted=22 instructions=294636 body_instructions=248818 GPR changes vs original={}
+  PASS 7 runs, PC-only 239189 best native 239189 selective minus native cycles (g6, g10, tagged) 0 0 0
+pad=  4 statemate       body=0x2d70->0x2d74 main=0x3214 verify=0x2e34 text symbols fixed=9 shifted=26 instructions=171964 body_instructions=169404 GPR changes vs original={}
+  PASS 7 runs, PC-only 130778 best native 121944 selective minus native cycles (g6, g10, tagged) 0 0 0
+pad=  4 sglib-combined  body=0x3438->0x343c main=0x41e8 verify=0x3e78 text symbols fixed=9 shifted=95 instructions=203753 body_instructions=171135 GPR changes vs original={11: 4}
+  PASS 7 runs, PC-only 337943 best native 328704 selective minus native cycles (g6, g10, tagged) -2415 0 0
+pad=  4 huffbench       body=0x1d84->0x1d88 main=0x2104 verify=0x1e3c text symbols fixed=9 shifted=19 instructions=246968 body_instructions=216503 GPR changes vs original={11: 4}
+  PASS 7 runs, PC-only 365040 best native 356357 selective minus native cycles (g6, g10, tagged) 0 0 0
+pad= 64 edn             body=0x1bb4->0x1bf4 main=0x21f0 verify=0x1ed8 text symbols fixed=9 shifted=25 instructions=250566 body_instructions=238997 GPR changes vs original={}
+  PASS 7 runs, PC-only 172984 best native 172476 selective minus native cycles (g6, g10, tagged) 0 0 0
+pad= 64 matmult-int     body=0x1750->0x1790 main=0x1c30 verify=0x1964 text symbols fixed=9 shifted=22 instructions=294636 body_instructions=248818 GPR changes vs original={}
+  PASS 7 runs, PC-only 261108 best native 261056 selective minus native cycles (g6, g10, tagged) 0 0 0
+pad= 64 statemate       body=0x2d70->0x2db0 main=0x3250 verify=0x2e70 text symbols fixed=9 shifted=26 instructions=171964 body_instructions=169404 GPR changes vs original={}
+  PASS 7 runs, PC-only 130651 best native 124312 selective minus native cycles (g6, g10, tagged) 0 0 0
+pad= 64 sglib-combined  body=0x3438->0x3478 main=0x4224 verify=0x3eb4 text symbols fixed=9 shifted=95 instructions=203753 body_instructions=171135 GPR changes vs original={11: 64}
+  PASS 7 runs, PC-only 339601 best native 331839 selective minus native cycles (g6, g10, tagged) 0 0 0
+pad= 64 huffbench       body=0x1d84->0x1dc4 main=0x2140 verify=0x1e78 text symbols fixed=9 shifted=19 instructions=246968 body_instructions=216503 GPR changes vs original={11: 64}
+  PASS 7 runs, PC-only 368987 best native 359310 selective minus native cycles (g6, g10, tagged) 0 0 0
+pad=256 edn             body=0x1bb4->0x1cb4 main=0x22b0 verify=0x1f98 text symbols fixed=9 shifted=25 instructions=250566 body_instructions=238997 GPR changes vs original={}
+  PASS 7 runs, PC-only 173401 best native 172938 selective minus native cycles (g6, g10, tagged) 0 0 0
+pad=256 matmult-int     body=0x1750->0x1850 main=0x1cf0 verify=0x1a24 text symbols fixed=9 shifted=22 instructions=294636 body_instructions=248818 GPR changes vs original={}
+  PASS 7 runs, PC-only 261574 best native 261574 selective minus native cycles (g6, g10, tagged) 0 0 0
+pad=256 statemate       body=0x2d70->0x2e70 main=0x3310 verify=0x2f30 text symbols fixed=9 shifted=26 instructions=171964 body_instructions=169404 GPR changes vs original={}
+  PASS 7 runs, PC-only 130683 best native 121638 selective minus native cycles (g6, g10, tagged) 0 0 0
+pad=256 sglib-combined  body=0x3438->0x3538 main=0x42e4 verify=0x3f74 text symbols fixed=9 shifted=95 instructions=203753 body_instructions=171135 GPR changes vs original={11: 256}
+  PASS 7 runs, PC-only 337675 best native 329435 selective minus native cycles (g6, g10, tagged) 0 843 -162
+pad=256 huffbench       body=0x1d84->0x1e84 main=0x2200 verify=0x1f38 text symbols fixed=9 shifted=19 instructions=246968 body_instructions=216503 GPR changes vs original={11: 256}
+  PASS 7 runs, PC-only 369258 best native 359513 selective minus native cycles (g6, g10, tagged) 0 0 0
+Verified 105 runs against per-image Unicorn references and both CSVs
+edn geometric mean cycle changes over completed padded layouts g6=+0.00000% g10=+0.00000% tagged=+0.00000%
+matmult-int geometric mean cycle changes over completed padded layouts g6=+0.00000% g10=+0.00000% tagged=+0.00000%
+statemate geometric mean cycle changes over completed padded layouts g6=+0.00000% g10=+0.00000% tagged=+0.00000%
+sglib-combined geometric mean cycle changes over completed padded layouts g6=-0.21478% g10=+0.07068% tagged=-0.01639%
+huffbench geometric mean cycle changes over completed padded layouts g6=+0.00000% g10=+0.00000% tagged=+0.00000%
+Selective wins/ties/losses against matched native 2 42 1
+Selective wins/ties/losses against best native 1 14 30

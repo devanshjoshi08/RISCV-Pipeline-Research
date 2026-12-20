@@ -1,0 +1,5 @@
+Index    Count    PC and instruction
+  424       94    16a0: 0007a383 lw t2,0(a5)
+  528      500    1840: 0007a683 lw a3,0(a5)
+  581       31    1914: 21012783 lw a5,528(sp)
+  782      255    1c38: 00084e03 lbu t3,0(a6)

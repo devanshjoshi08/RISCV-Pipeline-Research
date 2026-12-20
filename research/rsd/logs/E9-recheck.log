@@ -1,0 +1,135 @@
+edn reference PASS 250566 0x600d0001 in benchmark_body 238997
+matmult-int reference PASS 294636 0x600d0001 in benchmark_body 248818
+statemate reference PASS 171964 0x600d0001 in benchmark_body 169404
+sglib-combined reference PASS 203753 0x600d0001 in benchmark_body 171135
+huffbench reference PASS 246968 0x600d0001 in benchmark_body 216503
+edn corruption rejected 245752 0x0 in benchmark_body 238997
+matmult-int corruption rejected 285038 0x0 in benchmark_body 248818
+statemate corruption rejected 171522 0x0 in benchmark_body 169404
+sglib-combined corruption rejected 201355 0x0 in benchmark_body 171135
+huffbench corruption rejected 243974 0x0 in benchmark_body 216503
+edn_10_native 171812 250566 722
+edn_99_native 172189 250566 765
+edn_6_native 171834 250566 733
+edn_6_selective 171834 250566 733
+edn_10_selective 171812 250566 722
+edn_0_native 172134 250566 810
+edn_99_selective 172189 250566 765
+matmult-int_6_selective 239189 294636 1334
+matmult-int_6_native 239189 294636 1334
+matmult-int_10_native 239189 294636 1334
+matmult-int_0_native 239189 294636 1334
+matmult-int_99_native 239721 294636 1356
+statemate_6_native 121983 171964 577
+statemate_0_native 130778 171964 1111
+statemate_10_native 121944 171964 576
+statemate_99_native 124772 171964 759
+matmult-int_10_selective 239189 294636 1334
+matmult-int_99_selective 239721 294636 1356
+statemate_6_selective 121983 171964 577
+statemate_10_selective 121944 171964 576
+statemate_99_selective 124772 171964 759
+sglib-combined_0_native 337943 203753 8509
+sglib-combined_6_native 375614 203753 11067
+sglib-combined_99_native 328704 203753 8207
+sglib-combined_6_selective 373199 203753 10904
+sglib-combined_10_native 406699 203753 13224
+sglib-combined_10_selective 406699 203753 13224
+sglib-combined_99_selective 328704 203753 8207
+huffbench_0_native 365040 246968 8778
+huffbench_6_native 387995 246968 10680
+huffbench_99_native 356357 246968 8379
+huffbench_10_native 385400 246968 10562
+huffbench_6_selective 387995 246968 10680
+huffbench_10_selective 385400 246968 10562
+huffbench_99_selective 356357 246968 8379
+edn reference PASS 250566 0x600d0001 in benchmark_body 238997
+matmult-int reference PASS 294636 0x600d0001 in benchmark_body 248818
+statemate reference PASS 171964 0x600d0001 in benchmark_body 169404
+sglib-combined reference PASS 203753 0x600d0001 in benchmark_body 171135
+huffbench reference PASS 246968 0x600d0001 in benchmark_body 216503
+edn corruption rejected 245752 0x0 in benchmark_body 238997
+matmult-int corruption rejected 285038 0x0 in benchmark_body 248818
+statemate corruption rejected 171522 0x0 in benchmark_body 169404
+sglib-combined corruption rejected 201355 0x0 in benchmark_body 171135
+huffbench corruption rejected 243974 0x0 in benchmark_body 216503
+edn_0_native 172984 250566 808
+edn_10_native 172476 250566 721
+edn_6_native 172704 250566 725
+edn_99_native 172997 250566 762
+edn_10_selective 172476 250566 721
+edn_6_selective 172704 250566 725
+edn_99_selective 172997 250566 762
+matmult-int_6_native 261056 294636 1337
+matmult-int_0_native 261108 294636 1336
+matmult-int_99_native 261206 294636 1358
+matmult-int_10_native 261108 294636 1336
+matmult-int_6_selective 261056 294636 1337
+statemate_6_native 124317 171964 754
+statemate_0_native 130651 171964 1109
+statemate_10_native 124312 171964 752
+statemate_99_native 124352 171964 756
+matmult-int_10_selective 261108 294636 1336
+matmult-int_99_selective 261206 294636 1358
+statemate_6_selective 124317 171964 754
+statemate_10_selective 124312 171964 752
+statemate_99_selective 124352 171964 756
+sglib-combined_0_native 339601 203753 8587
+sglib-combined_6_native 366042 203753 10573
+sglib-combined_99_native 331839 203753 8463
+sglib-combined_6_selective 366042 203753 10573
+sglib-combined_10_native 401630 203753 13112
+sglib-combined_10_selective 401630 203753 13112
+sglib-combined_99_selective 331839 203753 8463
+huffbench_0_native 368987 246968 8865
+huffbench_6_native 379697 246968 9823
+huffbench_10_native 377574 246968 9827
+huffbench_99_native 359310 246968 8496
+huffbench_6_selective 379697 246968 9823
+huffbench_10_selective 377574 246968 9827
+huffbench_99_selective 359310 246968 8496
+edn reference PASS 250566 0x600d0001 in benchmark_body 238997
+matmult-int reference PASS 294636 0x600d0001 in benchmark_body 248818
+statemate reference PASS 171964 0x600d0001 in benchmark_body 169404
+sglib-combined reference PASS 203753 0x600d0001 in benchmark_body 171135
+huffbench reference PASS 246968 0x600d0001 in benchmark_body 216503
+edn corruption rejected 245752 0x0 in benchmark_body 238997
+matmult-int corruption rejected 285038 0x0 in benchmark_body 248818
+statemate corruption rejected 171522 0x0 in benchmark_body 169404
+sglib-combined corruption rejected 201355 0x0 in benchmark_body 171135
+huffbench corruption rejected 243974 0x0 in benchmark_body 216503
+edn_6_selective 173093 250566 723
+edn_10_native 173120 250566 717
+edn_10_selective 173120 250566 717
+edn_6_native 173093 250566 723
+edn_99_native 172938 250566 759
+edn_0_native 173401 250566 808
+edn_99_selective 172938 250566 759
+matmult-int_10_native 261974 294636 1337
+matmult-int_0_native 261574 294636 1334
+matmult-int_6_native 261818 294636 1338
+matmult-int_6_selective 261818 294636 1338
+matmult-int_99_native 262010 294636 1357
+statemate_10_native 121638 171964 573
+statemate_6_native 121973 171964 575
+statemate_99_native 124381 171964 756
+statemate_0_native 130683 171964 1109
+matmult-int_10_selective 261974 294636 1337
+statemate_6_selective 121973 171964 575
+matmult-int_99_selective 262010 294636 1357
+statemate_10_selective 121638 171964 573
+statemate_99_selective 124381 171964 756
+sglib-combined_0_native 337675 203753 8634
+sglib-combined_6_native 365582 203753 10544
+sglib-combined_99_native 329435 203753 8399
+sglib-combined_6_selective 365582 203753 10544
+sglib-combined_10_native 397291 203753 12870
+sglib-combined_10_selective 398134 203753 12922
+sglib-combined_99_selective 329273 203753 8397
+huffbench_0_native 369258 246968 8860
+huffbench_6_native 378586 246968 9858
+huffbench_10_native 380349 246968 9928
+huffbench_99_native 359513 246968 8422
+huffbench_6_selective 378586 246968 9858
+huffbench_10_selective 380349 246968 9928
+huffbench_99_selective 359513 246968 8422

@@ -1,0 +1,18 @@
+PROBE bits 6 reread 0
+SETTING -1 455 0
+GATE 0
+MARKER 00001008 2422 2072
+MARKER 0000100c 121926 171962
+Num of I$ misses:        413
+Num of D$ load misses:         31
+Num of D$ store misses:         76
+Num of memory dependency prediction misses:          0
+Num of store-load-forwarding misses:          0
+Num of branch prediction misses:        575
+Num of branch prediction misses detected on decode:        212
+Num of committed RISC-V-ops:               171964
+Num of committed micro-ops:               171964
+Elapsed cycles: 121973
+Simulation result: pc_goal
+TAGSTATS 0 0 0 0
+ERASED 0

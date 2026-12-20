@@ -99,7 +99,7 @@
             for (int i=0;i<FETCH_WIDTH;i++)
                 taggedDir[i]<=dirFor(pcIn+i*INSN_BYTE_WIDTH,nextBrGlobalHistory);
             for (int i=0;i<INT_ISSUE_WIDTH;i++)
-                if (port.brResult[i].valid && port.brResult[i].isCondBr)
+                if (port.brResult[i].valid)
                     trainTagged(port.brResult[i]);
         end
     end

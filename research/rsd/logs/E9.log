@@ -1,0 +1,33 @@
+edn reference PASS 250566 0x600d0001 in benchmark_body 238997
+matmult-int reference PASS 294636 0x600d0001 in benchmark_body 248818
+statemate reference PASS 171964 0x600d0001 in benchmark_body 169404
+sglib-combined reference PASS 203753 0x600d0001 in benchmark_body 171135
+huffbench reference PASS 246968 0x600d0001 in benchmark_body 216503
+edn corruption rejected 245752 0x0 in benchmark_body 238997
+matmult-int corruption rejected 285038 0x0 in benchmark_body 248818
+statemate corruption rejected 171522 0x0 in benchmark_body 169404
+sglib-combined corruption rejected 201355 0x0 in benchmark_body 171135
+huffbench corruption rejected 243974 0x0 in benchmark_body 216503
+Traceback (most recent call last):
+  File "/Users/satya_anandh/Developer/RISCV-OOO/research/rsd/experiments/run.py", line 130, in <module>
+    with ThreadPoolExecutor(int(os.getenv('JOBS',5))) as pool: data=list(pool.map(measure,cases))
+                                                                    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/concurrent/futures/_base.py", line 672, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/concurrent/futures/_base.py", line 312, in _result_or_cancel
+    return fut.result(timeout)
+           ~~~~~~~~~~^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/concurrent/futures/_base.py", line 454, in result
+    return self.__get_result()
+           ~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/concurrent/futures/_base.py", line 396, in __get_result
+    raise self._exception
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/concurrent/futures/thread.py", line 86, in run
+    result = ctx.run(self.task)
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/concurrent/futures/thread.py", line 73, in run
+    return fn(*args, **kwargs)
+  File "/Users/satya_anandh/Developer/RISCV-OOO/research/rsd/experiments/run.py", line 96, in measure
+    assert actual[:33]==expected and all(int(x,16)==0 for x in actual[33:]),u
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: edn_0_native

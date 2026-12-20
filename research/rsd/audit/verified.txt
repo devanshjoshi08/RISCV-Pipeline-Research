@@ -1,0 +1,27 @@
+r8 passed 24 runs and 108 call windows
+r24 passed 24 runs and 300 call windows
+Unicorn 2.1.4 checked 9 unique images
+MDT 452 sole nonzero aligned ROM word at 0x1710, 512880 architectural executions, first ordinal 1882
+MDT 455 sole nonzero aligned ROM word at 0x171c, 484440 architectural executions, first ordinal 1885
+MDT 512 sole nonzero aligned ROM word at 0x1800, 24 architectural executions, first ordinal 219810
+h10 MDT 512 to first fence: 18799 cycles, in-window bound 2380 given 5 tail instructions, max no-commit 33
+h10 MDT 512 raw 178994, monitor 178995, call 1, offset 177373
+h10 MDT 452 raw 524084, monitor 524085, call 3, offset 133541
+h10 MDT 455 raw 2191208, monitor 2191209, call 12, offset 40382
+h6 MDT 512 to first fence: 181486 cycles, in-window bound 2590 given 5 tail instructions, max no-commit 36
+h6 MDT 512 raw 12255, monitor 12256, call 1, offset 10634
+h6 MDT 452 raw 383716, monitor 383717, call 3, offset 441
+h6 MDT 455 raw 1353596, monitor 1353597, call 8, offset 441
+adaptive: h6=5196710, h10=5100604, delta=+96106, +1.8842%
+fixed-empty: h6=4555575, h10=4608298, delta=-52723, -1.1441%
+fixed-455: h6=4642629, h10=4708470, delta=-65841, -1.3984%
+fixed-512: h6=4558958, h10=4618204, delta=-59246, -1.2829%
+fixed-512_452: h6=4656883, h10=4713153, delta=-56270, -1.1939%
+fixed-512_452_455: h6=5428419, h10=5475295, delta=-46876, -0.8561%
+h10 adding 455 alone +100172, atop 512 and 452 +762142, interaction +661970
+h6 adding 455 alone +87054, atop 512 and 452 +771536, interaction +684482
+Adaptive h6 - h10, calls 1-7: -13618
+Adaptive h6 - h10, calls 8-11: +120599
+Adaptive h6 - h10, calls 12-24: -10882
+Outside call windows: +7
+md passed 12 runs and 288 call windows

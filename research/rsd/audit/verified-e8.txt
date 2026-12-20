@@ -1,0 +1,64 @@
+sort g6 native 5196710 delta 0 skips 0
+sort g6 selective 4558652 delta -638058 skips 1
+sort g6 blind 4635624 delta -561086 skips 2
+sort g10 native 5100604 delta 0 skips 0
+sort g10 selective 4699000 delta -401604 skips 1
+sort g10 blind 4613023 delta -487581 skips 1
+sort tagged native 4540739 delta 0 skips 0
+sort tagged selective 4540739 delta 0 skips 0
+sort tagged blind 4543861 delta 3122 skips 3
+edn g6 native 172318 delta 0 skips 0
+edn g6 selective 172318 delta 0 skips 0
+edn g6 blind 172318 delta 0 skips 0
+edn g10 native 172091 delta 0 skips 0
+edn g10 selective 172091 delta 0 skips 0
+edn g10 blind 172091 delta 0 skips 0
+edn tagged native 172278 delta 0 skips 0
+edn tagged selective 172278 delta 0 skips 0
+edn tagged blind 172278 delta 0 skips 0
+matmult-int g6 native 260696 delta 0 skips 0
+matmult-int g6 selective 260696 delta 0 skips 0
+matmult-int g6 blind 260696 delta 0 skips 0
+matmult-int g10 native 260694 delta 0 skips 0
+matmult-int g10 selective 260694 delta 0 skips 0
+matmult-int g10 blind 260694 delta 0 skips 0
+matmult-int tagged native 261151 delta 0 skips 0
+matmult-int tagged selective 261151 delta 0 skips 0
+matmult-int tagged blind 261151 delta 0 skips 0
+statemate g6 native 121927 delta 0 skips 0
+statemate g6 selective 121927 delta 0 skips 0
+statemate g6 blind 121927 delta 0 skips 0
+statemate g10 native 124750 delta 0 skips 0
+statemate g10 selective 124750 delta 0 skips 0
+statemate g10 blind 124750 delta 0 skips 0
+statemate tagged native 124341 delta 0 skips 0
+statemate tagged selective 124341 delta 0 skips 0
+statemate tagged blind 124341 delta 0 skips 0
+sglib-combined g6 native 370835 delta 0 skips 0
+sglib-combined g6 selective 370346 delta -489 skips 2
+sglib-combined g6 blind 370996 delta 161 skips 3
+sglib-combined g10 native 405887 delta 0 skips 0
+sglib-combined g10 selective 405887 delta 0 skips 1
+sglib-combined g10 blind 405887 delta 0 skips 1
+sglib-combined tagged native 329745 delta 0 skips 0
+sglib-combined tagged selective 329745 delta 0 skips 0
+sglib-combined tagged blind 329745 delta 0 skips 0
+huffbench g6 native 377617 delta 0 skips 0
+huffbench g6 selective 377617 delta 0 skips 0
+huffbench g6 blind 377617 delta 0 skips 0
+huffbench g10 native 377771 delta 0 skips 0
+huffbench g10 selective 377771 delta 0 skips 0
+huffbench g10 blind 377771 delta 0 skips 0
+huffbench tagged native 356915 delta 0 skips 0
+huffbench tagged selective 356915 delta 0 skips 0
+huffbench tagged blind 356915 delta 0 skips 0
+Verified 54 simulations and 261 windows
+g6 native Embench geometric mean cycle changes native +0.00000% pc_native +0.90181% tagged_native +3.10118% sweep -0.03970%
+g6 selective Embench geometric mean cycle changes native -0.02639% pc_native +0.87518% tagged_native +3.07398% sweep -0.06608%
+g6 blind Embench geometric mean cycle changes native +0.00868% pc_native +0.91057% tagged_native +3.11013% sweep -0.03103%
+g10 native Embench geometric mean cycle changes native +0.00000% pc_native +3.19347% tagged_native +5.44280% sweep -0.02607%
+g10 selective Embench geometric mean cycle changes native +0.00000% pc_native +3.19347% tagged_native +5.44280% sweep -0.02607%
+g10 blind Embench geometric mean cycle changes native +0.00000% pc_native +3.19347% tagged_native +5.44280% sweep -0.02607%
+tagged native Embench geometric mean cycle changes native +0.00000% pc_native -2.13322% tagged_native +0.00000% sweep -0.06259%
+tagged selective Embench geometric mean cycle changes native +0.00000% pc_native -2.13322% tagged_native +0.00000% sweep -0.06259%
+tagged blind Embench geometric mean cycle changes native +0.00000% pc_native -2.13322% tagged_native +0.00000% sweep -0.06259%

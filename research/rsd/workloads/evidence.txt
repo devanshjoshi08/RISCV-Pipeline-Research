@@ -1,0 +1,548 @@
+edn_10_0
+PROBE bits 10 reread 0
+MDMODE 0 PRESET -1 -1 -1 -1
+MARKER 00001008 6956 6164
+MD_EVENT 10887 index 830
+MD_EVENT 35604 index 607
+MD_EVENT 36544 index 596
+MD_EVENT 36825 index 608
+MD_EVENT 165502 index 902
+MARKER 0000100c 172076 250564
+Num of I$ misses:        342
+Num of D$ load misses:        478
+Num of D$ store misses:        620
+Num of memory dependency prediction misses:          5
+Num of store-load-forwarding misses:          0
+Num of branch prediction misses:        722
+Num of branch prediction misses detected on decode:         47
+Num of committed RISC-V-ops:               250566
+Num of committed micro-ops:               250566
+Elapsed cycles: 172091
+Simulation result: pc_goal
+UPDATES 28105 DIFF 7 CROSS 4 QUEUED 83
+GPRs and PC 00000000 0000100c 80020000 00000000 00000000 00000064 ffffffe2 80000214 00000000 00000000 600d0001 8001ffe0 00000320 80000734 e5a959ea 00000001 00000000 000408c0 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 0000001e 00000000 800002a2 00000000 00001004
+
+edn_6_0
+PROBE bits 6 reread 0
+MDMODE 0 PRESET -1 -1 -1 -1
+MARKER 00001008 6956 6164
+MD_EVENT 10887 index 830
+MD_EVENT 35514 index 607
+MD_EVENT 36352 index 596
+MD_EVENT 36528 index 608
+MD_EVENT 165584 index 902
+MARKER 0000100c 172303 250564
+Num of I$ misses:        341
+Num of D$ load misses:        474
+Num of D$ store misses:        622
+Num of memory dependency prediction misses:          5
+Num of store-load-forwarding misses:          0
+Num of branch prediction misses:        727
+Num of branch prediction misses detected on decode:         47
+Num of committed RISC-V-ops:               250566
+Num of committed micro-ops:               250566
+Elapsed cycles: 172318
+Simulation result: pc_goal
+UPDATES 28108 DIFF 6 CROSS 3 QUEUED 73
+GPRs and PC 00000000 0000100c 80020000 00000000 00000000 00000064 ffffffe2 80000214 00000000 00000000 600d0001 8001ffe0 00000320 80000734 e5a959ea 00000001 00000000 000408c0 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 0000001e 00000000 800002a2 00000000 00001004
+
+edn_10_1
+PROBE bits 10 reread 0
+MDMODE 1 PRESET -1 -1 -1 -1
+MARKER 00001008 6956 6164
+MD_EVENT 10887 index 830
+MD_EVENT 10926 index 830
+MD_EVENT 10966 index 830
+MD_EVENT 11004 index 830
+MD_EVENT 11048 index 830
+MD_EVENT 11091 index 830
+MD_EVENT 11128 index 830
+MD_EVENT 11167 index 830
+MD_EVENT 11205 index 830
+MD_EVENT 11242 index 830
+MD_EVENT 11279 index 830
+MD_EVENT 11318 index 830
+MD_EVENT 11356 index 830
+MD_EVENT 11394 index 830
+MD_EVENT 11433 index 830
+MD_EVENT 11474 index 830
+MD_EVENT 11514 index 830
+MD_EVENT 11552 index 830
+MD_EVENT 11592 index 830
+MD_EVENT 11631 index 830
+MARKER 0000100c 183752 250564
+Num of I$ misses:        342
+Num of D$ load misses:        474
+Num of D$ store misses:        617
+Num of memory dependency prediction misses:        516
+Num of store-load-forwarding misses:          0
+Num of branch prediction misses:        730
+Num of branch prediction misses detected on decode:         54
+Num of committed RISC-V-ops:               250566
+Num of committed micro-ops:               250566
+Elapsed cycles: 183767
+Simulation result: pc_goal
+UPDATES 28727 DIFF 6 CROSS 3 QUEUED 84
+GPRs and PC 00000000 0000100c 80020000 00000000 00000000 00000064 ffffffe2 80000214 00000000 00000000 600d0001 8001ffe0 00000320 80000734 e5a959ea 00000001 00000000 000408c0 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 0000001e 00000000 800002a2 00000000 00001004
+
+edn_6_1
+PROBE bits 6 reread 0
+MDMODE 1 PRESET -1 -1 -1 -1
+MARKER 00001008 6956 6164
+MD_EVENT 10887 index 830
+MD_EVENT 10926 index 830
+MD_EVENT 10966 index 830
+MD_EVENT 11004 index 830
+MD_EVENT 11048 index 830
+MD_EVENT 11091 index 830
+MD_EVENT 11128 index 830
+MD_EVENT 11167 index 830
+MD_EVENT 11205 index 830
+MD_EVENT 11242 index 830
+MD_EVENT 11279 index 830
+MD_EVENT 11318 index 830
+MD_EVENT 11356 index 830
+MD_EVENT 11394 index 830
+MD_EVENT 11433 index 830
+MD_EVENT 11474 index 830
+MD_EVENT 11514 index 830
+MD_EVENT 11552 index 830
+MD_EVENT 11592 index 830
+MD_EVENT 11631 index 830
+MARKER 0000100c 184260 250564
+Num of I$ misses:        340
+Num of D$ load misses:        478
+Num of D$ store misses:        617
+Num of memory dependency prediction misses:        521
+Num of store-load-forwarding misses:          0
+Num of branch prediction misses:        738
+Num of branch prediction misses detected on decode:         45
+Num of committed RISC-V-ops:               250566
+Num of committed micro-ops:               250566
+Elapsed cycles: 184275
+Simulation result: pc_goal
+UPDATES 28750 DIFF 17 CROSS 14 QUEUED 72
+GPRs and PC 00000000 0000100c 80020000 00000000 00000000 00000064 ffffffe2 80000214 00000000 00000000 600d0001 8001ffe0 00000320 80000734 e5a959ea 00000001 00000000 000408c0 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 0000001e 00000000 800002a2 00000000 00001004
+
+matmult-int_10_0
+PROBE bits 10 reread 0
+MDMODE 0 PRESET -1 -1 -1 -1
+MARKER 00001008 33234 25340
+MARKER 0000100c 260667 294634
+Num of I$ misses:        179
+Num of D$ load misses:       1931
+Num of D$ store misses:       3326
+Num of memory dependency prediction misses:          0
+Num of store-load-forwarding misses:          0
+Num of branch prediction misses:       1337
+Num of branch prediction misses detected on decode:         47
+Num of committed RISC-V-ops:               294636
+Num of committed micro-ops:               294636
+Elapsed cycles: 260694
+Simulation result: pc_goal
+UPDATES 47328 DIFF 6 CROSS 2 QUEUED 352
+GPRs and PC 00000000 0000100c 80020000 00000000 00000000 00000640 80001a44 00000000 00000000 00000000 600d0001 8001ffe0 00000640 80002034 00000011 00000001 1376b60b 0000000a 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 80002034 80000d24 80001a44 00000640 00001004
+
+matmult-int_6_0
+PROBE bits 6 reread 0
+MDMODE 0 PRESET -1 -1 -1 -1
+MARKER 00001008 33234 25340
+MARKER 0000100c 260681 294634
+Num of I$ misses:        174
+Num of D$ load misses:       1922
+Num of D$ store misses:       3328
+Num of memory dependency prediction misses:          0
+Num of store-load-forwarding misses:          0
+Num of branch prediction misses:       1337
+Num of branch prediction misses detected on decode:         61
+Num of committed RISC-V-ops:               294636
+Num of committed micro-ops:               294636
+Elapsed cycles: 260696
+Simulation result: pc_goal
+UPDATES 47322 DIFF 5 CROSS 3 QUEUED 322
+GPRs and PC 00000000 0000100c 80020000 00000000 00000000 00000640 80001a44 00000000 00000000 00000000 600d0001 8001ffe0 00000640 80002034 00000011 00000001 1376b60b 0000000a 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 80002034 80000d24 80001a44 00000640 00001004
+
+matmult-int_10_1
+PROBE bits 10 reread 0
+MDMODE 1 PRESET -1 -1 -1 -1
+MARKER 00001008 33234 25340
+MARKER 0000100c 260667 294634
+Num of I$ misses:        179
+Num of D$ load misses:       1931
+Num of D$ store misses:       3326
+Num of memory dependency prediction misses:          0
+Num of store-load-forwarding misses:          0
+Num of branch prediction misses:       1337
+Num of branch prediction misses detected on decode:         47
+Num of committed RISC-V-ops:               294636
+Num of committed micro-ops:               294636
+Elapsed cycles: 260694
+Simulation result: pc_goal
+UPDATES 47328 DIFF 6 CROSS 2 QUEUED 352
+GPRs and PC 00000000 0000100c 80020000 00000000 00000000 00000640 80001a44 00000000 00000000 00000000 600d0001 8001ffe0 00000640 80002034 00000011 00000001 1376b60b 0000000a 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 80002034 80000d24 80001a44 00000640 00001004
+
+matmult-int_6_1
+PROBE bits 6 reread 0
+MDMODE 1 PRESET -1 -1 -1 -1
+MARKER 00001008 33234 25340
+MARKER 0000100c 260681 294634
+Num of I$ misses:        174
+Num of D$ load misses:       1922
+Num of D$ store misses:       3328
+Num of memory dependency prediction misses:          0
+Num of store-load-forwarding misses:          0
+Num of branch prediction misses:       1337
+Num of branch prediction misses detected on decode:         61
+Num of committed RISC-V-ops:               294636
+Num of committed micro-ops:               294636
+Elapsed cycles: 260696
+Simulation result: pc_goal
+UPDATES 47322 DIFF 5 CROSS 3 QUEUED 322
+GPRs and PC 00000000 0000100c 80020000 00000000 00000000 00000640 80001a44 00000000 00000000 00000000 600d0001 8001ffe0 00000640 80002034 00000011 00000001 1376b60b 0000000a 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 80002034 80000d24 80001a44 00000640 00001004
+
+statemate_10_0
+PROBE bits 10 reread 0
+MDMODE 0 PRESET -1 -1 -1 -1
+MARKER 00001008 2422 2072
+MARKER 0000100c 124735 171962
+Num of I$ misses:        412
+Num of D$ load misses:         31
+Num of D$ store misses:         76
+Num of memory dependency prediction misses:          0
+Num of store-load-forwarding misses:          0
+Num of branch prediction misses:        751
+Num of branch prediction misses detected on decode:        218
+Num of committed RISC-V-ops:               171964
+Num of committed micro-ops:               171964
+Elapsed cycles: 124750
+Simulation result: pc_goal
+UPDATES 23710 DIFF 3 CROSS 0 QUEUED 550
+GPRs and PC 00000000 0000100c 80020000 00000000 00000000 00000001 00000000 80000000 00000000 00000000 600d0001 00000000 00000000 00000000 00000000 00000001 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00001004
+
+statemate_6_0
+PROBE bits 6 reread 0
+MDMODE 0 PRESET -1 -1 -1 -1
+MARKER 00001008 2422 2072
+MARKER 0000100c 121912 171962
+Num of I$ misses:        407
+Num of D$ load misses:         31
+Num of D$ store misses:         76
+Num of memory dependency prediction misses:          0
+Num of store-load-forwarding misses:          0
+Num of branch prediction misses:        575
+Num of branch prediction misses detected on decode:        219
+Num of committed RISC-V-ops:               171964
+Num of committed micro-ops:               171964
+Elapsed cycles: 121927
+Simulation result: pc_goal
+UPDATES 23710 DIFF 2 CROSS 0 QUEUED 543
+GPRs and PC 00000000 0000100c 80020000 00000000 00000000 00000001 00000000 80000000 00000000 00000000 600d0001 00000000 00000000 00000000 00000000 00000001 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00001004
+
+statemate_10_1
+PROBE bits 10 reread 0
+MDMODE 1 PRESET -1 -1 -1 -1
+MARKER 00001008 2422 2072
+MARKER 0000100c 124735 171962
+Num of I$ misses:        412
+Num of D$ load misses:         31
+Num of D$ store misses:         76
+Num of memory dependency prediction misses:          0
+Num of store-load-forwarding misses:          0
+Num of branch prediction misses:        751
+Num of branch prediction misses detected on decode:        218
+Num of committed RISC-V-ops:               171964
+Num of committed micro-ops:               171964
+Elapsed cycles: 124750
+Simulation result: pc_goal
+UPDATES 23710 DIFF 3 CROSS 0 QUEUED 550
+GPRs and PC 00000000 0000100c 80020000 00000000 00000000 00000001 00000000 80000000 00000000 00000000 600d0001 00000000 00000000 00000000 00000000 00000001 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00001004
+
+statemate_6_1
+PROBE bits 6 reread 0
+MDMODE 1 PRESET -1 -1 -1 -1
+MARKER 00001008 2422 2072
+MARKER 0000100c 121912 171962
+Num of I$ misses:        407
+Num of D$ load misses:         31
+Num of D$ store misses:         76
+Num of memory dependency prediction misses:          0
+Num of store-load-forwarding misses:          0
+Num of branch prediction misses:        575
+Num of branch prediction misses detected on decode:        219
+Num of committed RISC-V-ops:               171964
+Num of committed micro-ops:               171964
+Elapsed cycles: 121927
+Simulation result: pc_goal
+UPDATES 23710 DIFF 2 CROSS 0 QUEUED 543
+GPRs and PC 00000000 0000100c 80020000 00000000 00000000 00000001 00000000 80000000 00000000 00000000 600d0001 00000000 00000000 00000000 00000000 00000001 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00001004
+
+sglib-combined_10_0
+PROBE bits 10 reread 0
+MDMODE 0 PRESET -1 -1 -1 -1
+MARKER 00001008 36197 27356
+MD_EVENT 56292 index 438
+MD_EVENT 81405 index 229
+MD_EVENT 81923 index 462
+MD_EVENT 89501 index 506
+MD_EVENT 89619 index 502
+MD_EVENT 92227 index 560
+MD_EVENT 94853 index 583
+MD_EVENT 103029 index 613
+MD_EVENT 170016 index 790
+MD_EVENT 175944 index 774
+MD_EVENT 193967 index 204
+MD_EVENT 198855 index 198
+MD_EVENT 203813 index 702
+MD_EVENT 205169 index 197
+MD_EVENT 205391 index 233
+MD_EVENT 206705 index 186
+MD_EVENT 206773 index 219
+MD_EVENT 374855 index 174
+MD_EVENT 383407 index 219
+MARKER 0000100c 405872 203751
+Num of I$ misses:        867
+Num of D$ load misses:        681
+Num of D$ store misses:       1880
+Num of memory dependency prediction misses:         18
+Num of store-load-forwarding misses:          0
+Num of branch prediction misses:      13404
+Num of branch prediction misses detected on decode:      11688
+Num of committed RISC-V-ops:               203753
+Num of committed micro-ops:               203753
+Elapsed cycles: 405887
+Simulation result: pc_goal
+UPDATES 62570 DIFF 57 CROSS 32 QUEUED 3939
+GPRs and PC 00000000 0000100c 80020000 00000000 00000000 00000000 8001fb88 00000000 00000000 00000000 600d0001 0000454c 00000190 80000290 00000000 00000001 80000100 cccccccd 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000001 0000002d 00000030 00000000 00001004
+
+sglib-combined_6_0
+PROBE bits 6 reread 0
+MDMODE 0 PRESET -1 -1 -1 -1
+MARKER 00001008 36197 27356
+MD_EVENT 55238 index 438
+MD_EVENT 56630 index 438
+MD_EVENT 59510 index 456
+MD_EVENT 70306 index 229
+MD_EVENT 78417 index 462
+MD_EVENT 86241 index 506
+MD_EVENT 86356 index 502
+MD_EVENT 88861 index 560
+MD_EVENT 90716 index 583
+MD_EVENT 99158 index 613
+MD_EVENT 181872 index 204
+MD_EVENT 182089 index 198
+MD_EVENT 184044 index 197
+MD_EVENT 186788 index 702
+MD_EVENT 188128 index 219
+MD_EVENT 188500 index 233
+MD_EVENT 188673 index 186
+MD_EVENT 215570 index 438
+MD_EVENT 215788 index 438
+MD_EVENT 264465 index 628
+MARKER 0000100c 370820 203751
+Num of I$ misses:        783
+Num of D$ load misses:        711
+Num of D$ store misses:       1863
+Num of memory dependency prediction misses:         18
+Num of store-load-forwarding misses:          0
+Num of branch prediction misses:      10870
+Num of branch prediction misses detected on decode:       7185
+Num of committed RISC-V-ops:               203753
+Num of committed micro-ops:               203753
+Elapsed cycles: 370835
+Simulation result: pc_goal
+UPDATES 61383 DIFF 202 CROSS 159 QUEUED 3848
+GPRs and PC 00000000 0000100c 80020000 00000000 00000000 00000000 8001fb88 00000000 00000000 00000000 600d0001 0000454c 00000190 80000290 00000000 00000001 80000100 cccccccd 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000001 0000002d 00000030 00000000 00001004
+
+sglib-combined_10_1
+PROBE bits 10 reread 0
+MDMODE 1 PRESET -1 -1 -1 -1
+MARKER 00001008 36197 27356
+MD_EVENT 56292 index 438
+MD_EVENT 56436 index 438
+MD_EVENT 56755 index 438
+MD_EVENT 57195 index 438
+MD_EVENT 57326 index 438
+MD_EVENT 57613 index 438
+MD_EVENT 57983 index 438
+MD_EVENT 58268 index 438
+MD_EVENT 58663 index 438
+MD_EVENT 59045 index 438
+MD_EVENT 59197 index 438
+MD_EVENT 59318 index 438
+MD_EVENT 59320 index 438
+MD_EVENT 59373 index 438
+MD_EVENT 59759 index 438
+MD_EVENT 60880 index 438
+MD_EVENT 83063 index 229
+MD_EVENT 83095 index 229
+MD_EVENT 83568 index 229
+MD_EVENT 84058 index 462
+MARKER 0000100c 425694 203751
+Num of I$ misses:        881
+Num of D$ load misses:        731
+Num of D$ store misses:       1829
+Num of memory dependency prediction misses:        843
+Num of store-load-forwarding misses:          0
+Num of branch prediction misses:      13529
+Num of branch prediction misses detected on decode:      11941
+Num of committed RISC-V-ops:               203753
+Num of committed micro-ops:               203753
+Elapsed cycles: 425724
+Simulation result: pc_goal
+UPDATES 63476 DIFF 68 CROSS 44 QUEUED 3940
+GPRs and PC 00000000 0000100c 80020000 00000000 00000000 00000000 8001fb88 00000000 00000000 00000000 600d0001 0000454c 00000190 80000290 00000000 00000001 80000100 cccccccd 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000001 0000002d 00000030 00000000 00001004
+
+sglib-combined_6_1
+PROBE bits 6 reread 0
+MDMODE 1 PRESET -1 -1 -1 -1
+MARKER 00001008 36197 27356
+MD_EVENT 55238 index 438
+MD_EVENT 55392 index 438
+MD_EVENT 55602 index 438
+MD_EVENT 55832 index 438
+MD_EVENT 56957 index 438
+MD_EVENT 57301 index 438
+MD_EVENT 57552 index 438
+MD_EVENT 59996 index 456
+MD_EVENT 76770 index 229
+MD_EVENT 79368 index 229
+MD_EVENT 79863 index 462
+MD_EVENT 79913 index 462
+MD_EVENT 79956 index 462
+MD_EVENT 79983 index 462
+MD_EVENT 80010 index 462
+MD_EVENT 80037 index 462
+MD_EVENT 80039 index 462
+MD_EVENT 80064 index 462
+MD_EVENT 80090 index 462
+MD_EVENT 80116 index 462
+MARKER 0000100c 391676 203751
+Num of I$ misses:        770
+Num of D$ load misses:        727
+Num of D$ store misses:       1811
+Num of memory dependency prediction misses:        923
+Num of store-load-forwarding misses:          0
+Num of branch prediction misses:      11107
+Num of branch prediction misses detected on decode:       7581
+Num of committed RISC-V-ops:               203753
+Num of committed micro-ops:               203753
+Elapsed cycles: 391691
+Simulation result: pc_goal
+UPDATES 62425 DIFF 198 CROSS 156 QUEUED 3884
+GPRs and PC 00000000 0000100c 80020000 00000000 00000000 00000000 8001fb88 00000000 00000000 00000000 600d0001 0000454c 00000190 80000290 00000000 00000001 80000100 cccccccd 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000001 0000002d 00000030 00000000 00001004
+
+huffbench_10_0
+PROBE bits 10 reread 0
+MDMODE 0 PRESET -1 -1 -1 -1
+MARKER 00001008 36401 27440
+MD_EVENT 71111 index 528
+MD_EVENT 71846 index 528
+MD_EVENT 73528 index 528
+MD_EVENT 73704 index 528
+MD_EVENT 76074 index 528
+MARKER 0000100c 377746 246966
+Num of I$ misses:        443
+Num of D$ load misses:        566
+Num of D$ store misses:       2462
+Num of memory dependency prediction misses:          5
+Num of store-load-forwarding misses:          0
+Num of branch prediction misses:       9787
+Num of branch prediction misses detected on decode:       3150
+Num of committed RISC-V-ops:               246968
+Num of committed micro-ops:               246968
+Elapsed cycles: 377771
+Simulation result: pc_goal
+UPDATES 70861 DIFF 65 CROSS 62 QUEUED 4284
+GPRs and PC 00000000 0000100c 80020000 00000000 00000000 00001660 8001ef90 800002f4 00000000 00000000 600d0001 00002350 000001f4 800002f4 00000052 600d0001 000001f4 80000437 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 8001df90 00000001 8001df90 8001eb94 00001004
+
+huffbench_6_0
+PROBE bits 6 reread 0
+MDMODE 0 PRESET -1 -1 -1 -1
+MARKER 00001008 36401 27440
+MD_EVENT 71111 index 528
+MD_EVENT 71846 index 528
+MD_EVENT 73528 index 528
+MD_EVENT 73704 index 528
+MD_EVENT 76074 index 528
+MD_EVENT 90016 index 581
+MD_EVENT 90536 index 424
+MARKER 0000100c 377585 246966
+Num of I$ misses:        426
+Num of D$ load misses:        561
+Num of D$ store misses:       2463
+Num of memory dependency prediction misses:          6
+Num of store-load-forwarding misses:          0
+Num of branch prediction misses:       9807
+Num of branch prediction misses detected on decode:       3004
+Num of committed RISC-V-ops:               246968
+Num of committed micro-ops:               246968
+Elapsed cycles: 377617
+Simulation result: pc_goal
+UPDATES 71185 DIFF 174 CROSS 150 QUEUED 4218
+GPRs and PC 00000000 0000100c 80020000 00000000 00000000 00001660 8001ef90 800002f4 00000000 00000000 600d0001 00002350 000001f4 800002f4 00000052 600d0001 000001f4 80000437 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 8001df90 00000001 8001df90 8001eb94 00001004
+
+huffbench_10_1
+PROBE bits 10 reread 0
+MDMODE 1 PRESET -1 -1 -1 -1
+MARKER 00001008 36401 27440
+MD_EVENT 71111 index 528
+MD_EVENT 71764 index 528
+MD_EVENT 72146 index 528
+MD_EVENT 72720 index 528
+MD_EVENT 72798 index 528
+MD_EVENT 73207 index 528
+MD_EVENT 73217 index 528
+MD_EVENT 73265 index 528
+MD_EVENT 73520 index 528
+MD_EVENT 73740 index 528
+MD_EVENT 74207 index 528
+MD_EVENT 75288 index 528
+MD_EVENT 90537 index 581
+MD_EVENT 90572 index 581
+MARKER 0000100c 379044 246966
+Num of I$ misses:        448
+Num of D$ load misses:        562
+Num of D$ store misses:       2466
+Num of memory dependency prediction misses:         13
+Num of store-load-forwarding misses:          0
+Num of branch prediction misses:       9882
+Num of branch prediction misses detected on decode:       3552
+Num of committed RISC-V-ops:               246968
+Num of committed micro-ops:               246968
+Elapsed cycles: 379069
+Simulation result: pc_goal
+UPDATES 70991 DIFF 66 CROSS 63 QUEUED 4241
+GPRs and PC 00000000 0000100c 80020000 00000000 00000000 00001660 8001ef90 800002f4 00000000 00000000 600d0001 00002350 000001f4 800002f4 00000052 600d0001 000001f4 80000437 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 8001df90 00000001 8001df90 8001eb94 00001004
+
+huffbench_6_1
+PROBE bits 6 reread 0
+MDMODE 1 PRESET -1 -1 -1 -1
+MARKER 00001008 36401 27440
+MD_EVENT 71111 index 528
+MD_EVENT 71764 index 528
+MD_EVENT 72146 index 528
+MD_EVENT 72720 index 528
+MD_EVENT 72798 index 528
+MD_EVENT 73207 index 528
+MD_EVENT 73217 index 528
+MD_EVENT 73265 index 528
+MD_EVENT 73520 index 528
+MD_EVENT 73740 index 528
+MD_EVENT 74207 index 528
+MD_EVENT 75288 index 528
+MD_EVENT 89610 index 424
+MD_EVENT 186799 index 782
+MARKER 0000100c 376955 246966
+Num of I$ misses:        424
+Num of D$ load misses:        563
+Num of D$ store misses:       2462
+Num of memory dependency prediction misses:         14
+Num of store-load-forwarding misses:          0
+Num of branch prediction misses:       9798
+Num of branch prediction misses detected on decode:       2970
+Num of committed RISC-V-ops:               246968
+Num of committed micro-ops:               246968
+Elapsed cycles: 376981
+Simulation result: pc_goal
+UPDATES 71171 DIFF 164 CROSS 142 QUEUED 4204
+GPRs and PC 00000000 0000100c 80020000 00000000 00000000 00001660 8001ef90 800002f4 00000000 00000000 600d0001 00002350 000001f4 800002f4 00000052 600d0001 000001f4 80000437 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 8001df90 00000001 8001df90 8001eb94 00001004

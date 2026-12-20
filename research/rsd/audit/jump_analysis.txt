@@ -1,0 +1,87 @@
+edn
+Cycles, backend recoveries, decode flushes (geometric mean change), cycle wins ties losses
+pc 1 vs pc 0 +0.0000% +0.0000% +0.0000% 0 4 0
+pc 2 vs pc 0 +0.0000% +0.0000% +0.0000% 0 4 0
+g6 1 vs g6 0 +0.0000% +0.0000% +0.0000% 0 4 0
+g6 2 vs g6 0 +0.0000% +0.0000% +0.0000% 0 4 0
+g10 1 vs g10 0 +0.0000% +0.0000% +0.0000% 0 4 0
+g10 2 vs g10 0 +0.0000% +0.0000% +0.0000% 0 4 0
+tagged 1 vs tagged 0 +0.0983% +0.0329% -2.1518% 0 3 1
+tagged 2 vs tagged 0 +0.0549% -0.0659% -5.0586% 0 3 1
+tagged 0 vs g10 0 +0.1311% +5.7599% +10.7483% 1 0 3
+tagged 1 vs g10 1 +0.2296% +5.7947% +8.3652% 0 0 4
+tagged 2 vs g10 2 +0.1861% +5.6902% +5.1460% 0 0 4
+matmult-int
+Cycles, backend recoveries, decode flushes (geometric mean change), cycle wins ties losses
+pc 1 vs pc 0 +0.0000% +0.0000% +0.0000% 0 4 0
+pc 2 vs pc 0 +0.0000% +0.0000% +0.0000% 0 4 0
+g6 1 vs g6 0 +0.0000% +0.0000% +0.0000% 0 4 0
+g6 2 vs g6 0 +0.0000% +0.0000% +0.0000% 0 4 0
+g10 1 vs g10 0 +0.0003% +0.0000% -0.5362% 0 3 1
+g10 2 vs g10 0 +0.0003% +0.0000% -0.5362% 0 3 1
+tagged 1 vs tagged 0 +0.0000% +0.0000% +0.0000% 0 4 0
+tagged 2 vs tagged 0 +0.0000% +0.0000% +0.0000% 0 4 0
+tagged 0 vs g10 0 +0.1122% +1.5719% +10.2780% 0 0 4
+tagged 1 vs g10 1 +0.1119% +1.5719% +10.8726% 0 0 4
+tagged 2 vs g10 2 +0.1119% +1.5719% +10.8726% 0 0 4
+statemate
+Cycles, backend recoveries, decode flushes (geometric mean change), cycle wins ties losses
+pc 1 vs pc 0 +0.0000% +0.0000% +0.0000% 0 4 0
+pc 2 vs pc 0 +0.0000% +0.0000% +0.0000% 0 4 0
+g6 1 vs g6 0 +0.0000% +0.0000% +0.0000% 0 4 0
+g6 2 vs g6 0 +0.0000% +0.0000% +0.0000% 0 4 0
+g10 1 vs g10 0 +0.0000% +0.0000% +0.0000% 0 4 0
+g10 2 vs g10 0 +0.0000% +0.0000% +0.0000% 0 4 0
+tagged 1 vs tagged 0 +0.0000% +0.0000% +0.0000% 0 4 0
+tagged 2 vs tagged 0 +0.0000% +0.0000% +0.0000% 0 4 0
+tagged 0 vs g10 0 +1.0622% +15.1710% -10.9203% 1 0 3
+tagged 1 vs g10 1 +1.0622% +15.1710% -10.9203% 1 0 3
+tagged 2 vs g10 2 +1.0622% +15.1710% -10.9203% 1 0 3
+sglib-combined
+Cycles, backend recoveries, decode flushes (geometric mean change), cycle wins ties losses
+pc 1 vs pc 0 +0.0000% +0.0000% +0.0000% 0 4 0
+pc 2 vs pc 0 +0.0338% -0.0029% -0.3267% 0 2 2
+g6 1 vs g6 0 -0.2310% -0.3031% -59.5971% 3 0 1
+g6 2 vs g6 0 -2.8800% -6.6984% -61.6228% 4 0 0
+g10 1 vs g10 0 -1.2015% -2.5898% -65.3345% 3 0 1
+g10 2 vs g10 0 -0.3042% -2.0029% -62.6934% 3 0 1
+tagged 1 vs tagged 0 -0.1067% -0.4159% -18.9476% 2 0 2
+tagged 2 vs tagged 0 -0.0377% +0.0422% -17.1532% 3 0 1
+tagged 0 vs g10 0 -18.1032% -36.3707% -72.8685% 4 0 0
+tagged 1 vs g10 1 -17.1958% -34.9506% -36.5631% 4 0 0
+tagged 2 vs g10 2 -17.8843% -35.0428% -39.7491% 4 0 0
+huffbench
+Cycles, backend recoveries, decode flushes (geometric mean change), cycle wins ties losses
+pc 1 vs pc 0 +0.0000% +0.0000% +0.0000% 0 4 0
+pc 2 vs pc 0 +0.0000% +0.0000% +0.0000% 0 4 0
+g6 1 vs g6 0 -0.0617% -0.4109% -69.1997% 2 0 2
+g6 2 vs g6 0 +0.9703% +1.5504% -71.2351% 1 0 3
+g10 1 vs g10 0 +0.1993% -0.3468% -79.8078% 2 0 2
+g10 2 vs g10 0 +1.2136% +1.7375% -81.1401% 0 0 4
+tagged 1 vs tagged 0 +0.3632% +1.0914% -45.0835% 2 0 2
+tagged 2 vs tagged 0 +0.0640% +0.1220% -46.7189% 2 0 2
+tagged 0 vs g10 0 -5.8485% -16.3299% -74.1250% 4 0 0
+tagged 1 vs g10 1 -5.6945% -15.1224% -29.6282% 4 0 0
+tagged 2 vs g10 2 -6.9179% -17.6585% -26.9005% 4 0 0
+edn matmult-int statemate sglib-combined huffbench
+Cycles, backend recoveries, decode flushes (geometric mean change), cycle wins ties losses
+pc 1 vs pc 0 +0.0000% +0.0000% +0.0000% 0 20 0
+pc 2 vs pc 0 +0.0068% -0.0006% -0.0654% 0 18 2
+g6 1 vs g6 0 -0.0586% -0.1430% -34.0836% 5 12 3
+g6 2 vs g6 0 -0.3906% -1.0731% -35.6443% 5 12 3
+g10 1 vs g10 0 -0.2017% -0.5925% -41.3120% 5 11 4
+g10 2 vs g10 0 +0.1806% -0.0601% -41.2514% 3 11 6
+tagged 1 vs tagged 0 +0.0708% +0.1404% -15.3154% 4 11 5
+tagged 2 vs tagged 0 +0.0162% +0.0196% -15.9649% 5 11 4
+tagged 0 vs g10 0 -4.8195% -8.0116% -40.2151% 10 0 10
+tagged 1 vs g10 1 -4.5597% -7.3334% -13.7326% 9 0 11
+tagged 2 vs g10 2 -4.9757% -7.9382% -14.4826% 9 0 11
+Worst cycle regression and largest saving against same predictor in stock mode
+pc 1 +0.0000% statemate 256 +0.0000% edn 0
+pc 2 +0.1233% sglib-combined 0 +0.0000% edn 0
+g6 1 +0.6568% sglib-combined 64 -0.8264% sglib-combined 256
+g6 2 +2.1049% huffbench 4 -3.6538% sglib-combined 4
+g10 1 +0.9354% huffbench 64 -2.9139% sglib-combined 0
+g10 2 +1.3997% huffbench 64 -0.8763% sglib-combined 4
+tagged 1 +0.9830% huffbench 64 -0.8341% sglib-combined 64
+tagged 2 +0.9817% sglib-combined 4 -0.7709% sglib-combined 64

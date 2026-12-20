@@ -1,0 +1,27 @@
+PROBE bits 10 reread 0
+SETTING -1 455 1
+MARKER 00001008 36401 27440
+REQUEST 71803 51250 528
+APPLIED 71803 51250 528 0
+REQUEST 72058 51418 528
+APPLIED 72058 51418 528 0
+REQUEST 73082 52226 528
+APPLIED 73082 52226 528 0
+REQUEST 73865 52810 528
+APPLIED 73865 52810 528 0
+REQUEST 74176 53050 528
+APPLIED 74176 53050 528 0
+MARKER 0000100c 356319 246966
+Num of I$ misses:        420
+Num of D$ load misses:        560
+Num of D$ store misses:       2459
+Num of memory dependency prediction misses:          5
+Num of store-load-forwarding misses:          0
+Num of branch prediction misses:       8254
+Num of branch prediction misses detected on decode:       1140
+Num of committed RISC-V-ops:               246968
+Num of committed micro-ops:               246968
+Elapsed cycles: 356361
+Simulation result: pc_goal
+TAGSTATS 1 68325 40595 5216
+ERASED 5567

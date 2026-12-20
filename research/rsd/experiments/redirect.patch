@@ -1,0 +1,138 @@
+diff --git a/Processor/Src/Core.sv b/Processor/Src/Core.sv
+index c56fe66..16d3d6d 100644
+--- a/Processor/Src/Core.sv
++++ b/Processor/Src/Core.sv
+@@ -152,7 +152,10 @@ output
+         ActiveList activeList( activeListIF, recoveryManagerIF, ctrlIF, debugIF );
+         RMT rmt_wat( renameLogicIF );
+         RetirementRMT retirementRMT( renameLogicIF );
+-        MemoryDependencyPredictor memoryDependencyPredictor( rnStageIF, loadStoreUnitIF );
++        MemoryDependencyPredictor memoryDependencyPredictor(
++            rnStageIF, loadStoreUnitIF, recoveryManagerIF.branchRedirect,
++            recoveryManagerIF.flushRangeHeadPtr, recoveryManagerIF.flushRangeTailPtr,
++            recoveryManagerIF.flushAllInsns );
+     
+     DispatchStage dsStage( /*dsStageIF,*/ rnStageIF, schedulerIF, ctrlIF, debugIF );
+ 
+diff --git a/Processor/Src/LoadStoreUnit/LoadStoreUnitIF.sv b/Processor/Src/LoadStoreUnit/LoadStoreUnitIF.sv
+index d401d98..cac1293 100644
+--- a/Processor/Src/LoadStoreUnit/LoadStoreUnitIF.sv
++++ b/Processor/Src/LoadStoreUnit/LoadStoreUnitIF.sv
+@@ -127,6 +127,7 @@ interface LoadStoreUnitIF( input logic clk, rst, rstStart );
+ 
+     // Memory dependent prediction
+     logic conflict [ STORE_ISSUE_WIDTH ];
++    ActiveListIndexPath trainingStorePtr[STORE_ISSUE_WIDTH];
+     logic memAccessOrderViolation [ STORE_ISSUE_WIDTH ];
+     PC_Path conflictLoadPC [ STORE_ISSUE_WIDTH ];
+     
+@@ -331,6 +332,7 @@ interface LoadStoreUnitIF( input logic clk, rst, rstStart );
+         executedStoreRegValid,
+         executedLoadMemAccessMode,
+         executedStoreMemAccessMode,
++        trainingStorePtr,
+         memAccessOrderViolation
+     );
+ 
+@@ -363,6 +365,7 @@ interface LoadStoreUnitIF( input logic clk, rst, rstStart );
+ 
+     modport MemoryDependencyPredictor(
+     input
++        trainingStorePtr,
+         memAccessOrderViolation,
+         conflictLoadPC
+     );
+diff --git a/Processor/Src/Pipeline/MemoryBackEnd/MemoryTagAccessStage.sv b/Processor/Src/Pipeline/MemoryBackEnd/MemoryTagAccessStage.sv
+index a5a43d4..a301b1f 100644
+--- a/Processor/Src/Pipeline/MemoryBackEnd/MemoryTagAccessStage.sv
++++ b/Processor/Src/Pipeline/MemoryBackEnd/MemoryTagAccessStage.sv
+@@ -515,6 +515,7 @@ module MemoryTagAccessStage(
+         updateIsReservedBySC = FALSE;
+ 
+         for (int i = 0; i < STORE_ISSUE_WIDTH; i++) begin
++            loadStoreUnit.trainingStorePtr[i] = stIqData[i].activeListPtr;
+             memAccessOrderViolation[i] = FALSE;
+             stFlush[i] = SelectiveFlushDetector(
+                             recovery.toRecoveryPhase,
+diff --git a/Processor/Src/Recovery/RecoveryManager.sv b/Processor/Src/Recovery/RecoveryManager.sv
+index 1e63b37..a2a6370 100644
+--- a/Processor/Src/Recovery/RecoveryManager.sv
++++ b/Processor/Src/Recovery/RecoveryManager.sv
+@@ -209,6 +209,8 @@ module RecoveryManager(
+ 
+         // To each logic to be recovered.
+         port.toRecoveryPhase = regState.phase == PHASE_RECOVER_0;
++        port.branchRedirect = regState.phase == PHASE_RECOVER_0 &&
++            regState.refetchType == REFETCH_TYPE_BRANCH_TARGET;
+         port.recoveryFromRwStage = regState.recoveryFromRwStage;
+ 
+         // 選択的フラッシュにおいても，フロントエンドは全てフラッシュされる
+diff --git a/Processor/Src/Recovery/RecoveryManagerIF.sv b/Processor/Src/Recovery/RecoveryManagerIF.sv
+index b5a99bf..33fea2b 100644
+--- a/Processor/Src/Recovery/RecoveryManagerIF.sv
++++ b/Processor/Src/Recovery/RecoveryManagerIF.sv
+@@ -55,6 +55,7 @@ interface RecoveryManagerIF( input logic clk, rst );
+ 
+     // Trigger recovery of each module
+     logic toRecoveryPhase;
++    logic branchRedirect;
+ 
+     // Flush range to broadcast
+     ActiveListIndexPath flushRangeHeadPtr;
+@@ -129,6 +130,7 @@ interface RecoveryManagerIF( input logic clk, rst );
+         recoveryCauseFromCommitStage,
+     output
+         phase,
++        branchRedirect,
+         toRecoveryPhase,
+         recoveredPC_FromRwCommit,
+         toCommitPhase,
+diff --git a/Processor/Src/Scheduler/MemoryDependencyPredictor.sv b/Processor/Src/Scheduler/MemoryDependencyPredictor.sv
+index 797ce8f..13c4086 100644
+--- a/Processor/Src/Scheduler/MemoryDependencyPredictor.sv
++++ b/Processor/Src/Scheduler/MemoryDependencyPredictor.sv
+@@ -12,7 +12,10 @@ import ActiveListIndexTypes::*;
+ 
+ module MemoryDependencyPredictor(
+     RenameStageIF.MemoryDependencyPredictor port,
+-    LoadStoreUnitIF.MemoryDependencyPredictor loadStoreUnit
++    LoadStoreUnitIF.MemoryDependencyPredictor loadStoreUnit,
++    input logic branchRedirect,
++    input ActiveListIndexPath flushHead, flushTail,
++    input logic flushAll
+ );
+ 
+     logic mdtWE[STORE_ISSUE_WIDTH];
+@@ -23,7 +26,15 @@ module MemoryDependencyPredictor(
+ 
+     logic prediction[RENAME_WIDTH];
+ 
++    localparam int gateMode=1;
+     logic learnValid[STORE_ISSUE_WIDTH];
++    ActiveListIndexPath pendingStore[STORE_ISSUE_WIDTH];
++    logic skipWrite[STORE_ISSUE_WIDTH];
++    for (genvar k=0; k<STORE_ISSUE_WIDTH; k++) begin
++        assign skipWrite[k] = (gateMode==2) ? branchRedirect :
++            ((gateMode==1) && SelectiveFlushDetector(
++                branchRedirect,flushHead,flushTail,flushAll,pendingStore[k]));
++    end
+     MDT_IndexPath learnIndex[STORE_ISSUE_WIDTH];
+ 
+     // Pipeline training to separate the LoadQueue search from the RAM write path.
+@@ -31,6 +42,7 @@ module MemoryDependencyPredictor(
+     // across pipeline flushes; only reset discards a pending request.
+     always_ff @(posedge port.clk) begin
+         for (int i = 0; i < STORE_ISSUE_WIDTH; i++) begin
++            pendingStore[i] <= loadStoreUnit.trainingStorePtr[i];
+             learnValid[i] <= !port.rst && loadStoreUnit.memAccessOrderViolation[i];
+             learnIndex[i] <= ToMDT_Index(loadStoreUnit.conflictLoadPC[i]);
+         end
+@@ -91,7 +103,7 @@ module MemoryDependencyPredictor(
+         // Process write request
+         for (int i = 0; i < STORE_ISSUE_WIDTH; i++) begin
+             // Apply the training request accepted in the previous cycle.
+-            mdtWE[i] = learnValid[i];
++            mdtWE[i] = learnValid[i] && !skipWrite[i];
+ 
+             // Learn memory order violation
+             mdtWA[i] = learnIndex[i];

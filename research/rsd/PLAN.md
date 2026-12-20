@@ -22,3 +22,39 @@ The dashboard records decisions. The preliminary folder is an archived copy of t
 - E4. Carry all five E2 workloads into the PC-only and tagged controls. Run all four predictors with native and periodically cleared memory dependence state. Use complete program time as primary and also record call windows. Geometric means are descriptive and workload-weighted equally. Include both gshare histories in every report.
 - E5. Test whether the native sorting reversal and its sensitivity to aging survive a change in input. Four preselected 32-bit starting seeds are 0x12345678, 0x31415926, 0x9e3779b9 and 0x27182818. Keep addresses, binary layout, call count (24) and algorithm constant. Change only the two immediate fields generating the seed. Run both history lengths with native and clearing controls. Judge consistency over all four seeds. These are robustness checks on a single algorithm, never four independent applications.
 - Clearing baseline. A rotating maintenance counter clears one of 1,024 flags every 64 cycles on idle write slots. A conflicting real update skips that clear. This design removes indefinite retention for many entries, with no absolute expiration guarantee. It is a control and has not been tuned. The tagged control is a simplified test of history diversity, with three short tagged histories and idealized training. It is not full TAGE.
+
+## Tagged predictor correction
+
+An independent review identified an asymmetry during E3/E4. The initial tagged implementation trains conditionals yet supplies directions on all BTB hits. Mark those tagged rows superseded. Retain source and results. Rerun both tagged memory modes on every workload with training on all valid branch results, consistent with stock gshare. Include matched reruns of gshare to guard side effects. Other implementation differences remain, including recomputed providers at training, extra ports and no extra timing charged.
+
+## E6 follow-up after the call-boundary test
+
+Native entry 455 was applied at 1,531,667 completed instructions for six bits and 2,449,778 for ten. E1's call-boundary interventions moved training earlier by unequal amounts. Cross both true instruction thresholds with both histories, including the two diagonal cases. Record the actual retirement count at the first eligible edge. Report any diagonal mismatch because the same count can persist across clocks. These follow-up thresholds are estimated on the same sort trace. They cannot be used for an online predictor or independent validation.
+
+## E7 passive trace
+
+Observe commits, branch resolutions, queue choices, load and store execution and recovery within 100 cycles before and 140 after the six known native request edges. Match the same full-run cycle totals, register dumps and write times as R0. Use architectural PC, instruction serial, active-list slot, load queue slot and address. Serial numbers wrap. Restrict joins to the immediate event window and distinguish a store that retired from a discarded younger load. This post hoc trace is exploratory.
+
+## E8 exploratory policy after inspection of the native traces
+
+Gate only the memory predictor training write when a concurrent branch redirect squashes the triggering store. Do not disable any ordering checks or recovery. Also test a coarser rule that skips all training during a branch redirect, including surviving stores. Use the same six/ten-bit selectors on the original sorting run plus all five benchmark images, and the corrected tagged predictor with the selective gate. Compare against native, clearing, and address-only direction controls. Require cycle improvements beyond the strongest simple alternative on independent workloads before treating this as a promising optimization. Counterexample sought explicitly, including regressions from preventing useful learning. No index or benchmark names in the policy.
+
+## E9 layout sensitivity, after E8
+
+E8 failed the independent-program test. Before retiring this filter, challenge the possibility that the original five layouts hid its effect. Link 4, 64 or 256 bytes of unexecuted padding after the loader, before the benchmark objects. Keep assembly, compiler flags and input fixed. This can move constants, change instruction-cache placement, aliasing, and linker relaxation. Treat each layout as a sensitivity check. Within each binary compare native PC-only, six-bit, ten-bit and corrected tagged controls, then selective gating for the latter three. Count wins, ties and losses against each respective native run. Track both the fastest native control and the geometric mean within each program. Require reproducible improvement beyond the fastest ungated comparator across independent programs to reopen gate development. Check outputs and executed work per image independently. Include every layout.
+
+## E10 branch baseline audit, motivated by E9
+
+On the original sglib-combined, g10 has 11,688 decode flushes and the tagged model has 2,696. RSD already stores whether a BTB entry represents a conditional branch. Both predictors consult direction counters even for nonconditional hits. Test whether a basic handling change accounts for the gap before attributing any of it to history selection. First force taken on nonconditional BTB hits while retaining training. Then additionally restrict direction training to conditional branches. Keep BTB training, fetch history repair and memory prediction unchanged. Use all four direction predictors on all 20 images, including same-build unmodified controls. Compare decode flushes, backend recoveries and cycles. Conditional-only training can affect queue pressure and table interference. Neither rule is a novelty candidate. A BTB hit can be aliased or predict a stale target.
+
+## E11 discarded fetch lanes
+
+The E10 source audit found that a taken unconditional jump in fetch lane zero discards lane one, yet the history loop can still shift a conditional BTB hit from lane one. Test all 20 images with ten-bit gshare under jump modes 0 and 2. Add counters for eligible pairs, pairs without an execution-stage history repair on the same edge, and changes in resulting history. Compare original logic and suppression of that shift alone. Check untouched runs against E10. A skipped shift is a baseline issue to characterize. A speculative history bit need not represent an instruction that would have retired, and its removal could harm prediction.
+
+## Next decision after E11
+
+Deprioritize memory training suppression. Preserve the interaction as a diagnostic for future branch predictors. The open question is why the tagged comparator wins in two programs but loses on the other three. Its update path is more permissive than stock RSD.
+
+1. E12 will separate access to updated counters, number of training ports, and prediction-time versus resolution-time choice of tagged provider. Match queue capacity, report dropped or overwritten updates and count retired conditional misses separately from jumps. Start with existing images for mechanism debugging. Keep stock and history-masked baselines. Check the result with native and finite memory state.
+2. Before any parameter search, freeze a holdout list of additional branch-heavy and branch-light applications with independent inputs and output checks. Test multiple layouts and report losses per program. Include a realistic small tagged predictor and equal-storage alternatives, with latency and metadata charged. If the current gap vanishes with equivalent training resources, treat it as an evaluation artifact.
+3. Only propose a design if the residual effect points to an implementable mechanism distinct from past work. Recheck primary literature, validate on disjoint workloads and an independent out-of-order model, and require independent review before any manuscript.

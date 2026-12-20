@@ -1,0 +1,6 @@
+h6 index 512 at 12255: B17f8#250/55 0->1 S17ec#247/52 L1800#252/57 addr 02feec, branch [56,62) at 12256, store recovery [53,1) at 12267, store commit 12266, gate1=0 gate2=1
+h6 index 452 at 383716: B1718#270/53 1->0 S1730#274/56 L1710#283/1 addr 02fef4, branch [54,15) at 383717, store commit none, gate1=1 gate2=1
+h6 index 455 at 1353596: B1718#236/22 1->0 S1730#240/25 L171c#252/37 addr 02fef4, branch [23,48) at 1353597, store commit none, gate1=1 gate2=1
+h10 index 512 at 178994: B17f8#320/2 0->1 S17ec#317/63 L1800#322/4 addr 02feec, branch [3,9) at 178995, store recovery [0,12) at 179006, store commit 179005, gate1=0 gate2=1
+h10 index 452 at 524084: B1718#469/21 1->1 S1730#473/24 L1710#482/33 addr 02fef4, store recovery [25,51) at 524087, store commit 524105, gate1=0 gate2=0
+h10 index 455 at 2191208: B1718#156/53 1->0 S1730#160/56 L171c#172/4 addr 02fef4, branch [54,15) at 2191209, store commit none, gate1=1 gate2=1

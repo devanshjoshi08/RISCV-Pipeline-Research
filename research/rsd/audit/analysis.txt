@@ -1,0 +1,80 @@
+Original sort. Cycles with six bits, ten bits, difference
+native 5196710 5100604 96106
+at8 5200162 5240676 -40514
+at12 5065029 5109095 -44066
+early 5196710 5240676 -43966
+late 5063777 5100604 -36827
+suppress 4649231 4699000 -49769
+sweep 4561613 4612301 -50688
+blind 4635624 4613023 22601
+selective 4558652 4699000 -140348
+Seed, native g6 minus g10, sweep g6 minus g10
+12345678 284419 -69070
+31415926 -98667 -80754
+9e3779b9 372 -59221
+27182818 -379212 -65770
+Program, native cycles for pc g6 g10 tagged, selective deltas for g6 g10 tagged
+Offset 0
+edn 172548 172318 172091 172278 0 0 0
+matmult-int 260722 260696 260694 261151 0 0 0
+statemate 130637 121927 124750 124341 0 0 0
+sglib-combined 338193 370835 405887 329745 -489 0 0
+huffbench 368964 377617 377771 356915 0 0 0
+pc native relative to g10 -3.09464%
+g6 native relative to g10 -2.22074%
+g10 native relative to g10 +0.00000%
+tagged native relative to g10 -5.16185%
+Offset 4
+edn 172134 171834 171812 172189 0 0 0
+matmult-int 239189 239189 239189 239721 0 0 0
+statemate 130778 121983 121944 124772 0 0 0
+sglib-combined 337943 375614 406699 328704 -2415 0 0
+huffbench 365040 387995 385400 356357 0 0 0
+pc native relative to g10 -3.29759%
+g6 native relative to g10 -1.43664%
+g10 native relative to g10 +0.00000%
+tagged native relative to g10 -5.14160%
+Offset 64
+edn 172984 172704 172476 172997 0 0 0
+matmult-int 261108 261056 261108 261206 0 0 0
+statemate 130651 124317 124312 124352 0 0 0
+sglib-combined 339601 366042 401630 331839 0 0 0
+huffbench 368987 379697 377574 359310 0 0 0
+pc native relative to g10 -2.72399%
+g6 native relative to g10 -1.70557%
+g10 native relative to g10 +0.00000%
+tagged native relative to g10 -4.62463%
+Offset 256
+edn 173401 173093 173120 172938 0 0 0
+matmult-int 261574 261818 261974 262010 0 0 0
+statemate 130683 121973 121638 124381 0 0 0
+sglib-combined 337675 365582 397291 329435 0 843 -162
+huffbench 369258 378586 380349 359513 0 0 0
+pc native relative to g10 -2.37846%
+g6 native relative to g10 -1.70187%
+g10 native relative to g10 +0.00000%
+tagged native relative to g10 -4.34753%
+Across four layouts. Equal weights within program. Wins / ties / losses vs ungated, wins vs best ungated
+edn native winners g10 g10 g10 tagged
+g6 +0.00000% 0 4 0 0
+g10 +0.00000% 0 4 0 0
+tagged +0.00000% 0 4 0 0
+matmult-int native winners g10 pc,g6,g10 g6 pc
+g6 +0.00000% 0 4 0 0
+g10 +0.00000% 0 4 0 0
+tagged +0.00000% 0 4 0 0
+statemate native winners g6 g10 g10 g10
+g6 +0.00000% 0 4 0 0
+g10 +0.00000% 0 4 0 0
+tagged +0.00000% 0 4 0 0
+sglib-combined native winners tagged tagged tagged tagged
+g6 -0.19406% 2 2 0 0
+g10 +0.05300% 0 3 1 0
+tagged -0.01230% 1 3 0 1
+huffbench native winners tagged tagged tagged tagged
+g6 +0.00000% 0 4 0 0
+g10 +0.00000% 0 4 0 0
+tagged +0.00000% 0 4 0 0
+g6 selective vs native across all layouts and kernels -0.03884%
+g10 selective vs native across all layouts and kernels +0.01060%
+tagged selective vs native across all layouts and kernels -0.00246%

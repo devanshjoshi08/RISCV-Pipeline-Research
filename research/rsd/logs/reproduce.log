@@ -1,0 +1,105 @@
+New build and logs will remain in /tmp/rsd-dec20/history-probe.EQM18QPy
+branch_heavy_1_6_0 17926 9 8 per call [16271]
+branch_heavy_1_6_1 18106 14 14 per call [16451]
+branch_heavy_1_10_1 19335 3 3 per call [17685]
+branch_heavy_1_10_0 19441 2 2 per call [17791]
+compute_heavy_1_10_0 11564 0 0 per call [9983]
+compute_heavy_1_6_0 12026 1 1 per call [10445]
+compute_heavy_1_10_1 11564 0 0 per call [9983]
+compute_heavy_1_6_1 12026 1 1 per call [10445]
+sort_1_6_1 190242 111 108 per call [188590]
+sort_1_6_0 193772 115 112 per call [192120]
+sort_1_10_0 197824 79 78 per call [196172]
+sort_1_10_1 199233 66 65 per call [197581]
+branch_heavy_8_6_0 124284 67 65 per call [16271, 15110, 14931, 15109, 15889, 15032, 14434, 15679]
+branch_heavy_8_10_0 128114 10 10 per call [17791, 16210, 15265, 15541, 15575, 15450, 15370, 15091]
+branch_heavy_8_6_1 125469 79 76 per call [16451, 15519, 15639, 15616, 14872, 15190, 15034, 15316]
+branch_heavy_8_10_1 128325 17 17 per call [17685, 15928, 15769, 15380, 15625, 15839, 15715, 14554]
+compute_heavy_8_10_0 72963 0 0 per call [9983, 8828, 8791, 8729, 8720, 8720, 8720, 8720]
+compute_heavy_8_6_0 79726 1 1 per call [10445, 10073, 9630, 9778, 9812, 9828, 9157, 9254]
+compute_heavy_8_10_1 72963 0 0 per call [9983, 8828, 8791, 8729, 8720, 8720, 8720, 8720]
+compute_heavy_8_6_1 79726 1 1 per call [10445, 10073, 9630, 9778, 9812, 9828, 9157, 9254]
+sort_8_6_1 1501559 942 929 per call [188590, 187307, 187523, 186784, 187823, 187254, 186817, 187638]
+sort_8_10_0 1563608 590 586 per call [196172, 192661, 192223, 195729, 195630, 195787, 196783, 196794]
+sort_8_10_1 1559729 577 575 per call [197581, 195331, 194321, 194912, 193548, 194479, 193836, 193887]
+sort_8_6_0 1579571 993 979 per call [192120, 189445, 193633, 194419, 193725, 193731, 194294, 226374]
+PASS branch_heavy_1_10_0 9105 committed instructions, 32 final GPRs, exit PC, a0 0x361
+PASS branch_heavy_1_6_0 9105 committed instructions, 32 final GPRs, exit PC, a0 0x361
+PASS branch_heavy_1_10_1 9105 committed instructions, 32 final GPRs, exit PC, a0 0x361
+PASS branch_heavy_1_6_1 9105 committed instructions, 32 final GPRs, exit PC, a0 0x361
+PASS compute_heavy_1_10_0 12227 committed instructions, 32 final GPRs, exit PC, a0 0xe466f391
+PASS compute_heavy_1_6_0 12227 committed instructions, 32 final GPRs, exit PC, a0 0xe466f391
+PASS compute_heavy_1_10_1 12227 committed instructions, 32 final GPRs, exit PC, a0 0xe466f391
+PASS compute_heavy_1_6_1 12227 committed instructions, 32 final GPRs, exit PC, a0 0xe466f391
+PASS sort_1_10_0 219817 committed instructions, 32 final GPRs, exit PC, a0 0x5059
+PASS sort_1_6_0 219817 committed instructions, 32 final GPRs, exit PC, a0 0x5059
+PASS sort_1_10_1 219817 committed instructions, 32 final GPRs, exit PC, a0 0x5059
+PASS sort_1_6_1 219817 committed instructions, 32 final GPRs, exit PC, a0 0x5059
+PASS branch_heavy_8_10_0 63913 committed instructions, 32 final GPRs, exit PC, a0 0x361
+PASS branch_heavy_8_6_0 63913 committed instructions, 32 final GPRs, exit PC, a0 0x361
+PASS branch_heavy_8_10_1 63913 committed instructions, 32 final GPRs, exit PC, a0 0x361
+PASS branch_heavy_8_6_1 63913 committed instructions, 32 final GPRs, exit PC, a0 0x361
+PASS compute_heavy_8_10_0 88889 committed instructions, 32 final GPRs, exit PC, a0 0xe466f391
+PASS compute_heavy_8_6_0 88889 committed instructions, 32 final GPRs, exit PC, a0 0xe466f391
+PASS compute_heavy_8_10_1 88889 committed instructions, 32 final GPRs, exit PC, a0 0xe466f391
+PASS compute_heavy_8_6_1 88889 committed instructions, 32 final GPRs, exit PC, a0 0xe466f391
+PASS sort_8_10_0 1749609 committed instructions, 32 final GPRs, exit PC, a0 0x5059
+PASS sort_8_6_0 1749609 committed instructions, 32 final GPRs, exit PC, a0 0x5059
+PASS sort_8_10_1 1749609 committed instructions, 32 final GPRs, exit PC, a0 0x5059
+PASS sort_8_6_1 1749609 committed instructions, 32 final GPRs, exit PC, a0 0x5059
+branch_heavy_1_6_0 17926 9 8 per call [16271]
+branch_heavy_1_6_1 18106 14 14 per call [16451]
+branch_heavy_1_10_0 19441 2 2 per call [17791]
+branch_heavy_1_10_1 19335 3 3 per call [17685]
+compute_heavy_1_10_0 11564 0 0 per call [9983]
+compute_heavy_1_6_0 12026 1 1 per call [10445]
+compute_heavy_1_6_1 12026 1 1 per call [10445]
+compute_heavy_1_10_1 11564 0 0 per call [9983]
+sort_1_6_1 190242 111 108 per call [188590]
+sort_1_6_0 193772 115 112 per call [192120]
+sort_1_10_0 197824 79 78 per call [196172]
+sort_1_10_1 199233 66 65 per call [197581]
+branch_heavy_24_10_0 373729 22 21 per call [17791, 16210, 15265, 15541, 15575, 15450, 15370, 15091, 15594, 15679, 15364, 15842, 15637, 15500, 15757, 14704, 15261, 15263, 15446, 14818, 14869, 14957, 15036, 15608]
+branch_heavy_24_6_0 369351 192 183 per call [16271, 15110, 14931, 15109, 15889, 15032, 14434, 15679, 15570, 15309, 14844, 15416, 14932, 15387, 14990, 15309, 15095, 15696, 15195, 15578, 15095, 15426, 15618, 15363]
+branch_heavy_24_10_1 372866 38 38 per call [17685, 15928, 15769, 15380, 15625, 15839, 15715, 14554, 14746, 15625, 15285, 15339, 15941, 15172, 15215, 14942, 15071, 15234, 15662, 15478, 16191, 15277, 14695, 14346]
+branch_heavy_24_6_1 373487 219 213 per call [16451, 15519, 15639, 15616, 14872, 15190, 15034, 15316, 15395, 15332, 15333, 15323, 15425, 15478, 15802, 15338, 15777, 15339, 16005, 15181, 15605, 15581, 15340, 15526]
+compute_heavy_24_10_0 212707 0 0 per call [9983, 8828, 8791, 8729, 8720, 8720, 8720, 8720, 8720, 8720, 8720, 8720, 8720, 8720, 8720, 8720, 8720, 8720, 8720, 8720, 8720, 8720, 8720, 8720]
+compute_heavy_24_10_1 212707 0 0 per call [9983, 8828, 8791, 8729, 8720, 8720, 8720, 8720, 8720, 8720, 8720, 8720, 8720, 8720, 8720, 8720, 8720, 8720, 8720, 8720, 8720, 8720, 8720, 8720]
+compute_heavy_24_6_0 230819 1 1 per call [10445, 10073, 9630, 9778, 9812, 9828, 9157, 9254, 9324, 9828, 9157, 9324, 9828, 9157, 9324, 9828, 9157, 9324, 9828, 9157, 9324, 9828, 9157, 9324]
+compute_heavy_24_6_1 230819 1 1 per call [10445, 10073, 9630, 9778, 9812, 9828, 9157, 9254, 9324, 9828, 9157, 9324, 9828, 9157, 9324, 9828, 9157, 9324, 9828, 9157, 9324, 9828, 9157, 9324]
+sort_24_10_1 4834143 2216 2199 per call [197581, 195331, 194321, 194912, 193548, 194479, 193836, 193887, 193723, 193903, 195256, 194819, 194507, 193294, 194128, 193732, 193638, 193402, 197350, 227027, 226858, 227456, 228189, 226890]
+sort_24_6_1 4781748 3378 3342 per call [188590, 187307, 187523, 186784, 187823, 187254, 186817, 187638, 187173, 188097, 187435, 188329, 188115, 187841, 191287, 191064, 198459, 224416, 225172, 224319, 224934, 224306, 224202, 224810]
+sort_24_10_0 5100604 2733 2672 per call [196172, 192661, 192223, 195729, 195630, 195787, 196783, 196794, 196098, 195030, 196071, 222692, 228420, 225564, 227064, 225993, 227463, 227269, 227418, 227569, 227842, 227310, 227791, 227166]
+sort_24_6_0 5196710 3870 3799 per call [192120, 189445, 193633, 194419, 193725, 193731, 194294, 226374, 225834, 226924, 225460, 224642, 225701, 226012, 227312, 225752, 226159, 226254, 226464, 226291, 227023, 226288, 225145, 225636]
+PASS branch_heavy_1_10_0 9105 committed instructions, 32 final GPRs, exit PC, a0 0x361
+PASS branch_heavy_1_6_0 9105 committed instructions, 32 final GPRs, exit PC, a0 0x361
+PASS branch_heavy_1_10_1 9105 committed instructions, 32 final GPRs, exit PC, a0 0x361
+PASS branch_heavy_1_6_1 9105 committed instructions, 32 final GPRs, exit PC, a0 0x361
+PASS compute_heavy_1_10_0 12227 committed instructions, 32 final GPRs, exit PC, a0 0xe466f391
+PASS compute_heavy_1_6_0 12227 committed instructions, 32 final GPRs, exit PC, a0 0xe466f391
+PASS compute_heavy_1_10_1 12227 committed instructions, 32 final GPRs, exit PC, a0 0xe466f391
+PASS compute_heavy_1_6_1 12227 committed instructions, 32 final GPRs, exit PC, a0 0xe466f391
+PASS sort_1_10_0 219817 committed instructions, 32 final GPRs, exit PC, a0 0x5059
+PASS sort_1_6_0 219817 committed instructions, 32 final GPRs, exit PC, a0 0x5059
+PASS sort_1_10_1 219817 committed instructions, 32 final GPRs, exit PC, a0 0x5059
+PASS sort_1_6_1 219817 committed instructions, 32 final GPRs, exit PC, a0 0x5059
+PASS branch_heavy_24_10_0 189177 committed instructions, 32 final GPRs, exit PC, a0 0x361
+PASS branch_heavy_24_6_0 189177 committed instructions, 32 final GPRs, exit PC, a0 0x361
+PASS branch_heavy_24_10_1 189177 committed instructions, 32 final GPRs, exit PC, a0 0x361
+PASS branch_heavy_24_6_1 189177 committed instructions, 32 final GPRs, exit PC, a0 0x361
+PASS compute_heavy_24_10_0 264105 committed instructions, 32 final GPRs, exit PC, a0 0xe466f391
+PASS compute_heavy_24_6_0 264105 committed instructions, 32 final GPRs, exit PC, a0 0xe466f391
+PASS compute_heavy_24_10_1 264105 committed instructions, 32 final GPRs, exit PC, a0 0xe466f391
+PASS compute_heavy_24_6_1 264105 committed instructions, 32 final GPRs, exit PC, a0 0xe466f391
+PASS sort_24_10_0 5246265 committed instructions, 32 final GPRs, exit PC, a0 0x5059
+PASS sort_24_6_0 5246265 committed instructions, 32 final GPRs, exit PC, a0 0x5059
+PASS sort_24_10_1 5246265 committed instructions, 32 final GPRs, exit PC, a0 0x5059
+PASS sort_24_6_1 5246265 committed instructions, 32 final GPRs, exit PC, a0 0x5059
+Reproduced both data sets.
+adaptive 5100604 5196710 +1.884%
+fixed-empty 4608298 4555575 -1.144%
+fixed-455 4708470 4642629 -1.398%
+fixed-512 4618204 4558958 -1.283%
+fixed-512_452 4713153 4656883 -1.194%
+fixed-512_452_455 5475295 5428419 -0.856%
+Reproduced all memory controls.

@@ -1,0 +1,23 @@
+sort_6_native    5,196,710 cycles, 68,696 branch recoveries, 455 requests=1, writes=1, forced=none
+sort_6_suppress  4,649,231 cycles, 66,403 branch recoveries, 455 requests=3, writes=0, forced=none
+sort_6_at8       5,200,162 cycles, 68,770 branch recoveries, 455 requests=0, writes=1, forced=[(1353157, 1531067, 455)]
+sort_6_at12      5,065,029 cycles, 68,087 branch recoveries, 455 requests=1, writes=1, forced=[(2128472, 2405231, 455)]
+sort_10_native   5,100,604 cycles, 71,575 branch recoveries, 455 requests=1, writes=1, forced=none
+sort_10_suppress 4,699,000 cycles, 69,888 branch recoveries, 455 requests=1, writes=0, forced=none
+sort_10_at8      5,240,676 cycles, 72,543 branch recoveries, 455 requests=0, writes=1, forced=[(1366772, 1531068, 455)]
+sort_10_at12     5,109,095 cycles, 71,736 branch recoveries, 455 requests=0, writes=1, forced=[(2150828, 2405231, 455)]
+h6 at8 minus at12: +135,133 cycles, calls 8-11 +129,505, elsewhere +5,628
+h10 at8 minus at12: +131,581 cycles, calls 8-11 +129,004, elsewhere +2,577
+h6 native minus h10 native: +96,106 cycles (+1.8842%)
+h6 suppress minus h10 suppress: -49,769 cycles (-1.0591%)
+h6 at8 minus h10 at8: -40,514 cycles (-0.7731%)
+h6 at12 minus h10 at12: -44,066 cycles (-0.8625%)
+h6 at8 minus h10 at12: +91,067 cycles (+1.7824%)
+h6 at12 minus h10 at8: -175,647 cycles (-3.3516%)
+Summary matched 8 runs and 192 windows
+h6 MDT 512 after 12,724 retirements: 0 candidate loads, 0 same-address pairs
+h6 MDT 452 after 438,962 retirements: 6 candidate loads, 6 same-address pairs including 0x1724@+7 to load@+19 (0x8001fef4), 0x1730@+10 to load@+27 (0x8001fef0), 0x1724@+24 to load@+41 (0x8001fef8), 0x1724@+7 to load@+49 (0x8001fef4), 0x1730@+32 to load@+49 (0x8001fef4), 0x1724@+46 to load@+63 (0x8001fefc)
+h6 MDT 455 after 1,531,667 retirements: 3 candidate loads, 2 same-address pairs including 0x1724@+7 to load@+22 (0x8001fef4), 0x1724@+24 to load@+44 (0x8001fef8)
+h10 MDT 512 after 198,847 retirements: 0 candidate loads, 0 same-address pairs
+h10 MDT 452 after 591,508 retirements: 6 candidate loads, 5 same-address pairs including 0x1730@+5 to load@+14 (0x8001fef4), 0x1724@+19 to load@+39 (0x8001fef8), 0x1730@+5 to load@+47 (0x8001fef4), 0x1724@+27 to load@+47 (0x8001fef4), 0x1730@+30 to load@+55 (0x8001fef0)
+h10 MDT 455 after 2,449,778 retirements: 3 candidate loads, 2 same-address pairs including 0x1730@+24 to load@+36 (0x8001fef8), 0x1724@+7 to load@+44 (0x8001fef4)

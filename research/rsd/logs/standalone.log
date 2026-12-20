@@ -1,0 +1,78 @@
+sort
+PASS
+Num of I$ misses:        112
+Num of D$ load misses:         31
+Num of D$ store misses:         66
+Num of memory dependency prediction misses:          2
+Num of store-load-forwarding misses:          0
+Num of branch prediction misses:      69888
+Num of branch prediction misses detected on decode:        448
+Num of committed RISC-V-ops:              5246265
+Num of committed micro-ops:              5246265
+Elapsed cycles: 4699000
+Simulation result: pc_goal
+edn
+PASS
+Num of I$ misses:        342
+Num of D$ load misses:        478
+Num of D$ store misses:        620
+Num of memory dependency prediction misses:          5
+Num of store-load-forwarding misses:          0
+Num of branch prediction misses:        722
+Num of branch prediction misses detected on decode:         47
+Num of committed RISC-V-ops:               250566
+Num of committed micro-ops:               250566
+Elapsed cycles: 172091
+Simulation result: pc_goal
+matmult-int
+PASS
+Num of I$ misses:        179
+Num of D$ load misses:       1931
+Num of D$ store misses:       3326
+Num of memory dependency prediction misses:          0
+Num of store-load-forwarding misses:          0
+Num of branch prediction misses:       1337
+Num of branch prediction misses detected on decode:         47
+Num of committed RISC-V-ops:               294636
+Num of committed micro-ops:               294636
+Elapsed cycles: 260694
+Simulation result: pc_goal
+statemate
+PASS
+Num of I$ misses:        412
+Num of D$ load misses:         31
+Num of D$ store misses:         76
+Num of memory dependency prediction misses:          0
+Num of store-load-forwarding misses:          0
+Num of branch prediction misses:        751
+Num of branch prediction misses detected on decode:        218
+Num of committed RISC-V-ops:               171964
+Num of committed micro-ops:               171964
+Elapsed cycles: 124750
+Simulation result: pc_goal
+sglib-combined
+PASS
+Num of I$ misses:        867
+Num of D$ load misses:        681
+Num of D$ store misses:       1880
+Num of memory dependency prediction misses:         18
+Num of store-load-forwarding misses:          0
+Num of branch prediction misses:      13404
+Num of branch prediction misses detected on decode:      11688
+Num of committed RISC-V-ops:               203753
+Num of committed micro-ops:               203753
+Elapsed cycles: 405887
+Simulation result: pc_goal
+huffbench
+PASS
+Num of I$ misses:        443
+Num of D$ load misses:        566
+Num of D$ store misses:       2462
+Num of memory dependency prediction misses:          5
+Num of store-load-forwarding misses:          0
+Num of branch prediction misses:       9787
+Num of branch prediction misses detected on decode:       3150
+Num of committed RISC-V-ops:               246968
+Num of committed micro-ops:               246968
+Elapsed cycles: 377771
+Simulation result: pc_goal
