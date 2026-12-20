@@ -1,0 +1,12 @@
+# E13 · Competing explanations and external validation
+
+Registered before any E13 simulations. The original selective gate is a negative result. The question now is whether changing **which branch predictor wins** through memory scheduling extends beyond RSD's permanent bit, and whether any benefit survives a more precise predictor. Rebuild RSD, use the original five images, new programs frozen in holdout/SELECTION.md, and the 24-call sort as a separate positive control. No input or offset tuning.
+
+Cross PC-only, 6-bit and 10-bit gshare, and the corrected tagged branch predictor with the following policies. Keep fault detection and recovery active.
+
+* Native, fixed empty, sweeping, and E8 selective. The first three guard against misleading specific mechanisms. Compare selective and native again on previously unseen workloads.
+* Wait for all outstanding unissued stores on every load. This is an extreme diagnostic.
+* Defer learning until the store commits. Reject store requests from discarded paths via active-list identity. This may also delay useful training and does not remove conflicts involving a surviving store and a discarded load.
+* At dispatch compare a 64-entry table of tagged load PCs with a version that restricts ordering to in-flight stores matching the last conflicting store PC. Both use the same table capacity, training and lookup timing. Also compare selective gate versus no gate on the pair predictor. This model can evict entries. It does not merge transitive Store Sets or model hardware delays.
+
+Use cycles for identical binary and work as the primary metric. Record training requests, writes, older-store masks and recoveries. Count repeated calls and variant policies separately from independent workloads. For histories A,B report the relative gap cycles(A)/cycles(B) − 1. Subtract gaps under different memory policies in percentage points to measure interaction. Report every primary six versus ten sign change including tiny ones. Also report tagged versus ten, PC versus ten and full rankings. Flag reversals with both margins at least 1% to screen out trivial differences. For practical significance seek at least a 1% cycle reduction on multiple independent unseen programs against competitive controls and a positive across-program effect, with hardware cost and second-platform validation still required before a publication claim. This is an engineering screen, not a statistical significance threshold.
