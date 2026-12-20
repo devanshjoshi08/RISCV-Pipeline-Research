@@ -16,3 +16,9 @@ A general mechanism requires effects on independent programs, inputs and a secon
 ## Evidence organization
 
 The dashboard records decisions. The preliminary folder is an archived copy of the 19 December experiment. Reproduction logs, experiments, independent audit, literature and workloads have separate directories. Use scratch builds outside the repository. Never overwrite the archive, push changes or start manuscript drafting during exploration.
+
+## Extension before seeing E1 or E3 results
+
+- E4. Carry all five E2 workloads into the PC-only and tagged controls. Run all four predictors with native and periodically cleared memory dependence state. Use complete program time as primary and also record call windows. Geometric means are descriptive and workload-weighted equally. Include both gshare histories in every report.
+- E5. Test whether the native sorting reversal and its sensitivity to aging survive a change in input. Four preselected 32-bit starting seeds are 0x12345678, 0x31415926, 0x9e3779b9 and 0x27182818. Keep addresses, binary layout, call count (24) and algorithm constant. Change only the two immediate fields generating the seed. Run both history lengths with native and clearing controls. Judge consistency over all four seeds. These are robustness checks on a single algorithm, never four independent applications.
+- Clearing baseline. A rotating maintenance counter clears one of 1,024 flags every 64 cycles on idle write slots. A conflicting real update skips that clear. This design removes indefinite retention for many entries, with no absolute expiration guarantee. It is a control and has not been tuned. The tagged control is a simplified test of history diversity, with three short tagged histories and idealized training. It is not full TAGE.
