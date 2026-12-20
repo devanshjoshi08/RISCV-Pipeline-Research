@@ -1,0 +1,30 @@
+direct1 353f431397ff4d2f2135d129b8af434c838f526cbb73dba038eecefaeda21d2b SAT verified
+ABC: WireLoad = "none"  Gates =    116 ( 15.5 %)   Cap =  2.8 ff (  4.7 %)   Area =      156.41 ( 86.2 %)   Delay =   234.26 ps  ( 80.2 %)
+ABC: Start-point = pi4 (\en0).  End-point = po4 (\q [3]).
+ABC: WireLoad = "none"  Gates =    222 ( 13.1 %)   Cap =  4.6 ff (  6.9 %)   Area =      297.39 ( 82.0 %)   Delay =   537.74 ps  ( 45.5 %)
+ABC: Start-point = pi20 (\h [10]).  End-point = po0 (\s1 [23]).
+direct2 8be315c32738d60a3b89e88a8cb8374dc7d28f40c040aff4ec90bdf17f3ec22b SAT verified
+ABC: WireLoad = "none"  Gates =    116 ( 15.5 %)   Cap =  2.8 ff (  4.7 %)   Area =      156.41 ( 86.2 %)   Delay =   234.26 ps  ( 80.2 %)
+ABC: Start-point = pi4 (\en0).  End-point = po4 (\q [3]).
+ABC: WireLoad = "none"  Gates =    206 ( 10.7 %)   Cap =  4.7 ff (  6.9 %)   Area =      291.54 ( 83.0 %)   Delay =   514.00 ps  ( 36.9 %)
+ABC: Start-point = pi20 (\h [12]).  End-point = po0 (\s0 [29]).
+direct3 29b7a481f9f32463bdc5024a13e46e885f3cc34828f6d25e23a0cf50004abe1c SAT verified
+ABC: WireLoad = "none"  Gates =    274 ( 12.8 %)   Cap =  4.2 ff (  2.7 %)   Area =      327.18 ( 90.5 %)   Delay =   522.30 ps  ( 30.3 %)
+ABC: Start-point = pi26 (\h [19]).  End-point = po24 (\s00 [28]).
+ABC: WireLoad = "none"  Gates =    116 ( 15.5 %)   Cap =  2.8 ff (  4.7 %)   Area =      156.41 ( 86.2 %)   Delay =   234.26 ps  ( 80.2 %)
+ABC: Start-point = pi4 (\en0).  End-point = po4 (\q [3]).
+direct4 81bfb6ee442b4d9b24b4f3e8a0689af7ff0393ab48ae05a43a3ac0e52f480f45 SAT verified
+ABC: WireLoad = "none"  Gates =    212 (  9.4 %)   Cap =  4.3 ff (  3.6 %)   Area =      243.92 ( 88.7 %)   Delay =   437.08 ps  ( 42.5 %)
+ABC: Start-point = pi2 (\h [1]).  End-point = po0 (\prefix$func$split30.sv:73$222.$result [7]).
+ABC: WireLoad = "none"  Gates =    116 ( 15.5 %)   Cap =  2.8 ff (  4.7 %)   Area =      156.41 ( 86.2 %)   Delay =   234.26 ps  ( 80.2 %)
+ABC: Start-point = pi4 (\en0).  End-point = po4 (\q [3]).
+direct5 23c78d0f92bdc5a91e16027dd3ba8a170e21cc47be2234883ee24478222fd9b2 SAT verified
+ABC: WireLoad = "none"  Gates =    116 ( 15.5 %)   Cap =  2.8 ff (  4.7 %)   Area =      156.41 ( 86.2 %)   Delay =   234.26 ps  ( 80.2 %)
+ABC: Start-point = pi4 (\en0).  End-point = po4 (\q [3]).
+ABC: WireLoad = "none"  Gates =    220 ( 10.0 %)   Cap =  4.5 ff (  4.7 %)   Area =      266.53 ( 85.9 %)   Delay =   430.92 ps  ( 30.5 %)
+ABC: Start-point = pi24 (\h [11]).  End-point = po11 (\prefix$func$split30.sv:73$222.$result [5]).
+direct6 5f777dd6332bed307cfdfbde1ef78fbd18fa7bcc610ec7ff1f244b6cfdc23671 SAT verified
+ABC: WireLoad = "none"  Gates =    203 ( 12.3 %)   Cap =  4.6 ff (  7.2 %)   Area =      251.90 ( 80.3 %)   Delay =   398.77 ps  ( 48.3 %)
+ABC: Start-point = pi4 (\h [1]).  End-point = po20 (\s0 [23]).
+ABC: WireLoad = "none"  Gates =    116 ( 15.5 %)   Cap =  2.8 ff (  4.7 %)   Area =      156.41 ( 86.2 %)   Delay =   234.26 ps  ( 80.2 %)
+ABC: Start-point = pi4 (\en0).  End-point = po4 (\q [3]).

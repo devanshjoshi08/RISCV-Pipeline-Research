@@ -1,0 +1,18 @@
+434d88daa872a7ef437967d3b879147faf787b3ca08f7e4b44ed906d2576a8d7  ../e23/phase.hpp
+d7d414bbe2919ac935d5b4a03d19a9fe15960148b56764c2f349233701a68ec0  ../synthesis/phase.svh
+ceec937a0a613dd66de420181ab423a5dfedde0b8409732478a68299a9fc0c70  exhaust.cpp
+5ac1924ce0be4cc680bdbb64d031d224a2eecf440905d2fe8c0bf6e13b51aa28  invariant.sv
+Apple clang version 21.0.0 (clang-2100.1.1.101)
+PASS raw=1073740800 short=512 full=512 states=1073741824 transitions=2147483648
+Yosys 0.72 (git sha1 fef57373c, Release, Clang /workspace/YoWASP/yosys/wasi-sdk-33.0-x86_64-linux/share/cmake/../..//bin/clang++ 22.1.0)
+invariant
+Solving problem with 17608 variables and 47029 clauses..
+SAT proof finished - no model found: SUCCESS!
+mutate
+Solving problem with 17740 variables and 47361 clauses..
+SAT proof finished - model found: FAIL!
+  \actual           181753173   ad55555                                                                                                                                   001010110101010101010101010101
+  \expected         177558869   a955555                                                                                                                                   001010100101010101010101010101
+  \h                178956970   aaaaaaa                                                                                                                                   001010101010101010101010101010
+  \past                    --        --    1001100110011001100110011001000110011100011001100011000100110011001001100111100001001100101100100100110010001100110001000100011001010101010101010101010101010
+  \y                        1         1                                                                                                                                                                1

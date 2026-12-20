@@ -1,0 +1,9 @@
+program,single_body,repetitions,status,error
+bubblesort,46082,9,PASS,
+ctl-stack,6714,60,PASS,
+cover,583,686,PASS,
+duff,642,623,PASS,
+expint,1203,333,PASS,
+recursion,1427,280,PASS,
+stringsearch1,,,FAIL,"CalledProcessError(1, ('riscv64-elf-gcc', '-std=gnu11', '-O2', '-fwrapv', '-ffreestanding', '-fno-builtin', '-fno-lto', '-nostdlib', '-fno-stack-protector', '-mstrict-align', '-mabi=ilp32', '-march=rv32im_zicsr_zifencei', '-I.', 'start.o', 'rsd-loader.o', PosixPath('/private/tmp/rsd-unseen-e23/first/stringsearch1_driver.c'), 'stringsearch1.c', 'fast.fwd.inc.c', 'fast.rev.d12.c', 'runtime.o', 'ascii.o', '/opt/homebrew/Cellar/riscv64-elf-gcc/16.2.0/lib/gcc/riscv64-elf/16.2.0/rv32im/ilp32/libgcc.a', '-L', PosixPath('/private/tmp/rsd-unseen-e23/stock-src/Processor/Src/Verification/TestCode'), '-T', PosixPath('/private/tmp/rsd-unseen-e23/stock-src/Processor/Src/Verification/TestCode/rsd-ld.script'), '-o', 'stringsearch1.elf'))"
+qrduino,560578,1,PASS,

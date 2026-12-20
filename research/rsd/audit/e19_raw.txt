@@ -1,0 +1,17 @@
+HH HG GH GG are direction errors. First letter selects the run, second selects the replayed policy.
+program HH HG GH GG HH-HG GH-GG HG-GG_changed_history HG-GG_same_history HG_btb_help HG_btb_hurt H_only G_only
+depthconv 79 79 78 78 0 0 4 -3 23 7 13 12
+edn 720 722 723 723 -2 0 -1 0 19 22 6 9
+huffbench 7407 9702 7527 10080 -2295 -2553 -435 57 426 30 3451 6124
+matmult-int 1329 1333 1329 1333 -4 -4 0 0 20 12 0 4
+nsichneu 3924 3985 3921 3982 -61 -61 0 3 2800 2945 90 148
+picojpeg 3234 4575 3330 5122 -1341 -1792 -506 -41 362 129 1015 2903
+sglib-combined 7072 10092 6811 10475 -3020 -3664 -451 68 1312 54 3312 6715
+slre 2147 3348 2295 3714 -1201 -1419 -349 -17 1201 41 1003 2570
+statemate 569 570 569 570 -1 -1 0 0 49 26 0 1
+tarfind 410 481 428 504 -71 -76 -27 4 39 14 37 131
+ud 3053 3164 2688 2456 -111 232 577 131 158 17 1986 1389
+ud hybrid minus global at leading sites 0x1810 +160 0x1a20 +97 0x1a28 +85
+Passed 33 jobs, 1296441 conditional retirements, 1337527 services, 1295 E18 sites.
+E19 service keys with different component pairs if writes precede reads on their edge 403
+All raw logs matched the packed records, E17 controls, final registers and RV32 ordinal traces.

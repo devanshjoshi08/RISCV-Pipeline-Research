@@ -1,0 +1,5 @@
+# Compiler sensitivity, E23
+
+Frozen before building the alternative images, 20 December 2026, after the original eight-program measurements. Repeat all eight [transfer kernels](../unseen/SELECTION.md) using the same GCC and RV32 options with -Os in place of -O2. Size-oriented optimization offers a realistic alternative for embedded targets. Change no other flags, inputs or invocation counts. This changes compiler decisions and placement together. It supplies eight paired compiler perturbations of existing workloads.
+
+Use fresh references and one-bit fault checks. Compare ct30 versus ct31 with [the E23 build](../e23/build.sh) and [the E22 runner](../e22/run.py) on each image. Reuse the recorded original [O2 summaries](../e23/unseen23.csv). Validate hashes, registers, instruction totals and branch counts. Preserve every integration or validation failure. Report paired cycle ratios within each image, then equal-weight geometric mean across the eight kernels. Report direction misses per thousand retired instructions and changes per kernel. No input exclusion, tuning or claim about frequency.

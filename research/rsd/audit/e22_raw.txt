@@ -1,0 +1,38 @@
+Generated RSD and model sources checked. The compiled lane reads precede service calls.
+anchors 33 of 33 verified. Peak occupancy 4 pending 0 DPI reads 0 updates 0
+primary 90 of 90 verified. Peak occupancy 5 pending 0 DPI reads 56394108 updates 4336981
+primary development ct5 vs ct0 cycles -1.6884% wins/ties/losses 6 0 5 leave-one-out -1.9252% -1.0186% net direction errors -2021
+primary development ct5 vs ct30 cycles -3.5728% wins/ties/losses 6 0 5 leave-one-out -4.9363% +1.1343% net direction errors +1507
+primary extended ct5 vs ct0 cycles +0.9656% wins/ties/losses 2 0 5 leave-one-out +0.1335% +1.5620% net direction errors +1450
+primary extended ct5 vs ct30 cycles +5.1862% wins/ties/losses 2 0 5 leave-one-out +2.5846% +6.1943% net direction errors +6826
+primary all ct5 vs ct0 cycles -0.6647% wins/ties/losses 8 0 10 leave-one-out -1.0492% -0.2063% net direction errors -571
+primary all ct5 vs ct30 cycles -0.2567% wins/ties/losses 8 0 10 leave-one-out -1.4429% +2.7835% net direction errors +8333
+primary without-matmult ct5 vs ct0 cycles -0.3049% wins/ties/losses 7 0 10 leave-one-out -0.6924% +0.2066% net direction errors +643
+primary without-matmult ct5 vs ct30 cycles +2.7835% wins/ties/losses 7 0 10 leave-one-out +1.6757% +3.1184% net direction errors +8328
+matmult0 3 of 3 verified. Peak occupancy 2 pending 0 DPI reads 1498368 updates 141887
+matmult64681 3 of 3 verified. Peak occupancy 2 pending 0 DPI reads 2442538 updates 141873
+sweep 54 of 54 verified. Peak occupancy 4 pending 0 DPI reads 33307782 updates 2601470
+sweep development ct5 vs ct0 cycles -1.7593% wins/ties/losses 7 0 4 leave-one-out -2.1458% -1.0971% net direction errors -2048
+sweep development ct5 vs ct30 cycles +0.3723% wins/ties/losses 6 0 5 leave-one-out -0.5590% +0.8987% net direction errors +1250
+sweep extended ct5 vs ct0 cycles +0.8169% wins/ties/losses 2 0 5 leave-one-out -0.0385% +1.5057% net direction errors +1339
+sweep extended ct5 vs ct30 cycles +4.9240% wins/ties/losses 2 0 5 leave-one-out +2.2863% +6.1171% net direction errors +6540
+sweep all ct5 vs ct0 cycles -0.7654% wins/ties/losses 9 0 9 leave-one-out -1.1554% -0.3134% net direction errors -709
+sweep all ct5 vs ct30 cycles +2.1185% wins/ties/losses 8 0 10 leave-one-out +1.0437% +2.5371% net direction errors +7790
+sweep without-matmult ct5 vs ct0 cycles -0.4119% wins/ties/losses 8 0 9 leave-one-out -0.8056% +0.0923% net direction errors +505
+sweep without-matmult ct5 vs ct30 cycles +2.5371% wins/ties/losses 7 0 10 leave-one-out +1.4168% +2.8714% net direction errors +7814
+controls 88 of 88 verified. Peak occupancy 5 pending 0 DPI reads 53717280 updates 3554080
+alternate 126 of 126 verified. Peak occupancy 6 pending 0 DPI reads 46361176 updates 3483120
+Matmult-int events use one-based physical edges, retired count, MDT index and write injection flag.
+primary ct0 cycles 261105 errors 1338 requests [] writes [] clears 0
+primary ct5 cycles 243907 errors 124 requests [] writes [] clears 0
+primary ct30 cycles 407390 errors 119 requests [(72817, 64681, 454)] writes [(72817, 64681, 454, 0)] clears 0
+matmult0 ct0 cycles 261105 errors 1338 requests [] writes [] clears 0
+matmult0 ct5 cycles 243907 errors 124 requests [] writes [] clears 0
+matmult0 ct30 cycles 244172 errors 136 requests [(72817, 64681, 454)] writes [] clears 0
+matmult64681 ct0 cycles 406711 errors 1337 requests [] writes [(73904, 64681, 454, 1)] clears 0
+matmult64681 ct5 cycles 407168 errors 108 requests [] writes [(72817, 64681, 454, 1)] clears 0
+matmult64681 ct30 cycles 407390 errors 119 requests [(72817, 64681, 454)] writes [(72816, 64681, 454, 1)] clears 0
+sweep ct0 cycles 261105 errors 1338 requests [] writes [] clears 4079
+sweep ct5 cycles 243907 errors 124 requests [] writes [] clears 3811
+sweep ct30 cycles 256051 errors 148 requests [(72817, 64681, 454)] writes [(72817, 64681, 454, 0)] clears 4000
+Passed 397 raw RSD jobs.

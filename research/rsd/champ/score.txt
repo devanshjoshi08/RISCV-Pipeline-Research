@@ -1,0 +1,88 @@
+delay 0 mode 1 errors 156848 154145 delta -2703 MPKI change -0.05406 relative change -1.7233%
+wins 5 ties 11 losses 4 excl. largest win -1036
+600.perlbench_s 29
+602.gcc_s 0
+603.bwaves_s 0
+605.mcf_s 6
+607.cactuBSSN_s 0
+619.lbm_s 18
+620.omnetpp_s 0
+621.wrf_s 0
+623.xalancbmk_s -204
+625.x264_s 0
+627.cam4_s -496
+628.pop2_s -1667
+631.deepsjeng_s 329
+638.imagick_s 0
+641.leela_s -195
+644.nab_s 0
+648.exchange2_s 0
+649.fotonik3d_s 0
+654.roms_s 0
+657.xz_s -523
+delay 0 mode 3 errors 156848 155817 delta -1031 MPKI change -0.02062 relative change -0.6573%
+wins 3 ties 12 losses 5 excl. largest win 572
+600.perlbench_s 73
+602.gcc_s 0
+603.bwaves_s 0
+605.mcf_s -1
+607.cactuBSSN_s 0
+619.lbm_s 17
+620.omnetpp_s 0
+621.wrf_s 0
+623.xalancbmk_s 109
+625.x264_s 0
+627.cam4_s 99
+628.pop2_s -1603
+631.deepsjeng_s 276
+638.imagick_s 0
+641.leela_s -1
+644.nab_s 0
+648.exchange2_s 0
+649.fotonik3d_s 0
+654.roms_s 0
+657.xz_s 0
+delay 16 mode 1 errors 158587 155929 delta -2658 MPKI change -0.05316 relative change -1.6761%
+wins 5 ties 11 losses 4 excl. largest win -1016
+600.perlbench_s 41
+602.gcc_s 0
+603.bwaves_s 0
+605.mcf_s 5
+607.cactuBSSN_s 0
+619.lbm_s 18
+620.omnetpp_s 0
+621.wrf_s 0
+623.xalancbmk_s -241
+625.x264_s 0
+627.cam4_s -500
+628.pop2_s -1642
+631.deepsjeng_s 317
+638.imagick_s 0
+641.leela_s -133
+644.nab_s 0
+648.exchange2_s 0
+649.fotonik3d_s 0
+654.roms_s 0
+657.xz_s -523
+delay 16 mode 3 errors 158587 157537 delta -1050 MPKI change -0.021 relative change -0.6621%
+wins 3 ties 12 losses 5 excl. largest win 533
+600.perlbench_s 80
+602.gcc_s 0
+603.bwaves_s 0
+605.mcf_s -1
+607.cactuBSSN_s 0
+619.lbm_s 17
+620.omnetpp_s 0
+621.wrf_s 0
+623.xalancbmk_s 100
+625.x264_s 0
+627.cam4_s 97
+628.pop2_s -1583
+631.deepsjeng_s 241
+638.imagick_s 0
+641.leela_s -1
+644.nab_s 0
+648.exchange2_s 0
+649.fotonik3d_s 0
+654.roms_s 0
+657.xz_s 0

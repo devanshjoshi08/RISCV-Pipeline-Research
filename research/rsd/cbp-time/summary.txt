@@ -1,0 +1,26 @@
+| Prefix | Raw 30 | Phase | No age | Age keys |
+|---|---:|---:|---:|---:|
+| int | 1,074,532 / 13,538 | 1,076,561 / 13,481 | 1,078,169 / 13,678 | 26,234 |
+| fp | 454,193 / 6,829 | 454,630 / 6,819 | 453,430 / 6,880 | 28,668 |
+| media | 488,736 / 11,067 | 488,655 / 11,018 | 488,037 / 11,028 | 1,005 |
+| compress | 859,138 / 10,754 | 860,673 / 10,853 | 859,583 / 10,874 | 1,147 |
+| infra | 527,515 / 8,090 | 528,089 / 8,056 | 529,852 / 8,125 | 1,392 |
+| web | 1,293,019 / 20,819 | 1,277,684 / 20,539 | 1,293,591 / 20,815 | 26,814 |
+
+Mode 30 totals 4,697,133 cycles and 71,097 misses (5.92475 MPKI)
+Mode 31 totals 4,686,292 cycles and 70,766 misses (5.89717 MPKI)
+Mode 32 totals 4,702,662 cycles and 71,400 misses (5.95000 MPKI)
+31 vs 30 geomean -0.10621% cycles, 2/0/4 wins/ties/losses, leave-one-out -0.16511% to +0.11116%, errors -331 (-235 on changed keys and -96 on equal keys)
+31 vs 32 geomean -0.20018% cycles, 3/0/3 wins/ties/losses, leave-one-out -0.29288% to +0.00701%, errors -634 (-278 on changed keys and -356 on equal keys)
+32 vs 30 geomean +0.09416% cycles, 2/0/4 wins/ties/losses, leave-one-out +0.02453% to +0.14667%, errors +303 (-2 on changed keys and +305 on equal keys)
+full_conditional 1700520
+conditional 1453165
+age_active 85260
+changed_vs_raw 101110
+pending 2 39
+peak 36 512
+min_delay 11 11
+max_delay 451 43830
+reversals 28093 183375
+same_cycle_after_write 44735 243587
+tail_cycles 14 183

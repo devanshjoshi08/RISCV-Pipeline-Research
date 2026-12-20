@@ -1,0 +1,9 @@
+a 350229 instructions 110994 conditionals 51900 sign tests 1 sign transitions per call
+b 350229 instructions 110994 conditionals 51900 sign tests 46 sign transitions per call
+Common branch prefix 1502
+Age differences 381 short differences 12 at [('0x1680', 133), ('0x18b8', 133), ('0x1670', 127)]
+Age differences 381 short differences 12 at [('0x1680', 133), ('0x18b8', 133), ('0x1670', 127)]
+RTL pair B changed histories [('0x1780', 37638), ('0x1778', 19161), ('0x1790', 18555), ('0x1798', 3803), ('0x16b0', 351), ('0x1680', 134), ('0x18b8', 134), ('0x1670', 127)] after divergence [('0x1780', 37638), ('0x1778', 19161), ('0x1790', 18555), ('0x1798', 3803), ('0x16b0', 351)]
+RTL pair B after divergent signs {'unequal_decoded': 79290, 'matching_suffix': 90, 'active_age': 0, 'changed_predictions_at_suffix': 4, 'changed_predictions_at_age': 0, 'net_errors_at_age': 0, 'net_errors_at_suffix': 2}
+RTL pair B corrected/regressed 7368 7713 net errors at changed histories 297
+RTL pair B prediction changes [('0x1780', 12926), ('0x1790', 1012), ('0x1778', 956), ('0x1798', 186), ('0x16b0', 1)] net additional errors [('0x1780', 390), ('0x1778', 42), ('0x16b0', -1), ('0x1798', -22), ('0x1790', -64)]

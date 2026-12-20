@@ -1,0 +1,13 @@
+read_slang --top CompactDirection -j 1 Table.sv
+hierarchy -check -top CompactDirection
+proc
+check -assert
+stat
+synth -top CompactDirection -noabc
+check -assert
+dfflibmap -liberty cells.lib
+abc -liberty cells.lib -constr constraints
+clean
+stat -liberty cells.lib
+write_json table.json
+write_verilog -noattr table.v

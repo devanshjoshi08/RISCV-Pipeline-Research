@@ -1,0 +1,70 @@
+ahead.sv b3aa9cd3958124ac3f5cf6c08132e7067011a1376d7abc1e44bcc99db1948d49
+miter.sv 042ba17d587353ebf7ef770741123e134410a103a706ee74ea7e71c58ea8f584
+phase.svh d7d414bbe2919ac935d5b4a03d19a9fe15960148b56764c2f349233701a68ec0
+advance.svh 82e04cba525e659fd01c94e36823ae3a91814b30c0fee429b14cc5bcd8738c60
+
+raw10_serial SAT verified netlist 025bcc7c10770a465836db19d8c0d179e48d29f29b3111b598eadb3c66c274ad
+ABC: WireLoad = "none"  Gates =     28 ( 14.3 %)   Cap =  3.3 ff (  3.8 %)   Area =       42.56 ( 92.9 %)   Delay =   161.64 ps  ( 71.4 %)
+ABC: Start-point = pi2 (\en0).  End-point = po4 (\q [3]).
+
+raw10_early SAT verified netlist 819a142c592764d16796defbb816b235811bd4d0de7dba0122d5e25f2f2b0c94
+ABC: WireLoad = "none"  Gates =     44 ( 13.6 %)   Cap =  3.0 ff (  8.6 %)   Area =       63.31 ( 81.8 %)   Delay =   205.60 ps  ( 70.5 %)
+ABC: Start-point = pi4 (\en0).  End-point = po0 (\q [9]).
+
+modulo4_serial SAT verified netlist 164ba2930ba4922e375cf5bacfedfc6e5534789ab4889175d2a5582a85fabbb9
+ABC: WireLoad = "none"  Gates =     96 ( 10.4 %)   Cap =  4.6 ff (  9.8 %)   Area =      127.41 ( 78.1 %)   Delay =   449.45 ps  ( 26.0 %)
+ABC: Start-point = pi11 (\h [0]).  End-point = po0 (\q [9]).
+
+modulo4_early SAT verified netlist 646965b38cadc549d6a7abfeff54cf78f40ca41e95aa9278689778e821b255e6
+ABC: WireLoad = "none"  Gates =     44 ( 13.6 %)   Cap =  3.0 ff (  8.6 %)   Area =       63.31 ( 81.8 %)   Delay =   205.60 ps  ( 70.5 %)
+ABC: Start-point = pi4 (\en0).  End-point = po0 (\q [9]).
+ABC: WireLoad = "none"  Gates =     60 ( 23.3 %)   Cap =  4.5 ff (  5.6 %)   Area =       77.14 ( 85.0 %)   Delay =   285.88 ps  ( 21.7 %)
+ABC: Start-point = pi9 (\h [1]).  End-point = po14 (\s1 [8]).
+
+raw30_serial SAT verified netlist d8b746c5995aad36a14a2063f1b9f28ae739979e2e40f9a24dc17975189f75cc
+ABC: WireLoad = "none"  Gates =     74 ( 13.5 %)   Cap =  3.6 ff (  5.6 %)   Area =      128.21 ( 89.2 %)   Delay =   183.85 ps  ( 87.8 %)
+ABC: Start-point = pi2 (\en0).  End-point = po3 (\q [2]).
+
+raw30_early SAT verified netlist 0efb5c6540d1a0cefeb3f8d22636a90f0c6c4ab2dfa00f29975ea205558b565b
+ABC: WireLoad = "none"  Gates =    116 ( 15.5 %)   Cap =  2.8 ff (  4.7 %)   Area =      156.41 ( 86.2 %)   Delay =   234.26 ps  ( 80.2 %)
+ABC: Start-point = pi4 (\en0).  End-point = po4 (\q [3]).
+
+phase22_serial SAT verified netlist 818fc628547637270527073cc3edd4864ffd6c95bc525ce7de6b486905d61ea5
+ABC: WireLoad = "none"  Gates =    353 ( 11.9 %)   Cap =  4.0 ff (  2.6 %)   Area =      447.15 ( 90.1 %)   Delay =   940.39 ps  ( 23.8 %)
+ABC: Start-point = pi29 (\h [15]).  End-point = po0 (\q [29]).
+
+phase22_early SAT verified netlist 087ebc56cdb04249c3c3a31a7086b2a100c476d5a3f3a66ba691a4128e3e0c6f
+ABC: WireLoad = "none"  Gates =    287 ( 40.1 %)   Cap =  4.4 ff (  3.7 %)   Area =      322.13 ( 88.2 %)   Delay =   539.49 ps  ( 22.6 %)
+ABC: Start-point = pi18 (\h [15]).  End-point = po3 (\s1 [29]).
+ABC: WireLoad = "none"  Gates =    116 ( 15.5 %)   Cap =  2.8 ff (  4.7 %)   Area =      156.41 ( 86.2 %)   Delay =   234.26 ps  ( 80.2 %)
+ABC: Start-point = pi4 (\en0).  End-point = po4 (\q [3]).
+
+phase5_serial SAT verified netlist 904392c0ca4dea3ccf786cc5ec75f2c0fbef5f1c2db4044cc070dddea77e9ff2
+ABC: WireLoad = "none"  Gates =    171 ( 13.5 %)   Cap =  4.6 ff (  6.7 %)   Area =      226.63 ( 83.6 %)   Delay =   723.80 ps  ( 30.4 %)
+ABC: Start-point = pi1 (\h [2]).  End-point = po0 (\q [9]).
+
+phase5_early SAT verified netlist a6eff92dd72b15e562ecee04dae0bb5553f8bbfd064dafa4f0e0d3f3f74f7142
+ABC: WireLoad = "none"  Gates =    112 ( 19.6 %)   Cap =  5.0 ff (  5.8 %)   Area =      145.50 ( 85.7 %)   Delay =   433.79 ps  ( 33.9 %)
+ABC: Start-point = pi3 (\h [4]).  End-point = po4 (\s1 [9]).
+ABC: WireLoad = "none"  Gates =     44 ( 13.6 %)   Cap =  3.0 ff (  8.6 %)   Area =       63.31 ( 81.8 %)   Delay =   205.60 ps  ( 70.5 %)
+ABC: Start-point = pi4 (\en0).  End-point = po0 (\q [9]).
+
+phase6_serial SAT verified netlist e4f27d7df0e0d00ea37f75b2541cce4ab4029465917b9a869e8028b8f375d25a
+ABC: WireLoad = "none"  Gates =    137 ( 13.1 %)   Cap =  4.4 ff (  7.5 %)   Area =      176.62 ( 83.2 %)   Delay =   648.50 ps  ( 38.7 %)
+ABC: Start-point = pi1 (\h [3]).  End-point = po0 (\q [9]).
+
+phase6_early SAT verified netlist 67f9db9a340acab92318067b1e571d22d24a91e3bf462a85452ce3fb1a1feca0
+ABC: WireLoad = "none"  Gates =    102 ( 26.5 %)   Cap =  5.3 ff (  9.7 %)   Area =      135.13 ( 79.4 %)   Delay =   367.22 ps  ( 29.4 %)
+ABC: Start-point = pi3 (\h [5]).  End-point = po2 (\s1 [9]).
+ABC: WireLoad = "none"  Gates =     44 ( 13.6 %)   Cap =  3.0 ff (  8.6 %)   Area =       63.31 ( 81.8 %)   Delay =   205.60 ps  ( 70.5 %)
+ABC: Start-point = pi4 (\en0).  End-point = po0 (\q [9]).
+
+collapse22_serial SAT verified netlist 970fa8bd534e449ddb51fc800d7ba884c2195d591ab33725511d2f4d9a18d751
+ABC: WireLoad = "none"  Gates =    236 ( 14.0 %)   Cap =  4.1 ff (  5.3 %)   Area =      335.16 ( 84.7 %)   Delay =   944.51 ps  ( 22.9 %)
+ABC: Start-point = pi12 (\h [4]).  End-point = po0 (\q [29]).
+
+collapse22_early SAT verified netlist a6a1aa005bd029a2e6ee87de33940b1bad740179a8c64f6046f392bc97c91501
+ABC: WireLoad = "none"  Gates =    214 ( 53.3 %)   Cap =  4.4 ff (  3.7 %)   Area =      241.26 ( 87.4 %)   Delay =   499.92 ps  ( 17.8 %)
+ABC: Start-point = pi12 (\h [8]).  End-point = po0 (\s0 [29]).
+ABC: WireLoad = "none"  Gates =    116 ( 15.5 %)   Cap =  2.8 ff (  4.7 %)   Area =      156.41 ( 86.2 %)   Delay =   234.26 ps  ( 80.2 %)
+ABC: Start-point = pi4 (\en0).  End-point = po4 (\q [3]).

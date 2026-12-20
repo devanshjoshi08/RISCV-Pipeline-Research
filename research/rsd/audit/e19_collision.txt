@@ -1,0 +1,2 @@
+Matched E18 branch, error, disagreement and stale-vote counts for all 396 rows.
+Immediate chosen errors by mask 0 through 8 23712 21948 19451 19434 23296 21904 19477 19412 24063

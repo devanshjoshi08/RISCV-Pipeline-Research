@@ -1,0 +1,16 @@
+fast.fwd.inc.c: In function 'prep1':
+fast.fwd.inc.c:72:17: error: implicit declaration of function 'abort' [-Wimplicit-function-declaration]
+   72 |                 abort();
+      |                 ^~~~~
+fast.fwd.inc.c:54:1: note: 'abort' is defined in header '<stdlib.h>'; this is probably fixable by adding '#include <stdlib.h>'
+   53 | #include <stdlib.h>
+  +++ |+#include <stdlib.h>
+   54 | 
+fast.rev.d12.c: In function 'prep2':
+fast.rev.d12.c:76:17: error: implicit declaration of function 'abort' [-Wimplicit-function-declaration]
+   76 |                 abort();
+      |                 ^~~~~
+fast.rev.d12.c:43:1: note: 'abort' is defined in header '<stdlib.h>'; this is probably fixable by adding '#include <stdlib.h>'
+   42 | #include <stdlib.h>
+  +++ |+#include <stdlib.h>
+   43 | 

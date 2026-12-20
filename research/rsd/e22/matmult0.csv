@@ -1,0 +1,4 @@
+program,model,mode,sweep,cycles,instructions,branch_recoveries,decode_flushes,memory_recoveries,sha256,conditional,direction_miss,target_miss,jumps_before_goal,jump_miss_before_goal,unmatched,accepted,serviced,pending,peak,overflow,queued,provider_changed,provider_skipped,updates,disagreements,global_correct,reads,writes
+matmult-int,ct,0,0,261105,294636,1344,61,0,10ef0478c8e6c379143b41bc8cc84afd2b93765055296034b076a84d2712c3f7,47280,1338,0,34,6,0,47295,47295,0,2,0,343,0,0,0,0,0,522210,47295
+matmult-int,ct,5,0,243907,294636,136,55,0,10ef0478c8e6c379143b41bc8cc84afd2b93765055296034b076a84d2712c3f7,47280,124,0,34,10,0,47294,47294,0,2,0,378,0,0,0,0,0,487814,47294
+matmult-int,ct,30,0,244172,294636,144,47,1,10ef0478c8e6c379143b41bc8cc84afd2b93765055296034b076a84d2712c3f7,47280,136,0,34,7,0,47298,47298,0,1,0,389,0,0,0,0,0,488344,47298

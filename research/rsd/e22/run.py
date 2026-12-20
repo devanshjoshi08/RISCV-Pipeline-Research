@@ -11,6 +11,9 @@ ap.add_argument('--jobs',type=int,default=5)
 ap.add_argument('--grid',default='anchors')
 ap.add_argument('--resume',action='store_true')
 ap.add_argument('--sweep',type=int,default=0)
+ap.add_argument('--single')
+ap.add_argument('--force',type=int,default=-1)
+ap.add_argument('--focus',type=int,default=455)
 ap.add_argument('--limit',type=int,default=0)
 a=ap.parse_args()
 work=a.out.resolve()
@@ -35,7 +38,7 @@ if a.cohort in ('development','all'):
 if a.cohort not in ('development',):
     d=a.extended if a.cohort in ('extra','all') else a.extended/a.cohort
     add(d,d/'branches.csv')
-tables={'g10':0,'hybrid':0,'tagged':0,'ct':1,'gh':2,'ya':3,'cl':4,'xl':5,'cb':6}
+tables={'g10':0,'hybrid':0,'tagged':0,'ct':1,'gh':2,'ya':3,'cl':4,'xl':5,'cb':6,'wg':7}
 grids={'anchors':['hybrid0','tagged0','g100'],
        'primary':['ct0','ct5','ct30','cl0','cl5'],
        'transfer':['ct0','ct5','ct30'],
@@ -59,14 +62,14 @@ def task(job):
             subprocess.run([proc/'Project/Verilator/obj_dir/VTestMain',f'+TEST_CODE={d}',
                 '+HBITS=10',f'+REREAD={1-tagged}','+SERVICE=1',f'+PROVIDER={saved}',
                 f'+TAGGED={tagged}',f'+HYBRID={hybrid}','+JUMP=2',f'+SWEEP={a.sweep}',
-                f'+TABLE={tables[table]}',f'+ENCODE={mode}',
+                f'+FORCEAT={a.force}',f'+FOCUS={a.focus}',f'+TABLE={tables[table]}',f'+ENCODE={mode}',
                 '+MAX_TEST_CYCLES=10000000','+MAX_NO_COMMIT_CYCLES=5000','+ENABLE_PC_GOAL=1'],
                 cwd=proc/'Src',stdout=out,stderr=subprocess.STDOUT,check=True)
     text=(d/'sim.log').read_text()
     lines=set(text.splitlines())
     assert sha(d/'code.hex')==b['sha256']==sha(code),(d,'image')
     assert [int(x,16) for x in (d/'reg.out.hex').read_text().split()]==[int(x,16) for x in r['x0_through_x31'].split()]+[0x1004]+[0]*32,(d,'regs')
-    for key in (f'E12 1 {saved}',f'SETTING -1 455 {a.sweep}','JUMP 2',f'PROBE bits 10 reread {1-tagged}',
+    for key in (f'E12 1 {saved}',f'SETTING {a.force} {a.focus} {a.sweep}','JUMP 2',f'PROBE bits 10 reread {1-tagged}',
                 f'HYBRID {hybrid}',f'E22 {mode} {tables[table]}','Simulation result: pc_goal'):
         assert key in lines,(d,key)
     assert 'Assertion failed' not in text
@@ -85,12 +88,14 @@ def task(job):
     assert rec['unmatched']==rec['overflow']==0 and rec['accepted']==rec['serviced']+rec['pending']
     assert rec['updates']==hybrid*rec['serviced'] and vector('TAGSTATS')[0]==tagged
     assert rec['writes']==int(tables[table]!=0)*rec['serviced'] and bool(rec['reads'])==bool(tables[table])
-    if mode==0 and a.sweep==0 and (p,table) in anchors:
+    if mode==0 and a.sweep==0 and a.force==-1 and (p,table) in anchors:
         for key,exp in anchors[p,table].items():
             if key in rec: assert str(rec[key])==exp,(p,table,key,exp,rec[key])
     print(p,model,rec['cycles'],rec['direction_miss'],flush=True)
     return rec
-jobs=[(p,m) for p in refs for m in grid]
+jobs=[(p,m) for p in refs for m in grid if a.single in (None,p)]
+assert jobs
+
 with ThreadPoolExecutor(a.jobs) as pool:
     records=list(pool.map(task,jobs[:a.limit or None]))
 with (work/'summary.csv').open('w',newline='') as f:

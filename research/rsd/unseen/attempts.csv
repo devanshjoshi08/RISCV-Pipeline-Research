@@ -1,0 +1,9 @@
+program,single_body,repetitions,status,error
+bubblesort,46082,9,PASS,
+ctl-stack,6714,60,PASS,
+cover,583,686,PASS,
+duff,642,623,PASS,
+expint,1203,333,PASS,
+recursion,1427,280,PASS,
+stringsearch1,4679,85,PASS,
+qrduino,560578,1,PASS,
