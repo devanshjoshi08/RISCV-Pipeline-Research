@@ -1,0 +1,9 @@
+# Can other sites supply an otherwise missing indirect target?
+
+Freeze before measurement. Modern indirect predictors encode a target in each tagged entry. A branch with no locally known target can potentially reuse one observed at a different branch. Test the availability of such targets before developing an indirect predictor. Look separately at returns. They are outside this screen.
+
+Take all 68 RV32 functional traces and both 2.4M architectural-instruction windows of each of the six CBP2025 categories. Use a cold run through the entire short RV32 program and discard the first 400,000 instructions in each CBP window for scoring. Classify RV32 non-return JALRs by excluding rd=0, rs1=x1 or x5, immediate=0. This approximation can include other deterministic jumps. Keep CBP classes 5 and 10, excluding class 11. Do not carry state between traces.
+
+Test a per-PC oracle candidate set of the last four distinct resolved targets, with unlimited addresses. Among local misses, count cases in a global list of 32 distinct recent targets whose most recent owner was another PC. Compare to just increasing local capacity to eight and to an unbounded set per PC. Also count other-PC supplies for first-ever local targets. Include a timing sensitivity using a fixed delay of 64 instructions, including resolution before a prediction on the exact deadline. It models no wrong-path speculation. The recent owner must differ from this PC, and the target must be absent from its four-entry list.
+
+Advance only if the incremental eligibility exceeds 0.05 per thousand in at least two independent CBP categories on both windows, and there is a plausible way to test on a relevant out-of-order workload. This is a generous screen for scientific payoff, set before scoring. Its ceiling assumes successful target selection, has no implementation budget and gives no incremental benefit over ITTAGE by itself. Stop early on weak coverage.

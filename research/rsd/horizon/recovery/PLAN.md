@@ -1,0 +1,9 @@
+# Probe before intervention
+
+Target the gap between SoomRV's last ROB replay cycle and the first physical tag allocation. The pinned TagBuffer clears the outputs on redirect, then suppresses tag selection during mispredWait and IN_mispredFlush. A very short replay can finish while the frontend is empty. A longer replay may leave a full decode bundle stalled in the cycle after replay. Can a checked last-beat tag preselection advance that bundle?
+
+Use the existing matched Verilated SoomRV model without recompiling HDL. Relink the retirement-checking driver with read-only falling-edge samples. Use all nine newapps and all eight finalapps, already exposed, with window 0 and loop rule 1. Require complete original log reproduction. Do not substitute predictor service times for resolution.
+
+Count conditional redirect episodes by selected branch cause. Separate episodes superseded before replay ends. Count frontend-enabled, decode-valid replay stall cycles with no issue-port stall, and the first post-replay cycle where an otherwise eligible bundle needs a missing tag. A stricter screen requires all needed tag candidates on the prior beat to remain selected and available, plus actual acceptance of the same bundle on the following cycle. Check all competing stall terms directly. Report strict opportunities per simulated cycle, per application and cohort. Subtract no elapsed cycles. This is a policy screen on one trajectory.
+
+Keep a one-cycle preselection prototype for deeper testing only if at least half the programs in each cohort have at least one strict opportunity per thousand cycles and the aggregate in each also reaches that rate. This low engineering screen is an explicit go/no-go choice, not a significance claim. If it fails, report the failure with the broader replay overlap counts. Do not search for favorable cutoffs.
