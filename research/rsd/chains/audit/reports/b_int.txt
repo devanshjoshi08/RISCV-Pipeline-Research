@@ -1,0 +1,49 @@
+b_int stock and teacher SHA pass
+timing.bin b1449f8d0d1fd0ab0dd01e7330cb5cda96263b11af99392d95488b7c7d8356a0
+events 2aed6ab83c4efd4b9d1ba99e92cb8abb5cd9834bc31e4f7da6e3d99fb8e402e9
+loads ab0e89d1bc88c1157f63a570d9e53d30d83791581aa4fcb07190b6fd6e66839b
+path a0542f922a2b4a33a43c266201f56de5d66f4412cc993103322379c047daea29
+sim.log 1e1b65a488e8226fc98401fbc5e8d67b55f17c1e60d40877342985d0dc0e7c74
+epoch 0 400000 258788 64299 2477 193952
+epoch 1 400000 210512 63504 2587 159680
+epoch 2 400000 179683 65266 2395 129963
+epoch 3 400000 170853 63492 2382 122879
+epoch 4 400000 146665 61691 2171 100552
+epoch 5 400000 143964 62040 2269 98148
+alu peak 32 cycles_over 8 issues_over 46
+ldst peak 16 cycles_over 117 issues_over 390
+tail 6 0 236 0 0 0
+pieces 2500996 instructions 2400000 register timing pass
+lane waits ALU,LDST 29537 40400
+measured conditional,wrong,charge 315993 11804 611222
+path column sums excluding piece index 448726 81518 5019 4066 1043 127210 74900 205507 124581 177397 62343 4229 228672 330085 578
+all_load_nodes 8432
+alu_anomaly_measured 0
+alu_excess 46
+alu_prior_capacity 18
+candidate_nodes 4066
+charge_minus_age 0
+cone_lane_anomaly 4
+events_best_gt_address 1596
+events_rows 11804
+exhaustive_pair_skips 0
+expensive_charge_minus_age 0
+expensive_one_load 254
+expensive_room 21
+greedy_extensions 4066
+greedy_short_events 27
+greedy_short_ticks 3113
+joint8_singlelt2 107
+ldst_anomaly_measured 362
+ldst_excess 390
+ldst_prior_capacity 238
+load_pieces 368023
+loads_rows 2596
+path_rows 2596
+single_positive_no_address 1509
+single_tests 8432
+teacher_unresolved 10
+teacher_unresolved_wrong 0
+terminal_candidate_nodes 2605
+zeroA_other_source 0
+All checks passed

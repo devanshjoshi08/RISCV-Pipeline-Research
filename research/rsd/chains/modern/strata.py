@@ -7,7 +7,7 @@ sys.path.insert(0,str(d.parent))
 from verify import read,report
 write=len(sys.argv)==3 and sys.argv[1]=='--write'
 assert write or len(sys.argv)==1
-cells=['pip','key','base','both']
+cells=['pip','key','base','both','mpp']
 source=d/'blocks.json.xz'
 def table(n):return list(csv.DictReader((d/n).open()))
 runs={(r['window'],r['policy']):r for r in table('runs.csv')}
@@ -36,7 +36,7 @@ for (w,n),r in runs.items():
     agg=defaultdict(Counter)
     for line in data.pop(w).splitlines():
         phase,t,amount,sm,lg,*others=map(int,line.split())
-        assert len(others)==12 and 0<=sm<=t and 0<=lg<=t and t
+        assert len(others)==15 and 0<=sm<=t and 0<=lg<=t and t
         for j,k in enumerate(cells):
             a,pair,actual=others[j*3:j*3+3]
             assert 0<=pair<=min(lg,a)<=max(lg,a)<=t and 0<=actual<=amount

@@ -1,0 +1,50 @@
+{
+  "1": {
+    "delayed": 273232,
+    "max_delay": 302,
+    "ordered": 37893,
+    "packed": 54448,
+    "peak": 332,
+    "queued_after_service": 302
+  },
+  "1024": {
+    "delayed": 0,
+    "max_delay": 0,
+    "ordered": 21477,
+    "packed": 30832,
+    "peak": 188,
+    "queued_after_service": 0
+  },
+  "16": {
+    "delayed": 80935,
+    "max_delay": 11,
+    "ordered": 21477,
+    "packed": 30832,
+    "peak": 188,
+    "queued_after_service": 165
+  },
+  "2": {
+    "delayed": 202284,
+    "max_delay": 90,
+    "ordered": 21477,
+    "packed": 30832,
+    "peak": 188,
+    "queued_after_service": 179
+  },
+  "4": {
+    "delayed": 149357,
+    "max_delay": 45,
+    "ordered": 21477,
+    "packed": 30832,
+    "peak": 188,
+    "queued_after_service": 177
+  },
+  "8": {
+    "delayed": 120690,
+    "max_delay": 22,
+    "ordered": 21477,
+    "packed": 30832,
+    "peak": 188,
+    "queued_after_service": 173
+  }
+}

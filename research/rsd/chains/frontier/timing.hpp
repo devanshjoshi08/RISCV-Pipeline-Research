@@ -52,7 +52,7 @@ struct Slice {
         return int(!ops.empty());
     }
 };
-static I latest(I n){
+static inline I latest(I n){
     I best=0;
     for(auto s:v[n].src)if(v[s].e.ex()>v[best].e.ex()||(v[s].e.ex()==v[best].e.ex()&&s>best))best=s;
     return best;

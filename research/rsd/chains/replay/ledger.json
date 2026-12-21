@@ -1,0 +1,128 @@
+{
+  "a_compress": {
+    "bias_only": 22499,
+    "ordered": 17031,
+    "ordered_narrow": 17026,
+    "packed": 24436,
+    "peak": 149
+  },
+  "a_fp": {
+    "bias_only": 9513,
+    "ordered": 7227,
+    "ordered_narrow": 7222,
+    "packed": 10332,
+    "peak": 63
+  },
+  "a_infra": {
+    "bias_only": 23103,
+    "ordered": 17487,
+    "ordered_narrow": 17482,
+    "packed": 25092,
+    "peak": 153
+  },
+  "a_int": {
+    "bias_only": 28388,
+    "ordered": 21477,
+    "ordered_narrow": 21472,
+    "packed": 30832,
+    "peak": 188
+  },
+  "a_media": {
+    "bias_only": 19177,
+    "ordered": 14523,
+    "ordered_narrow": 14518,
+    "packed": 20828,
+    "peak": 127
+  },
+  "a_web": {
+    "bias_only": 77161,
+    "ordered": 58299,
+    "ordered_narrow": 58294,
+    "packed": 83804,
+    "peak": 511
+  },
+  "b_compress": {
+    "bias_only": 30955,
+    "ordered": 23415,
+    "ordered_narrow": 23410,
+    "packed": 33620,
+    "peak": 205
+  },
+  "b_fp": {
+    "bias_only": 9513,
+    "ordered": 7227,
+    "ordered_narrow": 7222,
+    "packed": 10332,
+    "peak": 63
+  },
+  "b_infra": {
+    "bias_only": 23103,
+    "ordered": 17487,
+    "ordered_narrow": 17482,
+    "packed": 25092,
+    "peak": 153
+  },
+  "b_int": {
+    "bias_only": 28690,
+    "ordered": 21705,
+    "ordered_narrow": 21700,
+    "packed": 31160,
+    "peak": 190
+  },
+  "b_media": {
+    "bias_only": 19479,
+    "ordered": 14751,
+    "ordered_narrow": 14746,
+    "packed": 21156,
+    "peak": 129
+  },
+  "b_web": {
+    "bias_only": 76708,
+    "ordered": 57957,
+    "ordered_narrow": 57952,
+    "packed": 83312,
+    "peak": 508
+  },
+  "c_compress": {
+    "bias_only": 40770,
+    "ordered": 30825,
+    "ordered_narrow": 30820,
+    "packed": 44280,
+    "peak": 270
+  },
+  "c_fp": {
+    "bias_only": 44243,
+    "ordered": 33447,
+    "ordered_narrow": 33442,
+    "packed": 48052,
+    "peak": 293
+  },
+  "c_infra": {
+    "bias_only": 43186,
+    "ordered": 32649,
+    "ordered_narrow": 32644,
+    "packed": 46904,
+    "peak": 286
+  },
+  "c_int": {
+    "bias_only": 27633,
+    "ordered": 20907,
+    "ordered_narrow": 20902,
+    "packed": 30012,
+    "peak": 183
+  },
+  "c_media": {
+    "bias_only": 21291,
+    "ordered": 16119,
+    "ordered_narrow": 16114,
+    "packed": 23124,
+    "peak": 141
+  },
+  "c_web": {
+    "bias_only": 21895,
+    "ordered": 16575,
+    "ordered_narrow": 16570,
+    "packed": 23780,
+    "peak": 145
+  }
+}

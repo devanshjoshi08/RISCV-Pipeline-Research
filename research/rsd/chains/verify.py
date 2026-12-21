@@ -38,10 +38,10 @@ def report(p,rows,write):
     else:assert p.read_text()==s.getvalue(),p
 def controls():
     return read(d.parent/'tc/cbp/logs.json.xz')
-def audit(data,key,old):
+def audit(data,key,old,native):
     log=data['log']
     assert 'Read 2400000 instrs' in log and 'PIPELINE_FILL_LATENCY = 10' in log
-    if key[0] in 'ab':assert old[key+'_-1']==log
+    if native and key[0] in 'ab':assert old[key+'_-1']==log
     epochs=log.split('EPOCH       Instr')[1].splitlines()[1:8]
     e=[]
     for j,a in enumerate(epochs):
@@ -133,7 +133,7 @@ def evaluate(dest,records,flags,write):
     meta=[]
     assert set(records)=={k+'_'+g for k in flags for g in groups}
     for key,data in sorted(records.items()):
-        m=audit(data,key,stock)
+        m=audit(data,key,stock,not dest.name.endswith('2'))
         meta.append(m)
         for metric,methods in measure(data,m).items():
             for name,c in methods.items():
@@ -161,11 +161,11 @@ def evaluate(dest,records,flags,write):
 def main():
     write='--write' in sys.argv
     args=[arg for arg in sys.argv[1:] if arg!='--write']
-    assert args and args[0] in ('pilot','reserved') and len(args)<=2 and (not write or len(args)==2)
+    assert args and args[0] in ('pilot','reserved','pilot2','reserved2') and len(args)<=2 and (not write or len(args)==2)
     dest=d/args[0]
     if write:dest.mkdir(exist_ok=True)
     file=dest/'observations.json.xz'
-    flags='ab' if args[0]=='pilot' else 'c'
+    flags='ab' if args[0].startswith('pilot') else 'c'
     if len(args)==2:
         with tempfile.TemporaryDirectory() as tmp:
             compile_all(Path(tmp))

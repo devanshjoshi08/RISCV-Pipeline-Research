@@ -1,0 +1,2 @@
+fixed=0 checks=800006 directed_mismatches=2 total_mismatches=142218
+fixed=1 checks=800006 directed_mismatches=0 total_mismatches=0

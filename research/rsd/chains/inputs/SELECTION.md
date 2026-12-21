@@ -5,3 +5,5 @@ Select the **second regular file in archive order** from each public [CBP 2025 a
 Use cached prefixes first and bounded public byte ranges, stopping before 450,000,000 new bytes. No predictors or scoring in extraction.
 
 After inspecting six 64 KiB XZ tails and before acquiring any new member data, the transfer budget was increased to 950,000,000 new bytes. Each index contains a single block. A contiguous download to the second tar member was estimated to take ~650 MB including compress. The same ordinal and inclusion rules remain fixed.
+
+The completed transfer stayed within that amendment. Across 43 non-overlapping archive ranges, 831,393,216 unique bytes comprise 831,000,000 prefix bytes and 393,216 tail bytes. We reused 173,829,120 prefix bytes and obtained 657,564,096 additional unique archive bytes. No other members were substituted.

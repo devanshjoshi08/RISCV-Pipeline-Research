@@ -6,7 +6,7 @@ d=Path(__file__).resolve().parent
 sys.path.insert(0,str(d.parent))
 from verify import read,report,groups
 profiles=['pilot2','reserved2']
-cells=['pip','key','base','both']
+cells=['pip','key','base','both','mpp']
 names=['small','large']+cells
 write=sys.argv[1:]==['--write']
 assert not sys.argv[1:] or write
@@ -24,9 +24,10 @@ for profile in profiles:
             run=evidence[n].pop(w)
             log=run['log']
             assert 'Read 2400000 instrs' in log and 'PIPELINE_FILL_LATENCY = 10' in log
-            if n in cells:
+            if n in cells and n!='mpp':
                 assert 'TAGE_SIZE:1048813' in log and 'Perceptron size: 310110' in log and 'Arbiter size: 272' in log
                 assert ('IDIOT size: 63022' in log)==(n in ['pip','key'])
+            if n=='mpp':assert 'Perceptron size: 310110' in log and 'IDIOT size:' not in log
             if n=='large':assert 'TOTAL 1559831 bits' in log
             table=log.split('EPOCH       Instr')[1].splitlines()[1:8]
             stats=Counter()

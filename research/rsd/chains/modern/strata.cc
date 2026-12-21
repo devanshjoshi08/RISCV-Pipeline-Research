@@ -6,10 +6,10 @@ using Stratum=std::tuple<U,bool,I>;
 struct Data {
     I total=0,stockLate=0,stock=0;
     I large=0;
-    I other[4]{},pair[4]{},actual[4]{};
+    I other[5]{},pair[5]{},actual[5]{};
 };
 int main(int argc,char **argv){
-    assert(argc==6);
+    assert(argc==7);
     I arch=0;
     std::vector<I> at(2400001);
     for(int j=1;j<argc;j++){
@@ -36,7 +36,7 @@ int main(int argc,char **argv){
             r.stockLate+=late;
             r.stock+=e.cost!=0;
             r.large+=at[arch]&1;
-            for(int j=0;j<4;j++){
+            for(int j=0;j<5;j++){
                 I a=(at[arch]>>(j+1))&1;
                 r.other[j]+=a;
                 r.pair[j]+=a&(at[arch]&1);
@@ -49,7 +49,7 @@ int main(int argc,char **argv){
         for(const auto &entry:(block?phase:prefix)){
             const auto &r=entry.second;
             printf("%d %u %u %u %u",block,r.total,r.stockLate,r.stock,r.large);
-            for(int j=0;j<4;j++)printf(" %u %u %u",r.other[j],r.pair[j],r.actual[j]);
+            for(int j=0;j<5;j++)printf(" %u %u %u",r.other[j],r.pair[j],r.actual[j]);
             puts("");
         }
     }

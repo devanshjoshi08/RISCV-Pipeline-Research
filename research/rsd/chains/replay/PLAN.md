@@ -1,0 +1,5 @@
+# Four exact addresses with ordered feedback
+
+Use [ordered non-idiom feedback](../modern/ORDER.md), the first integer member a_int and all callbacks, including warm-up. Independently generate the MODHIST, BIAS, IMLI and THIST feature addresses from the current branch PC and a second history advanced at retirement using actual direction, forward classification and original TAGE vote. Before the training guard, compare each against the original pending vector. Supply only the reduced reconstructed row and sign addresses for those four features to every actual training path. Every original callback, identity, simulation log and event must agree. A single mismatch rejects exactness. Report even attempted updates that change no state as attempts.
+
+Count retirement bursts and compare the packed record costs over all archived FIFO peaks. The observer does not remove simulator records or implement a port schedule. This is a storage and exactness screen only, with no extrapolated cycle benefit. No predictor selection.
