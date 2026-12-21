@@ -1,0 +1,11 @@
+prepared_utc=2026-09-20T06:25:09.3417190Z
+repo=C:\Users\shafi\Documents\Codex\2026-09-17\can-x20\work\github_sgf_evaluation_automation
+git_commit=8a5296c67ff3bc5e025b548ee0c80782f1cf7bd7
+git_status=?? results_new/timing_closure_sweep/
+os=Microsoft Windows 10.0.26200
+vivado=2024.2
+part=xc7a35tcpg236-1
+synthesis_clock_period_ns=7.50
+sweep_clock_periods_ns=7.50,8.00,8.25,8.50,8.75,9.00,9.25,9.50,10.00
+sgf_conf_filter=0
+runs_per_configuration=3

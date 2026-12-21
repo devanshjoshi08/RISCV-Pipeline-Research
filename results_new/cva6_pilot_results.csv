@@ -1,0 +1,9 @@
+workload,configuration,pht_entries,history_bits,counter_bits,initial_counter,indexing,cycles,retired_instructions,conditional_branches,mispredictions,mpki,cpi,architectural_signature,architectural_match,sgf_speedup_over_baseline
+coremark,B_resolved_ghr,64,6,2,01,PC[6:1]_xor_GHR,6046540,4048351,684155,121337,29.971956,1.493581,e7141fd78e3afcaf,yes,
+coremark,C_sgf,64,6,2,01,PC[6:1]_xor_GHR,6002830,4048351,684155,114363,28.249280,1.482784,e7141fd78e3afcaf,yes,1.007281566
+branch_heavy,B_resolved_ghr,64,6,2,01,PC[6:1]_xor_GHR,15198,9864,2013,569,57.684509,1.540754,0000000000000361,yes,
+branch_heavy,C_sgf,64,6,2,01,PC[6:1]_xor_GHR,14914,9864,2013,524,53.122466,1.511963,0000000000000361,yes,1.019042510
+huffbench,B_resolved_ghr,64,6,2,01,PC[6:1]_xor_GHR,3968191,2608452,620566,90458,34.678806,1.521282,0000000100000000,yes,
+huffbench,C_sgf,64,6,2,01,PC[6:1]_xor_GHR,4034340,2608452,620566,102929,39.459802,1.546641,0000000100000000,yes,0.983603514
+crc32,B_resolved_ghr,64,6,2,01,PC[6:1]_xor_GHR,4882093,4357492,174591,183,0.041997,1.120391,0000000100002ca9,yes,
+crc32,C_sgf,64,6,2,01,PC[6:1]_xor_GHR,4882088,4357492,174591,182,0.041767,1.120389,0000000100002ca9,yes,1.000001024

@@ -1,0 +1,4 @@
+stage,workload_count,geomean_A_to_C,geomean_B_to_D,geomean_A_to_B,geomean_C_to_D,geomean_A_to_D,speculative_main_log_speedup,speculative_main_speedup,speculative_main_speedup_pct,checkpoint_main_log_speedup,checkpoint_main_speedup,checkpoint_main_speedup_pct,interaction_log_speedup,interaction_speedup,interaction_speedup_pct,speculative_identity_error,checkpoint_identity_error,interaction_identity_error,combined_log_identity_error
+6,10,1.012301,1.001265,1.016279,1.005200,1.017565,0.006745,1.006768,0.676811,0.010668,1.010725,1.072462,-0.010962,0.989098,-1.090187,0.000000,0.000000,0.000000,0.000000
+7,10,1.010862,1.002308,1.014481,1.005896,1.016822,0.006554,1.006576,0.657570,0.010128,1.010179,1.017902,-0.008498,0.991538,-0.846247,0.000000,0.000000,0.000000,-0.000000
+8,10,1.009449,1.001981,1.013327,1.005829,1.015334,0.005692,1.005708,0.570784,0.009526,1.009571,0.957105,-0.007426,0.992602,-0.739845,-0.000000,0.000000,0.000000,0.000000

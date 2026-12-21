@@ -1,0 +1,2 @@
+.build/
+trace_hart_*.dasm

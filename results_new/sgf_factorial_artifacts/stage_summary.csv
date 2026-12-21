@@ -1,0 +1,16 @@
+stage,comparison,interpretation,left_variant,right_variant,workload_count,geomean_speedup,geomean_speedup_pct,mean_cpi_reduction_pct,mean_misprediction_reduction_pct,mean_mpki_reduction_pct,workload_speedup_wins,workload_speedup_ties,workload_speedup_losses
+6,A_to_B,Checkpointed training alone,A,B,10,1.016279,1.627948,1.581201,10.655538,10.655538,8,1,1
+6,B_to_D,Speculative-history freshness with checkpointed training,B,D,10,1.001265,0.126524,0.125623,2.547226,2.547226,5,2,3
+6,A_to_C,Speculative history with live training,A,C,10,1.012301,1.230122,1.197695,6.319401,6.319401,5,1,4
+6,C_to_D,Checkpointed training with speculative history,C,D,10,1.005200,0.520013,0.515265,5.991820,5.991820,9,0,1
+6,A_to_D,Combined current-SGF result,A,D,10,1.017565,1.756532,1.707246,12.888836,12.888836,8,1,1
+7,A_to_B,Checkpointed training alone,A,B,10,1.014481,1.448064,1.401359,8.955424,8.955424,8,1,1
+7,B_to_D,Speculative-history freshness with checkpointed training,B,D,10,1.002308,0.230759,0.229617,3.293919,3.293919,5,2,3
+7,A_to_C,Speculative history with live training,A,C,10,1.010862,1.086198,1.053800,6.468163,6.468163,5,1,4
+7,C_to_D,Checkpointed training with speculative history,C,D,10,1.005896,0.589563,0.583763,5.793756,5.793756,9,0,1
+7,A_to_D,Combined current-SGF result,A,D,10,1.016822,1.682165,1.630277,11.942419,11.942419,8,1,1
+8,A_to_B,Checkpointed training alone,A,B,10,1.013327,1.332654,1.293457,8.955424,8.955424,8,1,1
+8,B_to_D,Speculative-history freshness with checkpointed training,B,D,10,1.001981,0.198059,0.196947,2.844664,2.844664,5,1,4
+8,A_to_C,Speculative history with live training,A,C,10,1.009449,0.944895,0.919420,4.362058,4.362058,6,0,4
+8,C_to_D,Checkpointed training with speculative history,C,D,10,1.005829,0.582949,0.578071,6.768465,6.768465,9,0,1
+8,A_to_D,Combined current-SGF result,A,D,10,1.015334,1.533352,1.490823,11.582551,11.582551,8,1,1

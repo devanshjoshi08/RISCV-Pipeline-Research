@@ -1,0 +1,6 @@
+{
+  "repository_revision": "8a5296c67ff3bc5e025b548ee0c80782f1cf7bd7",
+  "study_scope": "15 matched settings, 3 stages, 10 benchmarks, 2 designs",
+  "local_model_assistance": "qwen3-coder:30b via local Ollama reviewed methodology only; all measurements and checks are deterministic tool outputs",
+  "local_review_disposition": "Used result-word validation caveat and per-workload regression reporting. No folding introduced. Confidence intervals not used for deterministic repeated simulations."
+}

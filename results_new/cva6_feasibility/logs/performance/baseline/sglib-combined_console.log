@@ -1,0 +1,6 @@
+PERF_START workload=sglib-combined variant=baseline pc=000000008000004a
+PERF_RESULT workload=sglib-combined variant=baseline cycles=5148501 instructions=3239813 branches=580305 mispredictions=144610 signature=0000000100003aca
+- /Users/satya_anandh/Developer/cva6-sgf-feasibility/verif/sgf_feasibility/benchmark_perf_tb.sv:342: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.052 2026-09-05
+- Verilator: $finish at 54ms; walltime 50.794 s; speed 1.054 ms/s
+- Verilator: cpu 49.830 s on 1 threads; allocated 4 MB

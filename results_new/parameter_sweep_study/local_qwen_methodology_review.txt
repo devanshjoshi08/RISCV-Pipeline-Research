@@ -1,0 +1,26 @@
+**Methodology Review:**
+
+**Strengths:**
+- Comprehensive analysis across 10 workloads with consistent baseline/SGF comparisons
+- Proper statistical approach using geometric mean for speedup aggregation
+- Good coverage of PHT sizes (16-1024) with appropriate history handling
+- Multiple performance metrics (CPI, MPKI) reported alongside speedup
+
+**Key Issues:**
+
+1. **PHT History Handling**: "independent shorter histories zero extend in existing XOR" is unclear - zero extension vs. XOR folding creates inconsistent behavior that could skew results
+
+2. **Benchmark Validation**: Only checksums checked, not actual functional correctness or instruction-level accuracy - could miss subtle behavioral differences
+
+3. **Statistical Approach**: Geometric mean of log(speedup) may mask workload-specific regressions, especially when some workloads show significant slowdowns despite overall improvement
+
+4. **Testbench Limitations**: Shared testbench with published memory counters may not capture all relevant microarchitectural effects or provide sufficient isolation between configurations
+
+**Caveats Needed:**
+- Clarify PHT history implementation details
+- Report individual workload speedups (not just geomean)
+- Include confidence intervals for geometric mean results
+- Acknowledge potential bias from shared testbench limitations
+- Specify how "equal PHT/history/BTB/RAS" was implemented across configs
+
+The methodology is sound but requires clarification on key implementation details and better reporting of individual workload behavior.

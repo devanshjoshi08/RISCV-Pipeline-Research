@@ -1,0 +1,10 @@
+{
+  "tracked_files_checked": 563,
+  "changed_tracked_files": [],
+  "canonical_files_preserved": true,
+  "external_sgf_implemented": false,
+  "reports": [
+    "results_new/external_core_candidates.md",
+    "results_new/external_core_integration_plan.md"
+  ]
+}

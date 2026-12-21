@@ -1,0 +1,3 @@
+# The factorial study stores logs, hashes and tables in sgf_factorial_artifacts.
+# Its work directory contains simulator builds and disposable copies of program.hex.
+/sgf_factorial_study/work/

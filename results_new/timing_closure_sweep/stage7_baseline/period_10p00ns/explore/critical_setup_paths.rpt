@@ -1,0 +1,667 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.2 (win64) Build 5239630 Fri Nov 08 22:35:27 MST 2024
+| Date         : Sun Sep 20 02:53:42 2026
+| Host         : PavilionPlus1 running 64-bit major release  (build 9200)
+| Command      : report_timing -delay_type max -max_paths 10 -file V:/stage7_baseline/period_10p00ns/explore/critical_setup_paths.rpt
+| Design       : rv32i_pipeline_7stage_top
+| Device       : 7a35t-cpg236
+| Speed File   : -1  PRODUCTION 1.23 2018-06-13
+| Design State : Routed
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Timing Report
+
+Slack (MET) :             0.510ns  (required time - arrival time)
+  Source:                 u_pc/pc_out_reg[2]_rep__1/C
+                            (rising edge-triggered cell FDCE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            u_icache/data_reg[24][0]/CE
+                            (rising edge-triggered cell FDCE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (clk rise@10.000ns - clk rise@0.000ns)
+  Data Path Delay:        9.237ns  (logic 2.315ns (25.063%)  route 6.922ns (74.937%))
+  Logic Levels:           9  (CARRY4=2 LUT6=5 MUXF7=1 MUXF8=1)
+  Clock Path Skew:        -0.049ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.924ns = ( 10.924 - 10.000 ) 
+    Source Clock Delay      (SCD):    0.973ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=9531, unset)         0.973     0.973    u_pc/clk
+    SLICE_X30Y128        FDCE                                         r  u_pc/pc_out_reg[2]_rep__1/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X30Y128        FDCE (Prop_fdce_C_Q)         0.478     1.451 r  u_pc/pc_out_reg[2]_rep__1/Q
+                         net (fo=116, routed)         1.505     2.956    u_icache/tags_reg[0][23]_i_254_0
+    SLICE_X41Y134        LUT6 (Prop_lut6_I4_O)        0.295     3.251 r  u_icache/tags[0][23]_i_617/O
+                         net (fo=1, routed)           0.000     3.251    u_icache/tags[0][23]_i_617_n_0
+    SLICE_X41Y134        MUXF7 (Prop_muxf7_I0_O)      0.238     3.489 r  u_icache/tags_reg[0][23]_i_293/O
+                         net (fo=1, routed)           0.000     3.489    u_icache/tags_reg[0][23]_i_293_n_0
+    SLICE_X41Y134        MUXF8 (Prop_muxf8_I0_O)      0.104     3.593 r  u_icache/tags_reg[0][23]_i_131/O
+                         net (fo=1, routed)           1.193     4.786    u_icache/tags_reg[0][23]_i_131_n_0
+    SLICE_X28Y130        LUT6 (Prop_lut6_I3_O)        0.316     5.102 r  u_icache/tags[0][23]_i_57/O
+                         net (fo=1, routed)           0.968     6.070    u_icache/tags[8]
+    SLICE_X27Y130        LUT6 (Prop_lut6_I3_O)        0.124     6.194 r  u_icache/tags[0][23]_i_38/O
+                         net (fo=1, routed)           0.000     6.194    u_icache/tags[0][23]_i_38_n_0
+    SLICE_X27Y130        CARRY4 (Prop_carry4_S[2]_CO[3])
+                                                      0.398     6.592 r  u_icache/tags_reg[0][23]_i_16/CO[3]
+                         net (fo=1, routed)           0.000     6.592    u_icache/tags_reg[0][23]_i_16_n_0
+    SLICE_X27Y131        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     6.706 f  u_icache/tags_reg[0][23]_i_7/CO[3]
+                         net (fo=1, routed)           0.717     7.423    u_icache/hit0
+    SLICE_X25Y132        LUT6 (Prop_lut6_I5_O)        0.124     7.547 f  u_icache/tags[0][23]_i_3/O
+                         net (fo=96, routed)          1.314     8.861    u_pc/data_reg[14][0]_0
+    SLICE_X42Y135        LUT6 (Prop_lut6_I5_O)        0.124     8.985 r  u_pc/tags[24][23]_i_1/O
+                         net (fo=57, routed)          1.225    10.210    u_icache/data_reg[24][0]_0[0]
+    SLICE_X50Y142        FDCE                                         r  u_icache/data_reg[24][0]/CE
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)       10.000    10.000 r  
+                                                      0.000    10.000 r  clk (IN)
+                         net (fo=9531, unset)         0.924    10.924    u_icache/clk
+    SLICE_X50Y142        FDCE                                         r  u_icache/data_reg[24][0]/C
+                         clock pessimism              0.000    10.924    
+                         clock uncertainty           -0.035    10.889    
+    SLICE_X50Y142        FDCE (Setup_fdce_C_CE)      -0.169    10.720    u_icache/data_reg[24][0]
+  -------------------------------------------------------------------
+                         required time                         10.720    
+                         arrival time                         -10.210    
+  -------------------------------------------------------------------
+                         slack                                  0.510    
+
+Slack (MET) :             0.510ns  (required time - arrival time)
+  Source:                 u_pc/pc_out_reg[2]_rep__1/C
+                            (rising edge-triggered cell FDCE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            u_icache/data_reg[24][12]/CE
+                            (rising edge-triggered cell FDCE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (clk rise@10.000ns - clk rise@0.000ns)
+  Data Path Delay:        9.237ns  (logic 2.315ns (25.063%)  route 6.922ns (74.937%))
+  Logic Levels:           9  (CARRY4=2 LUT6=5 MUXF7=1 MUXF8=1)
+  Clock Path Skew:        -0.049ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.924ns = ( 10.924 - 10.000 ) 
+    Source Clock Delay      (SCD):    0.973ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=9531, unset)         0.973     0.973    u_pc/clk
+    SLICE_X30Y128        FDCE                                         r  u_pc/pc_out_reg[2]_rep__1/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X30Y128        FDCE (Prop_fdce_C_Q)         0.478     1.451 r  u_pc/pc_out_reg[2]_rep__1/Q
+                         net (fo=116, routed)         1.505     2.956    u_icache/tags_reg[0][23]_i_254_0
+    SLICE_X41Y134        LUT6 (Prop_lut6_I4_O)        0.295     3.251 r  u_icache/tags[0][23]_i_617/O
+                         net (fo=1, routed)           0.000     3.251    u_icache/tags[0][23]_i_617_n_0
+    SLICE_X41Y134        MUXF7 (Prop_muxf7_I0_O)      0.238     3.489 r  u_icache/tags_reg[0][23]_i_293/O
+                         net (fo=1, routed)           0.000     3.489    u_icache/tags_reg[0][23]_i_293_n_0
+    SLICE_X41Y134        MUXF8 (Prop_muxf8_I0_O)      0.104     3.593 r  u_icache/tags_reg[0][23]_i_131/O
+                         net (fo=1, routed)           1.193     4.786    u_icache/tags_reg[0][23]_i_131_n_0
+    SLICE_X28Y130        LUT6 (Prop_lut6_I3_O)        0.316     5.102 r  u_icache/tags[0][23]_i_57/O
+                         net (fo=1, routed)           0.968     6.070    u_icache/tags[8]
+    SLICE_X27Y130        LUT6 (Prop_lut6_I3_O)        0.124     6.194 r  u_icache/tags[0][23]_i_38/O
+                         net (fo=1, routed)           0.000     6.194    u_icache/tags[0][23]_i_38_n_0
+    SLICE_X27Y130        CARRY4 (Prop_carry4_S[2]_CO[3])
+                                                      0.398     6.592 r  u_icache/tags_reg[0][23]_i_16/CO[3]
+                         net (fo=1, routed)           0.000     6.592    u_icache/tags_reg[0][23]_i_16_n_0
+    SLICE_X27Y131        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     6.706 f  u_icache/tags_reg[0][23]_i_7/CO[3]
+                         net (fo=1, routed)           0.717     7.423    u_icache/hit0
+    SLICE_X25Y132        LUT6 (Prop_lut6_I5_O)        0.124     7.547 f  u_icache/tags[0][23]_i_3/O
+                         net (fo=96, routed)          1.314     8.861    u_pc/data_reg[14][0]_0
+    SLICE_X42Y135        LUT6 (Prop_lut6_I5_O)        0.124     8.985 r  u_pc/tags[24][23]_i_1/O
+                         net (fo=57, routed)          1.225    10.210    u_icache/data_reg[24][0]_0[0]
+    SLICE_X50Y142        FDCE                                         r  u_icache/data_reg[24][12]/CE
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)       10.000    10.000 r  
+                                                      0.000    10.000 r  clk (IN)
+                         net (fo=9531, unset)         0.924    10.924    u_icache/clk
+    SLICE_X50Y142        FDCE                                         r  u_icache/data_reg[24][12]/C
+                         clock pessimism              0.000    10.924    
+                         clock uncertainty           -0.035    10.889    
+    SLICE_X50Y142        FDCE (Setup_fdce_C_CE)      -0.169    10.720    u_icache/data_reg[24][12]
+  -------------------------------------------------------------------
+                         required time                         10.720    
+                         arrival time                         -10.210    
+  -------------------------------------------------------------------
+                         slack                                  0.510    
+
+Slack (MET) :             0.510ns  (required time - arrival time)
+  Source:                 u_pc/pc_out_reg[2]_rep__1/C
+                            (rising edge-triggered cell FDCE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            u_icache/data_reg[24][16]/CE
+                            (rising edge-triggered cell FDCE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (clk rise@10.000ns - clk rise@0.000ns)
+  Data Path Delay:        9.237ns  (logic 2.315ns (25.063%)  route 6.922ns (74.937%))
+  Logic Levels:           9  (CARRY4=2 LUT6=5 MUXF7=1 MUXF8=1)
+  Clock Path Skew:        -0.049ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.924ns = ( 10.924 - 10.000 ) 
+    Source Clock Delay      (SCD):    0.973ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=9531, unset)         0.973     0.973    u_pc/clk
+    SLICE_X30Y128        FDCE                                         r  u_pc/pc_out_reg[2]_rep__1/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X30Y128        FDCE (Prop_fdce_C_Q)         0.478     1.451 r  u_pc/pc_out_reg[2]_rep__1/Q
+                         net (fo=116, routed)         1.505     2.956    u_icache/tags_reg[0][23]_i_254_0
+    SLICE_X41Y134        LUT6 (Prop_lut6_I4_O)        0.295     3.251 r  u_icache/tags[0][23]_i_617/O
+                         net (fo=1, routed)           0.000     3.251    u_icache/tags[0][23]_i_617_n_0
+    SLICE_X41Y134        MUXF7 (Prop_muxf7_I0_O)      0.238     3.489 r  u_icache/tags_reg[0][23]_i_293/O
+                         net (fo=1, routed)           0.000     3.489    u_icache/tags_reg[0][23]_i_293_n_0
+    SLICE_X41Y134        MUXF8 (Prop_muxf8_I0_O)      0.104     3.593 r  u_icache/tags_reg[0][23]_i_131/O
+                         net (fo=1, routed)           1.193     4.786    u_icache/tags_reg[0][23]_i_131_n_0
+    SLICE_X28Y130        LUT6 (Prop_lut6_I3_O)        0.316     5.102 r  u_icache/tags[0][23]_i_57/O
+                         net (fo=1, routed)           0.968     6.070    u_icache/tags[8]
+    SLICE_X27Y130        LUT6 (Prop_lut6_I3_O)        0.124     6.194 r  u_icache/tags[0][23]_i_38/O
+                         net (fo=1, routed)           0.000     6.194    u_icache/tags[0][23]_i_38_n_0
+    SLICE_X27Y130        CARRY4 (Prop_carry4_S[2]_CO[3])
+                                                      0.398     6.592 r  u_icache/tags_reg[0][23]_i_16/CO[3]
+                         net (fo=1, routed)           0.000     6.592    u_icache/tags_reg[0][23]_i_16_n_0
+    SLICE_X27Y131        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     6.706 f  u_icache/tags_reg[0][23]_i_7/CO[3]
+                         net (fo=1, routed)           0.717     7.423    u_icache/hit0
+    SLICE_X25Y132        LUT6 (Prop_lut6_I5_O)        0.124     7.547 f  u_icache/tags[0][23]_i_3/O
+                         net (fo=96, routed)          1.314     8.861    u_pc/data_reg[14][0]_0
+    SLICE_X42Y135        LUT6 (Prop_lut6_I5_O)        0.124     8.985 r  u_pc/tags[24][23]_i_1/O
+                         net (fo=57, routed)          1.225    10.210    u_icache/data_reg[24][0]_0[0]
+    SLICE_X50Y142        FDCE                                         r  u_icache/data_reg[24][16]/CE
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)       10.000    10.000 r  
+                                                      0.000    10.000 r  clk (IN)
+                         net (fo=9531, unset)         0.924    10.924    u_icache/clk
+    SLICE_X50Y142        FDCE                                         r  u_icache/data_reg[24][16]/C
+                         clock pessimism              0.000    10.924    
+                         clock uncertainty           -0.035    10.889    
+    SLICE_X50Y142        FDCE (Setup_fdce_C_CE)      -0.169    10.720    u_icache/data_reg[24][16]
+  -------------------------------------------------------------------
+                         required time                         10.720    
+                         arrival time                         -10.210    
+  -------------------------------------------------------------------
+                         slack                                  0.510    
+
+Slack (MET) :             0.510ns  (required time - arrival time)
+  Source:                 u_pc/pc_out_reg[2]_rep__1/C
+                            (rising edge-triggered cell FDCE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            u_icache/data_reg[24][17]/CE
+                            (rising edge-triggered cell FDCE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (clk rise@10.000ns - clk rise@0.000ns)
+  Data Path Delay:        9.237ns  (logic 2.315ns (25.063%)  route 6.922ns (74.937%))
+  Logic Levels:           9  (CARRY4=2 LUT6=5 MUXF7=1 MUXF8=1)
+  Clock Path Skew:        -0.049ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.924ns = ( 10.924 - 10.000 ) 
+    Source Clock Delay      (SCD):    0.973ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=9531, unset)         0.973     0.973    u_pc/clk
+    SLICE_X30Y128        FDCE                                         r  u_pc/pc_out_reg[2]_rep__1/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X30Y128        FDCE (Prop_fdce_C_Q)         0.478     1.451 r  u_pc/pc_out_reg[2]_rep__1/Q
+                         net (fo=116, routed)         1.505     2.956    u_icache/tags_reg[0][23]_i_254_0
+    SLICE_X41Y134        LUT6 (Prop_lut6_I4_O)        0.295     3.251 r  u_icache/tags[0][23]_i_617/O
+                         net (fo=1, routed)           0.000     3.251    u_icache/tags[0][23]_i_617_n_0
+    SLICE_X41Y134        MUXF7 (Prop_muxf7_I0_O)      0.238     3.489 r  u_icache/tags_reg[0][23]_i_293/O
+                         net (fo=1, routed)           0.000     3.489    u_icache/tags_reg[0][23]_i_293_n_0
+    SLICE_X41Y134        MUXF8 (Prop_muxf8_I0_O)      0.104     3.593 r  u_icache/tags_reg[0][23]_i_131/O
+                         net (fo=1, routed)           1.193     4.786    u_icache/tags_reg[0][23]_i_131_n_0
+    SLICE_X28Y130        LUT6 (Prop_lut6_I3_O)        0.316     5.102 r  u_icache/tags[0][23]_i_57/O
+                         net (fo=1, routed)           0.968     6.070    u_icache/tags[8]
+    SLICE_X27Y130        LUT6 (Prop_lut6_I3_O)        0.124     6.194 r  u_icache/tags[0][23]_i_38/O
+                         net (fo=1, routed)           0.000     6.194    u_icache/tags[0][23]_i_38_n_0
+    SLICE_X27Y130        CARRY4 (Prop_carry4_S[2]_CO[3])
+                                                      0.398     6.592 r  u_icache/tags_reg[0][23]_i_16/CO[3]
+                         net (fo=1, routed)           0.000     6.592    u_icache/tags_reg[0][23]_i_16_n_0
+    SLICE_X27Y131        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     6.706 f  u_icache/tags_reg[0][23]_i_7/CO[3]
+                         net (fo=1, routed)           0.717     7.423    u_icache/hit0
+    SLICE_X25Y132        LUT6 (Prop_lut6_I5_O)        0.124     7.547 f  u_icache/tags[0][23]_i_3/O
+                         net (fo=96, routed)          1.314     8.861    u_pc/data_reg[14][0]_0
+    SLICE_X42Y135        LUT6 (Prop_lut6_I5_O)        0.124     8.985 r  u_pc/tags[24][23]_i_1/O
+                         net (fo=57, routed)          1.225    10.210    u_icache/data_reg[24][0]_0[0]
+    SLICE_X50Y142        FDCE                                         r  u_icache/data_reg[24][17]/CE
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)       10.000    10.000 r  
+                                                      0.000    10.000 r  clk (IN)
+                         net (fo=9531, unset)         0.924    10.924    u_icache/clk
+    SLICE_X50Y142        FDCE                                         r  u_icache/data_reg[24][17]/C
+                         clock pessimism              0.000    10.924    
+                         clock uncertainty           -0.035    10.889    
+    SLICE_X50Y142        FDCE (Setup_fdce_C_CE)      -0.169    10.720    u_icache/data_reg[24][17]
+  -------------------------------------------------------------------
+                         required time                         10.720    
+                         arrival time                         -10.210    
+  -------------------------------------------------------------------
+                         slack                                  0.510    
+
+Slack (MET) :             0.510ns  (required time - arrival time)
+  Source:                 u_pc/pc_out_reg[2]_rep__1/C
+                            (rising edge-triggered cell FDCE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            u_icache/data_reg[24][4]/CE
+                            (rising edge-triggered cell FDCE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (clk rise@10.000ns - clk rise@0.000ns)
+  Data Path Delay:        9.237ns  (logic 2.315ns (25.063%)  route 6.922ns (74.937%))
+  Logic Levels:           9  (CARRY4=2 LUT6=5 MUXF7=1 MUXF8=1)
+  Clock Path Skew:        -0.049ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.924ns = ( 10.924 - 10.000 ) 
+    Source Clock Delay      (SCD):    0.973ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=9531, unset)         0.973     0.973    u_pc/clk
+    SLICE_X30Y128        FDCE                                         r  u_pc/pc_out_reg[2]_rep__1/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X30Y128        FDCE (Prop_fdce_C_Q)         0.478     1.451 r  u_pc/pc_out_reg[2]_rep__1/Q
+                         net (fo=116, routed)         1.505     2.956    u_icache/tags_reg[0][23]_i_254_0
+    SLICE_X41Y134        LUT6 (Prop_lut6_I4_O)        0.295     3.251 r  u_icache/tags[0][23]_i_617/O
+                         net (fo=1, routed)           0.000     3.251    u_icache/tags[0][23]_i_617_n_0
+    SLICE_X41Y134        MUXF7 (Prop_muxf7_I0_O)      0.238     3.489 r  u_icache/tags_reg[0][23]_i_293/O
+                         net (fo=1, routed)           0.000     3.489    u_icache/tags_reg[0][23]_i_293_n_0
+    SLICE_X41Y134        MUXF8 (Prop_muxf8_I0_O)      0.104     3.593 r  u_icache/tags_reg[0][23]_i_131/O
+                         net (fo=1, routed)           1.193     4.786    u_icache/tags_reg[0][23]_i_131_n_0
+    SLICE_X28Y130        LUT6 (Prop_lut6_I3_O)        0.316     5.102 r  u_icache/tags[0][23]_i_57/O
+                         net (fo=1, routed)           0.968     6.070    u_icache/tags[8]
+    SLICE_X27Y130        LUT6 (Prop_lut6_I3_O)        0.124     6.194 r  u_icache/tags[0][23]_i_38/O
+                         net (fo=1, routed)           0.000     6.194    u_icache/tags[0][23]_i_38_n_0
+    SLICE_X27Y130        CARRY4 (Prop_carry4_S[2]_CO[3])
+                                                      0.398     6.592 r  u_icache/tags_reg[0][23]_i_16/CO[3]
+                         net (fo=1, routed)           0.000     6.592    u_icache/tags_reg[0][23]_i_16_n_0
+    SLICE_X27Y131        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     6.706 f  u_icache/tags_reg[0][23]_i_7/CO[3]
+                         net (fo=1, routed)           0.717     7.423    u_icache/hit0
+    SLICE_X25Y132        LUT6 (Prop_lut6_I5_O)        0.124     7.547 f  u_icache/tags[0][23]_i_3/O
+                         net (fo=96, routed)          1.314     8.861    u_pc/data_reg[14][0]_0
+    SLICE_X42Y135        LUT6 (Prop_lut6_I5_O)        0.124     8.985 r  u_pc/tags[24][23]_i_1/O
+                         net (fo=57, routed)          1.225    10.210    u_icache/data_reg[24][0]_0[0]
+    SLICE_X50Y142        FDCE                                         r  u_icache/data_reg[24][4]/CE
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)       10.000    10.000 r  
+                                                      0.000    10.000 r  clk (IN)
+                         net (fo=9531, unset)         0.924    10.924    u_icache/clk
+    SLICE_X50Y142        FDCE                                         r  u_icache/data_reg[24][4]/C
+                         clock pessimism              0.000    10.924    
+                         clock uncertainty           -0.035    10.889    
+    SLICE_X50Y142        FDCE (Setup_fdce_C_CE)      -0.169    10.720    u_icache/data_reg[24][4]
+  -------------------------------------------------------------------
+                         required time                         10.720    
+                         arrival time                         -10.210    
+  -------------------------------------------------------------------
+                         slack                                  0.510    
+
+Slack (MET) :             0.510ns  (required time - arrival time)
+  Source:                 u_pc/pc_out_reg[2]_rep__1/C
+                            (rising edge-triggered cell FDCE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            u_icache/data_reg[24][9]/CE
+                            (rising edge-triggered cell FDCE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (clk rise@10.000ns - clk rise@0.000ns)
+  Data Path Delay:        9.237ns  (logic 2.315ns (25.063%)  route 6.922ns (74.937%))
+  Logic Levels:           9  (CARRY4=2 LUT6=5 MUXF7=1 MUXF8=1)
+  Clock Path Skew:        -0.049ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.924ns = ( 10.924 - 10.000 ) 
+    Source Clock Delay      (SCD):    0.973ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=9531, unset)         0.973     0.973    u_pc/clk
+    SLICE_X30Y128        FDCE                                         r  u_pc/pc_out_reg[2]_rep__1/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X30Y128        FDCE (Prop_fdce_C_Q)         0.478     1.451 r  u_pc/pc_out_reg[2]_rep__1/Q
+                         net (fo=116, routed)         1.505     2.956    u_icache/tags_reg[0][23]_i_254_0
+    SLICE_X41Y134        LUT6 (Prop_lut6_I4_O)        0.295     3.251 r  u_icache/tags[0][23]_i_617/O
+                         net (fo=1, routed)           0.000     3.251    u_icache/tags[0][23]_i_617_n_0
+    SLICE_X41Y134        MUXF7 (Prop_muxf7_I0_O)      0.238     3.489 r  u_icache/tags_reg[0][23]_i_293/O
+                         net (fo=1, routed)           0.000     3.489    u_icache/tags_reg[0][23]_i_293_n_0
+    SLICE_X41Y134        MUXF8 (Prop_muxf8_I0_O)      0.104     3.593 r  u_icache/tags_reg[0][23]_i_131/O
+                         net (fo=1, routed)           1.193     4.786    u_icache/tags_reg[0][23]_i_131_n_0
+    SLICE_X28Y130        LUT6 (Prop_lut6_I3_O)        0.316     5.102 r  u_icache/tags[0][23]_i_57/O
+                         net (fo=1, routed)           0.968     6.070    u_icache/tags[8]
+    SLICE_X27Y130        LUT6 (Prop_lut6_I3_O)        0.124     6.194 r  u_icache/tags[0][23]_i_38/O
+                         net (fo=1, routed)           0.000     6.194    u_icache/tags[0][23]_i_38_n_0
+    SLICE_X27Y130        CARRY4 (Prop_carry4_S[2]_CO[3])
+                                                      0.398     6.592 r  u_icache/tags_reg[0][23]_i_16/CO[3]
+                         net (fo=1, routed)           0.000     6.592    u_icache/tags_reg[0][23]_i_16_n_0
+    SLICE_X27Y131        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     6.706 f  u_icache/tags_reg[0][23]_i_7/CO[3]
+                         net (fo=1, routed)           0.717     7.423    u_icache/hit0
+    SLICE_X25Y132        LUT6 (Prop_lut6_I5_O)        0.124     7.547 f  u_icache/tags[0][23]_i_3/O
+                         net (fo=96, routed)          1.314     8.861    u_pc/data_reg[14][0]_0
+    SLICE_X42Y135        LUT6 (Prop_lut6_I5_O)        0.124     8.985 r  u_pc/tags[24][23]_i_1/O
+                         net (fo=57, routed)          1.225    10.210    u_icache/data_reg[24][0]_0[0]
+    SLICE_X50Y142        FDCE                                         r  u_icache/data_reg[24][9]/CE
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)       10.000    10.000 r  
+                                                      0.000    10.000 r  clk (IN)
+                         net (fo=9531, unset)         0.924    10.924    u_icache/clk
+    SLICE_X50Y142        FDCE                                         r  u_icache/data_reg[24][9]/C
+                         clock pessimism              0.000    10.924    
+                         clock uncertainty           -0.035    10.889    
+    SLICE_X50Y142        FDCE (Setup_fdce_C_CE)      -0.169    10.720    u_icache/data_reg[24][9]
+  -------------------------------------------------------------------
+                         required time                         10.720    
+                         arrival time                         -10.210    
+  -------------------------------------------------------------------
+                         slack                                  0.510    
+
+Slack (MET) :             0.540ns  (required time - arrival time)
+  Source:                 u_pc/pc_out_reg[2]_rep__1/C
+                            (rising edge-triggered cell FDCE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            u_icache/data_reg[25][0]/CE
+                            (rising edge-triggered cell FDCE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (clk rise@10.000ns - clk rise@0.000ns)
+  Data Path Delay:        9.171ns  (logic 2.315ns (25.243%)  route 6.856ns (74.757%))
+  Logic Levels:           9  (CARRY4=2 LUT6=5 MUXF7=1 MUXF8=1)
+  Clock Path Skew:        -0.049ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.924ns = ( 10.924 - 10.000 ) 
+    Source Clock Delay      (SCD):    0.973ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=9531, unset)         0.973     0.973    u_pc/clk
+    SLICE_X30Y128        FDCE                                         r  u_pc/pc_out_reg[2]_rep__1/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X30Y128        FDCE (Prop_fdce_C_Q)         0.478     1.451 r  u_pc/pc_out_reg[2]_rep__1/Q
+                         net (fo=116, routed)         1.505     2.956    u_icache/tags_reg[0][23]_i_254_0
+    SLICE_X41Y134        LUT6 (Prop_lut6_I4_O)        0.295     3.251 r  u_icache/tags[0][23]_i_617/O
+                         net (fo=1, routed)           0.000     3.251    u_icache/tags[0][23]_i_617_n_0
+    SLICE_X41Y134        MUXF7 (Prop_muxf7_I0_O)      0.238     3.489 r  u_icache/tags_reg[0][23]_i_293/O
+                         net (fo=1, routed)           0.000     3.489    u_icache/tags_reg[0][23]_i_293_n_0
+    SLICE_X41Y134        MUXF8 (Prop_muxf8_I0_O)      0.104     3.593 r  u_icache/tags_reg[0][23]_i_131/O
+                         net (fo=1, routed)           1.193     4.786    u_icache/tags_reg[0][23]_i_131_n_0
+    SLICE_X28Y130        LUT6 (Prop_lut6_I3_O)        0.316     5.102 r  u_icache/tags[0][23]_i_57/O
+                         net (fo=1, routed)           0.968     6.070    u_icache/tags[8]
+    SLICE_X27Y130        LUT6 (Prop_lut6_I3_O)        0.124     6.194 r  u_icache/tags[0][23]_i_38/O
+                         net (fo=1, routed)           0.000     6.194    u_icache/tags[0][23]_i_38_n_0
+    SLICE_X27Y130        CARRY4 (Prop_carry4_S[2]_CO[3])
+                                                      0.398     6.592 r  u_icache/tags_reg[0][23]_i_16/CO[3]
+                         net (fo=1, routed)           0.000     6.592    u_icache/tags_reg[0][23]_i_16_n_0
+    SLICE_X27Y131        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     6.706 f  u_icache/tags_reg[0][23]_i_7/CO[3]
+                         net (fo=1, routed)           0.717     7.423    u_icache/hit0
+    SLICE_X25Y132        LUT6 (Prop_lut6_I5_O)        0.124     7.547 f  u_icache/tags[0][23]_i_3/O
+                         net (fo=96, routed)          1.101     8.648    u_pc/data_reg[14][0]_0
+    SLICE_X36Y134        LUT6 (Prop_lut6_I5_O)        0.124     8.772 r  u_pc/tags[25][23]_i_1/O
+                         net (fo=57, routed)          1.371    10.144    u_icache/data_reg[25][0]_0[0]
+    SLICE_X48Y145        FDCE                                         r  u_icache/data_reg[25][0]/CE
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)       10.000    10.000 r  
+                                                      0.000    10.000 r  clk (IN)
+                         net (fo=9531, unset)         0.924    10.924    u_icache/clk
+    SLICE_X48Y145        FDCE                                         r  u_icache/data_reg[25][0]/C
+                         clock pessimism              0.000    10.924    
+                         clock uncertainty           -0.035    10.889    
+    SLICE_X48Y145        FDCE (Setup_fdce_C_CE)      -0.205    10.684    u_icache/data_reg[25][0]
+  -------------------------------------------------------------------
+                         required time                         10.684    
+                         arrival time                         -10.144    
+  -------------------------------------------------------------------
+                         slack                                  0.540    
+
+Slack (MET) :             0.579ns  (required time - arrival time)
+  Source:                 u_pc/pc_out_reg[2]_rep__1/C
+                            (rising edge-triggered cell FDCE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            u_icache/data_reg[16][12]/CE
+                            (rising edge-triggered cell FDCE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (clk rise@10.000ns - clk rise@0.000ns)
+  Data Path Delay:        9.132ns  (logic 2.315ns (25.351%)  route 6.817ns (74.649%))
+  Logic Levels:           9  (CARRY4=2 LUT6=5 MUXF7=1 MUXF8=1)
+  Clock Path Skew:        -0.049ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.924ns = ( 10.924 - 10.000 ) 
+    Source Clock Delay      (SCD):    0.973ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=9531, unset)         0.973     0.973    u_pc/clk
+    SLICE_X30Y128        FDCE                                         r  u_pc/pc_out_reg[2]_rep__1/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X30Y128        FDCE (Prop_fdce_C_Q)         0.478     1.451 r  u_pc/pc_out_reg[2]_rep__1/Q
+                         net (fo=116, routed)         1.505     2.956    u_icache/tags_reg[0][23]_i_254_0
+    SLICE_X41Y134        LUT6 (Prop_lut6_I4_O)        0.295     3.251 r  u_icache/tags[0][23]_i_617/O
+                         net (fo=1, routed)           0.000     3.251    u_icache/tags[0][23]_i_617_n_0
+    SLICE_X41Y134        MUXF7 (Prop_muxf7_I0_O)      0.238     3.489 r  u_icache/tags_reg[0][23]_i_293/O
+                         net (fo=1, routed)           0.000     3.489    u_icache/tags_reg[0][23]_i_293_n_0
+    SLICE_X41Y134        MUXF8 (Prop_muxf8_I0_O)      0.104     3.593 r  u_icache/tags_reg[0][23]_i_131/O
+                         net (fo=1, routed)           1.193     4.786    u_icache/tags_reg[0][23]_i_131_n_0
+    SLICE_X28Y130        LUT6 (Prop_lut6_I3_O)        0.316     5.102 r  u_icache/tags[0][23]_i_57/O
+                         net (fo=1, routed)           0.968     6.070    u_icache/tags[8]
+    SLICE_X27Y130        LUT6 (Prop_lut6_I3_O)        0.124     6.194 r  u_icache/tags[0][23]_i_38/O
+                         net (fo=1, routed)           0.000     6.194    u_icache/tags[0][23]_i_38_n_0
+    SLICE_X27Y130        CARRY4 (Prop_carry4_S[2]_CO[3])
+                                                      0.398     6.592 r  u_icache/tags_reg[0][23]_i_16/CO[3]
+                         net (fo=1, routed)           0.000     6.592    u_icache/tags_reg[0][23]_i_16_n_0
+    SLICE_X27Y131        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     6.706 f  u_icache/tags_reg[0][23]_i_7/CO[3]
+                         net (fo=1, routed)           0.717     7.423    u_icache/hit0
+    SLICE_X25Y132        LUT6 (Prop_lut6_I5_O)        0.124     7.547 f  u_icache/tags[0][23]_i_3/O
+                         net (fo=96, routed)          1.093     8.640    u_pc/data_reg[14][0]_0
+    SLICE_X39Y135        LUT6 (Prop_lut6_I5_O)        0.124     8.764 r  u_pc/tags[16][23]_i_1/O
+                         net (fo=57, routed)          1.341    10.105    u_icache/data_reg[16][0]_0[0]
+    SLICE_X51Y144        FDCE                                         r  u_icache/data_reg[16][12]/CE
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)       10.000    10.000 r  
+                                                      0.000    10.000 r  clk (IN)
+                         net (fo=9531, unset)         0.924    10.924    u_icache/clk
+    SLICE_X51Y144        FDCE                                         r  u_icache/data_reg[16][12]/C
+                         clock pessimism              0.000    10.924    
+                         clock uncertainty           -0.035    10.889    
+    SLICE_X51Y144        FDCE (Setup_fdce_C_CE)      -0.205    10.684    u_icache/data_reg[16][12]
+  -------------------------------------------------------------------
+                         required time                         10.684    
+                         arrival time                         -10.105    
+  -------------------------------------------------------------------
+                         slack                                  0.579    
+
+Slack (MET) :             0.587ns  (required time - arrival time)
+  Source:                 u_pc/pc_out_reg[2]_rep__1/C
+                            (rising edge-triggered cell FDCE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            u_icache/data_reg[25][12]/CE
+                            (rising edge-triggered cell FDCE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (clk rise@10.000ns - clk rise@0.000ns)
+  Data Path Delay:        9.124ns  (logic 2.315ns (25.373%)  route 6.809ns (74.627%))
+  Logic Levels:           9  (CARRY4=2 LUT6=5 MUXF7=1 MUXF8=1)
+  Clock Path Skew:        -0.049ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.924ns = ( 10.924 - 10.000 ) 
+    Source Clock Delay      (SCD):    0.973ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=9531, unset)         0.973     0.973    u_pc/clk
+    SLICE_X30Y128        FDCE                                         r  u_pc/pc_out_reg[2]_rep__1/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X30Y128        FDCE (Prop_fdce_C_Q)         0.478     1.451 r  u_pc/pc_out_reg[2]_rep__1/Q
+                         net (fo=116, routed)         1.505     2.956    u_icache/tags_reg[0][23]_i_254_0
+    SLICE_X41Y134        LUT6 (Prop_lut6_I4_O)        0.295     3.251 r  u_icache/tags[0][23]_i_617/O
+                         net (fo=1, routed)           0.000     3.251    u_icache/tags[0][23]_i_617_n_0
+    SLICE_X41Y134        MUXF7 (Prop_muxf7_I0_O)      0.238     3.489 r  u_icache/tags_reg[0][23]_i_293/O
+                         net (fo=1, routed)           0.000     3.489    u_icache/tags_reg[0][23]_i_293_n_0
+    SLICE_X41Y134        MUXF8 (Prop_muxf8_I0_O)      0.104     3.593 r  u_icache/tags_reg[0][23]_i_131/O
+                         net (fo=1, routed)           1.193     4.786    u_icache/tags_reg[0][23]_i_131_n_0
+    SLICE_X28Y130        LUT6 (Prop_lut6_I3_O)        0.316     5.102 r  u_icache/tags[0][23]_i_57/O
+                         net (fo=1, routed)           0.968     6.070    u_icache/tags[8]
+    SLICE_X27Y130        LUT6 (Prop_lut6_I3_O)        0.124     6.194 r  u_icache/tags[0][23]_i_38/O
+                         net (fo=1, routed)           0.000     6.194    u_icache/tags[0][23]_i_38_n_0
+    SLICE_X27Y130        CARRY4 (Prop_carry4_S[2]_CO[3])
+                                                      0.398     6.592 r  u_icache/tags_reg[0][23]_i_16/CO[3]
+                         net (fo=1, routed)           0.000     6.592    u_icache/tags_reg[0][23]_i_16_n_0
+    SLICE_X27Y131        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     6.706 f  u_icache/tags_reg[0][23]_i_7/CO[3]
+                         net (fo=1, routed)           0.717     7.423    u_icache/hit0
+    SLICE_X25Y132        LUT6 (Prop_lut6_I5_O)        0.124     7.547 f  u_icache/tags[0][23]_i_3/O
+                         net (fo=96, routed)          1.101     8.648    u_pc/data_reg[14][0]_0
+    SLICE_X36Y134        LUT6 (Prop_lut6_I5_O)        0.124     8.772 r  u_pc/tags[25][23]_i_1/O
+                         net (fo=57, routed)          1.325    10.097    u_icache/data_reg[25][0]_0[0]
+    SLICE_X49Y143        FDCE                                         r  u_icache/data_reg[25][12]/CE
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)       10.000    10.000 r  
+                                                      0.000    10.000 r  clk (IN)
+                         net (fo=9531, unset)         0.924    10.924    u_icache/clk
+    SLICE_X49Y143        FDCE                                         r  u_icache/data_reg[25][12]/C
+                         clock pessimism              0.000    10.924    
+                         clock uncertainty           -0.035    10.889    
+    SLICE_X49Y143        FDCE (Setup_fdce_C_CE)      -0.205    10.684    u_icache/data_reg[25][12]
+  -------------------------------------------------------------------
+                         required time                         10.684    
+                         arrival time                         -10.097    
+  -------------------------------------------------------------------
+                         slack                                  0.587    
+
+Slack (MET) :             0.589ns  (required time - arrival time)
+  Source:                 u_pc/pc_out_reg[2]_rep__1/C
+                            (rising edge-triggered cell FDCE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            u_icache/data_reg[18][0]/CE
+                            (rising edge-triggered cell FDCE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (clk rise@10.000ns - clk rise@0.000ns)
+  Data Path Delay:        9.122ns  (logic 2.315ns (25.378%)  route 6.807ns (74.622%))
+  Logic Levels:           9  (CARRY4=2 LUT6=5 MUXF7=1 MUXF8=1)
+  Clock Path Skew:        -0.049ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.924ns = ( 10.924 - 10.000 ) 
+    Source Clock Delay      (SCD):    0.973ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=9531, unset)         0.973     0.973    u_pc/clk
+    SLICE_X30Y128        FDCE                                         r  u_pc/pc_out_reg[2]_rep__1/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X30Y128        FDCE (Prop_fdce_C_Q)         0.478     1.451 r  u_pc/pc_out_reg[2]_rep__1/Q
+                         net (fo=116, routed)         1.505     2.956    u_icache/tags_reg[0][23]_i_254_0
+    SLICE_X41Y134        LUT6 (Prop_lut6_I4_O)        0.295     3.251 r  u_icache/tags[0][23]_i_617/O
+                         net (fo=1, routed)           0.000     3.251    u_icache/tags[0][23]_i_617_n_0
+    SLICE_X41Y134        MUXF7 (Prop_muxf7_I0_O)      0.238     3.489 r  u_icache/tags_reg[0][23]_i_293/O
+                         net (fo=1, routed)           0.000     3.489    u_icache/tags_reg[0][23]_i_293_n_0
+    SLICE_X41Y134        MUXF8 (Prop_muxf8_I0_O)      0.104     3.593 r  u_icache/tags_reg[0][23]_i_131/O
+                         net (fo=1, routed)           1.193     4.786    u_icache/tags_reg[0][23]_i_131_n_0
+    SLICE_X28Y130        LUT6 (Prop_lut6_I3_O)        0.316     5.102 r  u_icache/tags[0][23]_i_57/O
+                         net (fo=1, routed)           0.968     6.070    u_icache/tags[8]
+    SLICE_X27Y130        LUT6 (Prop_lut6_I3_O)        0.124     6.194 r  u_icache/tags[0][23]_i_38/O
+                         net (fo=1, routed)           0.000     6.194    u_icache/tags[0][23]_i_38_n_0
+    SLICE_X27Y130        CARRY4 (Prop_carry4_S[2]_CO[3])
+                                                      0.398     6.592 r  u_icache/tags_reg[0][23]_i_16/CO[3]
+                         net (fo=1, routed)           0.000     6.592    u_icache/tags_reg[0][23]_i_16_n_0
+    SLICE_X27Y131        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     6.706 f  u_icache/tags_reg[0][23]_i_7/CO[3]
+                         net (fo=1, routed)           0.717     7.423    u_icache/hit0
+    SLICE_X25Y132        LUT6 (Prop_lut6_I5_O)        0.124     7.547 f  u_icache/tags[0][23]_i_3/O
+                         net (fo=96, routed)          1.281     8.828    u_pc/data_reg[14][0]_0
+    SLICE_X44Y134        LUT6 (Prop_lut6_I5_O)        0.124     8.952 r  u_pc/tags[18][23]_i_1/O
+                         net (fo=57, routed)          1.143    10.095    u_icache/data_reg[18][0]_0[0]
+    SLICE_X48Y141        FDCE                                         r  u_icache/data_reg[18][0]/CE
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)       10.000    10.000 r  
+                                                      0.000    10.000 r  clk (IN)
+                         net (fo=9531, unset)         0.924    10.924    u_icache/clk
+    SLICE_X48Y141        FDCE                                         r  u_icache/data_reg[18][0]/C
+                         clock pessimism              0.000    10.924    
+                         clock uncertainty           -0.035    10.889    
+    SLICE_X48Y141        FDCE (Setup_fdce_C_CE)      -0.205    10.684    u_icache/data_reg[18][0]
+  -------------------------------------------------------------------
+                         required time                         10.684    
+                         arrival time                         -10.095    
+  -------------------------------------------------------------------
+                         slack                                  0.589    
+
+
+
+

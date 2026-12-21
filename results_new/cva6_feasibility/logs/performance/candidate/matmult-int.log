@@ -1,0 +1,6 @@
+PERF_START workload=matmult-int variant=candidate pc=000000008000004a
+PERF_RESULT workload=matmult-int variant=candidate cycles=6064222 instructions=4208060 branches=584677 mispredictions=16632 signature=0000000100000000
+- /Users/satya_anandh/Developer/cva6-sgf-feasibility/verif/sgf_feasibility/benchmark_perf_tb.sv:350: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.052 2026-09-05
+- Verilator: $finish at 63ms; walltime 52.613 s; speed 1.200 ms/s
+- Verilator: cpu 52.415 s on 1 threads; allocated 4 MB

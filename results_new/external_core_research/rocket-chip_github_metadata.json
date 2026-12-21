@@ -1,0 +1,49 @@
+{
+  "repository": {
+    "full_name": "chipsalliance/rocket-chip",
+    "html_url": "https://github.com/chipsalliance/rocket-chip",
+    "archived": false,
+    "disabled": false,
+    "pushed_at": "2026-09-13T01:04:13Z",
+    "updated_at": "2026-09-17T13:45:49Z",
+    "default_branch": "master",
+    "open_issues_count": 350,
+    "license": {
+      "key": "other",
+      "name": "Other",
+      "spdx_id": "NOASSERTION",
+      "url": null,
+      "node_id": "MDc6TGljZW5zZTA="
+    }
+  },
+  "latest_commit": {
+    "sha": "ece7b9ad544b07df39cd13b6fd7236562a26355d",
+    "html_url": "https://github.com/chipsalliance/rocket-chip/commit/ece7b9ad544b07df39cd13b6fd7236562a26355d",
+    "commit": {
+      "author": {
+        "name": "mergify[bot]",
+        "email": "37929162+mergify[bot]@users.noreply.github.com",
+        "date": "2026-09-13T01:04:13Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2026-09-13T01:04:13Z"
+      },
+      "message": "Merge pull request #3824 from cwssemi/vector-fp-port-tieoff-no-fpu\n\nRocketTile: tie off the vector unit's FP port when the tile has no FPU",
+      "tree": {
+        "sha": "c399d962e00270b1379e9267ccc168c0b24ca546",
+        "url": "https://api.github.com/repos/chipsalliance/rocket-chip/git/trees/c399d962e00270b1379e9267ccc168c0b24ca546"
+      },
+      "url": "https://api.github.com/repos/chipsalliance/rocket-chip/git/commits/ece7b9ad544b07df39cd13b6fd7236562a26355d",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJqpfaNCRC1aQ7uu5UhlAAAU3EQAAG8PgC8I/M/YqoenMgYtg/k\nwBKbG8jgiaVd4cnkIcQnf1Lm2vzdt00IpyRqDdABilAO/v/ZrRxNrm7gPvM/sQHh\nNav0XpBK+UbTmOBxsiEGBQjgG712bOBjkvrl2sCKKTv62+jzzFRZhBLA6vBR5/nU\nQu7hTeNuln2t1LZALQNZQa8QtnT7ZiZR7taxDbde6QUhdGZBMy1k7N8KUTMMBC8R\nhJyGoZtMSh93hYdWcBdDcs0QACbyemJ4ZDiVnHInUxid9gRZPLXx9LX7GyXFoVPK\n7tU/LGrM5wzZg3GDkovNsssJ7hhOuaYOeNtjpsIkTwg2DZXA8/++koHMqyCKWcsp\nAr3L4fMk3KV6dKUw3k4kZTyeB7l/FwWV0UOC63C/mVlprFqqSRROXT0gqYtZPMUe\nYD1WKnTrXv4nm+VIHR75myL4RS/shoTmIuV9Rz+iI+GF2Xisk6PkmcRejjamb1vt\n3E7FkcwN7xm8ITWm3z9ysi7Q0vSMrcIH6RnCUvExXqCRROMOvtL9Cv+NtK9EH+6U\nizY5zEbMuKYOCtVN/d7By2fa32oPQhuVe7046N11q0zZ6zBXZ0Ta6cKWt41BYHPT\nTOYjPU0jVRSVPP9yM87fuoU7CibAr+pGrsbybSwcZ4X/JDdImU2auFQkfKV8ejvi\nC7VPyC3j8fDNeAK0mxuy\n=7toU\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree c399d962e00270b1379e9267ccc168c0b24ca546\nparent 55bcad0f59436de98ea510334121de8546b9e9d7\nparent 84a96f91665a4b8c09e950d2414e6809790869ce\nauthor mergify[bot] <37929162+mergify[bot]@users.noreply.github.com> 1789261453 +0000\ncommitter GitHub <noreply@github.com> 1789261453 +0000\n\nMerge pull request #3824 from cwssemi/vector-fp-port-tieoff-no-fpu\n\nRocketTile: tie off the vector unit's FP port when the tile has no FPU",
+        "verified_at": "2026-09-13T01:04:13Z"
+      }
+    }
+  }
+}

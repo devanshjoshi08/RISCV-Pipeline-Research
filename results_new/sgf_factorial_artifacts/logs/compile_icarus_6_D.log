@@ -1,0 +1,79 @@
+/Users/satya_anandh/Developer/RISCV-Pipeline-Research/rtl/rv32i_pipeline_sgf_top.sv:486: warning: implicit definition of wire 'CSR_NONE'.
+warning: Some design elements have no explicit time unit and/or
+       : time precision. This may cause confusing timing results.
+       : Affected design elements are:
+       :   -- module alu declared here: /Users/satya_anandh/Developer/RISCV-Pipeline-Research/rtl/alu.sv:3
+       :   -- module branch_predictor_sgf declared here: /Users/satya_anandh/Developer/RISCV-Pipeline-Research/rtl/branch_predictor_sgf.sv:9
+       :   -- module branch_unit declared here: /Users/satya_anandh/Developer/RISCV-Pipeline-Research/rtl/branch_unit.sv:3
+       :   -- module control declared here: /Users/satya_anandh/Developer/RISCV-Pipeline-Research/rtl/control.sv:3
+       :   -- module csr_unit declared here: /Users/satya_anandh/Developer/RISCV-Pipeline-Research/rtl/csr_unit.sv:6
+       :   -- module dmem declared here: /Users/satya_anandh/Developer/RISCV-Pipeline-Research/rtl/dmem.sv:3
+       :   -- module forwarding_unit declared here: /Users/satya_anandh/Developer/RISCV-Pipeline-Research/rtl/forwarding_unit.sv:5
+       :   -- module hazard_unit declared here: /Users/satya_anandh/Developer/RISCV-Pipeline-Research/rtl/hazard_unit.sv:6
+       :   -- module icache declared here: /Users/satya_anandh/Developer/RISCV-Pipeline-Research/rtl/icache.sv:5
+       :   -- module imem declared here: /Users/satya_anandh/Developer/RISCV-Pipeline-Research/rtl/imem.sv:1
+       :   -- module imm_gen declared here: /Users/satya_anandh/Developer/RISCV-Pipeline-Research/rtl/imm_gen.sv:3
+       :   -- module mdu declared here: /Users/satya_anandh/Developer/RISCV-Pipeline-Research/rtl/mdu.sv:6
+       :   -- module pc declared here: /Users/satya_anandh/Developer/RISCV-Pipeline-Research/rtl/pc.sv:1
+       :   -- module pipe_ex1_ex2 declared here: /Users/satya_anandh/Developer/RISCV-Pipeline-Research/rtl/pipe_ex1_ex2.sv:3
+       :   -- module pipe_ex_mem declared here: /Users/satya_anandh/Developer/RISCV-Pipeline-Research/rtl/pipe_ex_mem.sv:1
+       :   -- module pipe_id_ex declared here: /Users/satya_anandh/Developer/RISCV-Pipeline-Research/rtl/pipe_id_ex.sv:3
+       :   -- module pipe_if_id declared here: /Users/satya_anandh/Developer/RISCV-Pipeline-Research/rtl/pipe_if_id.sv:1
+       :   -- module pipe_mem_wb declared here: /Users/satya_anandh/Developer/RISCV-Pipeline-Research/rtl/pipe_mem_wb.sv:1
+       :   -- module regfile declared here: /Users/satya_anandh/Developer/RISCV-Pipeline-Research/rtl/regfile.sv:4
+       :   -- module rv32i_pipeline_sgf_top declared here: /Users/satya_anandh/Developer/RISCV-Pipeline-Research/rtl/rv32i_pipeline_sgf_top.sv:10
+       :   -- package pkg_riscv declared here: /Users/satya_anandh/Developer/RISCV-Pipeline-Research/rtl/pkg_riscv.sv:1
+/Users/satya_anandh/Developer/RISCV-Pipeline-Research/rtl/control.sv:62: sorry: constant selects in always_* processes are not fully supported (the process will be sensitive to all bits in 'funct7[6:0]').
+/Users/satya_anandh/Developer/RISCV-Pipeline-Research/rtl/control.sv:70: sorry: constant selects in always_* processes are not fully supported (the process will be sensitive to all bits in 'funct7[6:0]').
+/Users/satya_anandh/Developer/RISCV-Pipeline-Research/rtl/control.sv:91: sorry: constant selects in always_* processes are not fully supported (the process will be sensitive to all bits in 'funct7[6:0]').
+/Users/satya_anandh/Developer/RISCV-Pipeline-Research/rtl/imm_gen.sv:11: sorry: constant selects in always_* processes are not fully supported (the process will be sensitive to all bits in 'instr[31:0]').
+/Users/satya_anandh/Developer/RISCV-Pipeline-Research/rtl/imm_gen.sv:11: sorry: constant selects in always_* processes are not fully supported (the process will be sensitive to all bits in 'instr[31:0]').
+/Users/satya_anandh/Developer/RISCV-Pipeline-Research/rtl/imm_gen.sv:12: sorry: constant selects in always_* processes are not fully supported (the process will be sensitive to all bits in 'instr[31:0]').
+/Users/satya_anandh/Developer/RISCV-Pipeline-Research/rtl/imm_gen.sv:12: sorry: constant selects in always_* processes are not fully supported (the process will be sensitive to all bits in 'instr[31:0]').
+/Users/satya_anandh/Developer/RISCV-Pipeline-Research/rtl/imm_gen.sv:12: sorry: constant selects in always_* processes are not fully supported (the process will be sensitive to all bits in 'instr[31:0]').
+/Users/satya_anandh/Developer/RISCV-Pipeline-Research/rtl/imm_gen.sv:13: sorry: constant selects in always_* processes are not fully supported (the process will be sensitive to all bits in 'instr[31:0]').
+/Users/satya_anandh/Developer/RISCV-Pipeline-Research/rtl/imm_gen.sv:13: sorry: constant selects in always_* processes are not fully supported (the process will be sensitive to all bits in 'instr[31:0]').
+/Users/satya_anandh/Developer/RISCV-Pipeline-Research/rtl/imm_gen.sv:13: sorry: constant selects in always_* processes are not fully supported (the process will be sensitive to all bits in 'instr[31:0]').
+/Users/satya_anandh/Developer/RISCV-Pipeline-Research/rtl/imm_gen.sv:14: sorry: constant selects in always_* processes are not fully supported (the process will be sensitive to all bits in 'instr[31:0]').
+/Users/satya_anandh/Developer/RISCV-Pipeline-Research/rtl/imm_gen.sv:14: sorry: constant selects in always_* processes are not fully supported (the process will be sensitive to all bits in 'instr[31:0]').
+/Users/satya_anandh/Developer/RISCV-Pipeline-Research/rtl/imm_gen.sv:15: sorry: constant selects in always_* processes are not fully supported (the process will be sensitive to all bits in 'instr[31:0]').
+/Users/satya_anandh/Developer/RISCV-Pipeline-Research/rtl/imm_gen.sv:16: sorry: constant selects in always_* processes are not fully supported (the process will be sensitive to all bits in 'instr[31:0]').
+/Users/satya_anandh/Developer/RISCV-Pipeline-Research/rtl/imm_gen.sv:16: sorry: constant selects in always_* processes are not fully supported (the process will be sensitive to all bits in 'instr[31:0]').
+/Users/satya_anandh/Developer/RISCV-Pipeline-Research/rtl/imm_gen.sv:16: sorry: constant selects in always_* processes are not fully supported (the process will be sensitive to all bits in 'instr[31:0]').
+/Users/satya_anandh/Developer/RISCV-Pipeline-Research/rtl/imm_gen.sv:17: sorry: constant selects in always_* processes are not fully supported (the process will be sensitive to all bits in 'instr[31:0]').
+/Users/satya_anandh/Developer/RISCV-Pipeline-Research/rtl/imm_gen.sv:17: sorry: constant selects in always_* processes are not fully supported (the process will be sensitive to all bits in 'instr[31:0]').
+/Users/satya_anandh/Developer/RISCV-Pipeline-Research/rtl/alu.sv:20: sorry: constant selects in always_* processes are not fully supported (the process will be sensitive to all bits in 'b[31:0]').
+/Users/satya_anandh/Developer/RISCV-Pipeline-Research/rtl/alu.sv:21: sorry: constant selects in always_* processes are not fully supported (the process will be sensitive to all bits in 'b[31:0]').
+/Users/satya_anandh/Developer/RISCV-Pipeline-Research/rtl/alu.sv:22: sorry: constant selects in always_* processes are not fully supported (the process will be sensitive to all bits in 'b[31:0]').
+/Users/satya_anandh/Developer/RISCV-Pipeline-Research/rtl/mdu.sv:159: sorry: constant selects in always_* processes are not fully supported (the process will be sensitive to all bits in '+mul_ss_out[63:0]').
+/Users/satya_anandh/Developer/RISCV-Pipeline-Research/rtl/mdu.sv:160: sorry: constant selects in always_* processes are not fully supported (the process will be sensitive to all bits in '+mul_ss_out[63:0]').
+/Users/satya_anandh/Developer/RISCV-Pipeline-Research/rtl/mdu.sv:161: sorry: constant selects in always_* processes are not fully supported (the process will be sensitive to all bits in '+mul_su_out[63:0]').
+/Users/satya_anandh/Developer/RISCV-Pipeline-Research/rtl/mdu.sv:162: sorry: constant selects in always_* processes are not fully supported (the process will be sensitive to all bits in 'mul_uu_out[63:0]').
+/Users/satya_anandh/Developer/RISCV-Pipeline-Research/rtl/csr_unit.sv:53: sorry: constant selects in always_* processes are not fully supported (the process will be sensitive to all bits in 'mcycle[63:0]').
+/Users/satya_anandh/Developer/RISCV-Pipeline-Research/rtl/csr_unit.sv:54: sorry: constant selects in always_* processes are not fully supported (the process will be sensitive to all bits in 'mcycle[63:0]').
+/Users/satya_anandh/Developer/RISCV-Pipeline-Research/rtl/csr_unit.sv:55: sorry: constant selects in always_* processes are not fully supported (the process will be sensitive to all bits in 'minstret[63:0]').
+/Users/satya_anandh/Developer/RISCV-Pipeline-Research/rtl/csr_unit.sv:56: sorry: constant selects in always_* processes are not fully supported (the process will be sensitive to all bits in 'minstret[63:0]').
+/Users/satya_anandh/Developer/RISCV-Pipeline-Research/rtl/csr_unit.sv:57: sorry: constant selects in always_* processes are not fully supported (the process will be sensitive to all bits in 'hpmcnt3[63:0]').
+/Users/satya_anandh/Developer/RISCV-Pipeline-Research/rtl/csr_unit.sv:58: sorry: constant selects in always_* processes are not fully supported (the process will be sensitive to all bits in 'hpmcnt3[63:0]').
+/Users/satya_anandh/Developer/RISCV-Pipeline-Research/rtl/csr_unit.sv:59: sorry: constant selects in always_* processes are not fully supported (the process will be sensitive to all bits in 'hpmcnt4[63:0]').
+/Users/satya_anandh/Developer/RISCV-Pipeline-Research/rtl/csr_unit.sv:60: sorry: constant selects in always_* processes are not fully supported (the process will be sensitive to all bits in 'hpmcnt4[63:0]').
+/Users/satya_anandh/Developer/RISCV-Pipeline-Research/rtl/dmem.sv:46: sorry: constant selects in always_* processes are not fully supported (the process will be sensitive to all bits in 'mem[word=<select=waddr[11:0][(0)+:14] expr_type=logic>][31:0]').
+/Users/satya_anandh/Developer/RISCV-Pipeline-Research/rtl/dmem.sv:46: sorry: constant selects in always_* processes are not fully supported (the process will be sensitive to all bits in 'mem[word=<select=waddr[11:0][(0)+:14] expr_type=logic>][31:0]').
+/Users/satya_anandh/Developer/RISCV-Pipeline-Research/rtl/dmem.sv:47: sorry: constant selects in always_* processes are not fully supported (the process will be sensitive to all bits in 'mem[word=<select=waddr[11:0][(0)+:14] expr_type=logic>][31:0]').
+/Users/satya_anandh/Developer/RISCV-Pipeline-Research/rtl/dmem.sv:47: sorry: constant selects in always_* processes are not fully supported (the process will be sensitive to all bits in 'mem[word=<select=waddr[11:0][(0)+:14] expr_type=logic>][31:0]').
+/Users/satya_anandh/Developer/RISCV-Pipeline-Research/rtl/dmem.sv:48: sorry: constant selects in always_* processes are not fully supported (the process will be sensitive to all bits in 'mem[word=<select=waddr[11:0][(0)+:14] expr_type=logic>][31:0]').
+/Users/satya_anandh/Developer/RISCV-Pipeline-Research/rtl/dmem.sv:48: sorry: constant selects in always_* processes are not fully supported (the process will be sensitive to all bits in 'mem[word=<select=waddr[11:0][(0)+:14] expr_type=logic>][31:0]').
+/Users/satya_anandh/Developer/RISCV-Pipeline-Research/rtl/dmem.sv:49: sorry: constant selects in always_* processes are not fully supported (the process will be sensitive to all bits in 'mem[word=<select=waddr[11:0][(0)+:14] expr_type=logic>][31:0]').
+/Users/satya_anandh/Developer/RISCV-Pipeline-Research/rtl/dmem.sv:49: sorry: constant selects in always_* processes are not fully supported (the process will be sensitive to all bits in 'mem[word=<select=waddr[11:0][(0)+:14] expr_type=logic>][31:0]').
+/Users/satya_anandh/Developer/RISCV-Pipeline-Research/rtl/dmem.sv:52: sorry: constant selects in always_* processes are not fully supported (the process will be sensitive to all bits in 'boff[1:0]').
+/Users/satya_anandh/Developer/RISCV-Pipeline-Research/rtl/dmem.sv:53: sorry: constant selects in always_* processes are not fully supported (the process will be sensitive to all bits in 'mem[word=<select=waddr[11:0][(0)+:14] expr_type=logic>][31:0]').
+/Users/satya_anandh/Developer/RISCV-Pipeline-Research/rtl/dmem.sv:53: sorry: constant selects in always_* processes are not fully supported (the process will be sensitive to all bits in 'mem[word=<select=waddr[11:0][(0)+:14] expr_type=logic>][31:0]').
+/Users/satya_anandh/Developer/RISCV-Pipeline-Research/rtl/dmem.sv:54: sorry: constant selects in always_* processes are not fully supported (the process will be sensitive to all bits in 'mem[word=<select=waddr[11:0][(0)+:14] expr_type=logic>][31:0]').
+/Users/satya_anandh/Developer/RISCV-Pipeline-Research/rtl/dmem.sv:54: sorry: constant selects in always_* processes are not fully supported (the process will be sensitive to all bits in 'mem[word=<select=waddr[11:0][(0)+:14] expr_type=logic>][31:0]').
+/Users/satya_anandh/Developer/RISCV-Pipeline-Research/rtl/dmem.sv:59: sorry: constant selects in always_* processes are not fully supported (the process will be sensitive to all bits in 'mem[word=<select=waddr[11:0][(0)+:14] expr_type=logic>][31:0]').
+/Users/satya_anandh/Developer/RISCV-Pipeline-Research/rtl/dmem.sv:60: sorry: constant selects in always_* processes are not fully supported (the process will be sensitive to all bits in 'mem[word=<select=waddr[11:0][(0)+:14] expr_type=logic>][31:0]').
+/Users/satya_anandh/Developer/RISCV-Pipeline-Research/rtl/dmem.sv:61: sorry: constant selects in always_* processes are not fully supported (the process will be sensitive to all bits in 'mem[word=<select=waddr[11:0][(0)+:14] expr_type=logic>][31:0]').
+/Users/satya_anandh/Developer/RISCV-Pipeline-Research/rtl/dmem.sv:62: sorry: constant selects in always_* processes are not fully supported (the process will be sensitive to all bits in 'mem[word=<select=waddr[11:0][(0)+:14] expr_type=logic>][31:0]').
+/Users/satya_anandh/Developer/RISCV-Pipeline-Research/rtl/dmem.sv:65: sorry: constant selects in always_* processes are not fully supported (the process will be sensitive to all bits in 'boff[1:0]').
+/Users/satya_anandh/Developer/RISCV-Pipeline-Research/rtl/dmem.sv:66: sorry: constant selects in always_* processes are not fully supported (the process will be sensitive to all bits in 'mem[word=<select=waddr[11:0][(0)+:14] expr_type=logic>][31:0]').
+/Users/satya_anandh/Developer/RISCV-Pipeline-Research/rtl/dmem.sv:67: sorry: constant selects in always_* processes are not fully supported (the process will be sensitive to all bits in 'mem[word=<select=waddr[11:0][(0)+:14] expr_type=logic>][31:0]').

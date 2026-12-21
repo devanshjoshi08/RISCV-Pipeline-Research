@@ -1,0 +1,6 @@
+PERF_START workload=aha-mont64 variant=baseline pc=000000008000004a
+PERF_RESULT workload=aha-mont64 variant=baseline cycles=2840645 instructions=2206199 branches=424801 mispredictions=118944 signature=0000000100000000
+- /Users/satya_anandh/Developer/cva6-sgf-feasibility/verif/sgf_feasibility/benchmark_perf_tb.sv:342: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.052 2026-09-05
+- Verilator: $finish at 28ms; walltime 11.227 s; speed 2.536 ms/s
+- Verilator: cpu 11.181 s on 1 threads; allocated 4 MB

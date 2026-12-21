@@ -1,0 +1,6 @@
+PERF_START workload=huffbench variant=baseline pc=000000008000004a
+PERF_RESULT workload=huffbench variant=baseline cycles=3968191 instructions=2608452 branches=620566 mispredictions=90458 signature=0000000100000000
+- /Users/satya_anandh/Developer/cva6-sgf-feasibility/verif/sgf_feasibility/benchmark_perf_tb.sv:342: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.052 2026-09-05
+- Verilator: $finish at 44ms; walltime 16.500 s; speed 2.646 ms/s
+- Verilator: cpu 16.433 s on 1 threads; allocated 4 MB

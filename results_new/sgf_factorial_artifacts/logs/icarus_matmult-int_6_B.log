@@ -1,0 +1,2 @@
+RESULT cycles=4969327 instructions=3092573 branches=453376 mispredictions=16580 checksum=00000000
+/Users/satya_anandh/Developer/RISCV-Pipeline-Research/tb/sgf_evaluation_tb.sv:97: $finish called at 51415955000 (1ps)
