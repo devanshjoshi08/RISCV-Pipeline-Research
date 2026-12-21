@@ -1,0 +1,3 @@
+WARNING: /Users/satya_anandh/Developer/RISCV-Pipeline-Research/tb/sgf_evaluation_tb.sv:39: $readmemh(/Users/satya_anandh/Developer/RISCV-Pipeline-Research/programs/asm/embench_huffbench_data.hex): Not enough words in the file for the requested range [0:4095].
+RESULT cycles=4569589 instructions=2098752 branches=638859 mispredictions=117773 checksum=00000000
+/Users/satya_anandh/Developer/RISCV-Pipeline-Research/tb/sgf_evaluation_tb.sv:97: $finish called at 45707145000 (1ps)

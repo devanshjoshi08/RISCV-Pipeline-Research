@@ -1,0 +1,204 @@
+{
+  "sources": {
+    "rtl/alu.sv": "caf71f4633b0ab6d1652d69a0c3a9091e5d956c75c7555656f1f6790564d8f2f",
+    "rtl/branch_predictor.sv": "e41d5cb9c8caa1cc89dc3ab04dee4b65f4d5dd2c4cfc774b90e299a7ba01aa39",
+    "rtl/branch_predictor_sgf.sv": "fad984bffeb840f647e8f40c5d9299ed07067eff9647e0433fe0cd4ed05e66d1",
+    "rtl/branch_unit.sv": "aafac69adf18c8200f13c121ea8f5752bbe2a0ad95520a1f5db52e32319623f5",
+    "rtl/control.sv": "a2a1572b69f23f27918fd2277b67ccc955ba8c8859b087b2ec8cfcc815031b83",
+    "rtl/csr_unit.sv": "46ff3a69a585634a5a9a261d282ea7c4a2fe9a786b705faf4c65e58fb116a9af",
+    "rtl/dmem.sv": "d23201da32958758bb7c46ea56eba1ce0816d6afa01c99a0eb94f41479798ef1",
+    "rtl/forwarding_unit.sv": "40ce739c18dade854cf170296078afc75e97ae4f71e0740853e8c0c78cfb30a4",
+    "rtl/hazard_unit.sv": "d02816b408e067137776a9601b71b68333c18fe39da426aabd40eef04d324bd2",
+    "rtl/icache.sv": "365dbf9a17b24514985b404b9534e688be7649ab775e45dfd8b1ff49bd569865",
+    "rtl/imem.sv": "0955a881f4a5660fca4351a397fe2591b426d2b892a4ce48a8ec6f1c463f5fd4",
+    "rtl/imm_gen.sv": "cba191ee349ff5cb655e8ba4777df89c3615c4823afcf8b07ace1fe72f449101",
+    "rtl/mdu.sv": "0552b51c45225b5f2dbcf4bca2de91e0aae5a20208cd0ce8aa916d2cdb1b174c",
+    "rtl/pc.sv": "0917dd49f100c24c670747f0bbf9ab8921b9aa91decb65e1c3b53e9e10524290",
+    "rtl/pipe_ex1_ex2.sv": "dce192ecec8720d6a6efc78bb293e8b1db6c45e434bb3bb67a28073db673ba9a",
+    "rtl/pipe_ex_mem.sv": "8cee4d5fb943e43cf6e1557122ae0ff709a31f53f160b8ea8751634cb695fa69",
+    "rtl/pipe_id_ex.sv": "e5d6cc58f24f304519f7c4aa1a1e7bcd1062b9eaaa4f99733782b85ad3be7854",
+    "rtl/pipe_if_id.sv": "6ec7544785ce4b5e854d458c7e754f1462970ba7cfea3865c6125743dc5f423b",
+    "rtl/pipe_mem_wb.sv": "c24682a693d3b965ea73bf4bb3b886f1c2e3ddcba160a65feb0316e3fc28ed5f",
+    "rtl/pkg_riscv.sv": "0480ab8c94e296192df4bfe5fff115a893e7a3b4c1e95de28ce92e8c865eeb39",
+    "rtl/regfile.sv": "f0e6ce7bd109ab91984e0deecf1b660de164fffaa56d74f1cd030c12e3630dd3",
+    "rtl/rv32i_pipeline_sgf_top.sv": "b6b664080fd6ccd76c051f024e79acc0c38c0e9556887efe9108543860dd093c",
+    "rtl/rv32i_pipeline_top.sv": "3a5399757f39b41a7a7cce01b6c2b2900202a68ca22fc0f14feaa817b203488b",
+    "rtl_7stage/forwarding_unit.sv": "aed98c40499722821c83bb9ecf290f5ecefaadf0394814920714f40767c74210",
+    "rtl_7stage/hazard_unit.sv": "6942956eafadf54827cb0d4a3c1417d26febbd226c9870ca3c32c8203306e03a",
+    "rtl_7stage/pipe_if1_if2.sv": "e8f6f27331d2c04a5878bd4f928cc3be701162fb0d796c9b3c967f43656151b2",
+    "rtl_7stage/rv32i_pipeline_7stage_sgf_top.sv": "011c7b311dcf985ae8fd6ecaa3e7be12d94956510c152d3badc868a7c7d2f8ea",
+    "rtl_7stage/rv32i_pipeline_7stage_top.sv": "0d130b4608754f02fbfd302af82181a307e3dda7d395ee2ddc8cd831ac96728d",
+    "rtl_8stage/forwarding_unit.sv": "e8365d67b059161d4cbe8e81be77f62563a325d86c9f4ad991ae11b893fa3ca7",
+    "rtl_8stage/hazard_unit.sv": "f21db0ed3da7074687d1d29b38b07bc5f7e0bd0d10558a96453c1c87c6a8aea4",
+    "rtl_8stage/pipe_if1_if2.sv": "cfbdac3b63f10e43bafe8fc0a18f639f5ae5b518c61268409e960a57c4983ed2",
+    "rtl_8stage/pipe_mem1_mem2.sv": "948d317e4ff5443585da212ddc2239b4faa512a089d3b4ac432162243f045866",
+    "rtl_8stage/rv32i_pipeline_8stage_sgf_top.sv": "8cff85004847132ba5986cf674e321111526fb651a69ea3581bd65501278360d",
+    "rtl_8stage/rv32i_pipeline_8stage_top.sv": "00744ad6f66767675a8923e9cb6a81fc40bd7a477ee70f3667c5edf4e99685b1",
+    "tb/sgf_evaluation_tb.sv": "0186dd4f9778bfb3bb91d0d8fe00931d6537963c57e4688451d12080ce4a221a"
+  },
+  "images": {
+    "programs/asm/bench_branch_heavy.hex": "a5249523dbc600f1831cf9bd90cd947c1ebf21fdddfdaef888047e3416d93207",
+    "programs/asm/coremark_official.hex": "893b54a06b9668b8ae7ca31e2b7af36471b2ea46ec2034957e0a2b9edad9bae7",
+    "programs/coremark/data.hex": "9c88b6df50da9847b67ea191fd51348292e36709e7f9d9d59e2db560664bfde8",
+    "programs/asm/embench_aha-mont64.hex": "1dcabbedfe180b3f7f3ab1e76f7bc5c51700efcee170f7ecf923b87f2b8d9e00",
+    "programs/asm/embench_aha-mont64_data.hex": "edabcff906c6cf30cc0978cd5a240de523ffc37e3daec8e034606a8be9f64f29",
+    "programs/asm/embench_crc32.hex": "e5dfe65cf300d005c8ebb3c8d3e143f65afc518eff5a211c2cb69e75feeca990",
+    "programs/asm/embench_crc32_data.hex": "0b9a945bcc008e20d696ee4aa9fb3c8a74d29e8cf667d5485678c6c43ba2e06d",
+    "programs/asm/embench_edn.hex": "dcb0252679701ac859c5c6f7a8c237586a1d3cb65d113e37ac0339eb0cb0787e",
+    "programs/asm/embench_edn_data.hex": "7bb33e7b3fa777019aaeceaee81444b35863eb63b0294d5596caef3f22c287b0",
+    "programs/asm/embench_huffbench.hex": "499911705b233aeb6dabbfc137b1681171d900efd638842b550c4afdeb925db1",
+    "programs/asm/embench_huffbench_data.hex": "5e56ebee4919a8642511d310c22e96e9c8e86e736b8a5f193139b3f5148d375f",
+    "programs/asm/embench_sglib-combined.hex": "c0b285dcc914519570bca054f0a4c3c48e491946bdd05cbc8edf0b476cc56514",
+    "programs/asm/embench_sglib-combined_data.hex": "d5fd819ef1ce3ef4b2f940f9d9a3d5345355e30a095a6f489192264bf32f51f8",
+    "programs/asm/embench_statemate.hex": "e28b0f9ef934c9b4a150b4e2ceac97a19a788266c69d99ea7ec44815851fbf26",
+    "programs/asm/embench_statemate_data.hex": "51892b25e517ced3aea59b3e30e1c30079579ab527b954f68959070d4a3321a9",
+    "programs/embench/matmult-int.hex": "c1d2714e78351c0c3f36f9b824036f2fc7008e30728375f318f45ec927f940e0",
+    "programs/embench/nettle-aes.hex": "3077ac0bc5907d6c12c7791a20a80037395e575684cc5ecba4123086e58dbd6d",
+    "programs/embench/nettle-aes_data.hex": "80958bcb0881bbaf64b61cc59f6990cc55692e693f85a9bd17bbc5e7e17984d7"
+  },
+  "runner_sha256": "31940ae350f010ce8d1ac93c1affff5891a1c54279c76a7615d80b2b975bb453",
+  "configs": [
+    {
+      "key": "p16_h4_b32",
+      "pht_depth": 16,
+      "history_bits": 4,
+      "btb_depth": 32,
+      "ras_depth": 4,
+      "conf_filter": 0
+    },
+    {
+      "key": "p32_h5_b32",
+      "pht_depth": 32,
+      "history_bits": 5,
+      "btb_depth": 32,
+      "ras_depth": 4,
+      "conf_filter": 0
+    },
+    {
+      "key": "p64_h6_b32",
+      "pht_depth": 64,
+      "history_bits": 6,
+      "btb_depth": 32,
+      "ras_depth": 4,
+      "conf_filter": 0
+    },
+    {
+      "key": "p128_h7_b32",
+      "pht_depth": 128,
+      "history_bits": 7,
+      "btb_depth": 32,
+      "ras_depth": 4,
+      "conf_filter": 0
+    },
+    {
+      "key": "p256_h8_b32",
+      "pht_depth": 256,
+      "history_bits": 8,
+      "btb_depth": 32,
+      "ras_depth": 4,
+      "conf_filter": 0
+    },
+    {
+      "key": "p512_h9_b32",
+      "pht_depth": 512,
+      "history_bits": 9,
+      "btb_depth": 32,
+      "ras_depth": 4,
+      "conf_filter": 0
+    },
+    {
+      "key": "p1024_h10_b32",
+      "pht_depth": 1024,
+      "history_bits": 10,
+      "btb_depth": 32,
+      "ras_depth": 4,
+      "conf_filter": 0
+    },
+    {
+      "key": "p64_h2_b32",
+      "pht_depth": 64,
+      "history_bits": 2,
+      "btb_depth": 32,
+      "ras_depth": 4,
+      "conf_filter": 0
+    },
+    {
+      "key": "p64_h4_b32",
+      "pht_depth": 64,
+      "history_bits": 4,
+      "btb_depth": 32,
+      "ras_depth": 4,
+      "conf_filter": 0
+    },
+    {
+      "key": "p64_h5_b32",
+      "pht_depth": 64,
+      "history_bits": 5,
+      "btb_depth": 32,
+      "ras_depth": 4,
+      "conf_filter": 0
+    },
+    {
+      "key": "p256_h4_b32",
+      "pht_depth": 256,
+      "history_bits": 4,
+      "btb_depth": 32,
+      "ras_depth": 4,
+      "conf_filter": 0
+    },
+    {
+      "key": "p256_h6_b32",
+      "pht_depth": 256,
+      "history_bits": 6,
+      "btb_depth": 32,
+      "ras_depth": 4,
+      "conf_filter": 0
+    },
+    {
+      "key": "p64_h6_b16",
+      "pht_depth": 64,
+      "history_bits": 6,
+      "btb_depth": 16,
+      "ras_depth": 4,
+      "conf_filter": 0
+    },
+    {
+      "key": "p64_h6_b64",
+      "pht_depth": 64,
+      "history_bits": 6,
+      "btb_depth": 64,
+      "ras_depth": 4,
+      "conf_filter": 0
+    },
+    {
+      "key": "p64_h6_b128",
+      "pht_depth": 64,
+      "history_bits": 6,
+      "btb_depth": 128,
+      "ras_depth": 4,
+      "conf_filter": 0
+    }
+  ],
+  "stages": [
+    6,
+    7,
+    8
+  ],
+  "max_cycles": 50000000,
+  "identity_sha256": "2d447f4cece84c8d39bca23df99c31cdc9af026d15748059853179ebe16e0fed",
+  "benchmark_names": [
+    "bench_branch_heavy",
+    "coremark",
+    "aha-mont64",
+    "crc32",
+    "edn",
+    "huffbench",
+    "sglib-combined",
+    "statemate",
+    "matmult-int",
+    "nettle-aes"
+  ],
+  "configuration_count": 15,
+  "simulation_count": 900,
+  "verilator_version": "Verilator 5.052 2026-09-05 rev vUNKNOWN-built20260905"
+}

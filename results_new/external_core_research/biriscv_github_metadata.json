@@ -1,0 +1,49 @@
+{
+  "repository": {
+    "full_name": "ultraembedded/biriscv",
+    "html_url": "https://github.com/ultraembedded/biriscv",
+    "archived": false,
+    "disabled": false,
+    "pushed_at": "2021-09-18T17:41:41Z",
+    "updated_at": "2026-09-18T21:49:49Z",
+    "default_branch": "master",
+    "open_issues_count": 36,
+    "license": {
+      "key": "apache-2.0",
+      "name": "Apache License 2.0",
+      "spdx_id": "Apache-2.0",
+      "url": "https://api.github.com/licenses/apache-2.0",
+      "node_id": "MDc6TGljZW5zZTI="
+    }
+  },
+  "latest_commit": {
+    "sha": "6af9c4be5a0807d368eaad5e49af52322e31d073",
+    "html_url": "https://github.com/ultraembedded/biriscv/commit/6af9c4be5a0807d368eaad5e49af52322e31d073",
+    "commit": {
+      "author": {
+        "name": "ultraembedded",
+        "email": "admin@ultra-embedded.com",
+        "date": "2021-09-18T17:39:42Z"
+      },
+      "committer": {
+        "name": "ultraembedded",
+        "email": "admin@ultra-embedded.com",
+        "date": "2021-09-18T17:39:42Z"
+      },
+      "message": "v0.8.1: Improve xRET instruction support (sret, mret, ...).\nAdd upper 32-bits to cycle counter (for rdtimeh).",
+      "tree": {
+        "sha": "978716cf3d72c58a13b52645a1292f82526c2a2b",
+        "url": "https://api.github.com/repos/ultraembedded/biriscv/git/trees/978716cf3d72c58a13b52645a1292f82526c2a2b"
+      },
+      "url": "https://api.github.com/repos/ultraembedded/biriscv/git/commits/6af9c4be5a0807d368eaad5e49af52322e31d073",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    }
+  }
+}

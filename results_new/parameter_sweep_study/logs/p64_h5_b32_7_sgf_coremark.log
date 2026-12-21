@@ -1,0 +1,5 @@
+RESULT cycles=5681566 instructions=2893145 branches=719810 mispredictions=97207 checksum=0000000a
+- /Users/satya_anandh/Developer/RISCV-Pipeline-Research/results_new/parameter_sweep_study/snapshots/p64_h5_b32/tb/sgf_evaluation_tb.sv:97: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.052 2026-09-05
+- Verilator: $finish at 57ms; walltime 2.653 s; speed 21.434 ms/s
+- Verilator: cpu 2.648 s on 1 threads; allocated 2 MB

@@ -1,0 +1,9 @@
+{
+  "compile_logs": 90,
+  "warning_counts": {
+    "TIMESCALEMOD": 1848,
+    "WIDTHTRUNC": 168,
+    "MULTIDRIVEN": 84
+  },
+  "predictor_or_top_width_range_warnings": []
+}

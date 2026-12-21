@@ -1,0 +1,152 @@
+{
+  "base_commit": "81245a47fad8fe1a5d562d953ef2662e099def76",
+  "branch": "research/sgf-feasibility",
+  "raw_event_files": {
+    "/Users/satya_anandh/Developer/cva6-sgf-feasibility/verif/sgf_feasibility/build/performance/baseline/aha-mont64.characterization.csv": {
+      "bytes": 82399835,
+      "rows": 424801,
+      "sha256": "9357b8e965bb059cb8b68b92bedc0963a9ba27fd693b33b536ebe4ce89138809"
+    },
+    "/Users/satya_anandh/Developer/cva6-sgf-feasibility/verif/sgf_feasibility/build/performance/baseline/branch_heavy.characterization.csv": {
+      "bytes": 374667,
+      "rows": 2013,
+      "sha256": "539baf693f40250ecec876c6396138a01b3e9ba7685af787ce64eaf56ce368e9"
+    },
+    "/Users/satya_anandh/Developer/cva6-sgf-feasibility/verif/sgf_feasibility/build/performance/baseline/coremark.characterization.csv": {
+      "bytes": 132706681,
+      "rows": 684155,
+      "sha256": "55db4a4a3d36d744b0506a5768b9e157d7e0008b0940f88dc5db3c22a13ee99d"
+    },
+    "/Users/satya_anandh/Developer/cva6-sgf-feasibility/verif/sgf_feasibility/build/performance/baseline/crc32.characterization.csv": {
+      "bytes": 33955573,
+      "rows": 174591,
+      "sha256": "bb5308e580efc5015530257b70048a160198e5396cee24a9743f3d9f476a05ad"
+    },
+    "/Users/satya_anandh/Developer/cva6-sgf-feasibility/verif/sgf_feasibility/build/performance/baseline/edn.characterization.csv": {
+      "bytes": 65179917,
+      "rows": 339810,
+      "sha256": "20683ff9194bf7da7fee8fa39747af1f7bf133e6baf4445c2097d5433208c18b"
+    },
+    "/Users/satya_anandh/Developer/cva6-sgf-feasibility/verif/sgf_feasibility/build/performance/baseline/huffbench.characterization.csv": {
+      "bytes": 121146142,
+      "rows": 620566,
+      "sha256": "2fddbc7c7e45398c1cf665600b051879139314a8ddf67db34572fafe87d844de"
+    },
+    "/Users/satya_anandh/Developer/cva6-sgf-feasibility/verif/sgf_feasibility/build/performance/baseline/matmult-int.characterization.csv": {
+      "bytes": 115509076,
+      "rows": 584677,
+      "sha256": "115a65a099b792deae43228ba5b2c2e24f0cd724f49eeab2603484ae8d577f44"
+    },
+    "/Users/satya_anandh/Developer/cva6-sgf-feasibility/verif/sgf_feasibility/build/performance/baseline/nettle-aes.characterization.csv": {
+      "bytes": 13558519,
+      "rows": 68885,
+      "sha256": "fc9fc65da8b2fd9b3c774f38b9dcc32455b81158893fd864d8e4f5b2875817f7"
+    },
+    "/Users/satya_anandh/Developer/cva6-sgf-feasibility/verif/sgf_feasibility/build/performance/baseline/sglib-combined.characterization.csv": {
+      "bytes": 115432180,
+      "rows": 580305,
+      "sha256": "59ab256b3309473053b3a5c4130a4503782017833d8d1a844d485a831543ac0c"
+    },
+    "/Users/satya_anandh/Developer/cva6-sgf-feasibility/verif/sgf_feasibility/build/performance/baseline/statemate.characterization.csv": {
+      "bytes": 73826370,
+      "rows": 376427,
+      "sha256": "b09cd3498e41b37fe0f87b70751cb8d773fcb3a9f4f3fd7785f2937509fc8413"
+    },
+    "/Users/satya_anandh/Developer/cva6-sgf-feasibility/verif/sgf_feasibility/build/performance/candidate/aha-mont64.characterization.csv": {
+      "bytes": 82146227,
+      "rows": 424801,
+      "sha256": "7852cef3a2768400b567d6e1e4ca90bee739b653dc07c82cea984fd873762530"
+    },
+    "/Users/satya_anandh/Developer/cva6-sgf-feasibility/verif/sgf_feasibility/build/performance/candidate/branch_heavy.characterization.csv": {
+      "bytes": 373235,
+      "rows": 2013,
+      "sha256": "8df87ed3c81553d291b9710d178a74f20a07c2cf95005e199fc87a57ee5beb7a"
+    },
+    "/Users/satya_anandh/Developer/cva6-sgf-feasibility/verif/sgf_feasibility/build/performance/candidate/coremark.characterization.csv": {
+      "bytes": 131501703,
+      "rows": 684155,
+      "sha256": "b5bcbfc92312e4602b2c1ba0d6c5b63ed823c7e55394924625d932b36eac18b2"
+    },
+    "/Users/satya_anandh/Developer/cva6-sgf-feasibility/verif/sgf_feasibility/build/performance/candidate/crc32.characterization.csv": {
+      "bytes": 34128307,
+      "rows": 174591,
+      "sha256": "9a8bcdfc4679fdfe0e81dce7407e2d59bddfb6daa6b6b092489a73f3e63cd379"
+    },
+    "/Users/satya_anandh/Developer/cva6-sgf-feasibility/verif/sgf_feasibility/build/performance/candidate/edn.characterization.csv": {
+      "bytes": 65519706,
+      "rows": 339810,
+      "sha256": "f39843f3038698fd65cc54315770809e3235b59d782cb553546a1e416a551afa"
+    },
+    "/Users/satya_anandh/Developer/cva6-sgf-feasibility/verif/sgf_feasibility/build/performance/candidate/huffbench.characterization.csv": {
+      "bytes": 119983094,
+      "rows": 620566,
+      "sha256": "62b53c924c47c8ddd7075dc98b2ba228c2499a68f0445cc6210b62015b608614"
+    },
+    "/Users/satya_anandh/Developer/cva6-sgf-feasibility/verif/sgf_feasibility/build/performance/candidate/matmult-int.characterization.csv": {
+      "bytes": 116093747,
+      "rows": 584677,
+      "sha256": "acbcd9a2b9a2280937a23dda17b766f53737d7b35394c3e0c49433a4d5d1f4ce"
+    },
+    "/Users/satya_anandh/Developer/cva6-sgf-feasibility/verif/sgf_feasibility/build/performance/candidate/nettle-aes.characterization.csv": {
+      "bytes": 13571858,
+      "rows": 68885,
+      "sha256": "3df320ad9ec67a0e45954e585f0614d4fea883cb38560828c9de531b5518dc6f"
+    },
+    "/Users/satya_anandh/Developer/cva6-sgf-feasibility/verif/sgf_feasibility/build/performance/candidate/sglib-combined.characterization.csv": {
+      "bytes": 114696212,
+      "rows": 580305,
+      "sha256": "24dc2d1d61db10a1f7a427c9f3f9a1ab1802b09e23e52390b2d2e181e0b7fd2c"
+    },
+    "/Users/satya_anandh/Developer/cva6-sgf-feasibility/verif/sgf_feasibility/build/performance/candidate/statemate.characterization.csv": {
+      "bytes": 73926455,
+      "rows": 376427,
+      "sha256": "fd79ce949cb807cde35988e656bf1d5c62f079e66e04356a81f7030e6890e4db"
+    }
+  },
+  "artifacts": {
+    "results_new/cva6_characterization.csv": {
+      "bytes": 463131,
+      "sha256": "849918775a3b8d8be90c3ca31639efdd6ddedd7729328a7253459109de97f3a1"
+    },
+    "results_new/cva6_characterization_artifacts/PERFORMANCE_MODEL.md": {
+      "bytes": 4541,
+      "sha256": "0fd4f74c6423d6eba1f3cd3d65231a436b1bca0958a99d5b6615ddc547394554"
+    },
+    "results_new/cva6_characterization_artifacts/analysis_contract.md": {
+      "bytes": 7445,
+      "sha256": "1dbe225d5ab1d4c497ca42632ff4797c7c867ce0d91e1626aae121bc5d512a74"
+    },
+    "results_new/cva6_characterization_artifacts/architectural_equivalence.log": {
+      "bytes": 5038,
+      "sha256": "24177771fb9748218fc005f2b64a8f1432e44cc827407df755629a1465219caf"
+    },
+    "results_new/cva6_characterization_artifacts/benchmark_perf_tb.sv": {
+      "bytes": 16196,
+      "sha256": "edfd09b714da7ab381b119749b7e709973c18a0bad24bc85ff0cbcb13f3754f4"
+    },
+    "results_new/cva6_characterization_artifacts/benchmark_run.sh": {
+      "bytes": 2506,
+      "sha256": "f3003f8a7d84c7f65704a8468f3b15f63ca21feb8e0f5a49c7ecc9c9b1f8f480"
+    },
+    "results_new/cva6_characterization_artifacts/characterization_analyze.py": {
+      "bytes": 24791,
+      "sha256": "5efdc52f8a234d8c10923a2060bb5a319b332c9ea74c1c8b047f17af7235c8e3"
+    },
+    "results_new/cva6_characterization_artifacts/characterization_monitor.svh": {
+      "bytes": 23560,
+      "sha256": "67e0bb66d11bb37177a23dd35dae1f583adce18d7a0c82f69d10faf959ee96f4"
+    },
+    "results_new/cva6_characterization_artifacts/custom_audit.md": {
+      "bytes": 9765,
+      "sha256": "a358811bda852e864d0498d72e9ea311ed89308cba1a85812847bac07e7e04c6"
+    },
+    "results_new/cva6_characterization_report.md": {
+      "bytes": 14255,
+      "sha256": "8c999133f45dfa7ebc1fb51482959c857f06bd01f20ec42368d3cc3c3f4fa72f"
+    },
+    "results_new/cva6_characterization_summary.csv": {
+      "bytes": 3863,
+      "sha256": "5e7b0a4eae3bd3fe3a65e88e50d76940f398027e29afb70a8f328e467da17e45"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+# Retain measured tables and hash-pinned snapshots byte for byte.
+continuation_limit_study/** -text
+continuation_sgf_fix_study/** -text
+cva6_characterization*.csv -text
+cva6_full_results.csv -text
+cva6_pilot_results.csv -text
+cva6_characterization_artifacts/** -text
+cva6_feasibility/** -text
+parameter_sweep.csv -text
+parameter_sweep_study/** -text
+sgf_factorial_ablation.csv -text
+sgf_factorial_artifacts/** -text
+sgf_factorial_study/** -text

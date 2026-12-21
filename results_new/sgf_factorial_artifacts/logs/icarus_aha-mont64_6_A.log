@@ -1,0 +1,4 @@
+WARNING: /Users/satya_anandh/Developer/RISCV-Pipeline-Research/rtl/imem.sv:164: $readmemh(program.hex): Not enough words in the file for the requested range [0:4095].
+WARNING: /Users/satya_anandh/Developer/RISCV-Pipeline-Research/tb/sgf_evaluation_tb.sv:39: $readmemh(/Users/satya_anandh/Developer/RISCV-Pipeline-Research/programs/asm/embench_aha-mont64_data.hex): Not enough words in the file for the requested range [0:4095].
+RESULT cycles=5606583 instructions=4453858 branches=512593 mispredictions=139739 checksum=00000001
+/Users/satya_anandh/Developer/RISCV-Pipeline-Research/tb/sgf_evaluation_tb.sv:97: $finish called at 56197955000 (1ps)

@@ -1,0 +1,13 @@
+BRANCH_RESOLVE test=mispredict cycle=268 pc=0000000080000004 taken=1 mispredict=1 sequence=0 sgf_resolve=1 committed_before=00 speculative_before=00
+RVFI test=mispredict order=0 pc=0000000080000000 insn=00100093 rd=1 wdata=0000000000000001 trap=0
+GHR_AFTER_RESOLVE test=mispredict cycle=269 committed=01 speculative=01
+RVFI test=mispredict order=0 pc=0000000080000004 insn=00108463 rd=0 wdata=0000000080000008 trap=0
+RVFI test=mispredict order=0 pc=000000008000000c insn=00e00193 rd=3 wdata=000000000000000e trap=0
+RVFI test=mispredict order=0 pc=0000000080000010 insn=00001117 rd=2 wdata=0000000080001010 trap=0
+RVFI test=mispredict order=0 pc=0000000080000014 insn=ff010113 rd=2 wdata=0000000080001000 trap=0
+RVFI test=mispredict order=0 pc=0000000080000018 insn=00313023 rd=0 wdata=0000000000000000 trap=0
+SIGNATURE test=mispredict value=000000000000000e retired=5 cycles=290 held_ar=0 branch_resolves=1 direction_misses=1
+- /Users/satya_anandh/Developer/cva6-sgf-feasibility/verif/sgf_feasibility/core_directed_tb.sv:168: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.052 2026-09-05
+- Verilator: $finish at 3us; walltime 0.006 s; speed 510.431 us/s
+- Verilator: cpu 0.006 s on 1 threads; allocated 4 MB

@@ -1,0 +1,40 @@
+ARCHITECTURAL_MATCH workload=branch_heavy instructions=9864 branches=2013 signature=0000000000000361 trace=exact
+METRIC workload=branch_heavy variant=baseline cycles=15198 instructions=9864 branches=2013 mispredictions=569 mpki=57.684509 cpi=1.540754 signature=0000000000000361
+METRIC workload=branch_heavy variant=candidate cycles=14914 instructions=9864 branches=2013 mispredictions=524 mpki=53.122466 cpi=1.511963 signature=0000000000000361
+SGF_SPEEDUP workload=branch_heavy ratio=1.019042510
+ARCHITECTURAL_MATCH workload=coremark instructions=4048351 branches=684155 signature=e7141fd78e3afcaf trace=exact
+METRIC workload=coremark variant=baseline cycles=6046540 instructions=4048351 branches=684155 mispredictions=121337 mpki=29.971956 cpi=1.493581 signature=e7141fd78e3afcaf
+METRIC workload=coremark variant=candidate cycles=6002830 instructions=4048351 branches=684155 mispredictions=114363 mpki=28.249280 cpi=1.482784 signature=e7141fd78e3afcaf
+SGF_SPEEDUP workload=coremark ratio=1.007281566
+ARCHITECTURAL_MATCH workload=huffbench instructions=2608452 branches=620566 signature=0000000100000000 trace=exact
+METRIC workload=huffbench variant=baseline cycles=3968191 instructions=2608452 branches=620566 mispredictions=90458 mpki=34.678806 cpi=1.521282 signature=0000000100000000
+METRIC workload=huffbench variant=candidate cycles=4034340 instructions=2608452 branches=620566 mispredictions=102929 mpki=39.459802 cpi=1.546641 signature=0000000100000000
+SGF_SPEEDUP workload=huffbench ratio=0.983603514
+ARCHITECTURAL_MATCH workload=crc32 instructions=4357492 branches=174591 signature=0000000100002ca9 trace=exact
+METRIC workload=crc32 variant=baseline cycles=4882093 instructions=4357492 branches=174591 mispredictions=183 mpki=0.041997 cpi=1.120391 signature=0000000100002ca9
+METRIC workload=crc32 variant=candidate cycles=4882088 instructions=4357492 branches=174591 mispredictions=182 mpki=0.041767 cpi=1.120389 signature=0000000100002ca9
+SGF_SPEEDUP workload=crc32 ratio=1.000001024
+ARCHITECTURAL_MATCH workload=aha-mont64 instructions=2206199 branches=424801 signature=0000000100000000 trace=exact
+METRIC workload=aha-mont64 variant=baseline cycles=2840645 instructions=2206199 branches=424801 mispredictions=118944 mpki=53.913541 cpi=1.287574 signature=0000000100000000
+METRIC workload=aha-mont64 variant=candidate cycles=2859058 instructions=2206199 branches=424801 mispredictions=122250 mpki=55.412046 cpi=1.295920 signature=0000000100000000
+SGF_SPEEDUP workload=aha-mont64 ratio=0.993559767
+ARCHITECTURAL_MATCH workload=edn instructions=3301127 branches=339810 signature=0000000100000000 trace=exact
+METRIC workload=edn variant=baseline cycles=4928358 instructions=3301127 branches=339810 mispredictions=9412 mpki=2.851148 cpi=1.492932 signature=0000000100000000
+METRIC workload=edn variant=candidate cycles=4928348 instructions=3301127 branches=339810 mispredictions=9410 mpki=2.850542 cpi=1.492929 signature=0000000100000000
+SGF_SPEEDUP workload=edn ratio=1.000002029
+ARCHITECTURAL_MATCH workload=matmult-int instructions=4208060 branches=584677 signature=0000000100000000 trace=exact
+METRIC workload=matmult-int variant=baseline cycles=6064240 instructions=4208060 branches=584677 mispredictions=16635 mpki=3.953128 cpi=1.441101 signature=0000000100000000
+METRIC workload=matmult-int variant=candidate cycles=6064222 instructions=4208060 branches=584677 mispredictions=16632 mpki=3.952415 cpi=1.441097 signature=0000000100000000
+SGF_SPEEDUP workload=matmult-int ratio=1.000002968
+ARCHITECTURAL_MATCH workload=nettle-aes instructions=4930395 branches=68885 signature=0000000100000000 trace=exact
+METRIC workload=nettle-aes variant=baseline cycles=6304510 instructions=4930395 branches=68885 mispredictions=7232 mpki=1.466820 cpi=1.278703 signature=0000000100000000
+METRIC workload=nettle-aes variant=candidate cycles=6316969 instructions=4930395 branches=68885 mispredictions=9509 mpki=1.928649 cpi=1.281230 signature=0000000100000000
+SGF_SPEEDUP workload=nettle-aes ratio=0.998027693
+ARCHITECTURAL_MATCH workload=sglib-combined instructions=3239813 branches=580305 signature=0000000100003aca trace=exact
+METRIC workload=sglib-combined variant=baseline cycles=5148501 instructions=3239813 branches=580305 mispredictions=144610 mpki=44.635292 cpi=1.589135 signature=0000000100003aca
+METRIC workload=sglib-combined variant=candidate cycles=5146377 instructions=3239813 branches=580305 mispredictions=145292 mpki=44.845798 cpi=1.588480 signature=0000000100003aca
+SGF_SPEEDUP workload=sglib-combined ratio=1.000412718
+ARCHITECTURAL_MATCH workload=statemate instructions=4043139 branches=376427 signature=0000000100000000 trace=exact
+METRIC workload=statemate variant=baseline cycles=5552045 instructions=4043139 branches=376427 mispredictions=36651 mpki=9.064986 cpi=1.373202 signature=0000000100000000
+METRIC workload=statemate variant=candidate cycles=5631912 instructions=4043139 branches=376427 mispredictions=46633 mpki=11.533860 cpi=1.392955 signature=0000000100000000
+SGF_SPEEDUP workload=statemate ratio=0.985818848

@@ -1,0 +1,3 @@
+WARNING: /Users/satya_anandh/Developer/RISCV-Pipeline-Research/tb/sgf_evaluation_tb.sv:39: $readmemh(/Users/satya_anandh/Developer/RISCV-Pipeline-Research/programs/embench/nettle-aes_data.hex): Not enough words in the file for the requested range [0:4095].
+RESULT cycles=5983201 instructions=4251052 branches=69541 mispredictions=11477 checksum=00000000
+/Users/satya_anandh/Developer/RISCV-Pipeline-Research/tb/sgf_evaluation_tb.sv:97: $finish called at 60703905000 (1ps)

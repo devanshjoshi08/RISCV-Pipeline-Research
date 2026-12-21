@@ -1,0 +1,25 @@
+Looking at this research plan for SGF speculative GHR shifts on BTB-hit conditional prediction, I'll identify 6 ways ports could accidentally redesign SGF or confound the comparison between B (non-spec GHR gshare) and C (same gshare with current SGF).
+
+## 6 Ways Ports Can Accidentally Redesign SGF or Confound Comparison
+
+### 1. **Prediction Timing Portioning**
+The plan specifies "resolved GHR shifts on resolved conditional branch OR JAL" but doesn't clearly define when the prediction happens vs. when resolution occurs. If the port allows speculative GHR updates during prediction phase (before resolution), this could create a hybrid mechanism that's neither pure speculative nor pure resolved, effectively redesigning SGF to be more aggressive than intended.
+
+### 2. **GHR Update Granularity**
+The plan mentions "table training uses prediction-time checkpoint" but doesn't specify whether GHR updates happen at instruction fetch, decode, or execution stages. If the port allows GHR updates during speculative execution phases that aren't properly gated, this could cause B and C to behave differently - with C potentially updating GHR more aggressively than B's non-speculative approach.
+
+### 3. **Flush Behavior Portioning**
+The flush includes "JAL/JALR" but doesn't specify how this interacts with the prediction-time checkpoint mechanism. If the port allows partial flushes or different handling of JAL vs. conditional branches, this could create inconsistent GHR state management between B and C, confounding the comparison.
+
+### 4. **Checkpoint Restoration Timing**
+The plan states "restore uses resolved GHR plus actual on flush" but doesn't specify whether this restoration happens immediately upon flush detection or at a later stage. If the port allows speculative restoration before full resolution, this could create a mechanism that's more aggressive than either B or C, effectively redesigning the SGF behavior.
+
+### 5. **Conditional vs. Unconditional Branch Handling Portioning**
+The plan distinguishes between "conditional branch OR JAL" for resolved GHR shifts but doesn't specify how this interacts with the prediction-time checkpoint. If the port treats JAL/JALR differently during prediction vs. resolution phases, this could create inconsistent behavior that makes B and C appear to have different performance characteristics than intended.
+
+### 6. **Speculative History Attribution Portioning**
+The plan mentions "speculative GHR shifts on BTB-hit conditional prediction" but doesn't clearly separate speculative history from actual execution history. If the port allows speculative history to influence prediction decisions in ways that aren't properly gated, this could create a mechanism where C (with current SGF) behaves like a more sophisticated predictor than B, rather than just comparing the same gshare with and without speculative GHR.
+
+## Key Distinction Note
+
+The plan clearly distinguishes between "whole mechanism" (which includes both speculative and resolved components) versus "isolated speculative-history-only attribution" - this is crucial because it prevents the accidental creation of a hybrid predictor that combines multiple mechanisms rather than cleanly comparing B vs. C approaches.

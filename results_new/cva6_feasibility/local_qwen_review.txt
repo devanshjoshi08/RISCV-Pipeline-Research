@@ -1,0 +1,15 @@
+**CVA6 Read-Only Verification Checklist**
+
+1. **Global Flush Kill Gating**: Verify that same-cycle global-flush kill gating alone is sufficient to prove demand correctness, ensuring wrongpath branches never update committed state.
+
+2. **Checkpoint Consistency**: Confirm checkpoint traversal through instr_queue and scoreboard maintains correct speculative restore (resolved+actual on miss) without race conditions.
+
+3. **Conditional Prediction Resolution**: Validate GHR shifts accept conditional predictions and resolve/commit conditional outcomes at execute resolution, handling older delayed load faults discovered after younger independent branches.
+
+4. **Ordering Constraints**: Ensure retirement in order while allowing variable-latency operations in scoreboard, verifying no out-of-order execution violates committed state.
+
+5. **Multi-slot Compressed Frontend**: Test minimum dynamic checkpoint requirements for multi-slot compressed frontend to maintain verification coverage.
+
+6. **Counterexample Identification**: Identify precise counterexamples showing potential failure modes and determine if same-cycle global-flush kill gating alone proves demand correctness.
+
+**Compatibility Limit**: CVA6's scoreboard-based variable-latency operation handling with in-order retirement maintains compatibility with SGF-style predictor specification while preserving existing pipeline semantics.

@@ -1,0 +1,6 @@
+PERF_START workload=nettle-aes variant=baseline pc=000000008000004a
+PERF_RESULT workload=nettle-aes variant=baseline cycles=6304510 instructions=4930395 branches=68885 mispredictions=7232 signature=0000000100000000
+- /Users/satya_anandh/Developer/cva6-sgf-feasibility/verif/sgf_feasibility/benchmark_perf_tb.sv:350: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.052 2026-09-05
+- Verilator: $finish at 64ms; walltime 52.449 s; speed 1.219 ms/s
+- Verilator: cpu 52.236 s on 1 threads; allocated 4 MB

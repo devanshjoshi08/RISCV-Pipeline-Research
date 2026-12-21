@@ -1,0 +1,152 @@
+[
+  {
+    "key": "p16_h4_b32",
+    "changed_source_files": [
+      "rtl/branch_predictor.sv",
+      "rtl/branch_predictor_sgf.sv",
+      "rtl/rv32i_pipeline_sgf_top.sv",
+      "rtl_7stage/rv32i_pipeline_7stage_sgf_top.sv",
+      "rtl_8stage/rv32i_pipeline_8stage_sgf_top.sv"
+    ],
+    "capacity_and_checkpoint_widths_valid": true
+  },
+  {
+    "key": "p32_h5_b32",
+    "changed_source_files": [
+      "rtl/branch_predictor.sv",
+      "rtl/branch_predictor_sgf.sv",
+      "rtl/rv32i_pipeline_sgf_top.sv",
+      "rtl_7stage/rv32i_pipeline_7stage_sgf_top.sv",
+      "rtl_8stage/rv32i_pipeline_8stage_sgf_top.sv"
+    ],
+    "capacity_and_checkpoint_widths_valid": true
+  },
+  {
+    "key": "p64_h6_b32",
+    "changed_source_files": [
+      "rtl/branch_predictor.sv",
+      "rtl/branch_predictor_sgf.sv"
+    ],
+    "capacity_and_checkpoint_widths_valid": true
+  },
+  {
+    "key": "p128_h7_b32",
+    "changed_source_files": [
+      "rtl/branch_predictor.sv",
+      "rtl/branch_predictor_sgf.sv",
+      "rtl/rv32i_pipeline_sgf_top.sv",
+      "rtl_7stage/rv32i_pipeline_7stage_sgf_top.sv",
+      "rtl_8stage/rv32i_pipeline_8stage_sgf_top.sv"
+    ],
+    "capacity_and_checkpoint_widths_valid": true
+  },
+  {
+    "key": "p256_h8_b32",
+    "changed_source_files": [
+      "rtl/branch_predictor.sv",
+      "rtl/branch_predictor_sgf.sv",
+      "rtl/rv32i_pipeline_sgf_top.sv",
+      "rtl_7stage/rv32i_pipeline_7stage_sgf_top.sv",
+      "rtl_8stage/rv32i_pipeline_8stage_sgf_top.sv"
+    ],
+    "capacity_and_checkpoint_widths_valid": true
+  },
+  {
+    "key": "p512_h9_b32",
+    "changed_source_files": [
+      "rtl/branch_predictor.sv",
+      "rtl/branch_predictor_sgf.sv",
+      "rtl/rv32i_pipeline_sgf_top.sv",
+      "rtl_7stage/rv32i_pipeline_7stage_sgf_top.sv",
+      "rtl_8stage/rv32i_pipeline_8stage_sgf_top.sv"
+    ],
+    "capacity_and_checkpoint_widths_valid": true
+  },
+  {
+    "key": "p1024_h10_b32",
+    "changed_source_files": [
+      "rtl/branch_predictor.sv",
+      "rtl/branch_predictor_sgf.sv",
+      "rtl/rv32i_pipeline_sgf_top.sv",
+      "rtl_7stage/rv32i_pipeline_7stage_sgf_top.sv",
+      "rtl_8stage/rv32i_pipeline_8stage_sgf_top.sv"
+    ],
+    "capacity_and_checkpoint_widths_valid": true
+  },
+  {
+    "key": "p64_h2_b32",
+    "changed_source_files": [
+      "rtl/branch_predictor.sv",
+      "rtl/branch_predictor_sgf.sv",
+      "rtl/rv32i_pipeline_sgf_top.sv",
+      "rtl_7stage/rv32i_pipeline_7stage_sgf_top.sv",
+      "rtl_8stage/rv32i_pipeline_8stage_sgf_top.sv"
+    ],
+    "capacity_and_checkpoint_widths_valid": true
+  },
+  {
+    "key": "p64_h4_b32",
+    "changed_source_files": [
+      "rtl/branch_predictor.sv",
+      "rtl/branch_predictor_sgf.sv",
+      "rtl/rv32i_pipeline_sgf_top.sv",
+      "rtl_7stage/rv32i_pipeline_7stage_sgf_top.sv",
+      "rtl_8stage/rv32i_pipeline_8stage_sgf_top.sv"
+    ],
+    "capacity_and_checkpoint_widths_valid": true
+  },
+  {
+    "key": "p64_h5_b32",
+    "changed_source_files": [
+      "rtl/branch_predictor.sv",
+      "rtl/branch_predictor_sgf.sv",
+      "rtl/rv32i_pipeline_sgf_top.sv",
+      "rtl_7stage/rv32i_pipeline_7stage_sgf_top.sv",
+      "rtl_8stage/rv32i_pipeline_8stage_sgf_top.sv"
+    ],
+    "capacity_and_checkpoint_widths_valid": true
+  },
+  {
+    "key": "p256_h4_b32",
+    "changed_source_files": [
+      "rtl/branch_predictor.sv",
+      "rtl/branch_predictor_sgf.sv",
+      "rtl/rv32i_pipeline_sgf_top.sv",
+      "rtl_7stage/rv32i_pipeline_7stage_sgf_top.sv",
+      "rtl_8stage/rv32i_pipeline_8stage_sgf_top.sv"
+    ],
+    "capacity_and_checkpoint_widths_valid": true
+  },
+  {
+    "key": "p256_h6_b32",
+    "changed_source_files": [
+      "rtl/branch_predictor.sv",
+      "rtl/branch_predictor_sgf.sv"
+    ],
+    "capacity_and_checkpoint_widths_valid": true
+  },
+  {
+    "key": "p64_h6_b16",
+    "changed_source_files": [
+      "rtl/branch_predictor.sv",
+      "rtl/branch_predictor_sgf.sv"
+    ],
+    "capacity_and_checkpoint_widths_valid": true
+  },
+  {
+    "key": "p64_h6_b64",
+    "changed_source_files": [
+      "rtl/branch_predictor.sv",
+      "rtl/branch_predictor_sgf.sv"
+    ],
+    "capacity_and_checkpoint_widths_valid": true
+  },
+  {
+    "key": "p64_h6_b128",
+    "changed_source_files": [
+      "rtl/branch_predictor.sv",
+      "rtl/branch_predictor_sgf.sv"
+    ],
+    "capacity_and_checkpoint_widths_valid": true
+  }
+]

@@ -1,0 +1,17 @@
+RVFI test=branch_followed_exception order=0 pc=0000000080000000 insn=00000117 rd=2 wdata=0000000080000000 trap=0
+RVFI test=branch_followed_exception order=0 pc=0000000080000004 insn=10010113 rd=2 wdata=0000000080000100 trap=0
+RVFI test=branch_followed_exception order=0 pc=0000000080000008 insn=30511073 rd=0 wdata=0000000080000040 trap=0
+RVFI test=branch_followed_exception order=0 pc=000000008000000c insn=00100093 rd=1 wdata=0000000000000001 trap=0
+BRANCH_RESOLVE test=branch_followed_exception cycle=276 pc=0000000080000010 taken=1 mispredict=1 sequence=0 sgf_resolve=1 committed_before=00 speculative_before=00
+GHR_AFTER_RESOLVE test=branch_followed_exception cycle=277 committed=01 speculative=01
+RVFI test=branch_followed_exception order=0 pc=0000000080000010 insn=00108463 rd=0 wdata=0000000080000014 trap=0
+EXCEPTION_COMMIT test=branch_followed_exception cycle=283 cause=0000000000000002 flush_ex=1 committed_before=01 speculative_before=01
+RVFI test=branch_followed_exception order=0 pc=0000000080000100 insn=01200193 rd=3 wdata=0000000000000012 trap=0
+RVFI test=branch_followed_exception order=0 pc=0000000080000104 insn=00001117 rd=2 wdata=0000000080001104 trap=0
+RVFI test=branch_followed_exception order=0 pc=0000000080000108 insn=efc10113 rd=2 wdata=0000000080001000 trap=0
+RVFI test=branch_followed_exception order=0 pc=000000008000010c insn=00313023 rd=0 wdata=0000000000000000 trap=0
+SIGNATURE test=branch_followed_exception value=0000000000000012 retired=8 cycles=303 held_ar=0 branch_resolves=1 direction_misses=1
+- /Users/satya_anandh/Developer/cva6-sgf-feasibility/verif/sgf_feasibility/core_directed_tb.sv:168: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.052 2026-09-05
+- Verilator: $finish at 3us; walltime 0.004 s; speed 732.424 us/s
+- Verilator: cpu 0.004 s on 1 threads; allocated 4 MB

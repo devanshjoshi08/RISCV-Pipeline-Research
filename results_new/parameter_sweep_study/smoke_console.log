@@ -1,0 +1,67 @@
+Compiling p64_h6_b32_6_baseline
+Compiling p64_h6_b32_6_sgf
+Compiling p64_h6_b32_7_baseline
+Compiling p64_h6_b32_7_sgf
+Compiling p64_h6_b32_8_baseline
+Compiling p64_h6_b32_8_sgf
+[1/60] p64_h6_b32 6 baseline bench_branch_heavy
+[2/60] p64_h6_b32 6 baseline edn
+[3/60] p64_h6_b32 6 baseline coremark
+[4/60] p64_h6_b32 6 baseline crc32
+[5/60] p64_h6_b32 6 baseline aha-mont64
+[6/60] p64_h6_b32 6 baseline huffbench
+[7/60] p64_h6_b32 6 baseline sglib-combined
+[8/60] p64_h6_b32 6 baseline statemate
+[9/60] p64_h6_b32 6 sgf bench_branch_heavy
+[10/60] p64_h6_b32 6 baseline matmult-int
+[11/60] p64_h6_b32 6 baseline nettle-aes
+[12/60] p64_h6_b32 6 sgf coremark
+[13/60] p64_h6_b32 6 sgf aha-mont64
+[14/60] p64_h6_b32 6 sgf crc32
+[15/60] p64_h6_b32 6 sgf edn
+[16/60] p64_h6_b32 6 sgf huffbench
+[17/60] p64_h6_b32 6 sgf statemate
+[18/60] p64_h6_b32 6 sgf sglib-combined
+[19/60] p64_h6_b32 7 baseline bench_branch_heavy
+[20/60] p64_h6_b32 6 sgf matmult-int
+[21/60] p64_h6_b32 6 sgf nettle-aes
+[22/60] p64_h6_b32 7 baseline coremark
+[23/60] p64_h6_b32 7 baseline aha-mont64
+[24/60] p64_h6_b32 7 baseline crc32
+[25/60] p64_h6_b32 7 baseline edn
+[26/60] p64_h6_b32 7 baseline huffbench
+[27/60] p64_h6_b32 7 baseline sglib-combined
+[28/60] p64_h6_b32 7 sgf bench_branch_heavy
+[29/60] p64_h6_b32 7 baseline statemate
+[30/60] p64_h6_b32 7 baseline matmult-int
+[31/60] p64_h6_b32 7 baseline nettle-aes
+[32/60] p64_h6_b32 7 sgf coremark
+[33/60] p64_h6_b32 7 sgf aha-mont64
+[34/60] p64_h6_b32 7 sgf crc32
+[35/60] p64_h6_b32 7 sgf edn
+[36/60] p64_h6_b32 7 sgf huffbench
+[37/60] p64_h6_b32 7 sgf sglib-combined
+[38/60] p64_h6_b32 8 baseline bench_branch_heavy
+[39/60] p64_h6_b32 7 sgf statemate
+[40/60] p64_h6_b32 7 sgf matmult-int
+[41/60] p64_h6_b32 7 sgf nettle-aes
+[42/60] p64_h6_b32 8 baseline aha-mont64
+[43/60] p64_h6_b32 8 baseline coremark
+[44/60] p64_h6_b32 8 baseline edn
+[45/60] p64_h6_b32 8 baseline crc32
+[46/60] p64_h6_b32 8 baseline huffbench
+[47/60] p64_h6_b32 8 baseline sglib-combined
+[48/60] p64_h6_b32 8 baseline statemate
+[49/60] p64_h6_b32 8 sgf bench_branch_heavy
+[50/60] p64_h6_b32 8 baseline matmult-int
+[51/60] p64_h6_b32 8 baseline nettle-aes
+[52/60] p64_h6_b32 8 sgf aha-mont64
+[53/60] p64_h6_b32 8 sgf coremark
+[54/60] p64_h6_b32 8 sgf crc32
+[55/60] p64_h6_b32 8 sgf edn
+[56/60] p64_h6_b32 8 sgf huffbench
+[57/60] p64_h6_b32 8 sgf sglib-combined
+[58/60] p64_h6_b32 8 sgf statemate
+[59/60] p64_h6_b32 8 sgf matmult-int
+[60/60] p64_h6_b32 8 sgf nettle-aes
+PASS 30 matched pairs; source preservation audit passed. Wrote /Users/satya_anandh/Developer/RISCV-Pipeline-Research/results_new/parameter_sweep.csv

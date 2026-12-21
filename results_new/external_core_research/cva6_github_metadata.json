@@ -1,0 +1,49 @@
+{
+  "repository": {
+    "full_name": "openhwfoundation/cva6",
+    "html_url": "https://github.com/openhwfoundation/cva6",
+    "archived": false,
+    "disabled": false,
+    "pushed_at": "2026-09-19T23:01:39Z",
+    "updated_at": "2026-09-19T19:01:57Z",
+    "default_branch": "master",
+    "open_issues_count": 255,
+    "license": {
+      "key": "other",
+      "name": "Other",
+      "spdx_id": "NOASSERTION",
+      "url": null,
+      "node_id": "MDc6TGljZW5zZTA="
+    }
+  },
+  "latest_commit": {
+    "sha": "81245a47fad8fe1a5d562d953ef2662e099def76",
+    "html_url": "https://github.com/openhwfoundation/cva6/commit/81245a47fad8fe1a5d562d953ef2662e099def76",
+    "commit": {
+      "author": {
+        "name": "Keerthivasan Palani",
+        "email": "124107157@umail.ucc.ie",
+        "date": "2026-09-15T21:49:20Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2026-09-15T21:49:20Z"
+      },
+      "message": "Fix hgatp unsupported mode writes (#3552)\n\nFixes #3495\n\nCo-authored-by: JeanRochCoulon <jean-roch.coulon@thalesgroup.com>",
+      "tree": {
+        "sha": "d3e46b85022d0d0eb07c197f1b4c7498b641f364",
+        "url": "https://api.github.com/repos/openhwfoundation/cva6/git/trees/d3e46b85022d0d0eb07c197f1b4c7498b641f364"
+      },
+      "url": "https://api.github.com/repos/openhwfoundation/cva6/git/commits/81245a47fad8fe1a5d562d953ef2662e099def76",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJqqb1gCRC1aQ7uu5UhlAAA9zsQAC0MRg5bhSagfn90AyXpnCho\nvXdxvMmqR3wabhV9glcxiY475vcH8n6g5dsyPvL6elC9Y2CkcJwe2wLPxAcFkGXL\neXWzn9+9oI3P8ZJ+FAMvlccByXUsoucvzJEZzrUHNUejAc0Fx+NkU3qL1EdeBGuV\nyFotlpskWoUdhpWQX+pmUFWSUZFaP7dFt8oh0vOUzoxd4WD4FDkqw6quZxDSY1S9\n3xoU+50RYwIcUmE08QvVnvPYGSe3yigOzyHDRzsQMf5oaT7S/yid2fp7ScPJ6h/4\nhorA8YhRPmVwHjj38I9utxBF/NWSAo7N2gWqXmAFjK6+wwN+5BJ5abDW05j+po1d\nCnEtvoLM9jgoB6YARLtiCEZbvAyK/R9IpGjizgK7fqEaVJh0nTWrxWtBXVC7skgS\nUbljjUetaGhnP+zD2mBRAxaxgZGZ2G4elXAn7Nnf8XqAho6q0/7npTyH9uCWTVh6\nzmXYGV9SHG/OdXaR2160yHJyqIRIk9e5ZR937JRs87+kD7NKrTQpH0h+H0hP2EGN\nYPhNjdyB4L6SVRcTgohNqrira5w7vWwuQ8qkrVlUZMycvk3+nrs86YoTtNB8MQLA\nl298IX6CVqz0Z+3LrALL480y49njbrxOgCl4TY9Cw4vZNaCnk1hVJIJjT1vo/JFA\nl3XneUJ85MQmAyRJh8GI\n=fayg\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree d3e46b85022d0d0eb07c197f1b4c7498b641f364\nparent 2e51c4901adc5897f6003922bed1125b2aff754a\nauthor Keerthivasan Palani <124107157@umail.ucc.ie> 1789508960 +0100\ncommitter GitHub <noreply@github.com> 1789508960 +0200\n\nFix hgatp unsupported mode writes (#3552)\n\nFixes #3495\n\nCo-authored-by: JeanRochCoulon <jean-roch.coulon@thalesgroup.com>",
+        "verified_at": "2026-09-15T21:49:20Z"
+      }
+    }
+  }
+}

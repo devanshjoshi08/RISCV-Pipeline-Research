@@ -1,0 +1,503 @@
+diff --git a/Bender.yml b/Bender.yml
+index 966c563..91a94be 100644
+--- a/Bender.yml
++++ b/Bender.yml
+@@ -150,6 +150,7 @@ sources:
+       - core/frontend/btb.sv
+       - core/frontend/bht.sv
+       - core/frontend/bht2lvl.sv
++      - core/frontend/gshare_sgf.sv
+       - core/frontend/ras.sv
+       - core/frontend/instr_scan.sv
+       - core/frontend/instr_queue.sv
+diff --git a/Flist.ariane b/Flist.ariane
+index d265305..24c4981 100644
+--- a/Flist.ariane
++++ b/Flist.ariane
+@@ -92,6 +92,7 @@ core/ex_stage.sv
+ core/frontend/btb.sv
+ core/frontend/bht.sv
+ core/frontend/bht2lvl.sv
++core/frontend/gshare_sgf.sv
+ core/frontend/ras.sv
+ core/frontend/instr_scan.sv
+ core/frontend/instr_queue.sv
+diff --git a/core/Flist.cva6 b/core/Flist.cva6
+index 8511533..6f6b3d2 100644
+--- a/core/Flist.cva6
++++ b/core/Flist.cva6
+@@ -177,6 +177,7 @@ ${CVA6_REPO_DIR}/core/cva6_fifo_v3.sv
+ ${CVA6_REPO_DIR}/core/frontend/btb.sv
+ ${CVA6_REPO_DIR}/core/frontend/bht.sv
+ ${CVA6_REPO_DIR}/core/frontend/bht2lvl.sv
++${CVA6_REPO_DIR}/core/frontend/gshare_sgf.sv
+ ${CVA6_REPO_DIR}/core/frontend/ras.sv
+ ${CVA6_REPO_DIR}/core/frontend/instr_scan.sv
+ ${CVA6_REPO_DIR}/core/frontend/instr_queue.sv
+diff --git a/core/branch_unit.sv b/core/branch_unit.sv
+index 9c91c60..8c4b8e7 100644
+--- a/core/branch_unit.sv
++++ b/core/branch_unit.sv
+@@ -66,6 +66,14 @@ module branch_unit #(
+     resolved_branch_o.valid = branch_valid_i;
+     resolved_branch_o.is_mispredict = 1'b0;
+     resolved_branch_o.cf_type = branch_predict_i.cf;
++`ifdef SGF_FEASIBILITY
++    resolved_branch_o.sgf_ghr = branch_predict_i.sgf_ghr;
++    resolved_branch_o.sgf_ghr_valid = branch_predict_i.sgf_ghr_valid;
++`ifndef SYNTHESIS
++    resolved_branch_o.sgf_sequence = branch_predict_i.sgf_sequence;
++    resolved_branch_o.sgf_pc_tag = branch_predict_i.sgf_pc_tag;
++`endif
++`endif
+     // calculate next PC, depending on whether the instruction is compressed or not this may be different
+     // TODO(zarubaf): We already calculate this a couple of times, maybe re-use?
+     next_pc                          = pc_i + ((is_compressed_instr_i) ? {{CVA6Cfg.VLEN-2{1'b0}}, 2'h2} : {{CVA6Cfg.VLEN-3{1'b0}}, 3'h4});
+@@ -110,6 +118,17 @@ module branch_unit #(
+       resolve_branch_o = 1'b1;
+     end
+   end
++
++`ifdef SGF_FEASIBILITY
++`ifndef SYNTHESIS
++  // The debug tag follows the same packed metadata path as the checkpoint.
++  // A mismatch identifies stale or cross-instruction metadata immediately.
++  assert property (@(posedge clk_i) disable iff (!rst_ni)
++      resolved_branch_o.valid && resolved_branch_o.sgf_ghr_valid
++      |-> resolved_branch_o.pc == resolved_branch_o.sgf_pc_tag)
++    else $error("[sgf] resolved branch metadata PC/tag mismatch");
++`endif
++`endif
+   // use ALU exception signal for storing instruction fetch exceptions if
+   // the target address is not aligned to a 2 byte boundary
+   //
+diff --git a/core/cva6.sv b/core/cva6.sv
+index 5b7c505..84f4ce4 100644
+--- a/core/cva6.sv
++++ b/core/cva6.sv
+@@ -38,6 +38,16 @@ module cva6
+       logic                    valid;            // valid control flow prediction
+       cf_t                     cf;               // type of control flow prediction
+       logic [CVA6Cfg.VLEN-1:0] predict_address;  // target address at which to jump, or not
++`ifdef SGF_FEASIBILITY
++      // Prediction-time global-history checkpoint.  This is valid for both
++      // taken and not-taken conditional branches.
++      logic [5:0]              sgf_ghr;
++      logic                    sgf_ghr_valid;
++`ifndef SYNTHESIS
++      logic [15:0]             sgf_sequence;
++      logic [CVA6Cfg.VLEN-1:0] sgf_pc_tag;
++`endif
++`endif
+     },
+ 
+     parameter type exception_t = struct packed {
+@@ -141,6 +151,14 @@ module cva6
+       logic                    is_mispredict;   // set if this was a mis-predict
+       logic                    is_taken;        // branch is taken
+       cf_t                     cf_type;         // Type of control flow change
++`ifdef SGF_FEASIBILITY
++      logic [5:0]              sgf_ghr;
++      logic                    sgf_ghr_valid;
++`ifndef SYNTHESIS
++      logic [15:0]             sgf_sequence;
++      logic [CVA6Cfg.VLEN-1:0] sgf_pc_tag;
++`endif
++`endif
+     },
+ 
+     // All information needed to determine whether we need to associate an interrupt
+@@ -716,6 +734,9 @@ module cva6
+       .flush_bp_i         ((CVA6Cfg.RVU || CVA6Cfg.RVS) ? flush_ctrl_bp : 1'b0),
+       // below line is not entirely correct
+       .flush_i            (flush_ctrl_if),
++`ifdef SGF_FEASIBILITY
++      .flush_ex_i         (flush_ctrl_ex),
++`endif
+       .halt_i             (halt_ctrl),
+       .halt_frontend_i    (halt_frontend),
+       .set_pc_commit_i    (set_pc_ctrl_pcgen),
+diff --git a/core/frontend/frontend.sv b/core/frontend/frontend.sv
+index f95b383..94ad593 100644
+--- a/core/frontend/frontend.sv
++++ b/core/frontend/frontend.sv
+@@ -34,6 +34,11 @@ module frontend
+     input logic flush_bp_i,
+     // Flush requested by FENCE, mis-predict and exception - CONTROLLER
+     input logic flush_i,
++`ifdef SGF_FEASIBILITY
++    // Execute-stage flush distinguishes an older exception/fence kill from
++    // the resolving branch's own frontend mispredict flush.
++    input logic flush_ex_i,
++`endif
+     // Halt requested by WFI and Accelerate port - CONTROLLER
+     input logic halt_i,
+     // Halt frontend - CONTROLLER (in the case of fence_i to avoid fetching an old instruction)
+@@ -143,6 +148,31 @@ module frontend
+   ras_t                                                            ras_predict;
+   logic            [           CVA6Cfg.VLEN-1:0]                   vpc_btb;
+   logic            [           CVA6Cfg.VLEN-1:0]                   vpc_bht;
++`ifdef SGF_FEASIBILITY
++  localparam int unsigned SGF_HIST_BITS = 6;
++`ifdef SGF_SPECULATIVE
++  localparam bit SGF_SPECULATIVE_MODE = `SGF_SPECULATIVE;
++`else
++  localparam bit SGF_SPECULATIVE_MODE = 1'b0;
++`endif
++  logic [CVA6Cfg.INSTR_PER_FETCH-1:0] sgf_prediction_valid;
++  logic [CVA6Cfg.INSTR_PER_FETCH-1:0] sgf_prediction_taken;
++  logic [CVA6Cfg.INSTR_PER_FETCH-1:0][SGF_HIST_BITS-1:0] sgf_checkpoint;
++  logic [CVA6Cfg.INSTR_PER_FETCH-1:0] sgf_prediction_accept;
++  logic sgf_resolve_valid;
++  logic sgf_squash;
++  logic [SGF_HIST_BITS-1:0] sgf_committed_ghr, sgf_speculative_ghr;
++`ifndef SYNTHESIS
++  logic [15:0] sgf_sequence_q;
++  logic [CVA6Cfg.INSTR_PER_FETCH-1:0][15:0] sgf_sequence;
++  // A small simulation-only ownership table distinguishes dynamic instances
++  // of the same PC and survives arbitrary queue/scoreboard stalls.
++  logic [31:0] sgf_live_valid;
++  logic [31:0][15:0] sgf_live_sequence;
++  logic [31:0][CVA6Cfg.VLEN-1:0] sgf_live_pc;
++  logic [31:0][SGF_HIST_BITS-1:0] sgf_live_checkpoint;
++`endif
++`endif
+ 
+   // branch-predict update
+   logic                                                            is_mispredict;
+@@ -272,6 +302,15 @@ module frontend
+           ras_pop  = 1'b0;
+           ras_push = 1'b0;
+           // if we have a valid dynamic prediction use it
++`ifdef SGF_FEASIBILITY
++          if (sgf_prediction_valid[i]) begin
++            taken_rvi_cf[i] = rvi_branch[i] & sgf_prediction_taken[i];
++            taken_rvc_cf[i] = rvc_branch[i] & sgf_prediction_taken[i];
++          end else begin
++            taken_rvi_cf[i] = rvi_branch[i] & rvi_imm[i][CVA6Cfg.VLEN-1];
++            taken_rvc_cf[i] = rvc_branch[i] & rvc_imm[i][CVA6Cfg.VLEN-1];
++          end
++`else
+           if (bht_prediction_shifted[i].valid) begin
+             taken_rvi_cf[i] = rvi_branch[i] & bht_prediction_shifted[i].taken;
+             taken_rvc_cf[i] = rvc_branch[i] & bht_prediction_shifted[i].taken;
+@@ -281,6 +320,7 @@ module frontend
+             taken_rvi_cf[i] = rvi_branch[i] & rvi_imm[i][CVA6Cfg.VLEN-1];
+             taken_rvc_cf[i] = rvc_branch[i] & rvc_imm[i][CVA6Cfg.VLEN-1];
+           end
++`endif
+           if (taken_rvi_cf[i] || taken_rvc_cf[i]) begin
+             cf_type[i]  = ariane_pkg::Branch;
+             cf_valid[i] = 1'b1;
+@@ -331,6 +371,15 @@ module frontend
+                                 & (resolved_branch_i.cf_type == ariane_pkg::Branch);
+   assign bht_update.pc = resolved_branch_i.pc;
+   assign bht_update.taken = resolved_branch_i.is_taken;
++`ifdef SGF_FEASIBILITY
++  // flush_ex_i kills the resolving instruction because an older event owns
++  // the redirect.  A branch's own mispredict only flushes IF/ID, so it must
++  // still train and recover the predictor.
++  assign sgf_resolve_valid = bht_update.valid & resolved_branch_i.sgf_ghr_valid & ~flush_ex_i;
++  assign sgf_squash = flush_i & (flush_ex_i | ~is_mispredict);
++  assign sgf_prediction_accept = instr_queue_consumed & is_branch &
++                                 {CVA6Cfg.INSTR_PER_FETCH{~flush_i}};
++`endif
+   // only update mispredicted branches e.g. no returns from the RAS
+   assign btb_update.valid = resolved_branch_i.valid
+                                 & resolved_branch_i.is_mispredict
+@@ -539,6 +588,100 @@ module frontend
+     );
+   end
+ 
++`ifdef SGF_FEASIBILITY
++  gshare_sgf #(
++      .XLEN(CVA6Cfg.VLEN),
++      .FETCH_WIDTH(CVA6Cfg.INSTR_PER_FETCH),
++      .HIST_BITS(SGF_HIST_BITS),
++      .PHT_ENTRIES(64),
++      .SPECULATIVE_GHR(SGF_SPECULATIVE_MODE)
++  ) i_gshare_sgf (
++      .clk_i,
++      .rst_ni,
++      .clear_i(flush_bp_i),
++      .squash_i(sgf_squash),
++      .pred_is_branch_i(is_branch),
++      .pred_accept_i(sgf_prediction_accept),
++      .pred_pc_i(addr),
++      .pred_valid_o(sgf_prediction_valid),
++      .pred_taken_o(sgf_prediction_taken),
++      .pred_checkpoint_o(sgf_checkpoint),
++      .resolve_valid_i(sgf_resolve_valid),
++      .resolve_pc_i(resolved_branch_i.pc),
++      .resolve_taken_i(resolved_branch_i.is_taken),
++      .resolve_mispredict_i(resolved_branch_i.is_mispredict),
++      .resolve_checkpoint_i(resolved_branch_i.sgf_ghr),
++      .committed_ghr_o(sgf_committed_ghr),
++      .speculative_ghr_o(sgf_speculative_ghr)
++  );
++
++`ifndef SYNTHESIS
++  always_comb begin
++    automatic logic [15:0] next_sequence;
++    next_sequence = sgf_sequence_q;
++    for (int unsigned i = 0; i < CVA6Cfg.INSTR_PER_FETCH; i++) begin
++      sgf_sequence[i] = next_sequence;
++      if (sgf_prediction_accept[i]) next_sequence++;
++    end
++  end
++
++  always_ff @(posedge clk_i or negedge rst_ni) begin
++    if (!rst_ni) begin
++      sgf_sequence_q <= '0;
++      sgf_live_valid <= '0;
++      sgf_live_sequence <= '0;
++      sgf_live_pc <= '0;
++      sgf_live_checkpoint <= '0;
++    end else begin
++      sgf_sequence_q <= sgf_sequence_q;
++
++      // Resolution consumes exactly the dynamic checkpoint accepted for this
++      // branch.  A PC-only comparison would miss stale metadata in loops.
++      if (sgf_resolve_valid) begin
++        assert (sgf_live_valid[resolved_branch_i.sgf_sequence[4:0]])
++          else $error("[sgf] resolution has no live accepted prediction record");
++        assert (sgf_live_sequence[resolved_branch_i.sgf_sequence[4:0]] ==
++                    resolved_branch_i.sgf_sequence &&
++                sgf_live_pc[resolved_branch_i.sgf_sequence[4:0]] == resolved_branch_i.pc &&
++                sgf_live_checkpoint[resolved_branch_i.sgf_sequence[4:0]] ==
++                    resolved_branch_i.sgf_ghr)
++          else $error("[sgf] dynamic sequence/checkpoint ownership mismatch");
++        sgf_live_valid[resolved_branch_i.sgf_sequence[4:0]] <= 1'b0;
++      end
++
++      // Any frontend squash invalidates younger records.  The resolving
++      // mispredicted branch was checked above before this nonblocking clear.
++      if (flush_i) sgf_live_valid <= '0;
++
++      for (int unsigned i = 0; i < CVA6Cfg.INSTR_PER_FETCH; i++) begin
++        if (sgf_prediction_accept[i]) begin
++          // Lookup preview folds earlier raw conditional slots.  Therefore an
++          // accepted later conditional must never skip an earlier one.
++          for (int unsigned j = 0; j < i; j++) begin
++            assert (!is_branch[j] || sgf_prediction_accept[j])
++              else $error("[sgf] accepted branch violates conditional prefix ordering");
++          end
++          assert (!sgf_live_valid[sgf_sequence[i][4:0]])
++            else $error("[sgf] dynamic sequence reused while still live");
++          sgf_live_valid[sgf_sequence[i][4:0]] <= 1'b1;
++          sgf_live_sequence[sgf_sequence[i][4:0]] <= sgf_sequence[i];
++          sgf_live_pc[sgf_sequence[i][4:0]] <= addr[i];
++          sgf_live_checkpoint[sgf_sequence[i][4:0]] <= sgf_checkpoint[i];
++          sgf_sequence_q <= sgf_sequence[i] + 1'b1;
++        end
++      end
++    end
++  end
++
++  assert property (@(posedge clk_i) disable iff (!rst_ni)
++      flush_ex_i |-> !sgf_resolve_valid)
++    else $error("[sgf] instruction killed by same-cycle EX flush updated predictor");
++  assert property (@(posedge clk_i) disable iff (!rst_ni)
++      sgf_resolve_valid |-> resolved_branch_i.sgf_pc_tag == resolved_branch_i.pc)
++    else $error("[sgf] resolution metadata belongs to a different dynamic PC");
++`endif
++`endif
++
+   // we need to inspect up to CVA6Cfg.INSTR_PER_FETCH instructions for branches
+   // and jumps
+   for (genvar i = 0; i < CVA6Cfg.INSTR_PER_FETCH; i++) begin : gen_instr_scan
+@@ -579,6 +722,13 @@ module frontend
+       .predict_address_i  (predict_address),
+       .cf_type_i          (cf_type),
+       .cf_valid_i         (cf_valid),
++`ifdef SGF_FEASIBILITY
++      .sgf_ghr_i          (sgf_checkpoint),
++      .sgf_ghr_valid_i    (is_branch),
++`ifndef SYNTHESIS
++      .sgf_sequence_i     (sgf_sequence),
++`endif
++`endif
+       .valid_i            (instruction_valid),     // from re-aligner
+       .consumed_o         (instr_queue_consumed),
+       .ready_o            (instr_queue_ready),
+diff --git a/core/frontend/instr_queue.sv b/core/frontend/instr_queue.sv
+index e0369ae..d73ab47 100644
+--- a/core/frontend/instr_queue.sv
++++ b/core/frontend/instr_queue.sv
+@@ -78,6 +78,15 @@ module instr_queue
+     input ariane_pkg::cf_t [CVA6Cfg.INSTR_PER_FETCH-1:0] cf_type_i,
+     // Instruction control-flow prediction valid - FRONTEND
+     input logic [CVA6Cfg.INSTR_PER_FETCH-1:0] cf_valid_i,
++`ifdef SGF_FEASIBILITY
++    // Per-instruction lookup checkpoint; unlike cf_valid_i this is present for
++    // predicted-not-taken conditional branches as well.
++    input logic [CVA6Cfg.INSTR_PER_FETCH-1:0][5:0] sgf_ghr_i,
++    input logic [CVA6Cfg.INSTR_PER_FETCH-1:0] sgf_ghr_valid_i,
++`ifndef SYNTHESIS
++    input logic [CVA6Cfg.INSTR_PER_FETCH-1:0][15:0] sgf_sequence_i,
++`endif
++`endif
+     // Replay instruction because one of the FIFO was full - FRONTEND
+     output logic replay_o,
+     // Address at which to replay the fetch - FRONTEND
+@@ -97,6 +106,14 @@ module instr_queue
+     logic [31:0]                     instr;      // instruction word
+     ariane_pkg::cf_t                 cf;         // branch prediction type
+     logic                            cf_valid;   // valid branch prediction
++`ifdef SGF_FEASIBILITY
++    logic [5:0]                      sgf_ghr;
++    logic                            sgf_ghr_valid;
++`ifndef SYNTHESIS
++    logic [15:0]                     sgf_sequence;
++    logic [CVA6Cfg.VLEN-1:0]         sgf_pc_tag;
++`endif
++`endif
+     ariane_pkg::frontend_exception_t ex;         // exception happened
+     logic [CVA6Cfg.VLEN-1:0]         ex_vaddr;   // lower VLEN bits of tval for exception
+     logic [CVA6Cfg.GPLEN-1:0]        ex_gpaddr;  // lower GPLEN bits of tval2 for exception
+@@ -147,6 +164,14 @@ module instr_queue
+   logic [CVA6Cfg.INSTR_PER_FETCH*2-1:0][31:0] instr;
+   ariane_pkg::cf_t [CVA6Cfg.INSTR_PER_FETCH*2-1:0] cf;
+   logic [CVA6Cfg.INSTR_PER_FETCH*2-1:0] cf_valid;
++`ifdef SGF_FEASIBILITY
++  logic [CVA6Cfg.INSTR_PER_FETCH*2-1:0][5:0] sgf_ghr;
++  logic [CVA6Cfg.INSTR_PER_FETCH*2-1:0] sgf_ghr_valid;
++`ifndef SYNTHESIS
++  logic [CVA6Cfg.INSTR_PER_FETCH*2-1:0][15:0] sgf_sequence;
++  logic [CVA6Cfg.INSTR_PER_FETCH*2-1:0][CVA6Cfg.VLEN-1:0] sgf_pc_tag;
++`endif
++`endif
+   // replay interface
+   logic [CVA6Cfg.INSTR_PER_FETCH-1:0] instr_overflow_fifo;
+ 
+@@ -214,6 +239,18 @@ module instr_queue
+       assign cf[i+CVA6Cfg.INSTR_PER_FETCH] = cf_type_i[i];
+       assign cf_valid[i] = cf_valid_i[i];
+       assign cf_valid[i+CVA6Cfg.INSTR_PER_FETCH] = cf_valid_i[i];
++`ifdef SGF_FEASIBILITY
++      assign sgf_ghr[i] = sgf_ghr_i[i];
++      assign sgf_ghr[i+CVA6Cfg.INSTR_PER_FETCH] = sgf_ghr_i[i];
++      assign sgf_ghr_valid[i] = sgf_ghr_valid_i[i];
++      assign sgf_ghr_valid[i+CVA6Cfg.INSTR_PER_FETCH] = sgf_ghr_valid_i[i];
++`ifndef SYNTHESIS
++      assign sgf_sequence[i] = sgf_sequence_i[i];
++      assign sgf_sequence[i+CVA6Cfg.INSTR_PER_FETCH] = sgf_sequence_i[i];
++      assign sgf_pc_tag[i] = addr_i[i];
++      assign sgf_pc_tag[i+CVA6Cfg.INSTR_PER_FETCH] = addr_i[i];
++`endif
++`endif
+     end
+ 
+     // shift the inputs
+@@ -222,6 +259,14 @@ module instr_queue
+       assign instr_data_in[i].instr = instr[CVA6Cfg.INSTR_PER_FETCH+i-idx_is_q];
+       assign instr_data_in[i].cf = cf[CVA6Cfg.INSTR_PER_FETCH+i-idx_is_q];
+       assign instr_data_in[i].cf_valid = cf_valid[CVA6Cfg.INSTR_PER_FETCH+i-idx_is_q];
++`ifdef SGF_FEASIBILITY
++      assign instr_data_in[i].sgf_ghr = sgf_ghr[CVA6Cfg.INSTR_PER_FETCH+i-idx_is_q];
++      assign instr_data_in[i].sgf_ghr_valid = sgf_ghr_valid[CVA6Cfg.INSTR_PER_FETCH+i-idx_is_q];
++`ifndef SYNTHESIS
++      assign instr_data_in[i].sgf_sequence = sgf_sequence[CVA6Cfg.INSTR_PER_FETCH+i-idx_is_q];
++      assign instr_data_in[i].sgf_pc_tag = sgf_pc_tag[CVA6Cfg.INSTR_PER_FETCH+i-idx_is_q];
++`endif
++`endif
+       assign instr_data_in[i].ex = exception_i;  // exceptions hold for the whole fetch packet
+       assign instr_data_in[i].ex_vaddr = exception_addr_i;
+       if (CVA6Cfg.RVH) begin : gen_hyp_ex_with_C
+@@ -259,6 +304,14 @@ module instr_queue
+     /* verilator lint_off WIDTH */
+     assign instr_data_in[0].instr = instr_i[0];
+     assign instr_data_in[0].cf = cf_type_i[0];
++`ifdef SGF_FEASIBILITY
++    assign instr_data_in[0].sgf_ghr = sgf_ghr_i[0];
++    assign instr_data_in[0].sgf_ghr_valid = sgf_ghr_valid_i[0];
++`ifndef SYNTHESIS
++    assign instr_data_in[0].sgf_sequence = sgf_sequence_i[0];
++    assign instr_data_in[0].sgf_pc_tag = addr_i[0];
++`endif
++`endif
+     assign instr_data_in[0].ex = exception_i;  // exceptions hold for the whole fetch packet
+     assign instr_data_in[0].ex_vaddr = exception_addr_i;
+     if (CVA6Cfg.RVH) begin : gen_hyp_ex_without_C
+@@ -341,6 +394,14 @@ module instr_queue
+         fetch_entry_o[i].branch_predict.predict_address = address_out;
+         fetch_entry_o[i].branch_predict.cf = ariane_pkg::NoCF;
+         fetch_entry_o[i].branch_predict.valid = 1'b0;
++`ifdef SGF_FEASIBILITY
++        fetch_entry_o[i].branch_predict.sgf_ghr = '0;
++        fetch_entry_o[i].branch_predict.sgf_ghr_valid = 1'b0;
++`ifndef SYNTHESIS
++        fetch_entry_o[i].branch_predict.sgf_sequence = '0;
++        fetch_entry_o[i].branch_predict.sgf_pc_tag = '0;
++`endif
++`endif
+       end
+ 
+       // output mux select
+@@ -367,6 +428,14 @@ module instr_queue
+           end
+           fetch_entry_o[0].branch_predict.cf = instr_data_out[i].cf;
+           fetch_entry_o[0].branch_predict.valid = instr_data_out[i].cf_valid;
++`ifdef SGF_FEASIBILITY
++          fetch_entry_o[0].branch_predict.sgf_ghr = instr_data_out[i].sgf_ghr;
++          fetch_entry_o[0].branch_predict.sgf_ghr_valid = instr_data_out[i].sgf_ghr_valid;
++`ifndef SYNTHESIS
++          fetch_entry_o[0].branch_predict.sgf_sequence = instr_data_out[i].sgf_sequence;
++          fetch_entry_o[0].branch_predict.sgf_pc_tag = instr_data_out[i].sgf_pc_tag;
++`endif
++`endif
+           pop_instr[i] = fetch_entry_fire[0];
+         end
+ 
+@@ -382,6 +451,14 @@ module instr_queue
+             fetch_entry_o[NID].ex.tval = {{64 - CVA6Cfg.VLEN{1'b0}}, instr_data_out[i].ex_vaddr};
+             fetch_entry_o[NID].branch_predict.cf = instr_data_out[i].cf;
+             fetch_entry_o[NID].branch_predict.valid = instr_data_out[i].cf_valid;
++`ifdef SGF_FEASIBILITY
++            fetch_entry_o[NID].branch_predict.sgf_ghr = instr_data_out[i].sgf_ghr;
++            fetch_entry_o[NID].branch_predict.sgf_ghr_valid = instr_data_out[i].sgf_ghr_valid;
++`ifndef SYNTHESIS
++            fetch_entry_o[NID].branch_predict.sgf_sequence = instr_data_out[i].sgf_sequence;
++            fetch_entry_o[NID].branch_predict.sgf_pc_tag = instr_data_out[i].sgf_pc_tag;
++`endif
++`endif
+             // Cannot output two CF the same cycle.
+             pop_instr[i] = fetch_entry_fire[NID];
+           end
+@@ -425,6 +502,14 @@ module instr_queue
+       fetch_entry_o[0].branch_predict.predict_address = address_out;
+       fetch_entry_o[0].branch_predict.cf = instr_data_out[0].cf;
+       fetch_entry_o[0].branch_predict.valid = instr_data_out[0].cf_valid;
++`ifdef SGF_FEASIBILITY
++      fetch_entry_o[0].branch_predict.sgf_ghr = instr_data_out[0].sgf_ghr;
++      fetch_entry_o[0].branch_predict.sgf_ghr_valid = instr_data_out[0].sgf_ghr_valid;
++`ifndef SYNTHESIS
++      fetch_entry_o[0].branch_predict.sgf_sequence = instr_data_out[0].sgf_sequence;
++      fetch_entry_o[0].branch_predict.sgf_pc_tag = instr_data_out[0].sgf_pc_tag;
++`endif
++`endif
+ 
+       pop_instr[0] = fetch_entry_valid_o[0] & fetch_entry_ready_i[0];
+     end
+diff --git a/core/issue_read_operands.sv b/core/issue_read_operands.sv
+index 7523d34..e3701f6 100644
+--- a/core/issue_read_operands.sv
++++ b/core/issue_read_operands.sv
+@@ -1041,7 +1041,7 @@ module issue_read_operands
+   always_comb begin
+     pc_n = '0;
+     is_compressed_instr_n = 1'b0;
+-    branch_predict_n = {cf_t'(0), {CVA6Cfg.VLEN{1'b0}}};
++    branch_predict_n = '0;
+     if (CVA6Cfg.SuperscalarEn) begin
+       if (issue_instr_i[1].fu == CTRL_FLOW) begin
+         pc_n                  = issue_instr_i[1].pc;
+@@ -1071,7 +1071,7 @@ module issue_read_operands
+       pc_o                     <= '0;
+       is_zcmt_o                <= '0;
+       is_compressed_instr_o    <= 1'b0;
+-      branch_predict_o         <= {cf_t'(0), {CVA6Cfg.VLEN{1'b0}}};
++      branch_predict_o         <= '0;
+       x_transaction_rejected_o <= 1'b0;
+       alu_bypass_q             <= '0;
+     end else begin
