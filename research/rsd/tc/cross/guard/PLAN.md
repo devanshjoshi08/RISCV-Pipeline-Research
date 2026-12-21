@@ -1,0 +1,5 @@
+# Can a tag check at training matter?
+
+The initial monitor found only 86 different write tags among 4,304,668 requests on raw plus exit-only on the 45. Six resulted from changing the requested key. This rate suggests a small opportunity. Verify whether the interaction is amplified or useful at all.
+
+Repeat every old45, new9 and eight application with the [unit-tested control](../audit/run.sh), under raw and literal histories. Suppress counter and usefulness credit to a tagged provider when the reconstructed training key's tag mismatches the current contents at the requested row. No instruction to reallocate or change higher banks, the base or the loop table. Keep the existing decoder and monitor. Report guard vs same-history unguarded, and the difference in history effects. Scores and site counts must agree wherever no mismatched provider was observed in the control. Treat changed tag-read port requirements as an implementation cost. This does not detect every replacement and cannot repair the neighboring-cycle counter hazard.
