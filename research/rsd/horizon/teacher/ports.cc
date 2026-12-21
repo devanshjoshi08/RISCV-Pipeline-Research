@@ -13,15 +13,23 @@ struct Replay{
     int state[8][2048]{};
     int agreeMiss[8]{},errors[8]{},repair[8]{};
     int lostSlow=0,lostFix=0;
-    U previous=UINT64_MAX;
-    void step(const Op &op,bool single){
+    U previous[4]{UINT64_MAX,UINT64_MAX,UINT64_MAX,UINT64_MAX};
+    std::vector<bool> received;
+    int dropped=0;
+    void step(const Op &op,int policy){
         auto [tick,id,key,kind,slow,y,score]=op;
         if(kind>0){
-            if(single&&previous==tick){
+            unsigned bank=(policy>=3 && policy<=4)?key%4:0;
+            if(kind==2&&policy>0&&!(policy%2)&&!received.at(id)){
+                dropped+=score;
+                return;
+            }
+            if(policy&&previous[bank]==tick){
                 if(score)(kind==1?lostSlow:lostFix)++;
                 return;
             }
-            previous=tick;
+            previous[bank]=tick;
+            if(kind==1&&policy>0&&!(policy%2))received.at(id)=true;
         }
         for(int mask=0;mask<8;mask++){
             int &x=state[mask][key]; // -1,0,1,2 with initial weak not taken
@@ -61,17 +69,31 @@ int main(int argc,char** argv){
     std::sort(ops.begin(),ops.end(),[](auto&a,auto&b){
         return std::tie(a.tick,a.kind,a.id)<std::tie(b.tick,b.kind,b.id);
     });
+    U bound=0;
+    for(auto &op:ops)bound=std::max(bound,op.id+1);
     for(unsigned idx:{0,1}){
-        Replay unit[2]{};
+        std::sort(ops.begin(),ops.end(),[](auto&a,auto&b){
+            return std::tie(a.tick,a.kind,a.id)<std::tie(b.tick,b.kind,b.id);
+        });
+        Replay unit[7]{};
+        for(auto &u:unit)u.received.resize(bound);
         for(auto op:ops){
             op.key=(op.key&2047)^((op.key>>11)*idx);
-            unit[0].step(op,false);
-            unit[1].step(op,true);
+            for(int i=0;i<=4;i++)unit[i].step(op,i);
         }
-        for(unsigned port:{0,1}){
+        std::sort(ops.begin(),ops.end(),[](auto&a,auto&b){
+            if(a.tick!=b.tick)return a.tick<b.tick;
+            if(a.kind!=b.kind)return a.kind<b.kind;
+            return a.kind==1?a.id>b.id:a.id<b.id;
+        });
+        for(auto op:ops){
+            op.key=(op.key&2047)^((op.key>>11)*idx);
+            for(int i=5;i<=6;i++)unit[i].step(op,i);
+        }
+        for(unsigned port:{0,1,2,3,4,5,6}){
             auto &r=unit[port];
-            for(int mask=0;mask<8;mask++)printf("%u,%u,%d,%d,%d,%d,%d,%d\n",idx,port,mask,
-                r.agreeMiss[mask],r.errors[mask],r.repair[mask],r.lostSlow,r.lostFix);
+            for(int mask=0;mask<8;mask++)printf("%u,%u,%d,%d,%d,%d,%d,%d,%d\n",idx,port,mask,
+                r.agreeMiss[mask],r.errors[mask],r.repair[mask],r.lostSlow,r.lostFix,r.dropped);
         }
     }
 }

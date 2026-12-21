@@ -14,8 +14,8 @@ def check(name,rows):
     if write:p.write_text(s.getvalue())
     else:assert p.read_text()==s.getvalue()
 initial={(r['window'],r['category'],int(r['index']),int(r['policy'])):r for r in read('runs') if r['lag']=='2'}
-cols='index single mask disagreements errors repair lost_slow lost_fix'.split()
-if not paths:old=iter(read('ports'))
+cols='index single mask disagreements errors repair lost_slow lost_fix skipped'.split()
+if not paths:old=iter(read('policies'))
 rows=[]
 total=defaultdict(Counter)
 with tempfile.TemporaryDirectory() as tmp:
@@ -29,23 +29,25 @@ with tempfile.TemporaryDirectory() as tmp:
             with path.open('rb') as f:
                 raw=iter(subprocess.check_output([exe,meta['warm']],stdin=f,text=True).splitlines())
         for h in [0,1]:
-            for port in [0,1]:
+            for port in range(7):
                 for mask in range(8):
                     if paths:v=list(map(int,next(raw).split(',')))
                     else:
                         r=next(old)
                         v=[int(r[c]) for c in cols]
-                    assert v[:3]==[h,port,mask] and len(v)==8
+                    assert v[:3]==[h,port,mask] and len(v)==9
                     if port==0 and mask in [0,1,2,7]:
                         base=initial[k,g,h,{0:0,1:4,2:5,7:2}[mask]]
                         assert v[3:5]==[int(base[c]) for c in cols[3:5]]
                     assert all(n>=0 for n in v)
-                    if not mask:loss=v[-2:]
-                    assert v[-2:]==loss and (port or loss==[0,0])
+                    if not mask:loss=v[-3:]
+                    assert v[-3:]==loss and (port or loss==[0,0,0])
                     rows.append(dict(window=k,category=g,**dict(zip(cols,v))))
                     for group in (g,'all'):total[group,h,port,mask].update(dict(zip(cols[3:],v[3:])))
         if paths:assert next(raw,None) is None
-check('ports',rows)
+orig=read('ports')
+assert all(r['skipped']==0 and all(str(r[k])==v for k,v in a.items()) for r,a in zip([r for r in rows if r['single']<2],orig,strict=True))
+check('policies',rows)
 summary=[]
 for (g,h,p,m),r in total.items():
     base=total[g,h,p,0]['disagreements']
@@ -54,4 +56,4 @@ for (g,h,p,m),r in total.items():
     if m==5 and g=='all':
         allfix=total[g,h,p,7]['disagreements']
         print(h,p,'slow',base,'both weak',r['disagreements'],'once',allfix,'pass',delta*100<=-base and base+delta<allfix)
-check('sensitivity',summary)
+check('limits',summary)
