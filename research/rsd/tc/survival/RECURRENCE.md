@@ -1,0 +1,5 @@
+# Is the harm concentrated in repeated use of a frozen direction?
+
+The first independent, unrestricted analysis of [displaced signs](audit/longest.csv) shows large adverse totals across all five modes. For the row directory these are concentrated largely in Quadsort and SMAZ. Before reading loop-priority scores, partition every directory's non-loop-eligible matches into the first eligible match to the selected displacement and all subsequent matches. Use the allocating bank and allocation timestamp as the displacement identity. All five configurations and all three sizes. This is descriptive and optimistic. It assumes lookup eligibility at the serviced offset is known and can be retired into a first-use mask.
+
+Record the maximum number of extra errors from any one retained sign and sum the ideal reduction possible if an oracle could choose once per displacement whether to trust that sign or leave the native prediction untouched. The oracle sees the future net errors and merely bounds constant choices on these fixed events. It is unavailable at prediction time. It must not be used to select an application, tune a threshold or predict performance.
