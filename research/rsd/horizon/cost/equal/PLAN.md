@@ -1,0 +1,3 @@
+# Same dynamic access budget
+
+Freeze the controls in ../FEEDBACK.md. For each 4,096 measured conditional predictions and the final partial block, retain the first K of each 16-PC schedule where K is the smaller observed selected count under the original 512 cap. Retain warm-up as-is and verify it has no selections. Require identical hits per block, all 12 paired windows, unchanged first epoch and sequence checks. Reuse prior simulator logs only where the route's selected ordinal sequence is identical. Keep the same 0.25% cycle threshold pooled, excluding web and in at least four of six categories. This is hindsight access matching and correction.

@@ -1,0 +1,7 @@
+window,type,count,stock,candidate,delta,stock_ge50,candidate_ge50
+a,eliminated,1083,38289,0,-38289,62,0
+a,introduced,989,0,46466,46466,0,84
+a,retained,5595,366930,368346,1416,552,549
+b,eliminated,1057,42991,0,-42991,55,0
+b,introduced,1052,0,40330,40330,0,65
+b,retained,5356,276324,282535,6211,392,408

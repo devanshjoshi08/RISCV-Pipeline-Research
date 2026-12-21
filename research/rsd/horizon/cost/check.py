@@ -4,12 +4,15 @@ from pathlib import Path
 from collections import Counter,defaultdict
 d=Path(__file__).resolve().parent
 teacher=d.parent/'teacher'
+timer='--execute' in sys.argv
+if timer:sys.argv.remove('--execute')
+prefix='execute_' if timer else ''
 write=sys.argv[1:2]==['--write']
 paths=list(map(Path,sys.argv[1+int(write):]))
 assert len(paths) in (0,2) and (not write or paths)
 def load(f):return json.loads(lzma.decompress(f.read_bytes()))
 logs=load(d.parent/'overrides/logs.json.xz')
-cache=d/'blocks.json.xz'
+cache=d/(prefix+'blocks.json.xz')
 stats={} if paths else load(cache)
 def generate(m,log):
     k,g=m['window'],m['category']
@@ -38,6 +41,9 @@ def generate(m,log):
             if i>=warm:
                 unmatched+=cost!=ex-t
                 extra+=cost-(ex-t)
+        if timer:
+            assert ex>t
+            cost=ex-t
         mistakes.append((i,pc,t+cost,cost))
     assert next(actual,None) is None
     pc_order={pc:i for i,pc in enumerate(sorted(set(pcs)))}
@@ -92,6 +98,7 @@ for m in csv.DictReader((teacher/'inputs.csv').open()):
                                         accesses=touched,covered=hit,duration=duration)
     ep=log.split('EPOCH       Instr')[1].splitlines()[2:8]
     expected=[sum(int(line.split()[c]) for line in ep) for c in (4,5,10)]
+    if timer:expected[2]-=excess
     for (cap,name),a in totals.items():
         assert [a[c] for c in ['branches','misses','cycles']]==expected
         assert a['duration']<=totals[cap,'oracle']['duration']
@@ -99,12 +106,12 @@ for m in csv.DictReader((teacher/'inputs.csv').open()):
         for tag in ([g,'all'] if g=='web' else [g,'all','without_web']):sums[tag,cap,name].update(a)
 if write:cache.write_bytes(lzma.compress(json.dumps(stats,separators=(',',':')).encode(),preset=3))
 elif paths:assert load(cache)==stats
-save('runs.csv',rows)
+save(prefix+'runs.csv',rows)
 out=[]
 for (g,c,p),a in sums.items():
     delta=a['duration']-sums[g,c,'count']['duration']
     out.append(dict(group=g,sites=c,policy=p,**a,extra=delta,pass5=int(delta*100>=5*sums[g,c,'count']['duration'])))
-save('summary.csv',out)
+save(prefix+'summary.csv',out)
 for c in [4,16]:
     scores={r['group']:r for r in out if r['sites']==c and r['policy']=='cost'}
     wins=sum(r['pass5'] for k,r in scores.items() if k not in ['all','without_web'])

@@ -1,0 +1,7 @@
+# Can different indirect branches share their targets?
+
+**Insufficient coverage.** Requiring a target absent from the local four most recent distinct destinations but present among 32 globally recent destinations with a different latest owner left 115 cases in 50.94M RV32 instructions. At a 64-instruction learning delay it left 126. Counting global hits alone is misleading. At zero delay yxml had 7,523 hits after a local miss and none had a different latest owner.
+
+The [CBP comparison](programs.csv) found 107 early and 136 later among 24M measured instructions, all in media. At delay 64 there were 96 and 128. Only media clears 0.05 per thousand on both windows without delay, and none do at delay 64. The [plan](PLAN.md) required two categories. Each category uses two related windows with separate warmup. Return counts are diagnostic, including warmup. Only non-return indirect events after warmup enter the coverage calculation.
+
+The [summary](summary.csv) includes per-PC last, four, eight and first-seen comparisons. The search grants ideal choice among candidates with unlimited PCs. It estimates candidate availability only. It never predicts an IPC difference. [XiangShan ITTAGE](https://docs.xiangshan.cc/projects/design/en/kunminghu-v2/frontend/BPU/ITTAGE/) and [virtual program counter prediction](https://users.ece.cmu.edu/~omutlu/pub/vpc_ieee_tc09.pdf) address actual target selection and are relevant controls if revisiting this result. Run `python3 -B probe.py` offline, or pass four RV32 and two CBP directories as in the [guide](../README.md).

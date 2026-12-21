@@ -1,0 +1,13 @@
+group,policy,alarms,positive,actionable,precision,per_kinst,reaching,top,top_actionable
+new9,always,2557,973,416,0.162691,0.096541,2,heatshrink,321
+new9,pair,479,279,89,0.185804,0.020654,0,heatshrink,82
+new9,older,482,277,90,0.186722,0.020886,0,heatshrink,82
+new9,age,483,282,91,0.188406,0.021118,0,heatshrink,79
+eight,always,3867,1086,158,0.040859,0.032260,0,fannkuch,42
+eight,pair,916,782,21,0.022926,0.004288,0,rectpack,13
+eight,older,915,778,16,0.017486,0.003267,0,rectpack,12
+eight,age,901,775,19,0.021088,0.003879,0,rectpack,11
+long,always,9297,1391,1026,0.110358,0.053717,0,quadsort,571
+long,pair,572,394,312,0.545455,0.016335,0,smaz,217
+long,older,459,296,215,0.468410,0.011257,0,smaz,122
+long,age,584,373,280,0.479452,0.014660,0,smaz,185

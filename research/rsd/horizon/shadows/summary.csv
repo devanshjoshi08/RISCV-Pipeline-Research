@@ -1,0 +1,3 @@
+load,instructions,seen,regular,eligible,taken,late,newsrc,oldrd,early,used,killed,end,local_cycles,over,largest,largest_count
+3,50937474,282324,190177,178212,121149,638,1,637,638,178212,0,0,638,1,g723_enc,637
+8,50937474,282324,190177,178212,121149,878,241,637,640,178212,0,0,644,1,g723_enc,637

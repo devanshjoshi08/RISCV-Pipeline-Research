@@ -1,0 +1,16 @@
+mode,against,delta,wins,ties,losses,omit_min,omit_max
+exit,All,92,2,0,4,8,137
+exit,Provider,252,0,1,5,139,252
+exit,Errors,-623,4,0,2,-624,-158
+repeat,All,534,1,0,5,185,543
+repeat,Provider,100,1,1,4,-6,180
+repeat,Errors,-796,4,0,2,-799,-319
+older,All,293,0,0,6,147,285
+older,Provider,134,1,1,4,27,183
+older,Errors,-1555,4,1,1,-1573,-594
+tag,All,1637,1,0,5,828,1651
+tag,Provider,473,0,1,5,227,473
+tag,Errors,-1084,4,0,2,-1264,-262
+row,All,662,1,0,5,305,671
+row,Provider,185,1,1,4,-1,298
+row,Errors,-615,4,0,2,-618,-138
