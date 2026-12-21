@@ -51,9 +51,9 @@ For W=30, K=22, p=2, F=57. The cap becomes 157−ceil(57/4)=142. Adding literal 
 
 ## Other local rules and nonuniform caps
 
-For a fixed Boolean function g on d bits replace the older bit expected at position i≥d by g(x[i−d],…,x[i−1]). The first-error proof still works. Each d-bit seed determines a unique continuation to the past. With a common cap the count and marker follow with p replaced by d, using the appropriate template. A zero-valued reset is valid if g(0,…,0)=0. In general initialize to the chosen representation of the padded prefix.
+For a fixed Boolean function g on d bits with 1 ≤ d ≤ K ≤ M, replace the older bit expected at position i≥d by g(x[i−d],…,x[i−1]). The first-error proof still works. Each d-bit seed determines a unique continuation to the past. With a common cap the count and marker follow with p replaced by d, using the appropriate template. A zero-valued reset is valid if g(0,…,0)=0. In general initialize to the chosen representation of the padded prefix.
 
-A cap Cq that depends on the current d-bit seed q can require extra online state. Draw a directed edge q→r for every y which extends the rule without a new error and changes q to r. In newest-first order r is y followed by the first d−1 bits of q, with g(r) equal to q's last bit. For Cq≥W define
+With 1 ≤ d ≤ M, a cap Cq that depends on the current d-bit seed q can require extra online state. Draw a directed edge q→r for every y which extends the rule without a new error and changes q to r. In newest-first order r is y followed by the first d−1 bits of q, with g(r) equal to q's last bit. For Cq≥W define
 
     Dq = max over reachable r of (Cr − shortest distance from q to r).
 

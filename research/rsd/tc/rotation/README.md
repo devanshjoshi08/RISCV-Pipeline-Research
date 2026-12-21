@@ -1,0 +1,7 @@
+# Sensitivity to placement
+
+[All results](summary.csv) and [frozen extension](../run/EXTENSION.md). At zero delay, hold lookup and training order fixed and rotate only the upper byte presented to the longest bank by 0 through 7. All arms receive the same wiring and the updater keeps its original state. The zero rotation reproduces the earlier RV32 and x86 development checks at every shared setting. New RV32 inputs come from the raw RSD runs, independently checked against the software interpreter. RV32 uses the entire stream, x86 excludes the initial 500,000 instructions but trains through them.
+
+At all eight rotations the P12 error **total** is lower than raw on each RV32 cohort, although with only one program improving at rotation 7 in the newer set. In that setting the mean change per 1,000 conditionals across the 11 programs is unfavorable. The x86 error total increases at rotation 4. The mean per 1,000 conditionals, with regions averaged within programs, improves across all rotations. These are related models and the direction of changes depends on the aggregation. They cannot establish robustness to speculation. The 809-error decrease on new RV32 at zero rotation reverses to 283 additional errors on RSD. Here the predictor learns at each retired branch immediately. In RSD branch discovery, update delay, wrong-path training, recovery and stalls all differ.
+
+The [parity experiment](../parity/PLAN.md) tests a specific mechanism behind some of the interference. No favorable rotation was substituted into the main study.

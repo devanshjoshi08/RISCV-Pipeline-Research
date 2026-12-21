@@ -6,7 +6,7 @@ These are implementation and review notes. The [prior proof](../../proof/README.
 
 A stream of binary outcomes enters an updater one event at a time. Write its newest bits first as x[0], x[1], …, with unlimited older zeros at reset. A period p need not be the least period. Let Lp be the first position i ≥ p with x[i] unequal to x[i−p], or infinity if none. For example 12 identical zeros after a single one can have L2 equal to 12. Twelve input events alone do not establish twelve loop iterations. Histories include exactly the events supplied to the updater.
 
-Use W bits, M = W−1, periods P ⊆ {1,…,K}, K ≤ M, and cap C ≥ W. Require the most recent M bits and the vector of min(Lp,C) for all p in P. Two useful, alternative additional requirements are
+Use W bits, M = W−1, a nonempty set of periods P ⊆ {1,…,K}, 1 ≤ K ≤ M, and cap C ≥ W. Require the most recent M bits and the vector of min(Lp,C) for all p in P. Two useful, alternative additional requirements are
 
 * The newest K bits are stored literally.
 * All W raw bits can be decoded whenever no p matches the newest K. Bit positions are unrestricted.
@@ -34,13 +34,15 @@ Fix a matching K-bit suffix and write B=2^(M−K). There are B ways to fill the 
 
     (B−1) + (C−M+1) = B + C−M.
 
-Literal K permits only 2B codes here. Alternatively, if A suffixes match, the nonmatching suffixes require (2^K−A)·2B distinct codes for exact W. The remaining A·2B must cover A·(B+C−M). Either gives C ≤ M+B. For C=M+B every state is occupied. Exact raw W outside K rules out extra distinctions within any class, even with arbitrary bit positions. Literal K alone exhausts the matching classes.
+Literal K permits only 2B codes here. Alternatively, if A suffixes match, the nonmatching suffixes require (2^K−A)·2B distinct codes for exact W. The remaining A·2B must cover A·(B+C−M). Either gives C ≤ M+B. At C=M+B and with exact W outside K, every state is occupied and there is no room for further distinctions, even with arbitrary bit positions. Literal K alone exhausts only the matching classes. For W=4, K=2, P={1} and C=5, the two matching classes require eight codes. Storing just M=3 bits for the two other classes uses four more codes, leaving four unused. An empty period set would impose no age constraint.
 
 A second way to account for the tradeoff starts with the 2^W raw words. In each of the A fully periodic W-bit words, distinguishing W through C adds C−W classes. Each lost distinction of the oldest bit elsewhere can free at most one class since M bits must still be decoded. Hence **at least A·(C−W) different M-bit contexts must lose the oldest bit**. This is attained. Under the two E23 guarantees the losses are exactly the contexts matching K but failing before M. At L=M the older bit is known to break the template. At L≥W it is known to match. Only the intermediate L in [K,M−1] lose it. A failure of the K test is sufficient, but unnecessary, for exact W recovery.
 
-Without either extra requirement the general count is 2^M + A·(C−M), provided uniqueness holds by M. For p=2 and W=30 this permits 134,217,757. The K=p construction attains it by giving up the oldest bit on all broken M-bit contexts. Requiring all W bits everywhere forces C≤W.
+Without either extra requirement the general count is 2^M + A(M)·(C−M), provided uniqueness holds by M. Here A(M) counts distinct matching M-bit words. When extensions are already unique at K, A(M)=A. Otherwise, as for periods 11 and 13 at K=22 and M=29, a match can split before M. For p=2 and W=30 this permits 134,217,757. The K=p construction attains it by giving up the oldest bit on all broken M-bit contexts. Requiring all W bits everywhere forces C≤W.
 
 ## Achieving the bound
+
+Take C=M+B, with the unique-extension condition at K. For a smaller requested cap the same construction can retain C internally and clip the output.
 
 Let R be the W-bit extension of any matching K-bit suffix. No match stores raw W. A match that breaks before W stores raw M and the complement of R[M] at bit M. A full match stores R XOR ((C−L) << K), with L the common capped length of the matching periods. The high bit agrees with R only for full matches. Thus every M-bit suffix and every Lp below M can be reconstructed directly. For a period matching through M, the high bit separates Lp=M from Lp≥W. In the latter case the XOR field gives C−Lp.
 
