@@ -2,6 +2,12 @@
 
 **Keep the encoding and evidence. Stop advancing this version as a faster processor.** The strongest defensible result is a precise boundary between what a fixed-width history can represent, what a folded predictor can distinguish and what the speculative core actually observes. A case for general performance remains unestablished. Writing is on hold.
 
+## Decision after testing short history and delayed credit
+
+The [short-window study](cross/README.md) extended the SoomRV evaluation to 68 RV32 applications. On six preselected longer programs, the new equality flag saved 0.04735% cycles against a matching exit-only loop predictor. Three gained and three lost. The body advantage over simply looking one bit farther back falls to 0.000085% without Quadsort. The first 45 regress against both. None of the [cheaper placements or two-flag controls](cross/robust/README.md) passed the joint comparison across cohorts.
+
+**Stop treating finer history labels as sufficient evidence.** A [realizable counterexample](cross/cycles/README.md) shows unbounded accumulated adaptive losses per constructed period even when static error falls. Longer banks mask that example in serialized TAGE. A [separate intervention](cross/first/README.md) reverses the ordering in a real application by suppressing one delayed update per arm. The [wire classification](cross/inverse/README.md) and these limitations are useful research results. Broad priority is unsupported, the full system clock is unknown and every slow view of the twelve routed logic slices fails timing. Keep the archive, decline a speed claim and investigate provider retention before considering further encodings.
+
 ## Decision after the second out-of-order core
 
 **Keep the manuscript gate closed.** [The SoomRV study](second/README.md) now includes native TAGE, a guarded learned loop predictor, 17 additional RV32 applications, a preselected second round of confirmation and new fixed-width key repairs. The primary improvement is too small to tolerate a 0.018% clock-period increase. Ordinary exit-only prediction beats it on the last eight. A simpler fixed remap reproduces the sign of the small matched benefit.

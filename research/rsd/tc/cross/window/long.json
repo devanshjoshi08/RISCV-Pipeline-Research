@@ -1,0 +1,8 @@
+{
+ "exit":["+loop_rule=1","+window=0"],
+ "both":["+loop_rule=2","+window=0"],
+ "literalE":["+loop_rule=1","+window=0","+tc_local"],
+ "repeat":["+loop_rule=1","+window=1"],
+ "older":["+loop_rule=1","+window=2"],
+ "combined":["+loop_rule=1","+window=1","+tc_local"]
+}

@@ -2,6 +2,8 @@
 
 Start at the [dashboard](DASHBOARD.md), the [SoomRV results](second/results.html), the [RSD results](results.html), [experiment ledger](LOG.md) or [outside review](referee/README.md). This directory holds the research record. There is no journal manuscript here.
 
+The latest [68-program comparison](cross/results.html) links the [research decision and limitations](cross/README.md), [907 archived SoomRV jobs](cross/ledger.csv), [independent algebra](cross/inverse/README.md), [routed timing](cross/layout/README.md) and [reproduction commands](cross/REPRODUCE.md). The parent check also runs `bash cross/check.sh` and rebuilds the new viewer. The earlier viewers describe their original cohorts.
+
 The [second-core report](second/README.md) links the 62-program study, [independent proof](second/independent/TAG_BOUND.md), [exact training census](second/census/README.md) and physical implementation checks. The parent check includes `bash second/check.sh` which also rebuilds the second viewer in scratch.
 
 ## Recheck without downloads

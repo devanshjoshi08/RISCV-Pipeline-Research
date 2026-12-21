@@ -1,0 +1,9 @@
+design,gates,area_um2,delay_ps,start,end
+raw,1026,1706.124,557.27,ctl[15],read_keys[80]
+long,1850,2429.112,1326.58,saved[22],read_keys[82]
+joint,2204,2921.478,1618.02,saved[32],read_keys[51]
+projection,1467,1978.774,1021.40,ctl[14],read_keys[65]
+literal,1481,2039.156,966.27,ctl[12],write_keys[65]
+quantized,1529,2110.444,796.35,ctl[12],write_keys[62]
+window,1142,1680.588,625.00,ctl[14],read_keys[50]
+tag,1111,1746.556,578.47,ctl[13],read_keys[80]

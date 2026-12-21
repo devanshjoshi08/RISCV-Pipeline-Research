@@ -1,0 +1,22 @@
+guard=0
+replacement outcome=0 B_vote=0 B_allocatable=1
+replacement outcome=1 B_vote=1 B_allocatable=0
+allocation lookup W+1 N W+2 T
+matching writes gap=0 vote=0
+matching writes gap=1 vote=1
+appended history V_vote=1
+same tag different row source_vote=0 destination_vote=1
+saturated no-op B_votes=11
+A B A final bank1_vote=0
+PASS
+guard=1
+replacement outcome=0 B_vote=1 B_allocatable=1
+replacement outcome=1 B_vote=1 B_allocatable=1
+allocation lookup W+1 N W+2 T
+matching writes gap=0 vote=0
+matching writes gap=1 vote=1
+appended history V_vote=0
+same tag different row source_vote=0 destination_vote=1
+saturated no-op B_votes=11
+A B A final bank1_vote=0
+PASS

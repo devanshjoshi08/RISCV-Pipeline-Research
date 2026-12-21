@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,"><title>Branch history · Cycle and timing evidence</title>
+<style>
+:root{--ink:#132d3b;--dim:#496371;--line:#d6e1e3;--bg:#f6f9f9;--gain:#00735f;--loss:#a73b16}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 system-ui,sans-serif}
+main{max-width:1050px;margin:auto;padding:30px 32px}nav,.flex,.control,.stats{display:flex;align-items:center;gap:15px;flex-wrap:wrap}
+nav{justify-content:space-between;padding-bottom:14px;border-bottom:1px solid var(--line);font-size:13px}
+nav b,.over{letter-spacing:.09em;font-size:11px;text-transform:uppercase}nav a,a{color:var(--gain);text-underline-offset:3px}
+h1{font-weight:660;font-size:clamp(29px,4vw,42px);letter-spacing:-.04em;line-height:1.08;margin:26px 0 10px}
+h2{font-size:21px;letter-spacing:-.025em;margin:0}p{color:var(--dim);margin:6px 0 18px;max-width:85ch}
+.control{align-items:end}.control>*{flex:1;min-width:165px}label,.label{font-weight:600;font-size:13px}
+select{display:block;margin-top:6px;width:100%;border:1px solid #9aafb8;padding:9px;border-radius:5px;background:white;color:var(--ink);font:inherit;font-size:14px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;background:var(--ink);color:white;border-radius:8px;padding:18px 22px;margin:19px 0 7px}
+.stats span{color:#c3d7df;font-size:13px;display:block}.stats strong{font-size:clamp(21px,3.5vw,30px);font-weight:560;letter-spacing:-.035em}
+.stats,table,.time{font-variant-numeric:tabular-nums}.pos{color:var(--loss)}.neg{color:var(--gain)}.num{white-space:nowrap}
+.muted,small{font-size:13px;color:var(--dim)}section{margin-top:28px}
+.board{overflow-x:auto;border:1px solid var(--line);margin:9px 0;border-radius:7px}table{border-collapse:collapse;background:white;width:100%;font-size:14px;white-space:nowrap}
+td,th{padding:9px 15px;text-align:right;border-bottom:1px solid #e4ebee}tr:last-child td{border:0}th{font-size:12px;color:var(--dim);background:#ebf1f3}
+td:first-child,th:first-child{text-align:left}td:first-child{font-weight:560}tbody tr:hover{background:#f4f9fc}
+.plot{width:30%;min-width:160px}.track{position:relative;height:12px}.track:before{content:"";position:absolute;left:50%;height:18px;top:-3px;border-left:1px solid #90a8b4}
+.mark{position:absolute;top:1px;height:10px;background:var(--gain);border-radius:1px}.mark.bad{background:#cb582b}
+.time{border:1px solid var(--line);background:white;padding:18px 22px;border-radius:8px}
+.time p{margin:6px 0 10px}.time .flex{justify-content:space-between}.time input{width:100%;accent-color:var(--gain)}
+#plans{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:12px}
+#plans b{font-size:21px;display:block}footer{margin:24px 0 12px;display:flex;gap:20px;flex-wrap:wrap;font-size:13px} [hidden]{display:none!important}
+@media(max-width:650px){main{padding:16px}.stats{grid-template-columns:1fr 1fr;padding:14px}.control{gap:8px}.control>*{min-width:100%}.time{padding:14px}
+#plans{grid-template-columns:1fr;gap:10px}#plans b{display:inline-block;min-width:125px}td,th{padding:9px}.plot{min-width:110px}nav{gap:5px}}
+</style></head><body><main>
+<nav><b>Out-of-order RISC-V &nbsp; / &nbsp; SoomRV</b><a href="../DASHBOARD.md">Research dashboard</a></nav>
+<h1>Does the history split pay off?</h1>
+<p>Each program has the same weight. A negative change means fewer cycles. The six longer programs were unseen for the original split. Later variations reused those programs.</p>
+<div class="control">
+<label>Programs<select id="group"><option value="long">Six longer applications</option><option value="old45">Original 45</option><option value="new9">Earlier nine</option><option value="eight">Earlier eight</option></select></label>
+<label>Candidate<select id="cand"></select></label><label>Control<select id="base"></select></label>
+</div>
+<div id="out" aria-live="polite"></div>
+<section class="time"><h2>What clock period would break even?</h2>
+<p id="tip"></p>
+<div id="clock"><p class="muted">Model the clock as the slower of the routed slice and a shared path elsewhere in the processor. Drag to change that assumed path. The three estimates show elapsed time changes by pin plan.</p>
+<div class="flex"><label for="floor">Assumed shared path</label><strong id="val"></strong></div>
+<input type="range" min="1000" max="1500" step="1" value="1100" id="floor">
+<div id="plans" aria-live="polite"></div>
+</div>
+<p class="muted" id="caveat"></p>
+</section>
+<section><h2>Where the cycles changed</h2>
+<small>Program totals include startup and verification. Errors count wrong retired conditional directions.</small>
+<div class="board"><table><thead><tr><th>Program</th><th>Cycle change</th><th class="plot" style="text-align:center">Fewer &nbsp; | &nbsp; More</th><th>Δ cycles</th><th>Δ errors</th><th>Δ redirects</th></tr></thead><tbody id="rows"></tbody></table></div>
+<p class="muted" id="omission"></p></section>
+<footer><a href="window/README.md">Mechanism</a><a href="robust/README.md">Independent checks</a><a href="layout/README.md">Routed logic</a><a href="route/results.csv">Cycle counts</a><a href="timing.csv">Timing scenarios</a></footer>
+</main><script>
+const [data,delays]=@PAYLOAD@;
+const $=id=>document.getElementById(id), names={repeat:'Adjacent equality',exit:'Exit-only loop + TAGE',older:'One older bit',both:'Loop body and exit',raw:'Ordinary TAGE',literalE:'Literal, 32-bit bank',combined:'Equality + literal',row:'Equality in row only',tag:'Equality in tag only',two:'Two flags',placebo:'Remap with no extra history'};
+const pct=x=>(x>0?'+':x<0?'−':'')+Math.abs(x*100).toFixed(5)+'%', delta=x=>(x>0?'+':'')+x.toLocaleString('en-US'),cls=x=>x<0?'neg':x>0?'pos':'';
+function options(id,choice,omit){$(id).replaceChildren();for(const [k,v] of Object.entries(names))if(k!==omit)$(id).add(new Option(v,k,false,k===choice))}
+options('cand','repeat');options('base','exit','repeat');
+const mean=a=>Math.expm1(a.reduce((t,v)=>t+v.log,0)/a.length);
+function render(){
+ const m=$('cand').value,b=$('base').value,g=$('group').value;
+ const rows=Object.entries(data[g]).map(([p,t])=>({p,log:Math.log(t[m][0]/t[b][0]),diff:t[m].map((x,i)=>x-t[b][i])})).sort((x,y)=>x.log-y.log);
+ const cycle=mean(rows),margin=1/(1+cycle)-1,scale=Math.max(1e-9,...rows.map(r=>Math.abs(Math.expm1(r.log))));
+ const count=f=>rows.filter(f).length;
+ const wins=[count(r=>r.log<0),count(r=>r.log===0),count(r=>r.log>0)].join(' / ');
+ const errs=rows.reduce((s,r)=>s+r.diff[1],0);
+ const metrics=[['Cycle change',pct(cycle)],['Wins / ties / losses',wins],['Δ direction errors',delta(errs)],['Break-even period',pct(margin)]];
+ $('out').innerHTML='<div class="stats">'+metrics.map(([k,v])=>'<div><span>'+k+'</span><strong>'+v+'</strong></div>').join('')+'</div><small>Geometric mean of paired cycle ratios. Error changes are summed. '+([m,b].includes('raw')?'Ordinary TAGE uses a larger base table and has no dedicated loop predictor.':'These designs share the smaller base table and a dedicated loop predictor.')+'</small>';
+ $('rows').innerHTML=rows.map(r=>{
+ const q=Math.expm1(r.log),w=49*Math.abs(q)/scale;
+ return '<tr><td>'+r.p+'</td><td class="'+cls(q)+'">'+pct(q)+'</td><td class="plot"><div class="track"><i class="mark '+(q>0?'bad':'')+'" style="left:'+(q<0?50-w:50)+'%;width:'+w+'%"></i></div></td>'+r.diff.map(x=>'<td>'+delta(x)+'</td>').join('')+'</tr>'}).join('');
+ const omit=rows.map(r=>mean(rows.filter(x=>x!==r)));
+ $('omission').textContent='Omitting one program at a time gives '+pct(Math.min(...omit))+' to '+pct(Math.max(...omit))+'. This range describes sensitivity to the mix of programs.';
+ $('tip').textContent=margin>0?'The candidate can tolerate a period increase of '+pct(margin)+' before tying the control.':margin<0?'The candidate already uses more cycles. To break even it needs a shorter period ('+pct(margin)+').':'Both use the same geometric mean number of cycles.';
+ const ok=m in delays['314'] && b in delays['314'];$('clock').hidden=!ok;
+ $('caveat').textContent=ok?'These are scenarios using typical-corner logic delays. Arrays, loop circuitry and the rest of the core are outside the routed slice. All slow-corner views fail timing.':'Routed comparisons are available for exit-only, adjacent equality, tag-only and literal. There is no matched layout for this pair.';
+ if(ok){const f=Number($('floor').value);$('val').textContent=f+' ps';
+ $('plans').innerHTML=Object.entries(delays).map(([s,t])=>{const v=(1+cycle)*Math.max(t[m],f)/Math.max(t[b],f)-1;
+ return '<div><span class="label">Plan '+s+'</span> <b class="'+cls(v)+'">'+pct(v)+'</b> <small>'+t[m].toFixed(1)+' vs '+t[b].toFixed(1)+' ps</small></div>'}).join('')}
+}
+$('cand').onchange=()=>{let m=$('cand').value,b=$('base').value;options('base',m===b?(m==='exit'?'repeat':'exit'):b,m);render()};
+$('group').onchange=$('base').onchange=$('floor').oninput=render;render();
+</script></body></html>

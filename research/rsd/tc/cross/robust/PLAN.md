@@ -1,0 +1,7 @@
+# Independent route robustness check
+
+The prior window scores are known. I defined this audit before looking at the new routed cycle results. Treat all four cohorts as exposed. Verify all four replay anchors against the earlier byte streams. Check each run's mode and loop settings, completion, retired counts and per-site denominator and taken counts against the same native image. Independently score complete checksummed archive members and keep the cohorts separate.
+
+For each route (tag, row, two, placebo) in each cohort use the geometric mean of cycle ratios against exit, older and repeat. Lower is better. For every common omitted subset of size zero, one or two, test whether this route beats **all three** means strictly. Use exactly the same surviving programs in all ratios. Report the number of passing subsets, and the best and worst of the largest signed percentage changes across controls. A secondary four-way test includes placebo as a fourth reference for tag, row and two. Also count individual programs that beat every control. These subset counts measure sensitivity. Overlapping subsets are dependent and do not estimate probabilities.
+
+Retain aggregate cycle and direction-error changes, site churn, redirects, memory and ordering changes and a sensitivity subtracting startup through the first retirement. A negative control can falsify attributing every observed benefit to added information. It cannot isolate the benefit of one feature because the routes also change entry placement and competition. No significance or speedup claim.

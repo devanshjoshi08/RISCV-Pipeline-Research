@@ -1,0 +1,5 @@
+{
+ "repeat":["+loop_rule=1","+window=1"],
+ "older":["+loop_rule=1","+window=2"],
+ "combined":["+loop_rule=1","+window=1","+tc_local"]
+}

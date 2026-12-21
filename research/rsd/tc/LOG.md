@@ -59,3 +59,19 @@ The [transfer plan](second/PLAN.md) began at 73dfe70. All comparisons use the fu
 | Row-preserving alternative | 62 | [Two tag XORs](second/tag/README.md). Same perfect key separation, different outcomes. |
 
 Cumulative totals are **1,882 checked RSD jobs**, **2,944 checked SoomRV jobs** and **168 external predictor jobs**. These totals are separate from the stale-build batch and from synthetic proof, unit and circuit checks. The experiment comprises 62 RV32 programs, with overlap across machines, plus the separate trace windows. The [decision](DECISION.md) and [dashboard](DASHBOARD.md) retain the submission hold.
+
+## Short-window and training study
+
+The [run ledger](cross/ledger.csv) counts 907 additional complete SoomRV jobs, including diagnostic replays. These comprise 890,365,487 simulated retirements. The [original protocol](cross/PLAN.md) started from 98dffec. The new suite was exposed after c778f55 and before c56cf9e. Placement and sharing analyses are exploratory.
+
+| Evidence | Jobs | Decision |
+|---|---:|---|
+| [Provider monitor](cross/probe/README.md) | 124 | Rare mismatches. Corrected the saturation diagnostic and reran all cases. Original capture digests retained and excluded from the total. |
+| [Current-tag guard](cross/guard/README.md) | 124 | Each median is zero. The comparison on eight reverses. |
+| [First-only edits and tracked replays](cross/first/README.md) | 65 | One event per arm suffices for the rectpack reversal. 69 unaffected controls reused. |
+| [Short key comparison](cross/window/README.md) | 246 | 186 runs on earlier programs, 60 on the six longer images including six no-encoder anchors. |
+| [Phase check](cross/external/README.md) | 60 | Replays reproduce the complete original logs without the new records. |
+| [Provider and key replay](cross/votes/README.md) | 12 | [Private and shared counters](cross/collision/README.md) disagree on the effects of pure remapping. No extra jobs for that analysis. |
+| [Alternate placements](cross/route/README.md) | 276 | Four unchanged anchors and 272 experimental jobs. No consistent win. |
+
+The cumulative archive now contains **3,851 SoomRV jobs**, **1,882 RSD jobs** and **168 external predictor jobs**. There are 68 distinct RV32 application images in the primary cohorts. Hardware unit simulations, scratch pilots, combinational vectors, the 72 serialized predictor arms and twelve detailed layouts are separate from these job totals. The [independent review](cross/review/README.md) and [current decision](DECISION.md) retain adverse evidence.

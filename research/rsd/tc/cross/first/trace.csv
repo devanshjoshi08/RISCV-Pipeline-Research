@@ -1,0 +1,3 @@
+mode,lookup,replacement,stale,first_state,increment,first_changed_bit,first_changed_prediction,delay
+exit,32076,32078,32098,32100,32186,32245,32542,444
+literalE,32017,32019,32039,32041,32127,32186,32465,426
