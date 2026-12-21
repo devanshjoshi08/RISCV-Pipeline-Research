@@ -1,0 +1,5 @@
+# Untouched x86 regions
+
+Hold the candidate fixed. Include every file in [Dimitrios Chasapis's public trace record](https://zenodo.org/records/10960004) absent from the two earlier manifests. That is 57 more regions of known programs, with no reliance on outcomes to select a window. Preserve fetch failures and all negative results. Retain 3,000,000 instructions per region. The first 500,000 warm the model and the final 2,500,000 determine conditional misses. Primary test is P12 versus raw, using 4,096 bits in compact TAGE and a 30-bit global word. Contrast against P2, P12 with no count, the E27 fixed run count, optimistic loop control and a five-period or twelve-period union. Replicate the E28 immediate and 16-instruction update schedules and 8,128/16,192 bit sensitivities. No cycle claim for correct-path traces.
+
+Report region totals and within-program means followed by unweighted means across programs. Exclude no successfully verified traces. Do not count many regions of one program as independent applications. Verify all previously seen E28 counts used as anchors. No raw trace redistribution.
