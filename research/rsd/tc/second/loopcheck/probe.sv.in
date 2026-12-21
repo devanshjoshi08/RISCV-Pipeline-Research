@@ -1,0 +1,59 @@
+// One naked Trip for differential tests and one copy behind the real patch gates.
+// Stubs present controlled fetch/retire metadata. No SoomRV pipeline simulation.
+module Probe(
+    input logic clk,rst,lookup,save,regular,savedDirection,flush,train,actual,wrong,full,
+    input logic [14:0] lookupKey,saveKey,trainKey,
+    input logic [4:0] saveId,badId,trainId,
+    output logic useLoop,direction,liveWire,dirWire,liveCopy,dirCopy,
+    output logic [31:0] pendingMask,
+    input logic btb,raw,ignorePred,
+    input logic [1:0] kind,
+    input logic [2:0] savedOffset,trainOffset,
+    output logic gateOn,gateTrain,gateChoice,gatePrev,gateReady,gateVote
+);
+Trip direct(.*);
+wire [3455:0] tableBits;
+wire [543:0] queue;
+for (genvar j=0;j<32;j++) begin
+    assign queue[17*j+:17]=direct.pending[j];
+    assign pendingMask[j]=direct.pending[j].valid;
+    for (genvar k=0;k<3;k++)
+        assign tableBits[(32*k+j)*36+:36]=direct.entries[j][k];
+end
+assign liveWire=direct.live;
+assign dirWire=direct.opinion;
+Lookup replica(.live(liveCopy),.opinion(dirCopy),.*);
+
+localparam logic [1:0] BT_BRANCH=2;
+typedef struct packed {logic valid;logic [1:0] btype;} MockBTB;
+typedef struct packed {logic valid,dirOnly,taken;logic [1:0] btype;} MockPred;
+typedef struct packed {logic valid;logic [4:0] fetchID;logic [2:0] fetchOffs;logic branchTaken;} MockUpdate;
+typedef struct packed {logic [2:0] predOffs;} MockBackup;
+typedef struct packed {logic taken;logic [4:0] fetchID;} MockFlush;
+typedef struct packed {logic [14:0] pc;} MockPC;
+wire en1=save;
+wire IN_pcValid=lookup;
+wire [4:0] IN_fetchID=saveId;
+wire [14:0] branchAddr=lookupKey;
+wire [14:0] pcRegNoInc=saveKey;
+wire MockBTB BTB_br={btb,kind};
+wire MockUpdate bpUpdateActive={train,trainId,trainOffset,actual};
+wire MockBackup bpFileRData=savedOffset;
+wire MockFlush IN_mispr={flush,badId};
+wire MockPC IN_pcFileRData=trainKey;
+MockPred OUT_predBr;
+/* gates */
+// Mimic output class, including the valid dirOnly fallback on a BTB miss.
+always_comb begin
+    OUT_predBr.valid=!ignorePred;
+    OUT_predBr.btype=btb ? kind : BT_BRANCH;
+    OUT_predBr.dirOnly=!btb;
+    OUT_predBr.taken=!ignorePred && ((btb && kind!=BT_BRANCH) || TAGE_taken);
+end
+assign gateOn=tc_on;
+assign gateTrain=tc_train;
+assign gateChoice=TAGE_taken;
+assign gatePrev=tc_previous;
+assign gateReady=tc_use;
+assign gateVote=tc_vote;
+endmodule

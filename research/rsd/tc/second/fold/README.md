@@ -1,0 +1,7 @@
+# Static projections fail the performance test
+
+All three [preselected maps](PLAN.md) use more cycles than the native 32-bit tap in the [45-program comparison](summary.csv). The stride, constrained and shuffled projections cost 0.169%, 0.223% and 0.143% respectively. Each sign survives omission of any one program. Constrained versus shuffled adds 594 direction errors and 0.080% cycles. The constrained projection alone adds 3,776 errors versus native. It wins on 23 programs but loses on 21, with a 6.10% worst loss.
+
+The proof separates 69 members of a carefully defined family at a fixed address and fixed recent history. Only two observed pairs in this family collide under the permutation control. Neither changes its best static direction. The [independent diagnostics](../incidence/README.md) show why a better in-sample static floor can coexist with a worse online predictor. Increased first appearances on isqrt matter even with an unbounded predictor. No theorem here bounds training delay, displacement or out-of-family interference.
+
+The instrumented identity replay records every valid training transaction. Its summaries and per-site records reproduce the no-encoder control exactly. [Build commands](../core/README.md) generate all four modes. [Individual results](results.csv) include the identity replay. Hardware costs use fixed wires for each map. The plusarg mode mux exists only for simulation. Keep this as a negative result.

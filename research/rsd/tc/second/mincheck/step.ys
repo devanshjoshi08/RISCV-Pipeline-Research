@@ -1,0 +1,4 @@
+read_verilog -sv step.sv
+prep -top step -flatten
+opt -full
+sat -verify -prove bad 0 -show-inputs -timeout 20

@@ -1,0 +1,43 @@
+/* Trip */
+module GuardProbe(input logic clk,rst,en1,valid,flush,regular,incoming,
+    input logic [4:0] saveId,badId,updateId,
+    input logic [2:0] actualOffset,
+    output logic [31:0] mask,
+    output logic room,active,matched,
+    output logic [4:0] activeId
+);
+typedef logic[4:0] FetchID_t;
+typedef logic[2:0] FetchOff_t;
+/* BPUpdate */
+typedef struct packed {logic valid; logic [4:0] addr;} MockReq;
+typedef struct packed {logic valid;logic [1:0] btype;} MockBTB;
+typedef struct packed {logic valid,dirOnly,taken;logic [1:0] btype;} MockPred;
+typedef struct packed {logic [2:0] predOffs;} MockBackup;
+typedef struct packed {logic taken;logic [4:0] fetchID;logic tgtSpec;} MockFlush;
+typedef struct packed {logic [14:0] pc;} MockPC;
+localparam logic [1:0] BT_BRANCH=2;
+localparam logic BR_TGT_MANUAL=0;
+logic [4:0] bpFileRAddr;
+logic bpFileRE;
+MockReq OUT_pcFileRead;
+wire ignorePred=0;
+wire IN_pcValid=valid;
+wire [4:0] IN_fetchID=saveId;
+wire [14:0] branchAddr={10'd8,saveId};
+wire [14:0] pcRegNoInc={10'd7,saveId};
+wire MockBTB BTB_br={regular,BT_BRANCH};
+wire BPUpdate IN_bpUpdate={actualOffset,updateId,1'b1,incoming};
+wire MockBackup bpFileRData=3;
+wire MockFlush IN_mispr={flush,badId,1'b0};
+wire MockPred OUT_predBr={1'b1,!regular,1'b1,BT_BRANCH};
+/* FIFO and arbitration */
+wire MockPC IN_pcFileRData={10'd7,bpUpdateActive.fetchID};
+/* Gate logic */
+for (genvar i=0;i<32;i++) begin
+    assign mask[i]=tc_trip.pending[i].valid;
+end
+assign room=tc_room;
+assign active=bpUpdateActive.valid;
+assign activeId=bpUpdateActive.fetchID;
+assign matched=tc_train;
+endmodule

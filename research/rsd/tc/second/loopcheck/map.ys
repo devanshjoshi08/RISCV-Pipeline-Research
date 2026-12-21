@@ -1,0 +1,8 @@
+read_slang -j 1 --top Lookup Lookup.sv
+synth -top Lookup -noabc
+abc -liberty cells.lib -constr constraints
+clean
+read_liberty -lib -ignore_miss_func -ignore_miss_dir cells.lib
+check -assert
+stat -liberty cells.lib
+write_json mapped.json

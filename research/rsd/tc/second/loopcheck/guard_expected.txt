@@ -1,0 +1,5 @@
+TRIP 2
+AUDIT FIFO
+AUDIT FIFO
+AUDIT FIFO
+PASS guard cycles=69733 intervals=2048 occupied_stalled_tails=1004 drops=3 retired=10 untrained=2

@@ -1,0 +1,18 @@
+read_verilog -sv invariant.sv
+prep -top invariant -flatten
+sat -prove bad 0 -verify -show-inputs
+design -reset
+read_verilog -sv cone.sv hash_miter.sv
+prep -top hash_miter -flatten
+opt -full
+sat -prove bad 0 -verify -show-inputs
+design -reset
+read_verilog -sv cone.sv fold_stride.sv fold_code.sv fold_shuffled.sv fold_miter.sv
+prep -top fold_miter -flatten
+opt -full
+sat -prove bad 0 -verify -show-inputs
+design -reset
+read_verilog -sv instrument.sv
+prep -top instrument -flatten
+opt -full
+sat -prove bad 0 -verify -show-inputs

@@ -1,0 +1,10 @@
+design,gates,area_um2,delay_ps,start,end
+raw,1026,1706.124,557.27,ctl[15],read_keys[80]
+long,1850,2429.112,1326.58,saved[22],read_keys[82]
+joint,2204,2921.478,1618.02,saved[32],read_keys[51]
+projection,1467,1978.774,1021.40,ctl[14],read_keys[65]
+append,161,223.972,483.43,history[0],updated[62]
+project,157,214.662,627.45,history[38],updated[24]
+stride,1066,1599.990,591.13,ctl[10],read_keys[81]
+code,1187,1883.812,632.54,ctl[13],read_keys[59]
+shuffled,1182,1950.046,627.49,ctl[12],read_keys[71]

@@ -1,0 +1,5 @@
+mode,indices,colliding_pairs,max_class,taps,max_row_weight
+identity,9,1386,53,8,1
+stride,9,1102,47,8,1
+code,69,0,1,76,10
+shuffled,59,11,3,76,10

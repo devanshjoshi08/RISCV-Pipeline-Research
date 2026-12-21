@@ -1,0 +1,4 @@
+design,gates,area_um2,delay_ps,start,end
+raw,814,1364.314,602.24,ctl[10],read_keys[79]
+long,1304,1905.890,717.41,saved[20],read_keys[84]
+joint,2009,2626.750,834.11,saved[31],read_keys[80]

@@ -1,0 +1,4 @@
+read_verilog -sv -Iencoding -Iparallel parallel/proof.sv
+prep -top proof -flatten
+opt -full
+sat -verify -prove bad 0 -show-inputs -show serial,dual

@@ -1,0 +1,5 @@
+PASS width=7 tuples=4096 valid=2048 same_row_read_write=32
+PASS width=64 tuples=4096 valid=2048 same_row_read_write=32
+PASS width=71 tuples=4096 valid=2048 same_row_read_write=32
+PASS width=80 tuples=4096 valid=2048 same_row_read_write=32
+PASS width=87 tuples=4096 valid=2048 same_row_read_write=32

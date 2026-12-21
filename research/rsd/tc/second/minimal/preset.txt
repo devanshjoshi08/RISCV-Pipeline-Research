@@ -1,0 +1,5 @@
+PASS phases=4096 countdowns_per_phase=128 unique_signatures_per_phase=128 rich_edges=1048576
+PASS hard_pairs=4096 first_difference=126 early_break_mergers=516096
+PASS conflicting_adaptive_phases=2 additional_hard_pairs=20480 m=2,3,4,5,6
+PASS directed_pairs=258048 forced_rich=57344 forced_short=7168 marker_pairs=4096
+PASS single_bit_counterexamples=2 rtl_steps=94142472

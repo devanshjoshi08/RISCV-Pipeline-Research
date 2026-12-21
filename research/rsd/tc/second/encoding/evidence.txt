@@ -1,0 +1,25 @@
+proof: 4 SAT proofs passed
+gates: 9 SAT proofs passed
+columns.json SHA-256 a340eb2326a419bea9690da646171e7c0087f67551d925b64958484b22c96031
+stride row masks low to high 0000000001 0000000020 0000000400 0000008000 0000100000 0002000000 0040000000 0800000000 row weights 1 1 1 1 1 1 1 1
+code row masks low to high 115ac02020 b024891040 12c400820a c031068500 0b010c4880 24010200ad 4028614013 080a100654 row weights 10 10 9 10 9 9 10 9
+shuffled row masks low to high 510900ac08 1613001045 80018206a1 28402c2064 0448d84100 c090294010 222013804a 088400198a row weights 10 10 9 10 9 9 10 9
+tap=32 distinct rows=256 tags=256 for high-byte differences
+tap=64 distinct rows=256 tags=256 for high-byte differences
+zero projection view=0x60000000 row delta=0x60 tag delta=0xa
+vectors=8913 recovered=4487 two_appends=1084 training_appends=1277 normal_appends=889
+mode=0 any changed key vs raw, fetch=0 training=0
+mode=1 any changed key vs raw, fetch=4553 training=6000
+mode=2 any changed key vs raw, fetch=5653 training=7466
+mode=3 any changed key vs raw, fetch=5715 training=7518
+PASS 8913 vectors x four modes x RTL and gates, history and 10 hash/tag pairs
+check.sv:40: $finish called at 8913 (1s)
+PASS 1179 vectors including 64 basis vectors x three folds x RTL and gates
+fold_check.sv:33: $finish called at 1179 (1s)
+b7e0c9668a295b0ffc2acf26b86a56cdbe96187792f306681cafe55ee538c1a4  cone.sv
+bd5963b29e3a0ff6ece709ccccb34e68e906550800c027617f1c6c7bfeffa537  instrument.sv
+2a1482b35a48f10987f9f3445aab8a7210bc1dcd6104f0a6a2732c26eff2fbe4  vectors.txt
+db2ffb8a4ab1e7b77107586e81a2e593e1660209f74442cf1e6890f5092b3483  fold_vectors.txt
+1ef03f24df3ff7e90e73ce089de509b71431b416bef43bd2dcee42fa24ad8b02  fold_stride.sv
+8ecef4f46dc40169b3d870a7b5d8764c6c73fe3b696a7407ff53783b4737ee57  fold_code.sv
+200c37f187cbc5044ca83ed0e723b02cf9694b447a4a4821f49a0c95094221b4  fold_shuffled.sv

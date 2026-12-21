@@ -1,0 +1,6 @@
+TRIP 0
+PASS mode=0 cycles=71404 resets=59 lookup=27290 predictions=3478 training=51581 flush=2243 replacements=236
+TRIP 1
+PASS mode=1 cycles=71404 resets=59 lookup=27290 predictions=3478 training=51581 flush=2243 replacements=236
+TRIP 2
+PASS mode=2 cycles=71404 resets=59 lookup=27290 predictions=3478 training=51581 flush=2243 replacements=236

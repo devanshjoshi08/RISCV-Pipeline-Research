@@ -1,0 +1,326 @@
+
+-- Executing script file `step.ys' --
+
+1. Executing Verilog-2005 frontend: step.sv
+Parsing SystemVerilog input from `step.sv' to AST representation.
+Generating RTLIL representation for module `\step'.
+Successfully finished Verilog frontend.
+
+2. Executing PREP pass.
+
+2.1. Executing HIERARCHY pass (managing design hierarchy).
+
+2.1.1. Analyzing design hierarchy..
+Top module:  \step
+
+2.1.2. Analyzing design hierarchy..
+Top module:  \step
+Removed 0 unused modules.
+
+2.2. Executing PROC pass (convert processes to netlists).
+
+2.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+2.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Removed a total of 0 dead cases.
+
+2.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 0 redundant assignments.
+Promoted 63 assignments to connections.
+
+2.2.4. Executing PROC_INIT pass (extract init attributes).
+
+2.2.5. Executing PROC_ARST pass (detect async resets in processes).
+
+2.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+
+2.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\step.$step.sv:19$proc$420'.
+Creating decoders for process `\step.$step.sv:17$proc$221'.
+Creating decoders for process `\step.$step.sv:16$proc$22'.
+
+2.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `\step.\key$func$step.sv:19$5.$result' from process `\step.$step.sv:19$proc$420'.
+No latch inferred for signal `\step.\key$func$step.sv:19$8.$fordecl_block$1.j' from process `\step.$step.sv:19$proc$420'.
+No latch inferred for signal `\step.\key$func$step.sv:17$4.$result' from process `\step.$step.sv:17$proc$221'.
+No latch inferred for signal `\step.\key$func$step.sv:17$7.$fordecl_block$1.j' from process `\step.$step.sv:17$proc$221'.
+No latch inferred for signal `\step.\key$func$step.sv:16$3.$result' from process `\step.$step.sv:16$proc$22'.
+No latch inferred for signal `\step.\key$func$step.sv:16$6.$fordecl_block$1.j' from process `\step.$step.sv:16$proc$22'.
+
+2.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+
+2.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+2.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Removing empty process `step.$step.sv:19$proc$420'.
+Removing empty process `step.$step.sv:17$proc$221'.
+Removing empty process `step.$step.sv:16$proc$22'.
+Cleaned up 0 empty switches.
+
+2.2.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module step.
+<suppressed ~199 debug messages>
+
+2.3. Executing CHECK pass (checking for obvious problems).
+Checking module step...
+Found and reported 0 problems.
+
+2.4. Executing FLATTEN pass (flatten design).
+
+2.5. Executing FUTURE pass.
+
+2.6. Executing OPT_EXPR pass (perform const folding).
+Optimizing module step.
+
+2.7. Executing CHECK pass (checking for obvious problems).
+Checking module step...
+Found and reported 0 problems.
+
+2.8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \step..
+Removed 0 unused cells and 276 unused wires.
+<suppressed ~1 debug messages>
+
+2.9. Executing OPT pass (performing simple optimizations).
+
+2.9.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module step.
+
+2.9.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\step'.
+Computing hashes of 394 cells of `\step'.
+Finding duplicate cells in `\step'.
+Computing hashes of 378 cells of `\step'.
+Finding duplicate cells in `\step'.
+Computing hashes of 371 cells of `\step'.
+Finding duplicate cells in `\step'.
+Computing hashes of 365 cells of `\step'.
+Finding duplicate cells in `\step'.
+<suppressed ~87 debug messages>
+Removed a total of 29 cells.
+
+2.9.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \step..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+2.9.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \step.
+Performed a total of 0 changes.
+
+2.9.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\step'.
+Computing hashes of 365 cells of `\step'.
+Finding duplicate cells in `\step'.
+Removed a total of 0 cells.
+
+2.9.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \step..
+Removed 0 unused cells and 29 unused wires.
+<suppressed ~1 debug messages>
+
+2.9.7. Executing OPT_EXPR pass (perform const folding).
+Optimizing module step.
+
+2.9.8. Rerunning OPT passes. (Maybe there is more to do..)
+
+2.9.9. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \step..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+2.9.10. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \step.
+Performed a total of 0 changes.
+
+2.9.11. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\step'.
+Computing hashes of 365 cells of `\step'.
+Finding duplicate cells in `\step'.
+Removed a total of 0 cells.
+
+2.9.12. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \step..
+
+2.9.13. Executing OPT_EXPR pass (perform const folding).
+Optimizing module step.
+
+2.9.14. Finished fast OPT passes. (There is nothing left to do.)
+
+2.10. Executing WREDUCE pass (reducing word size of cells).
+
+2.11. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \step..
+
+2.12. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+2.13. Executing OPT pass (performing simple optimizations).
+
+2.13.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module step.
+
+2.13.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\step'.
+Computing hashes of 365 cells of `\step'.
+Finding duplicate cells in `\step'.
+Removed a total of 0 cells.
+
+2.13.3. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \step..
+
+2.13.4. Finished fast OPT passes.
+
+2.14. Executing SORT pass.
+
+2.15. Printing statistics.
+
+=== step ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      328 wires
+      743 wire bits
+       17 public wires
+      432 public wire bits
+        3 ports
+       73 port bits
+      365 cells
+        2   $logic_and
+        4   $logic_not
+        1   $logic_or
+        1   $ne
+        2   $or
+        1   $reduce_bool
+        1   $reduce_or
+      353   $xor
+
+2.16. Executing CHECK pass (checking for obvious problems).
+Checking module step...
+Found and reported 0 problems.
+
+3. Executing OPT pass (performing simple optimizations).
+
+3.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module step.
+<suppressed ~8 debug messages>
+
+3.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\step'.
+Computing hashes of 362 cells of `\step'.
+Finding duplicate cells in `\step'.
+Computing hashes of 345 cells of `\step'.
+Finding duplicate cells in `\step'.
+Computing hashes of 329 cells of `\step'.
+Finding duplicate cells in `\step'.
+Computing hashes of 313 cells of `\step'.
+Finding duplicate cells in `\step'.
+Computing hashes of 297 cells of `\step'.
+Finding duplicate cells in `\step'.
+Computing hashes of 281 cells of `\step'.
+Finding duplicate cells in `\step'.
+Computing hashes of 266 cells of `\step'.
+Finding duplicate cells in `\step'.
+Computing hashes of 258 cells of `\step'.
+Finding duplicate cells in `\step'.
+Computing hashes of 250 cells of `\step'.
+Finding duplicate cells in `\step'.
+Computing hashes of 242 cells of `\step'.
+Finding duplicate cells in `\step'.
+Computing hashes of 234 cells of `\step'.
+Finding duplicate cells in `\step'.
+Computing hashes of 226 cells of `\step'.
+Finding duplicate cells in `\step'.
+Computing hashes of 225 cells of `\step'.
+Finding duplicate cells in `\step'.
+<suppressed ~411 debug messages>
+Removed a total of 137 cells.
+
+3.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \step..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+3.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \step.
+Performed a total of 0 changes.
+
+3.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\step'.
+Computing hashes of 225 cells of `\step'.
+Finding duplicate cells in `\step'.
+Removed a total of 0 cells.
+
+3.6. Executing OPT_SHARE pass.
+
+3.7. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \step..
+Removed 0 unused cells and 143 unused wires.
+<suppressed ~1 debug messages>
+
+3.9. Executing OPT_EXPR pass (perform const folding).
+Optimizing module step.
+
+3.10. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.11. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \step..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+3.12. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \step.
+Performed a total of 0 changes.
+
+3.13. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\step'.
+Computing hashes of 225 cells of `\step'.
+Finding duplicate cells in `\step'.
+Removed a total of 0 cells.
+
+3.14. Executing OPT_SHARE pass.
+
+3.15. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.16. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \step..
+
+3.17. Executing OPT_EXPR pass (perform const folding).
+Optimizing module step.
+
+3.18. Finished fast OPT passes. (There is nothing left to do.)
+
+4. Executing SAT pass (solving SAT problems in the circuit).
+Using SAT solver `minisat`.
+
+Setting up SAT problem:
+Final constraint equation: { } = { }
+Imported 225 cells to SAT database.
+Import proof-constraint: \bad = 1'0
+Final proof equation: \bad = 1'0
+Import show expression: \D
+Import show expression: \R
+
+Solving problem with 1677 variables and 4414 clauses..
+SAT proof finished - no model found: SUCCESS!
+
+                  /$$$$$$      /$$$$$$$$     /$$$$$$$    
+                 /$$__  $$    | $$_____/    | $$__  $$   
+                | $$  \ $$    | $$          | $$  \ $$   
+                | $$  | $$    | $$$$$       | $$  | $$   
+                | $$  | $$    | $$__/       | $$  | $$   
+                | $$/$$ $$    | $$          | $$  | $$   
+                |  $$$$$$/ /$$| $$$$$$$$ /$$| $$$$$$$//$$
+                 \____ $$$|__/|________/|__/|_______/|__/
+                       \__/                              
+
+End of script. Logfile hash: 821f461d72, time: 0.07s, user: 0.08s, system: 0.00s
+Yosys 0.72 (git sha1 fef57373c, Release, Clang /workspace/YoWASP/yosys/wasi-sdk-33.0-x86_64-linux/share/cmake/../..//bin/clang++ 22.1.0)
+Time spent: 53% 2x read_verilog (0 sec), 10% 9x opt_expr (0 sec), ...
