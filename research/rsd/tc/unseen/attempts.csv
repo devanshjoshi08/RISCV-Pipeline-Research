@@ -1,0 +1,13 @@
+program,divisor,single_instructions,repetitions,status,error
+lift,1,426569,2,PASS,
+ammunition,1,,,LIMIT,"AssertionError(('ammunition', 3000000))"
+g723_enc,1,285666,2,PASS,
+anagram,1,1433209,1,PASS,
+isqrt,1,390465,2,PASS,
+sudoku,1,207227,4,PASS,
+qoi,1,797302,1,PASS,
+lz4,1,943609,1,PASS,
+puff,1,395468,2,PASS,
+jsmn,1,703126,1,PASS,
+picohttp,1,177975,3,PASS,
+libcsv,1,514680,1,PASS,

@@ -1,0 +1,5 @@
+# Development screen
+
+[Results](report.txt) use the known 26 RV32 programs, six first CBP windows, and 20 early plus 18 late x86 regions. All points replay retired conditionals, without simulated fetch, wrong paths or target misses. The [reported checks](report.py) match the published E28 raw and P2 counts in the overlapping configurations. The RV32 binaries are cold, the CBP and x86 warm-ups are 400k and 500k instructions. Delays are measured in instructions.
+
+Modes 42 and 43 test the [alternative placement of collisions](../theory/extensions.md) at periods 2 and 12. Moving the marker earlier hurt several comparisons. With immediate training the P2 version produced 1,822 additional errors on the later x86 regions. Mode 41 covers every period through 12 at a greater comparator cost. Mode 38 addresses the earlier regression with a single test at distance 12. It reduced errors by 1,097 on those same later regions. The phase length is exact in the specified updater stream. It need not count actual loop iterations. This screen motivated freezing P12 in the next transfer experiments.

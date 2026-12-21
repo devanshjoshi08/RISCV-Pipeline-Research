@@ -1,0 +1,15 @@
+PASS distinct_raw=95 distinct_branches=95 legacy_error_counts=2280 full_counts=10260
+PASS 57 XZ and branch hashes, branch PC, ordinals, directions and warm counts
+4096 0 vs t30 total=-4605 W/T/L=8/2/6 mean=-0.026580 drop1=-0.014663 drop2=-0.007631 top2=625.x264_s,603.bwaves_s
+4096 0 vs t31 total=-4271 W/T/L=5/5/6 mean=-0.020703 drop1=-0.008394 drop2=+0.001595 top2=625.x264_s,603.bwaves_s
+4096 0 vs t39 total=-1890 W/T/L=9/3/4 mean=-0.016515 drop1=-0.003927 drop2=+0.000935 top2=625.x264_s,605.mcf_s
+4096 0 vs l30 total=-20498 W/T/L=11/1/4 mean=-0.049411 drop1=+0.000565 drop2=+0.031141 top2=641.leela_s,648.exchange2_s
+4096 16 vs t30 total=-4784 W/T/L=10/2/4 mean=-0.028736 drop1=-0.016936 drop2=-0.009757 top2=625.x264_s,603.bwaves_s
+4096 16 vs t31 total=-4467 W/T/L=6/5/5 mean=-0.022621 drop1=-0.010414 drop2=-0.000506 top2=625.x264_s,603.bwaves_s
+4096 16 vs t39 total=-2140 W/T/L=10/3/3 mean=-0.018534 drop1=-0.006055 drop2=-0.001356 top2=625.x264_s,605.mcf_s
+4096 16 vs l30 total=-21946 W/T/L=11/1/4 mean=-0.057689 drop1=-0.003476 drop2=+0.027375 top2=641.leela_s,648.exchange2_s
+8128 0 vs t30 total=-4571 W/T/L=10/3/3 mean=-0.028204 drop1=-0.015746 drop2=-0.011206 top2=625.x264_s,605.mcf_s
+8128 16 vs t30 total=-4846 W/T/L=11/2/3 mean=-0.030512 drop1=-0.018208 drop2=-0.013864 top2=625.x264_s,605.mcf_s
+16192 0 vs t30 total=-4222 W/T/L=12/3/1 mean=-0.027231 drop1=-0.014637 drop2=-0.010769 top2=625.x264_s,605.mcf_s
+16192 16 vs t30 total=-4446 W/T/L=14/2/0 mean=-0.029293 drop1=-0.016846 drop2=-0.013078 top2=625.x264_s,605.mcf_s
+PASS summary_rows=276

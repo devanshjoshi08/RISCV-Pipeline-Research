@@ -1,0 +1,46 @@
+434d88daa872a7ef437967d3b879147faf787b3ca08f7e4b44ed906d2576a8d7  ../../e23/phase.hpp
+d7d414bbe2919ac935d5b4a03d19a9fe15960148b56764c2f349233701a68ec0  ../../synthesis/phase.svh
+7fd56119fba58957036f97c11006a2e389668479d4619080a95da133bd4c13c7  ../run/union.svh
+a42c336eb2fa4f787503d5cc2fb923eb03163ba7cf223cfabd0af438ef8a2a98  union.hpp
+30fa8da837d0284f5bd13938f96c5d42c508b3e8873d095e5d8a0bab0222f00c  oneshot.hpp
+cee66803e033d01d18dd8c7c2966a20c5765e89cde41bc8533827624494bb3f1  classes.py
+63cd0a115887c7c90f3a9b8536c4cfaa3e3fc01f082cbb3c79ce6387ec45b9a1  verify.cpp
+3c26ea7760108a3026ca71937d17c8dd770ee7beb4fe064bf80af5b3b2f16a83  verify_oneshot.cpp
+8b1e1c2a0d82b603be5b8f3607bfb29b09591150b627c36ef2e8d8b0b284cdaf  invariant.sv
+7341befabee07b33f287854ef00f5fba698c6acb7568935d099c0a5f13454cbc  sat.sh
+2550bcbbb9e39f0ebe843772ac58ff7b9d9d8365f69063aa45d6abe9fca52a39  run.sh
+Python 3.15.3
+PASS trie groups=219 divergent=32 windows=67064
+PASS finite groups=55 W30/K22/p2 extra=57 finite_cap=142
+PASS Moore groups=256 online_strictly_larger=168
+COUNTEREXAMPLE periods=11,13 W=30 K=22 newest_first=0101010101001010101010
+  p11=01010101010010101010100101010 p13=01010101010010101010101001010
+  roots=10236 templates=10238 ambiguous=2 deficit_at_C157=256 literal_cap=93 movable_cap=156
+  naive_p11_first same_raw30=010101010100101010101010010101 true_L13=(157,30)
+Apple clang version 21.0.0 (clang-2100.1.1.101)
+PASS W=2..10 groups=591 states=336500 transitions=673000 original_singletons=50
+PASS W=30 K=22 mask=0x4 phases=4 matching=1024 raw=1073740800 oldest_bit_losses=508 states=1073741824 transitions=2147483648
+PASS W=30 K=22 mask=0x6 phases=4 matching=1024 raw=1073740800 oldest_bit_losses=508 states=1073741824 transitions=2147483648
+PASS W=30 K=22 mask=0x3c phases=52 matching=13312 raw=1073728512 oldest_bit_losses=6604 states=1073741824 transitions=2147483648
+PASS W=30 K=22 mask=0x3e phases=52 matching=13312 raw=1073728512 oldest_bit_losses=6604 states=1073741824 transitions=2147483648
+PASS W=30 K=22 mask=0x1000 phases=4096 matching=1048576 raw=1072693248 oldest_bit_losses=520192 states=1073741824 transitions=2147483648
+PASS W=30 K=22 mask=0x105e phases=4096 matching=1048576 raw=1072693248 oldest_bit_losses=520192 states=1073741824 transitions=2147483648
+PASS W=30 K=22 mask=0x1ffe phases=8032 matching=2056192 raw=1071685632 oldest_bit_losses=1020064 states=1073741824 transitions=2147483648
+PASS OneShot p=2 raw_age_pairs=1073742332 displaced=508 transitions=2147484664
+PASS OneShot p=12 raw_age_pairs=1074262016 displaced=520192 transitions=2148524032
+Yosys 0.72 (git sha1 fef57373c, Release, Clang /workspace/YoWASP/yosys/wasi-sdk-33.0-x86_64-linux/share/cmake/../..//bin/clang++ 22.1.0)
+SAT mode=31
+Solving problem with 36379 variables and 96524 clauses..
+SAT proof finished - no model found: SUCCESS!
+SAT mode=38
+Solving problem with 103034 variables and 273741 clauses..
+SAT proof finished - no model found: SUCCESS!
+SAT mode=39
+Solving problem with 13357 variables and 36009 clauses..
+SAT proof finished - no model found: SUCCESS!
+SAT mode=40
+Solving problem with 86954 variables and 231151 clauses..
+SAT proof finished - no model found: SUCCESS!
+SAT mode=41
+Solving problem with 204820 variables and 544490 clauses..
+SAT proof finished - no model found: SUCCESS!

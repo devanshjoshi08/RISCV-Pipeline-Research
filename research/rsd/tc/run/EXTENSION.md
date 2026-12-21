@@ -1,0 +1,5 @@
+# Follow-up on controls
+
+The frozen grids remain unchanged. After observing P12's accuracy on x86, and early RSD regressions including g723_enc, check whether the most competitive three-way dedicated loop adjunct masks or complements P12 on all 37 programs. Also test the full family through 12 on the 11 new programs as a diagnostic for the periods 5, 7, 8, 9, 10 and 11 omitted by P12. The broader union made 6,903 fewer errors on 57 x86 regions versus 4,605 fewer with P12 at 4,096 bits and immediate updates. These are follow-ups on exposed data. We do not promote the larger logic to primary or assume the same timing.
+
+A second diagnostic varies the longest bank's history hash by circularly rotating its top eight input wires together. Try all eight positions, unchanged short taps, immediate training, paired raw, P2, P12, marker and union. Use every development RV32 program, every new RV32 program, and all 57 new x86 regions. Report the full range across permutations and program counts. A systematic loss suggests missing information or a bad training interaction. A sign flip means that the ranking is sensitive to placement. This is an accuracy sensitivity only.

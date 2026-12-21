@@ -1,0 +1,9 @@
+family period full_states long_keys multiplicity fixed_age_long_keys joint_keys aliases_zero
+compact-6 2 512 256 2 4 512 0x5555555
+compact-6 12 524288 16384 32 4096 524288 0x1000400
+compact-7 2 512 256 2 2 512 0x3fffffff
+compact-7 12 524288 16384 32 512 524288 0x9249249
+compact-8 2 512 512 1 4 512 none
+compact-8 12 524288 32768 16 1024 524288 0x11111111
+cbp 2 512 512 1 4 512 none
+cbp 12 524288 1024 512 1024 524288 0x4004004004
