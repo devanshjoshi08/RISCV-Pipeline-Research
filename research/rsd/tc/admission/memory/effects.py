@@ -1,5 +1,5 @@
 """Separate intervention from matched full-suite memory-policy sensitivity."""
-import csv,sys,statistics as st,math
+import csv,sys,statistics as st,tarfile,re
 from pathlib import Path
 here=Path(__file__).resolve().parent
 assert __debug__
@@ -21,7 +21,22 @@ def pair(r,c):
     assert all(r[k]==c[k] for k in ['program','model','sha256','instructions','conditional','sweep'])
     return int(c['cycles'])/int(r['cycles'])
 def pct(r):return f'{100*(r-1):+.6f}'
+def native_times():
+    # No launch defaults inferred for this field. Inspect the unmodified log.
+    out={}
+    with tarfile.open(here.parent/'train_0_transfer.tar.xz','r|xz') as t:
+        for e in t:
+            if e.name.startswith('gsm_dec_') and e.name.endswith('/sim.log'):
+                log=t.extractfile(e).read()
+                entries=re.findall(rb'^APPLIED (\d+) (\d+) (\d+) 0$',log,re.M)
+                assert 0<len(entries)<40
+                live=[int(c) for cy,c,idx in entries if int(idx)==14]
+                assert len(live)<=1
+                out[e.name.split('/')[0].split('_')[-1]]=str(live[0]) if live else ''
+    assert len(out)==6
+    return out
 def intervention():
+    native=native_times()
     header='model policy raw_cycles p12_cycles cycle_difference cycle_pct raw_errors p12_errors raw_memory p12_memory raw14_committed p12_14_committed'.split()
     writer.writerow(header)
     ordinary=raw()
@@ -39,8 +54,9 @@ def intervention():
                 if policy=='suppress':assert not time(a) and not time(b)
                 r,c=a,b
             else:
-                # The independently verified placebo logs should match native time and address.
+                # Verify the placebo agrees at the actual write position as well.
                 a,b=[q for q in rows if q['model']==table and q['treatment']=='placebo']
+                assert (time(a),time(b))==(native[table+'30'],native[table+'38'])
             writer.writerow([table,policy,r['cycles'],c['cycles'],int(c['cycles'])-int(r['cycles']),pct(pair(r,c)),
                 r['direction_miss'],c['direction_miss'],r['memory_recoveries'],c['memory_recoveries'],time(a),time(b)])
 def sensitivity():

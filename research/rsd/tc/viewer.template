@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:">
+<title>RSD • Branch history comparisons</title>
+<style>
+:root{color-scheme:light;--text:#142b3d;--muted:#425968;--line:#cfdbdf;--good:#006350;--bad:#a13823}
+*{box-sizing:border-box}body{margin:0;background:#f6f8f7;color:var(--text);font:15px/1.45 system-ui,-apple-system,sans-serif}
+main{max-width:1050px;margin:auto;padding:32px 28px 60px}h1,h2,p{margin:0}h1{font-size:clamp(27px,4vw,39px);font-weight:670;letter-spacing:-.035em;line-height:1.16;margin:7px 0 11px}h2{font-size:21px;letter-spacing:-.02em}
+small,.note,footer,p{color:var(--muted)}.eyebrow,th,label,dt{font-size:12px;font-weight:700;letter-spacing:.04em}.eyebrow{text-transform:uppercase;letter-spacing:.13em;color:#1b645a}
+form{display:grid;grid-template-columns:1fr 1fr 1fr;gap:18px;margin:26px 0 10px}
+select{font:500 15px system-ui;display:block;width:100%;color:var(--text);background:white;border:1px solid #91a8b3;padding:9px 10px;border-radius:5px;margin-top:5px}
+dl{display:grid;grid-template-columns:1fr 1fr 1fr 1.25fr;border-block:1px solid var(--line);background:white;margin:20px 0 12px;padding:15px 0}
+dl div{padding:0 17px}dl div+div{border-left:1px solid var(--line)}dt{color:var(--muted)}dd{margin:4px 0 0;font-size:clamp(18px,2.2vw,24px);font-weight:620;letter-spacing:-.025em}
+dd,table,.mono{font-variant-numeric:tabular-nums}.good{color:var(--good)}.bad{color:var(--bad)}.note,footer{font-size:13px}
+table{width:100%;border-collapse:collapse}td,th{padding:8px 9px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}td:first-child,th:first-child{text-align:left}
+td:first-child{font-weight:530}thead{background:#e8efef}th{letter-spacing:0;color:#334e5b}tbody tr:hover{background:#f3f1dd}
+section{margin-top:24px}section>p{margin-top:5px}.scroll{overflow:auto;background:white;border:1px solid var(--line);border-radius:5px;margin:12px 0}tbody tr:last-child td{border:0}
+.bar{width:25%;text-align:center}.scale{height:13px;background:linear-gradient(to right,transparent 49.8%,#94a9b1 49.8%,#94a9b1 50.2%,transparent 50.2%);position:relative;min-width:90px}
+.scale i{position:absolute;height:9px;top:2px;border-radius:1px}.callout{border-left:3px solid #23766c;margin-top:14px;padding-left:13px;max-width:94ch}
+footer{margin-top:24px;border-top:1px solid var(--line);padding-top:16px}a{color:#005c76}
+@media(max-width:760px){main{padding:20px 14px 40px}form{grid-template-columns:1fr;gap:8px;margin:18px 0}dl{grid-template-columns:1fr 1fr;row-gap:14px}dl div{padding:0 10px}dl div:nth-child(3){border:0}th,td{padding:8px 6px;font-size:13px}.bar{display:none}th:nth-child(3),td:nth-child(3){display:none}.scroll{border-radius:0}}
+</style>
+<main>
+<header>
+<div class="eyebrow">RSD &nbsp; / &nbsp; Out-of-order RISC-V &nbsp; / &nbsp; Research record</div>
+<h1>Does encoded history save cycles?</h1>
+<p>P12 tracks the length of repeating patterns in a 30-bit word. P12 and raw history each use the selected predictor, training policy and 4,096 table bits. Negative changes favor P12.</p>
+</header>
+<form>
+<label>Program set<select id="cohort"><option value="transfer">Final 8 applications</option><option value="new">Earlier 11 applications</option><option value="dev26">Development set of 26</option><option value="all">All 45 applications</option></select></label>
+<label>Predictor<select id="model"><option value="ct">Compact TAGE</option><option value="cl">TAGE + three-way loop</option><option value="lp">TAGE + four-way loop</option></select></label>
+<label>Branch training<select id="rule"><option value="ordinary">Ordinary</option><option value="exit">Direct, suppress short training</option><option value="back">Direct, keep short training</option></select></label>
+</form>
+<dl aria-live="polite">
+<div><dt>Cycles</dt><dd id="speed"></dd></div>
+<div><dt>Direction misses</dt><dd id="errors"></dd></div>
+<div><dt>Faster / tied / slower</dt><dd id="wins"></dd></div>
+<div><dt>Omit one program</dt><dd id="range"></dd></div>
+</dl>
+<p class="note">Cycles use a geometric mean across programs at fixed clock. Misses are summed. The range shows what happens when each program is left out once.</p>
+<section>
+<h2 id="title">Program results</h2>
+<div class="scroll"><table>
+<thead><tr><th>Program</th><th>Raw cycles</th><th>P12 cycles</th><th class="bar">Faster ← 0 → Slower</th><th>Change</th><th>Δ misses</th></tr></thead>
+<tbody id="data"></tbody></table></div>
+<p class="note">The 11-program set informed the later training changes. The final eight were held back for these comparisons. H.264 and G.722 spend most instructions in setup. Every run remains in the table.</p>
+</section>
+<section>
+<h2>One learned memory dependence in the GSM decoder</h2>
+<p id="explain"></p>
+<div class="scroll"><table>
+<thead><tr><th>Memory policy</th><th>Raw cycles</th><th>P12 cycles</th><th>Change</th><th>Δ misses</th></tr></thead>
+<tbody id="detail"></tbody></table></div>
+<p class="callout" id="effect"></p>
+</section>
+<footer>Local research data · <a href="DASHBOARD.md">Decision</a> · <a href="admission/REPRODUCE.md">Reproduce the runs</a> · <a href="admission/memory/intervention.csv">Intervention table</a> · <a href="physical/README.md">Timing limits</a><br>
+Performance on the full processor at a measured clock remains unknown. The physical estimates cover a predictor slice.</footer>
+</main>
+<script>
+'use strict'
+const D=/*DATA*/
+const el=id=>document.getElementById(id)
+const fixed=(n,d=3)=>(n<0?'−':n>0?'+':'')+Math.abs(n).toFixed(d)+'%'
+const integer=n=>Number(n).toLocaleString('en-US')
+const sign=n=>(n<0?'−':n>0?'+':'')+integer(Math.abs(n))
+const color=n=>n<0?'good':n>0?'bad':''
+const gmean=rs=>100*Math.expm1(rs.reduce((s,r)=>s+Math.log(r[5]/r[4]),0)/rs.length)
+function summary(id,text,n=0){el(id).textContent=text;el(id).className=color(n)}
+function cell(row,value,cl=''){const t=row.insertCell();t.className=cl;t.textContent=value;return t}
+function render(){
+  const g=el('cohort').value,m=el('model').value,v=el('rule').value
+  const rs=D.runs.filter(r=>(g==='all'||g===r[1])&&m===r[2]&&v===r[3]).sort((a,b)=>a[5]/a[4]-b[5]/b[4])
+  const avg=gmean(rs),miss=rs.reduce((s,r)=>s+r[7]-r[6],0)
+  const leave=rs.map((_,i)=>gmean(rs.filter((r,j)=>j!==i)))
+  summary('speed',fixed(avg),avg);summary('errors',sign(miss),miss)
+  summary('wins',[-1,0,1].map(i=>rs.filter(r=>Math.sign(r[5]-r[4])===i).length).join(' / '))
+  summary('range',fixed(Math.min(...leave),2)+' to '+fixed(Math.max(...leave),2))
+  el('data').replaceChildren()
+  const max=Math.max(.01,...rs.map(r=>Math.abs(r[5]/r[4]-1)))
+  for(const r of rs){
+    const line=el('data').insertRow(),x=r[5]/r[4]-1,y=r[7]-r[6]
+    cell(line,r[0]);cell(line,integer(r[4]));cell(line,integer(r[5]))
+    const plot=document.createElement('div');plot.className='scale'
+    if(x!==0){const mark=document.createElement('i');mark.style.background='var(--'+color(x)+')'
+      mark.style.width=(Math.abs(x)*50/max)+'%';mark.style[x<0?'right':'left']='50%';plot.appendChild(mark)}
+    cell(line,'','bar').appendChild(plot)
+    cell(line,fixed(x*100),color(x));cell(line,sign(y),color(y))
+  }
+  const detail=D.gsm.filter(q=>q.model===m)
+  el('detail').replaceChildren()
+  el('explain').textContent='Separate experiment with '+el('model').selectedOptions[0].text+' and ordinary branch training throughout. Only the predictor selection above changes this table.'
+  for(const q of detail){
+    const tr=el('detail').insertRow(),x=Number(q.cycle_pct),z=q.p12_errors-q.raw_errors
+    cell(tr,({native:'Normal learning',suppress:'Block entry 14',inject:'Set entry 14',placebo:'Block entry 15',sweep:'Rotating clears'})[q.policy])
+    cell(tr,integer(q.raw_cycles));cell(tr,integer(q.p12_cycles));cell(tr,fixed(x,2),color(x));cell(tr,sign(z),color(z))
+  }
+  const a=detail[0],b=detail[1]
+  el('effect').textContent='Under normal learning, '+(a.raw14_committed?'raw history':'P12')+' alone trained entry 14. Blocking that write changed the P12 cycle difference from '+sign(+a.cycle_difference)+' to '+sign(+b.cycle_difference)+'. The forced write used the same retirement threshold of 536,517 instructions for both histories. This diagnosis concerns one program.'
+}
+document.querySelector('form').addEventListener('change',render)
+render()
+</script>
+</html>
