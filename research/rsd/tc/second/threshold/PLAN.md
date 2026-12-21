@@ -1,0 +1,5 @@
+# Does measuring the suffix length pay?
+
+The literal readout changes the 32-bit input when the newest 32 bits have period 12. Its XOR mask has a common component of 0x60000000 and a five-bit distance term in bits 24 through 28. Remove only that distance term. The result depends exclusively on the 32 native bits, so it is incapable of separating two histories with the same native 32-bit input to this bank. It may still rearrange aliases or merge distinct histories. No extra checkpoint state.
+
+Run this single fixed change on all 62 previously tested applications, using the ordinary, full-loop and exit-only backends. Compare against native history and both short readouts, keeping the three cohorts separate. Require the same retirement and matched controls as before. Report all directions and omit-one sensitivities. A literal improvement over raw also attained by this control would be insufficient evidence for using a duration signal. A difference between literal and the control can reflect interference caused by the duration term. No new selection or confirmation on these data. Measure the change in logic cost separately.
