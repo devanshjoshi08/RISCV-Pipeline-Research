@@ -6,6 +6,8 @@ The latest [68-program comparison](cross/results.html) links the [research decis
 
 The [second-core report](second/README.md) links the 62-program study, [independent proof](second/independent/TAG_BOUND.md), [exact training census](second/census/README.md) and physical implementation checks. The parent check includes `bash second/check.sh` which also rebuilds the second viewer in scratch.
 
+The [final retention investigation](survival/README.md) adds 60 verified replays. Its [independent model](survival/audit/README.md) checks all outgoing counters. The top-level script includes these checks.
+
 ## Recheck without downloads
 
 From this directory, run `bash check.sh` with Python 3.10+ and a C++17 compiler supporting UBSan. This verifies hashes, recomputes paired results, reads the original simulation archives, recounts retirement and update events, runs negative controls and reconstitutes seven physical summaries. The [follow-up](admission/REPRODUCE.md) covers service-side training, [eight more programs](transfer/README.md), the [memory experiments](admission/memory/README.md) and the independent hardware replays. The browser viewer is a self-contained HTML file. Regenerate it with `python3 -B viewer.py >results.html`. Run `bash ../check.sh` separately to verify earlier investigations. To repeat the exhaustive state tests and SAT proofs use `bash theory/run.sh` and `bash run/check12.sh` with Yosys available via PATH or YOSYS. The SAT checks require the supplied width specializations. The controlled error sweep can be rebuilt independently with `bash diagnostic/run.sh /absolute/new/output`.

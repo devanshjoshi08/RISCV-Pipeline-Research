@@ -56,4 +56,5 @@ same referee/shadow.txt referee/shadow.py
 bash admission/offline.sh
 bash second/check.sh
 bash cross/check.sh
+bash survival/check.sh
 echo 'Offline verification complete. See README for new simulations and synthesis.'

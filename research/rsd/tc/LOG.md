@@ -75,3 +75,7 @@ The [run ledger](cross/ledger.csv) counts 907 additional complete SoomRV jobs, i
 | [Alternate placements](cross/route/README.md) | 276 | Four unchanged anchors and 272 experimental jobs. No consistent win. |
 
 The cumulative archive now contains **3,851 SoomRV jobs**, **1,882 RSD jobs** and **168 external predictor jobs**. There are 68 distinct RV32 application images in the primary cohorts. Hardware unit simulations, scratch pilots, combinational vectors, the 72 serialized predictor arms and twelve detailed layouts are separate from these job totals. The [independent review](cross/review/README.md) and [current decision](DECISION.md) retain adverse evidence.
+
+## Retention screen and closeout
+
+The [last investigation](survival/README.md) adds 30 lookup and allocation captures and 30 exact loop-priority replays. The [ledger](survival/ledger.csv) records 190,999,460 additional simulated retirements. Every configuration lost in the held-stream test, including a 25-bit slot. Archive totals are 3,911 SoomRV jobs, 1,882 RSD jobs and 168 external predictor jobs. Replays do not count as additional applications. As directed, further history encoding variants are deprioritized.

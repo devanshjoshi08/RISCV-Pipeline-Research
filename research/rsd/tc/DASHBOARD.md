@@ -12,6 +12,6 @@
 | What failed? | [Tag-only lost on all six](cross/robust/README.md). Adding two flags lost in every cohort against exit-only. [One delayed counter update](cross/first/README.md) reverses a prior program comparison. |
 | What is the cost? | [Twelve routed slices](cross/README.md#can-the-clock-absorb-the-logic) across three pin plans. Q changes typical setup by −1.13% to +6.36%. Its six-program break-even period margin is +0.04737%. All slow views fail. Full-core and SRAM timing are open. |
 
-**Next test.** Establish whether an entry with useful information survives until another prediction can use it. Separate the effects of row replacement and full-key collisions on a fixed stream, then verify any new policy in the live core. Reserve a genuinely fresh application set for confirmation. Further selection on these 68 images cannot demonstrate generalization.
+**Closed investigation.** [60 retention replays](survival/README.md) found that 24,721 of 48,156 replacements preceded any regular winning use. Reusing the displaced sign increased errors in every tested configuration, even on first use only. Deprioritize further history work. The research search now includes independent branch-prediction and speculative-execution mechanisms.
 
 **Archive.** [Earlier 62-program SoomRV study](second/results.html) · [Exact long-bank bound](second/independent/TAG_BOUND.md) · [45 RSD applications](results.html) · [RSD memory interaction](admission/memory/README.md) · [Independent causal review](cross/review/README.md).
