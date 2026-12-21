@@ -1,0 +1,10 @@
+program,divisor,single,repetitions,instructions,status,error
+bitcount,1,15188,29,358272,PASS,
+bitonic,1,7216,32,177313,PASS,
+cjpeg_transupp,1,1509404,1,1509404,PASS,
+h264_dec,1,218750,2,437416,PASS,
+adpcm_dec,1,56813,7,397163,PASS,
+gsm_dec,1,1146004,1,1146004,PASS,
+powerwindow,1,1155636,1,1155636,PASS,
+mergesort,1,,,,FAIL,"('mergesort', [0], 373794)"
+khash,1,443598,1,443598,PASS,
