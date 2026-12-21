@@ -1,0 +1,5 @@
+# Does access demand explain extra coverage?
+
+The first ranking screen missed the 16-site breadth requirement. In the four-site screen, ranking by cost exposed 610,156 dynamic instances while count exposed 553,796. Keep every decision and every existing PC set frozen. For diagnostics only, allow either the first 512 or first 1,024 matching predictions per 4,096-conditional interval to use a resource. Include an unlimited control. A cap is a maximum, so report executed accesses as well. The short final interval receives the same token count without looking ahead to its length.
+
+Split unrestricted coverage between agreement, cost-only and count-only sets. In addition to raw coverage, report the extra or lost time had exactly the same number of accesses been sampled uniformly within each policy's eligible instances per interval. Use the smaller realized access count as the common sample size. This expected-value control uses hindsight and cannot be deployed. Do not infer a possible speedup. The same six exposed categories remain in scope. The original test decision stands.
