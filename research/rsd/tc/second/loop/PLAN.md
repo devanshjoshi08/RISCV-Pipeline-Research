@@ -1,0 +1,7 @@
+# Second-core loop comparator
+
+The first SoomRV result is concentrated in two long constant-trip loops. This motivates an independent dedicated-loop baseline on this core. Test a speculative 96-entry, three-way trip predictor with an update-trained count and a pending direction record per fetch ID. Use the saved native TAGE prediction for its training, preserving final prediction in the normal recovery file. Allocate after errors. Exercise both exit-only and body-plus-exit overrides on stable streaks. Compare raw and joint with each other under both rules, and against ordinary raw and joint with no loop table. Include a capacity-only control to isolate the lost base counters.
+
+Keep the five native 256-entry tagged arrays. Shrink the two-bit base table from 4,096 to 2,048 entries in all loop builds to release 4,096 logical bits. Include speculative records, extra registered outputs and replacement in the allowance. No change to the 64-bit history checkpoints. Count actual results including any losses due to shrinking the base table. Account for lookup timing separately. This is an architecture study in fixed cycles. Equal storage does not ensure equal cost or throughput.
+
+Keep all 45 prior inputs. Compare total and individual changes, memory redirects, overrides, and whether the two previously identified loops benefit. Stop and repair the baseline if stable simple loops are not learned. Leave evidence of failures and control changes. Preserve the same policy for any subsequent independent inputs.
