@@ -1,0 +1,5 @@
+# What if the third predictor has no TAGE?
+
+The large and small controls and PIP all contain TAGE. For a diagnostic only, run the eleven-feature perceptron from the keyed idiom-disabled build on its own. Remove TAGE lookup, update, history and arbiter use. Feed the perceptron's own decisions to the prediction-history feature. Use its internal training sign convention of score ≥1 throughout and remove the disagreement threshold extension. Force unsigned 64-bit shifts for the acyclic history. This changes the code and uses much less storage than either larger implementation. It tests commonality across different answer sources. It is not a competitive or equal-storage result.
+
+Repeat the 60% charge criterion and the conditional overlap controls with this third answer. Require at least a 10 percentage-point excess over the joint-permutation expectation with PC, outcome and phase fixed on each cohort to call the remaining alignment meaningful on these inputs. Test that the conclusion survives omitting each category separately. No new holdout. A pass is grounds to investigate the shared limitation only.
