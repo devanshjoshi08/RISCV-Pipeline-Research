@@ -1,0 +1,6 @@
+TRIP 1
+TC_HISTORY W=64 K=56 P=12 enabled=0
+TC_LOCAL cap=63 enabled=0
+TC_SHORT W=32 K=24 P=12 enabled=0
+WINDOW 0
+QUANT 0
