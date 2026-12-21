@@ -1,0 +1,10 @@
+mode,base,group,cycles,wins,ties,losses,median,loo_min,loo_max,exclude_startup,best,best_delta,worst,worst_delta,delta_mpki,errors,targets,redirects,memory,ordering,branch,sites_better,sites_worse,gross_saved,gross_added
+fixed,raw,confirmation,-0.0641013,3,4,1,0.0,-0.0877287,-0.04058,-0.0649181,sieve,-0.2285955,fastlz,0.1014467,-0.0292797,-128,0,-147,-4,0,-136,51,28,335,207
+literal,fixed,confirmation,0.0384289,2,3,3,0.0,-0.0115507,0.0984936,0.039052,fastlz,-0.3810163,tlsf,0.3889859,0.0158537,40,0,35,2,0,15,44,53,282,322
+quantized,fixed,confirmation,0.0232661,2,3,3,0.0,-0.0242907,0.0799012,0.0235876,fastlz,-0.3722837,rectpack,0.3567973,0.0155579,50,0,36,-2,0,45,41,48,222,272
+fixedL,both,confirmation,-0.0197713,3,4,1,0.0,-0.0426705,0.0067386,-0.0199283,fastlz,-0.2051436,tlsf,0.1406705,-0.014258,-83,0,-161,3,0,-84,48,35,348,265
+literalL,fixedL,confirmation,0.0018998,3,3,2,0.0,-0.0242676,0.0304604,0.0018864,tlsf,-0.1977959,sieve,0.1852634,0.0068494,31,0,55,-4,0,34,46,55,250,281
+quantizedL,fixedL,confirmation,-0.0029162,3,3,2,0.0,-0.020919,0.0206264,-0.0030222,tlsf,-0.1675596,sieve,0.1231938,0.011683,59,0,60,1,0,40,44,49,210,269
+fixedE,exit,confirmation,0.0063648,2,4,2,0.0,-0.0231781,0.0369105,0.0065804,rectpack,-0.2071942,sieve,0.2134101,-0.0027054,-34,0,-51,1,0,-47,46,34,236,202
+literalE,fixedE,confirmation,-0.0275179,4,3,1,-0.0177385,-0.0722962,0.0050551,-0.0279851,tlsf,-0.2552321,fastlz,0.2864926,-0.0086549,-15,0,25,-8,0,-9,55,50,322,307
+quantizedE,fixedE,confirmation,0.033862,3,3,2,0.0,-0.0100519,0.0707646,0.0341863,tlsf,-0.2240755,sieve,0.3418001,0.0275955,138,0,141,1,0,145,37,49,199,337

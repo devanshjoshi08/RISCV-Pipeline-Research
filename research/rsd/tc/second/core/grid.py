@@ -14,6 +14,12 @@ ap.add_argument('--new-inputs',action='store_true')
 ap.add_argument('--rotate',type=int,choices=range(9))
 ap.add_argument('--full-only',action='store_true')
 ap.add_argument('--pair-only',action='store_true')
+ap.add_argument('--quant',action='store_true')
+ap.add_argument('--exit-quant',action='store_true')
+ap.add_argument('--threshold',action='store_true')
+ap.add_argument('--spread',action='store_true')
+ap.add_argument('--census',action='store_true')
+ap.add_argument('--pairtag',action='store_true')
 args=ap.parse_args()
 assert sum([args.fold,args.native,args.loop])<=1
 resource.setrlimit(resource.RLIMIT_CORE,(0,0))
@@ -31,6 +37,28 @@ if args.full_only:
     modes={k:modes[k] for k in ['both','bothJ']}
 if args.pair_only:
     modes={k:modes[k] for k in ['raw','joint']}
+if args.quant:
+    assert not (args.fold or args.native or args.full_only or args.pair_only or args.rotate is not None)
+    modes={m+('L' if args.loop else ''):['+tc_local']+(['+quantized'] if i else [])+(['+loop_rule=2'] if args.loop else [])
+           for i,m in enumerate(['literal','quantized'])}
+if args.exit_quant:
+    assert args.loop and args.quant
+    modes={m+'E':['+tc_local','+loop_rule=1']+(['+quantized'] if i else [])
+           for i,m in enumerate(['literal','quantized'])}
+if args.threshold:
+    assert not (args.fold or args.native or args.full_only or args.pair_only or args.rotate is not None or args.quant)
+    modes={'fixed':['+tc_local']} if not args.loop else {
+        'fixedE':['+tc_local','+loop_rule=1'], 'fixedL':['+tc_local','+loop_rule=2']}
+if args.spread:
+    assert not (args.fold or args.native or args.full_only or args.pair_only or args.rotate is not None or args.quant or args.threshold)
+    modes={name+suffix:['+tc_local']+flag+rule for name,flag in [('spread',[]),('complete',['+complete'])]
+           for suffix,rule in ([('E',['+loop_rule=1']),('L',['+loop_rule=2'])] if args.loop else [('',[])])}
+if args.census:
+    assert not (args.fold or args.native or args.loop or args.full_only or args.pair_only or args.rotate is not None or args.quant or args.threshold or args.spread)
+    modes={'literalL':['+tc_local','+loop_rule=2']}
+if args.pairtag:
+    assert not (args.fold or args.native or args.loop or args.full_only or args.pair_only or args.rotate is not None or args.quant or args.threshold or args.spread or args.census)
+    modes={'pairL':['+tc_local','+loop_rule=2']}
 if args.rotate is not None:
     for flags in modes.values(): flags.append('+rotate='+str(args.rotate))
 rows=list(csv.DictReader((args.inputs/'manifest.csv').open()))

@@ -1,0 +1,5 @@
+mode,rank,rank_vs_literal,keys,pairs_per_key,pairs_changed_vs_literal,output_bits_ever_changed,pairs_sharing_nonperiodic_key,cross_pairs
+literal,15,0,32768,4,0,0,131072,8589934592
+spread,16,1,65536,2,65536,6,131072,8589926400
+complete,17,2,131072,1,98304,7,65536,4294963200
+two_tag_bits,17,2,131072,1,98304,2,65536,4294963200

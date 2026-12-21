@@ -1,0 +1,5 @@
+seed0,distance2,tag_delta_from_literal,complete_overlaps_nonmatching,pair_overlaps_nonmatching,pairs
+0,0,0,1,1,32768
+0,1,2,1,0,32768
+1,0,1,0,0,32768
+1,1,3,0,1,32768

@@ -1,0 +1,9 @@
+program,candidate,base,change_pct,delta_cycles,delta_errors,delta_targets,delta_redirects,delta_branch,delta_memory,delta_ordering,delta_corrected,delta_introduced,delta_fifo_drops,lower_sites,higher_sites,largest_pc,largest_change,without_largest,same_site_counts,same_override_log,candidate_flips,base_flips,omit_change_pct,omit_errors
+fannkuch,literalL,both,0.0000000,0,0,0,0,0,0,0,0,0,0,0,0,,0,0,1,1,70,70,-0.0204247,-52
+sieve,literalL,both,0.1243785,395,34,0,38,33,0,0,2,-2,0,1,3,6032,26,8,0,0,39,39,-0.0381768,-86
+sqlend,literalL,both,0.0000000,0,0,0,0,0,0,0,0,0,0,0,0,,0,0,1,1,30,30,-0.0204247,-52
+fix16,literalL,both,0.0000000,0,0,0,0,0,0,0,0,0,0,0,0,,0,0,1,1,0,0,-0.0204247,-52
+tlsf,literalL,both,-0.0574037,-182,-1,0,-8,-5,-1,0,-6,0,0,20,20,9524,-22,21,0,0,48,54,-0.0122231,-51
+fastlz,literalL,both,-0.0996938,-433,-67,0,-74,-69,0,0,-1,-1,0,11,9,6492,-73,6,0,0,8,10,-0.0061775,15
+optparse,literalL,both,-0.0248054,-65,-7,0,-10,-8,0,0,-4,0,0,7,9,8020,-6,-1,0,0,13,17,-0.0168813,-45
+rectpack,literalL,both,-0.0852801,-340,-11,0,-52,-1,0,0,1,0,0,12,12,6000,-61,50,0,0,37,36,-0.0082384,-41

@@ -1,0 +1,8 @@
+mode,base,group,cycles,wins,ties,losses,median,loo_min,loo_max,exclude_startup,best,best_delta,worst,worst_delta,delta_mpki,errors,targets,redirects,memory,ordering,branch,sites_better,sites_worse,gross_saved,gross_added
+pairL,literalL,confirmation,0.0315246,1,4,3,0.0,0.0105284,0.0402301,0.0319042,optparse,-0.0293921,tlsf,0.1786216,0.0093384,43,0,11,-2,0,66,39,38,129,172
+pairL,completeL,confirmation,0.0296831,2,4,2,0.0,-0.0028224,0.0359991,0.030074,fastlz,-0.0145175,sieve,0.2575183,0.0160513,67,0,35,-3,0,78,38,44,239,306
+pairL,fixedL,confirmation,0.033425,2,3,3,0.0,0.0071704,0.0459478,0.0337912,optparse,-0.0541902,sieve,0.2174009,0.0161878,74,0,66,-6,0,100,42,45,211,285
+pairL,both,confirmation,0.0136472,3,3,2,0.0,-0.0067432,0.0298492,0.0138562,fastlz,-0.0996938,sieve,0.1564965,0.0019298,-9,0,-95,-3,0,16,48,42,313,304
+pairL,exit,confirmation,0.122479,2,1,5,0.0263276,0.029867,0.1756938,0.1237397,rectpack,-0.2492337,fannkuch,0.7731682,0.068071,345,0,302,-36,0,363,56,59,376,721
+pairL,raw,confirmation,0.0798218,2,1,5,0.0321308,0.0097932,0.1180333,0.080485,fastlz,-0.1872508,fannkuch,0.5713966,0.044023,229,0,149,-26,0,273,57,60,489,718
+pairL,spreadL,confirmation,0.0089341,3,3,2,0.0,-0.0188765,0.0233947,0.0090642,rectpack,-0.0922313,sieve,0.2038251,0.0039489,14,0,-50,-7,0,30,48,51,283,297

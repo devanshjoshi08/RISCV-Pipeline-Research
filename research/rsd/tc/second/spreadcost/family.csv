@@ -1,0 +1,6 @@
+design,eligible_keys,eligible_pairs_per_key,keys_also_used_by_nonmatching,keys_exclusive_to_matching,keys_with_65534_nonmatching_words,keys_with_65536_nonmatching_words
+raw,2048,64,2048,0,2048,0
+threshold,2048,64,2048,0,0,2048
+literal,32768,4,32768,0,0,32768
+spread,65536,2,65536,0,2048,63488
+complete,131072,1,65536,65536,2048,63488

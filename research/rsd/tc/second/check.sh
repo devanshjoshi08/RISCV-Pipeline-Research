@@ -45,4 +45,41 @@ for k in results summary sites;do
     match "rotate/new9_$k.csv" rotate/score_variants.py new9 "$k"
 done
 for k in results summary;do match "rotate/old45_$k.csv" rotate/score_variants.py old45 "$k";done
+python3 -B mincheck/check.py
+python3 -B quantcost/report.py
+for group in old45 new9 data;do
+    for k in results summary;do match "quant/${group}_$k.csv" quant/analyze.py "$group" "$k";done
+done
+python3 -B finalapps/qa.py
+for k in results summary counts;do match "blind/$k.csv" blind/verify.py "$k";done
+for k in arms pairs influence sites;do match "independent/blind_$k.csv" independent/blind.py "$k";done
+python3 -B independent/blind_compare.py
+for group in old45 new9 confirmation;do
+    for k in results summary;do match "exits/${group}_$k.csv" exits/compare.py "$group" "$k";done
+done
+for group in old45 new9 confirmation;do
+    for k in results summary;do match "threshold/${group}_$k.csv" threshold/score_fixed.py "$group" "$k";done
+done
+python3 -B thresholdcost/verify.py
+match fastlz/results.csv fastlz/verify.py
+python3 -B reference/verify.py
+match independent/fixed.csv independent/fixed.py
+match independent/spread.csv independent/spread.py
+match tag/matrices.csv tag/solve.py
+for note in independent/TAG_BOUND.md review/SPREAD.md; do
+    awk '/^```python$/{inside=1;next} /^```$/{inside=0} inside' "$note" >"$t/snippet.py"
+    test -s "$t/snippet.py"
+    python3 -B "$t/snippet.py"
+done
+for group in old45 new9 confirmation;do
+    for k in results summary;do
+        match "spread/${group}_$k.csv" spread/score_keys.py "$group" "$k"
+        match "tag/${group}_$k.csv" tag/compare.py "$group" "$k"
+    done
+done
+python3 -B spreadcost/verify.py
+python3 -B tagcost/verify.py
+match census/summary.csv census/analyze.py
+match ledger.csv ledger.py
+match results.html inspect/create.py
 echo 'Second-core checks passed.'

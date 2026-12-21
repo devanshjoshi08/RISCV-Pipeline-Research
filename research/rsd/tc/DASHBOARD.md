@@ -1,10 +1,24 @@
 # Branch history research dashboard
 
-**Hold the IEEE Transactions on Computers submission.** The state bound survived. A controlled RSD experiment shows why branch accuracy and execution time can move in opposite directions. The design lacks a reliable speed advantage over dedicated loop predictors. No manuscript has been started.
+**Hold the IEEE Transactions on Computers submission.** The proof survived independent review. The proposed encoding has yet to show a reliable throughput improvement over a dedicated loop predictor. No manuscript has been started.
 
-[Explore all 45 programs](results.html) · [Decision](DECISION.md) · [Experiment ledger](LOG.md) · [Novelty](PRIOR.md) · [Independent review](referee/README.md) · [Reproduction](README.md)
+[Compare 62 programs on SoomRV](second/results.html) · [Experiment report](second/README.md) · [45 RSD programs](results.html) · [Decision](DECISION.md) · [Ledger](LOG.md) · [Reproduction](README.md)
 
-## What changed
+## Current decision
+
+| Test | Finding |
+|---|---|
+| [Independent confirmation](second/independent/BLIND.md) | On eight new programs, the literal readout with full loop override saved 0.01787% cycles vs its matched control. It used 0.09093% more than exit-only raw and 0.04828% more than native TAGE. |
+| [Simpler control](second/threshold/README.md) | On those eight a fixed mask with no measure of duration saved 0.01977% against full-loop raw. All later comparisons on this set are exploratory. |
+| [Exact correction](second/independent/TAG_BOUND.md) | Changing two tag bits suffices to separate 4,096 periodic templates at 32 capped ages at one fetch address. One bit is insufficient. The result concerns key generation. |
+| [Processor test](second/spread/README.md) | Both mathematically complete repairs cost more cycles than literal under full loop override in all three cohorts. |
+| [Training census](second/census/README.md) | Of 11,868 observed contexts across 62 programs, just four pairs still merged under literal at the same address. None had conflicting outcomes. |
+| [External predictor](second/reference/README.md) | Both readouts took slightly more cycles across 12 TAGE-SC-L trace windows with a different history stream. |
+| [Implementation](second/spreadcost/README.md) | Mapped Complete read logic takes 1,096.69 ps against 606.29 ps raw. Neither is a full processor period. |
+
+**Open work.** A new performance case requires an independent application population with measurable harmful collisions, plus routed, matched implementations. [Related work](second/review/SPREAD.md) already covers joint index and tag bijectivity. Priority for the narrow repair remains open. The experiments and failed hypotheses are archived. Avoid tuning a new selector on these exposed programs.
+
+## Earlier results on RSD
 
 A 30-bit word preserves the 29 newest inputs to the history updater and a capped measure of repetition through 157 under the [specified reset and recovery contract](theory/README.md). P12 covers period 12 and its divisors. Speculation, filtering and repair change the input stream. A claim of exact retired history would be incorrect.
 
@@ -31,4 +45,4 @@ Program-weighted geometric mean cycle change at fixed clock. Negative favors P12
 
 - **Failed approaches.** The [suppression rule](admission/FALLBACK.md) can miss every exit indefinitely. The fallback fixes this case but loses to ordinary three-way prediction on the final eight. [Rewiring](parity/paired.csv) also helped raw. [Reference TAGE-SC-L](cbp/README.md) regressed under stock settings.
 - **Timing.** P12 increases [predictor-slice cell area](physical/README.md) by 0.90% and nominal internal delay by 1.04%. Slow-corner setup and electrical failures remain. Docker disconnected before detailed routing finished. The [new service logic](admission/cost/README.md) has only local estimates.
-- **Status.** All planned simulation batches are archived. The strongest open direction is to replicate the controlled memory interaction on another out-of-order core with a different memory learner and longer applications. The evidence supports a bounded mechanism and counterexample. A general performance claim remains open.
+- **Transfer.** [SoomRV](second/README.md) provides a second out-of-order implementation. Its memory system lacks the specific RSD learner. A [four-request policy](second/memory/README.md) on RSD reduced average cycles but had zero median change in each configuration.

@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>Branch history · SoomRV evidence</title>
+<style>
+:root{color-scheme:light;--fg:#142f3d;--quiet:#49606c;--line:#ccd9da;--neg:#006657;--pos:#a53b22}
+*{box-sizing:border-box}
+body{background:#f5f7f5;color:var(--fg);font:15px/1.5 system-ui,-apple-system,sans-serif;margin:0}
+main{max-width:1130px;margin:auto;padding:34px 28px 56px}
+header{display:flex;gap:24px;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:15px}
+header strong,dt,label,th{font-size:12px;letter-spacing:.04em;font-weight:680}
+a{color:#075d69}
+small,p,.note{color:var(--quiet)} h1{font-size:clamp(28px,4vw,42px);font-weight:660;line-height:1.12;letter-spacing:-.04em;margin:24px 0 8px}h2{margin:0;font-size:21px;letter-spacing:-.02em}p{margin:3px 0;max-width:96ch}
+form{display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:12px;margin:22px 0 16px}
+select,button{font:500 15px system-ui;color:var(--fg);background:#fff;border:1px solid #a7babd;border-radius:5px;padding:10px}
+select{display:block;width:100%;margin-top:5px;min-width:0}label{min-width:0}
+button{cursor:pointer}button:hover{background:#e3f1eb}
+dl{padding:18px 0;border-block:1px solid var(--line);margin:19px 0;display:grid;gap:14px;grid-template-columns:1fr 1fr 1fr 1.4fr}
+dt{color:var(--quiet)}dd{margin:3px 0 0;font-size:clamp(19px,2.2vw,26px);font-weight:630;letter-spacing:-.03em;line-height:1.2}
+.subbar{margin-top:26px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px}
+table{width:100%;font-size:14px;border-spacing:0;white-space:nowrap}th,td{padding:8px;text-align:right;border-bottom:1px solid #e4ebea}th{letter-spacing:0;position:sticky;top:0;background:#e7eeee;z-index:2}
+td:first-child,th:first-child{text-align:left;padding-left:13px}td:last-child,th:last-child{padding-right:13px}
+tbody tr:hover{background:#f5f4df}tr:last-child td{border:0}td:first-child{font-weight:550}
+.scroller{border:1px solid var(--line);border-radius:5px;overflow:auto;max-height:610px;background:white;margin:12px 0}
+dd,table,.call{font-variant-numeric:tabular-nums}
+.scale{min-width:132px;width:22%;text-align:center}
+.rail{height:16px;position:relative;background:linear-gradient(to right,transparent calc(50% - .7px),#aebdbf calc(50% - .7px),#aebdbf calc(50% + .7px),transparent calc(50% + .7px))}
+.rail b{position:absolute;height:10px;top:3px;border-radius:2px}
+.pos{color:var(--pos)}.neg{color:var(--neg)}
+.call{border-left:3px solid #357f75;padding:0 0 0 12px;max-width:99ch;margin-top:13px}
+details{margin-top:24px;border-top:1px solid var(--line);padding-top:16px}summary{cursor:pointer;font-weight:600}details p{margin-top:9px}footer{margin-top:20px;display:flex;flex-wrap:wrap;gap:18px;font-size:14px}
+@media(max-width:740px){main{padding:20px 14px 40px}form{grid-template-columns:1fr;gap:7px}dl{grid-template-columns:1fr 1fr}header{gap:7px;font-size:12px}header strong{font-size:11px}th,td{padding:7px}table{font-size:13px}.scale{min-width:105px}dd{font-size:19px}.scroller{max-height:470px}button{padding:7px 10px}}
+</style>
+<main>
+<header><strong>SOOMRV &nbsp;/&nbsp; OUT-OF-ORDER RISC-V</strong><a href="../DASHBOARD.md">Research dashboard</a></header>
+<h1>Does the encoding save cycles?</h1>
+<p>Compare two direction predictors on the same inputs. Negative changes favor the candidate. Cycles assume a fixed clock. The timing studies cover selected blocks.</p>
+<form onsubmit="return false">
+<label>Program set<select id="set"></select></label>
+<label>Candidate<select id="a"></select></label>
+<label>Comparator<select id="b"></select></label>
+</form>
+<p id="scope"></p>
+<dl aria-live="polite">
+<div><dt>Mean cycle change</dt><dd id="mean"></dd></div>
+<div><dt>Faster / tied / slower</dt><dd id="wins"></dd></div>
+<div><dt>Median change</dt><dd id="median"></dd></div>
+<div><dt>Range after omitting one</dt><dd id="range"></dd></div>
+</dl>
+<p id="focus" class="call"></p>
+<div class="subbar"><h2>Program results</h2><button type="button" id="sort">Sort by name</button></div>
+<small>Each bar uses the same scale within this selection. “Without” gives the mean after omitting that row.</small>
+<div class="scroller" tabindex="0" aria-label="Program table, scroll for all columns">
+<table><thead><tr><th>Program</th><th>Change</th><th class="scale">Faster ← 0 → Slower</th><th>Candidate cycles</th><th>Base cycles</th><th>Δ errors</th><th>Without</th></tr></thead>
+<tbody id="rows"></tbody></table></div>
+<p class="note" id="foot"></p>
+<details><summary>How to read the comparisons</summary>
+<p>The headline is the geometric mean of per-program cycle ratios, minus one, expressed as a percentage. Each program has one vote. Error changes are totals of retired conditional direction errors. Each omission recomputes the mean with one program removed. This measures influence, without estimating a population confidence interval.</p>
+<p>Raw uses the ordinary history register. Long encodes repetition in the 64-bit register. Joint also projects a 32-bit view for the next table. Projection uses a raw register and caps repetition length at 63. Literal removes the partial-match marker from that projection. Quantized uses eight threshold tests. The fixed mask ignores repetition length after detection. Spread moves one distance bit. Complete also changes a tag bit. Two-tag keeps the literal row and changes two tag bits. Full loop overrides both body and exit predictions. Exit only overrides expected reversals. Both use a three-way, 96-entry speculative loop predictor.</p>
+<p>The full-size direction arrays contain 24,832 bits. Loop builds replace 4,096 base-table bits with 4,068 bits of loop state. Small base has the reduced table with overrides off. Cycle counts include startup. A shorter cycle count improves elapsed time only if the clock penalty stays below the break-even value and no pipeline stalls are added.</p>
+</details>
+<footer><a href="blind/README.md">Confirmation</a><a href="README.md">Study notes</a><a href="loop/README.md">Loop baseline</a><a href="parallel/README.md">Logic costs</a><a href="validation/README.md">Nine new programs</a><a href="minimal/README.md">Mathematical audit</a><a href="../results.html">Earlier RSD study</a></footer>
+</main>
+<script>
+'use strict';
+const db=/*PAYLOAD*/;
+const el=id=>document.getElementById(id);
+const set=el('set'),a=el('a'),b=el('b');
+const modes={raw:'Raw history',long:'Long encoding',joint:'Joint encoding',projection:'Projection',literal:'Literal',quantized:'Quantized',base:'Small base · raw',baseJ:'Small base · joint',exit:'Exit only · raw',exitJ:'Exit only · joint',literalE:'Exit only · literal',quantizedE:'Exit only · quantized',both:'Full loop · raw',bothJ:'Full loop · joint',literalL:'Full loop · literal',quantizedL:'Full loop · quantized',fixed:'Fixed mask',fixedE:'Exit only · fixed mask',fixedL:'Full loop · fixed mask',spread:'Spread',complete:'Complete',spreadE:'Exit only · spread',completeE:'Exit only · complete',spreadL:'Full loop · spread',completeL:'Full loop · complete',pairL:'Full loop · two-tag'};
+const sets={fresh:'Independent confirmation',nine:'First 9 new applications',earlier:'45 earlier programs',perm:'COBS · 4 permutations',redistribute:'COBS · 4 redistributions',text:'COBS · 4 text records',tag45:'Rotated tag · 45 programs',tag9:'Rotated tag · 9 programs'};
+const comments={fresh:'Selected after the readout change was frozen. The primary test is full loop with literal against full loop with raw. Exit-only readout changes, fixed masks and key repairs are exploratory.',nine:'These programs were unseen for joint history. Their outcomes informed the literal and quantized refinements.',earlier:'The original 45 programs were used in development. The new processor is a separate test of transfer.'};
+const opt=(s,k,v)=>s.add(new Option(v,k));
+for(const [k,v] of Object.entries(sets))if(k==='fresh'?db.fresh:true)opt(set,k,v);
+let byname=false;
+function choose(){
+ const k=set.value, variants=Object.values(db[k]||db.data)[0];
+ for(const s of [a,b]){
+  const val=s.value;s.length=0;
+  for(const [m,v] of Object.entries(modes))if(variants[m])opt(s,m,v);
+  s.value=(val && variants[val])?val:(s===b?'both':(k==='fresh'?'literalL':'bothJ'));
+ }
+ if(a.value===b.value)b.value=a.value==='both'?'raw':'both';
+ el('scope').textContent=comments[k]||(db[k]?'Exploratory wiring control. Only the longest bank rotates its address tag by one bit.':'Data-only sensitivity on one executable. Four alternative inputs are shown. The control is in the nine-program group.');
+ render();
+}
+const pct=v=>(v>0?'+':v<0?'−':'')+Math.abs(v).toFixed(Math.abs(v)>0&&Math.abs(v)<.001?5:3)+'%';
+const sign=v=>v<0?'neg':v>0?'pos':'';
+const pretty=n=>n.toLocaleString('en-US');
+function render(){
+ const k=set.value;
+ const items=Object.entries(db[k]||db.data).filter(([p])=>db[k]||p.startsWith('cobs_'+k)).map(([p,r])=>{
+   const x=r[a.value],y=r[b.value];
+   return {p,x:x[0],y:y[0],l:Math.log(x[0]/y[0]),d:100*(x[0]/y[0]-1),e:x[1]-y[1]};
+ });
+ const n=items.length, sum=items.reduce((s,r)=>s+r.l,0), avg=100*Math.expm1(sum/n);
+ for(const t of items)t.omit=100*Math.expm1((sum-t.l)/(n-1));
+ const sorted=items.map(t=>t.d).sort((x,y)=>x-y);
+ const median=(sorted[Math.floor((n-1)/2)]+sorted[Math.floor(n/2)])/2;
+ const faster=items.filter(t=>t.x<t.y).length,ties=items.filter(t=>t.x===t.y).length;
+ const delta=items.reduce((s,t)=>s+t.e,0);
+ for(const [id,v] of [['mean',avg],['median',median]]){el(id).textContent=pct(v);el(id).className=sign(v)}
+ el('wins').textContent=[faster,ties,n-faster-ties].join(' / ');
+ const omits=items.map(t=>t.omit);
+ el('range').textContent=pct(Math.min(...omits))+' to '+pct(Math.max(...omits));
+ const impact=items.reduce((r,t)=>Math.abs(t.omit-avg)>Math.abs(r.omit-avg)?t:r);
+ el('focus').textContent=a.value===b.value?'Identical settings. Select a different candidate or comparator.':
+   'Across '+n+' rows the candidate makes '+pretty(Math.abs(delta))+(delta<0?' fewer':delta>0?' more':' additional')+' direction errors. The most influential row is '+impact.p+'. Without it, the cycle change is '+pct(impact.omit)+'.';
+ el('foot').textContent=avg<0?'The mean cycle saving allows a clock period increase below '+pct(-avg/(1+avg/100))+' before elapsed time breaks even. This is a limit inferred from the runs.':'These cycles leave no margin for a slower clock.';
+ const scale=Math.max(...items.map(t=>Math.abs(t.d)),1e-9);
+ items.sort((x,y)=>byname?x.p.localeCompare(y.p):x.d-y.d||x.p.localeCompare(y.p));
+ el('sort').textContent=byname?'Sort by cycle change':'Sort by name';
+ el('rows').replaceChildren();
+ for(const t of items){
+   const tr=el('rows').insertRow();
+   for(const [i,v] of [t.p,pct(t.d),'',pretty(t.x),pretty(t.y),(t.e>0?'+':'')+pretty(t.e),pct(t.omit)].entries()){
+     const td=tr.insertCell();td.textContent=v;
+     if(i===1||i===5)td.className=sign(i===1?t.d:t.e);
+     if(i===2){td.className='scale';const rail=document.createElement('div');rail.className='rail';const bar=document.createElement('b');
+       const w=Math.abs(t.d)*49/scale;bar.style.cssText='width:'+w+'%;left:'+(t.d<0?50-w:50)+'%;background:var(--'+sign(t.d)+')';rail.appendChild(bar);td.appendChild(rail)}
+   }
+ }
+}
+set.onchange=choose;a.onchange=render;b.onchange=render;el('sort').onclick=()=>{byname=!byname;render()};choose();
+</script></html>

@@ -9,11 +9,11 @@ modes=[m+suffix for m in ['base','exit','both'] for suffix in ('','J')]
 pairs=[('base','raw'),('baseJ','joint'),('exit','raw'),('both','raw'),('exit','base'),('both','base'),
        ('both','exit'),('joint','both'),('joint','exit'),('baseJ','base'),('exitJ','exit'),('bothJ','both'),
        ('exitJ','joint'),('bothJ','joint'),('bothJ','exitJ')]
-def parse(text,m):
+def parse(text,m,projection=False):
     rule=['base','exit','both'].index(m.rstrip('J'))
     j=int(m.endswith('J'))
-    for h in [f'TRIP {rule}', f'TC_HISTORY W=64 K=56 P=12 enabled={j}', 'TC_LOCAL cap=63 enabled=0',
-              f'TC_SHORT W=32 K=24 P=12 enabled={j}']:
+    for h in [f'TRIP {rule}', f'TC_HISTORY W=64 K=56 P=12 enabled={j}', f'TC_LOCAL cap=63 enabled={int(projection)}',
+              f'TC_SHORT W=32 K=24 P=12 enabled={int(j or projection)}']:
         line,text=text.split(b'\n',1)
         assert line.decode()==h,(m,line,h)
     pre,post=text.split(b'TC_CHECK ')
@@ -78,7 +78,7 @@ def grid(source,mode_list,programs,data,extras,audit=None,rotation=None):
         data[p,m]=(obs,t,sites)
         yield dict(program=p,mode=m,corrected=good,introduced=bad,cover=sites[5860][2] if p=='cover' else '',
                    duff=sites[6164][2] if p=='duff' else '',gsm=sites[7348][2] if p=='gsm_dec' else '',
-                   **(dict(drops=drops,boundary=boundary,same_cycle=busy,flushed=flushed) if audit else dict(drops=drops) if source.stem=="guard" else {}))
+                   **(dict(drops=drops,boundary=boundary,same_cycle=busy,flushed=flushed) if audit else dict(drops=drops) if source.name=="guard.tar.xz" else {}))
 if __name__=='__main__':
     data=s.read(here.parent/'core','native',['native'])
     data.update(s.read(here.parent/'core','sim',s.p12))

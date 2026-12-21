@@ -36,3 +36,26 @@ The first stage comprises **818 RSD jobs**. Hardware replays, observers and synt
 | Trigger | [Four instrumented replays](admission/memory/trigger/README.md) identify the same conflicting store and load, including matched controls without that conflict. They reproduce the prior simulation outputs. |
 
 The two stages contain **1,686 checked RSD executions**, including replays, synthetic inputs, shadows and diagnostics. Counts are by job. The stale-build batch of 270 repeated controls is kept separately. The application sample is 45 programs. The [120 external predictor runs](cbp/README.md) are distinct from the RSD grid.
+
+## Second processor and key assignment
+
+The [transfer plan](second/PLAN.md) began at 73dfe70. All comparisons use the full eligible set within each cohort. [Job counts by archive](second/ledger.csv) include diagnostics. Build failures, monitor changes and excluded smoke checks are described with their studies.
+
+| Stage | Jobs | Evidence |
+|---|---:|---|
+| RSD memory confirmation | 196 | [180 interventions and 16 common-engine controls](second/memory/README.md). Zero median change in every setting. |
+| SoomRV anchors and transfer | 225 | [Compatibility edits, early failed runs and corrected accounting](second/core/README.md). Native and raw agree on all 45. |
+| Static projections | 180 | [All three alternatives lose](second/fold/README.md), including the exact projection. |
+| Dedicated loop predictor | 828 | [18 pilot runs](second/loop/README.md), 270 comparisons, 270 passive replays, 270 guarded runs. One native update drop in picojpeg with bothJ. Guard changes no cycle or error total. |
+| Nine additional applications | 99 | [All 11 configurations](second/validation/README.md). The tenth candidate failed the instruction limit before performance testing. |
+| COBS causality, inputs and tags | 410 | [16 packet masks](second/cobs/README.md), [52 data tests](second/perturb/README.md), [342 hash controls](second/rotate/README.md). The results depend on workload data and placement of tag bits. |
+| Raw-backed short readouts | 268 | [Four modes, 54 programs and 13 COBS images](second/quant/README.md). The input variants count as one application. |
+| Eight new applications | 120 | [Fifteen configurations](second/blind/README.md) with independent audit. Primary saves 0.01787% cycles over full-loop raw but loses to native and to exit-only. |
+| Stronger control and FastLZ | 132 | [124 exit-only runs](second/exits/README.md) and [eight targeted masks](second/fastlz/README.md). The main site never qualifies for a direct key change. |
+| CBP reference | 48 | [Four arms on 12 previously used windows](second/reference/README.md). Two regressions in mean cycles. These are separate from RTL. |
+| Duration-free control | 186 | [One fixed mask in three backends](second/threshold/README.md). On the final eight, it matches the sign of the small primary benefit. |
+| Exact key repairs | 372 | [Two repairs in three backends](second/spread/README.md). Overloaded logic retained with a separately checked one-gate resize. |
+| Training census | 62 | [Exact replays](second/census/README.md). All residual local literal collisions are confined to utf8 with no minority-count penalty. |
+| Row-preserving alternative | 62 | [Two tag XORs](second/tag/README.md). Same perfect key separation, different outcomes. |
+
+Cumulative totals are **1,882 checked RSD jobs**, **2,944 checked SoomRV jobs** and **168 external predictor jobs**. These totals are separate from the stale-build batch and from synthetic proof, unit and circuit checks. The experiment comprises 62 RV32 programs, with overlap across machines, plus the separate trace windows. The [decision](DECISION.md) and [dashboard](DASHBOARD.md) retain the submission hold.

@@ -2,7 +2,15 @@
 
 **Keep the encoding and evidence. Stop advancing this version as a faster processor.** The strongest defensible result is a precise boundary between what a fixed-width history can represent, what a folded predictor can distinguish and what the speculative core actually observes. A case for general performance remains unestablished. Writing is on hold.
 
-## What survived
+## Decision after the second out-of-order core
+
+**Keep the manuscript gate closed.** [The SoomRV study](second/README.md) now includes native TAGE, a guarded learned loop predictor, 17 additional RV32 applications, a preselected second round of confirmation and new fixed-width key repairs. The primary improvement is too small to tolerate a 0.018% clock-period increase. Ordinary exit-only prediction beats it on the last eight. A simpler fixed remap reproduces the sign of the small matched benefit.
+
+The [row-preserving design rule](second/independent/TAG_BOUND.md), [sequential key horizons](second/mincheck/README.md) and [indirect effects](second/fastlz/README.md) are reproducible. The closest [prior art](second/review/SPREAD.md) narrows any novelty claim. The [observed training stream](second/census/README.md) contains no reduction in within-address eligible static minority counts from either optimal repair over literal. This is direct evidence against using exact utilization as a performance proxy.
+
+A different paper could test when folded-history information is useful in a live speculative predictor. That would require a decision to prioritize characterization, proof and counterexamples over a demonstrated speedup. For the existing performance target, first screen genuinely independent long-running inputs for a measurable conflict cost at a competitive predictor. Keep the evaluation split independent of that screen. Do not keep choosing among equivalent masks on these programs. The current results warrant neither general novelty nor processor speed claims.
+
+## What survived on RSD
 
 1. A nonempty compatible family of periods can share a countdown in one 30-bit word. With 22 literal recent bits or exact raw recovery outside matching classes, the maximum common capped period length is 157. The updater retains 29 recent inputs, including after an exit. This is a property of the actual input stream and unlimited older zeros at reset. It is neither an actual trip counter nor a statement of recovery of every retired outcome. [The proof](theory/README.md) and [alternative reset](referee/finite.md) cover separate contracts.
 2. At the fixed long-bank fold, exact distinction of warmed same-phase one-flip episodes has a rank and exclusion criterion. At least five linear columns must change, or six if each input is wired into exactly one XOR. Both corrected constructions pass every covered case. The first attempted five-wire map failed at length 93. [Independent argument and cases](referee/readout.md).
@@ -24,7 +32,7 @@ The [updated dashboard](DASHBOARD.md) and [full comparison](admission/README.md)
 - Across the last eight programs the unmodified compact variant saves 3,322 direction errors but spends 14,424 additional cycles. Excluding the decoder leaves 24 more errors and 3,007 more cycles. Counting only kernel misses gives the same qualitative concentration.
 - In the [decoder intervention](admission/memory/README.md), a single memory-table write can reverse the sign of a 30-bit history comparison. The three-way learner's native cycle advantage shrinks from 7.39% to about 0.26% under common index policies. The comparison remains informative as an observation about the combined processor, but attributes too much to branch accuracy alone. The controls diagnose the difference retrospectively.
 
-## Recommendation
+## Earlier recommendation after RSD
 
 A theory and measurement direction could ask when correct-path prediction experiments reverse on a live speculative core. Its strongest artifacts are the exact state and downstream readout bounds, the passive-observer experiment, the real period-six witness and the controlled memory intervention. It would need a genuinely independent implementation or second out-of-order front end to test external validity. The [priority review](PRIOR.md) supports a narrow candidate distinction, not universal novelty.
 

@@ -1,6 +1,8 @@
 # Fixed-width history research archive
 
-Start at the [dashboard](DASHBOARD.md), the [interactive results](results.html), [experiment ledger](LOG.md) or [outside review](referee/README.md). This directory holds the research record. There is no journal manuscript here.
+Start at the [dashboard](DASHBOARD.md), the [SoomRV results](second/results.html), the [RSD results](results.html), [experiment ledger](LOG.md) or [outside review](referee/README.md). This directory holds the research record. There is no journal manuscript here.
+
+The [second-core report](second/README.md) links the 62-program study, [independent proof](second/independent/TAG_BOUND.md), [exact training census](second/census/README.md) and physical implementation checks. The parent check includes `bash second/check.sh` which also rebuilds the second viewer in scratch.
 
 ## Recheck without downloads
 
