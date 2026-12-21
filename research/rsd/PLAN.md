@@ -79,3 +79,19 @@ The [prior decision](DECISION.md) closes the interaction assessment only. The ne
 - [E18](e18/DESIGN.md) and [E19](e19/README.md) reconstruct the two component banks at lookup, attribute apparent chooser harm on identical versus differing execution streams and test cross-PC collision controls.
 - [E20](e20/README.md) rejected sparse tagless exception votes. [E21](e21/README.md) tests whether the checkpoint can represent longer histories at fixed width. [E22](e22/DESIGN.md) deploys the selected transition in the RSD speculative path. Include conventional loop and longer-history controls.
 - The eleven initial programs are development data. [Seven additional RISC-V workloads](extended/SELECTION.md) and [six CBP windows](external/SELECTION.md) are reserved for the first frozen mechanism. Once used, treat them as exploratory for subsequent designs. Further validation needs new programs or trace segments.
+
+## After E22
+
+The first phase representation regressed on BEEBS and is retired. [E23](e23/FREEZE.md) tests an age representation that recovers the most recent W−1 outcomes. Confirm transfer using every new workload, 20 independently selected ChampSim regions and the original CBP timing framework. Keep the nominal 4,096-bit table and the 30-bit checkpoint matched. Broader validation, logic delay, alternative layouts and prior art remain open. [E24](e24/DESIGN.md) implements the primary table in RTL to check the idealized software integration.
+
+## Validation after the E23 freeze
+
+1. Verify placement and compiler sensitivity. Repeat all fixed development binaries at the three pre-existing offsets and every available longer BEEBS case. Keep all eight transfer programs, even when a compiler optimizes away a tested loop.
+2. Implement a conventional speculative loop count and check whether the encoded history still helps. Repeat with earlier count restore and suppression after a taken unconditional in lane zero. Freeze the direct fixed count, backward-branch count and run-length controls in [E27](e27/DESIGN.md).
+3. Evaluate all available distinct final regions and larger predictor budgets in [E28](e28/DESIGN.md), and two disjoint windows of each [CBP trace](cbp-later/SELECTION.md). No tuning based on these windows.
+4. Re-evaluate the branch and memory learning confound by crossing the E27 designs with rotating clears in [E29](e29/DESIGN.md). Keep all unadjusted outcomes alongside diagnostics. Recheck core equivalence with the guarded lane stream and hardware table.
+5. Separate the representation result, functional verification and fixed-clock speedup from circuit and generality claims. Preserve [prior decisions](DECISION.md). Write no journal manuscript during discovery.
+
+## Outcome and next tests
+
+Completed [E30](e30/README.md) with the same corrected lane gate on GEHL. The [evidence and decision](DISCOVERY.md) support a compact history representation under explicit state and recovery constraints. All experiments E18–E30 are closed. Additional work for a broader performance or journal claim would require modeling real frontend timing on another implementation and validation on longer RISC-V application regions. Keep the frozen 30/31 comparisons and report matched iteration and speculative loop controls at the same time. A performance gain that disappears under realistic clock and workload assumptions cannot justify a broad deployment claim.

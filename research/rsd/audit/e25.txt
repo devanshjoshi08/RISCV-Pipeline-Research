@@ -1,0 +1,24 @@
+loopsDev verified runs 72 controls E23 archive
+cl 30 programs with live vs serviced differences 16 sum 19330 restores 1128563
+cl 31 programs with live vs serviced differences 16 sum 19364 restores 1126436
+xl 30 programs with live vs serviced differences 15 sum 19314 restores 1124539
+xl 31 programs with live vs serviced differences 15 sum 19280 restores 1121897
+cl31 cl30 cycles -0.3867% 9 9 0 leave-one-out [-0.4094%,-0.2061%] miss delta -899 memory changed 3 worst depthconv +0.0000%
+xl31 xl30 cycles -0.3810% 8 9 1 leave-one-out [-0.4040%,-0.1954%] miss delta -931 memory changed 2 worst tarfind +0.0109%
+ct31 ct30 cycles -0.5806% 8 8 2 leave-one-out [-0.6206%,-0.4728%] miss delta -1250 memory changed 3 worst slre +0.1023%
+ct31 cl30 cycles +1.0090% 11 1 6 leave-one-out [-1.9653%,+2.5814%] miss delta -5884 memory changed 6 worst matmult-int +67.8908%
+ct31 xl30 cycles +1.0399% 10 1 7 leave-one-out [-1.9335%,+2.6147%] miss delta -5797 memory changed 5 worst matmult-int +67.8908%
+ct31 cl31 cycles +1.4012% 7 2 9 leave-one-out [-1.5626%,+3.0032%] miss delta -4985 memory changed 5 worst matmult-int +67.9005%
+ct31 xl31 cycles +1.4263% 6 2 10 leave-one-out [-1.5367%,+3.0302%] miss delta -4866 memory changed 4 worst matmult-int +67.9005%
+loopsNew verified runs 48 controls all 16 ct repeats matched E23
+cl 30 programs with live vs serviced differences 7 sum 4163 restores 78968
+cl 31 programs with live vs serviced differences 7 sum 4271 restores 79436
+xl 30 programs with live vs serviced differences 7 sum 4152 restores 80323
+xl 31 programs with live vs serviced differences 7 sum 4309 restores 78971
+cl31 cl30 cycles +0.0154% 3 2 3 leave-one-out [-0.2074%,+0.1757%] miss delta 177 memory changed 2 worst stringsearch1 +1.5897%
+xl31 xl30 cycles -0.2197% 4 2 2 leave-one-out [-0.3264%,-0.0934%] miss delta -552 memory changed 2 worst stringsearch1 +0.5305%
+ct31 ct30 cycles -2.0306% 5 2 1 leave-one-out [-2.3420%,-1.2456%] miss delta -2925 memory changed 2 worst bubblesort +0.1777%
+ct31 cl30 cycles +0.4754% 3 0 5 leave-one-out [+0.0627%,+0.6803%] miss delta 844 memory changed 4 worst stringsearch1 +3.4119%
+ct31 xl30 cycles +0.2501% 3 1 4 leave-one-out [-0.0338%,+0.4224%] miss delta 428 memory changed 2 worst stringsearch1 +2.2603%
+ct31 cl31 cycles +0.4598% 1 0 7 leave-one-out [+0.2707%,+0.5682%] miss delta 667 memory changed 4 worst stringsearch1 +1.7937%
+ct31 xl31 cycles +0.4708% 1 1 6 leave-one-out [+0.2935%,+0.5441%] miss delta 980 memory changed 3 worst stringsearch1 +1.7207%

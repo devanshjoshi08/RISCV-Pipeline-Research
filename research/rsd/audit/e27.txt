@@ -1,0 +1,38 @@
+guardDev verified runs 126
+programs with suppressed slots ['depthconv', 'matmult-int', 'picojpeg', 'sglib-combined', 'slre', 'strstr']
+ct30 suppressed 6174 changed against prior controls 5 peak 4
+ct31 suppressed 6184 changed against prior controls 5 peak 4
+ct35 suppressed 6194 changed against prior controls n/a peak 4
+ct36 suppressed 6159 changed against prior controls n/a peak 4
+ct37 suppressed 6167 changed against prior controls n/a peak 6
+cl30 suppressed 5614 changed against prior controls 6 peak 4
+cl31 suppressed 6104 changed against prior controls 6 peak 4
+ct31 ct30 cycles -0.5702% 7 8 3 leave-one-out [-0.6215%,-0.4619%] miss delta -1273 memory changed 4 worst sglib-combined +0.3057%
+ct31 ct35 cycles +2.6145% 5 2 11 leave-one-out [-0.2959%,+3.0680%] miss delta -1332 memory changed 7 worst matmult-int +67.3542%
+ct31 ct36 cycles +2.9205% 5 0 13 leave-one-out [+0.0189%,+3.2650%] miss delta -119 memory changed 7 worst matmult-int +67.3570%
+ct31 ct37 cycles -3.0376% 13 0 5 leave-one-out [-6.0874%,-0.9452%] miss delta -14366 memory changed 7 worst matmult-int +66.9365%
+ct31 cl30 cycles +2.8053% 8 1 9 leave-one-out [-0.1176%,+3.2968%] miss delta -306 memory changed 6 worst matmult-int +67.8653%
+ct31 cl31 cycles +3.0064% 6 2 10 leave-one-out [+0.0891%,+3.5108%] miss delta 200 memory changed 4 worst matmult-int +67.8750%
+cl31 cl30 cycles -0.1953% 6 9 3 leave-one-out [-0.2679%,-0.0031%] miss delta -506 memory changed 3 worst huffbench +1.0467%
+ct35 ct30 cycles -3.1036% 12 1 5 leave-one-out [-3.5624%,-0.3110%] miss delta 59 memory changed 7 worst dijkstra +5.0381%
+ct36 ct30 cycles -3.3917% 13 0 5 leave-one-out [-3.7463%,-0.6247%] miss delta -1154 memory changed 8 worst ud +2.8410%
+ct37 ct30 cycles +2.5447% 7 0 11 leave-one-out [+0.3448%,+5.8367%] miss delta 13093 memory changed 6 worst strstr +48.2591%
+guardNew verified runs 56
+programs with suppressed slots []
+ct30 suppressed 0 changed against prior controls 0 peak 3
+ct31 suppressed 0 changed against prior controls 0 peak 3
+ct35 suppressed 0 changed against prior controls n/a peak 2
+ct36 suppressed 0 changed against prior controls n/a peak 2
+ct37 suppressed 0 changed against prior controls n/a peak 2
+cl30 suppressed 0 changed against prior controls 4 peak 2
+cl31 suppressed 0 changed against prior controls 2 peak 2
+ct31 ct30 cycles -2.0306% 5 2 1 leave-one-out [-2.3420%,-1.2456%] miss delta -2925 memory changed 2 worst bubblesort +0.1777%
+ct31 ct35 cycles -0.3277% 2 2 4 leave-one-out [-0.4513%,+0.1889%] miss delta -550 memory changed 2 worst stringsearch1 +0.5423%
+ct31 ct36 cycles -0.6792% 3 2 3 leave-one-out [-0.9396%,-0.2127%] miss delta -625 memory changed 2 worst ctl-stack +1.1629%
+ct31 ct37 cycles -3.7416% 7 0 1 leave-one-out [-4.2727%,-1.8147%] miss delta -5651 memory changed 4 worst duff +0.0594%
+ct31 cl30 cycles +0.3573% 4 0 4 leave-one-out [-0.0716%,+0.5809%] miss delta 621 memory changed 3 worst stringsearch1 +3.4119%
+ct31 cl31 cycles +0.4601% 1 0 7 leave-one-out [+0.2690%,+0.5684%] miss delta 665 memory changed 4 worst stringsearch1 +1.8078%
+cl31 cl30 cycles -0.1022% 5 2 1 leave-one-out [-0.3397%,+0.0765%] miss delta -44 memory changed 2 worst stringsearch1 +1.5756%
+ct35 ct30 cycles -1.7085% 7 0 1 leave-one-out [-2.5015%,-0.8744%] miss delta -2375 memory changed 3 worst recursion +4.0260%
+ct36 ct30 cycles -1.3606% 5 0 3 leave-one-out [-2.1090%,-0.4734%] miss delta -2300 memory changed 3 worst recursion +4.0410%
+ct37 ct30 cycles +1.7775% 3 0 5 leave-one-out [-0.5118%,+3.1425%] miss delta 2726 memory changed 5 worst recursion +19.3477%

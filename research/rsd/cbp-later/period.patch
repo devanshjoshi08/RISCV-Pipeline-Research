@@ -1,0 +1,13 @@
+--- a/clocked.hpp
++++ b/clocked.hpp
+@@ -32,8 +32,8 @@
+         const char *arg=std::getenv("E23_POLICY");
+         assert(arg);
+         mode=std::stoul(arg);
+-        assert(mode==0 || mode==1 || mode==3);
+-        rule=Phase(30,22,2,mode);
++        assert(mode==0 || mode==1 || mode==3 || mode==4);
++        rule=mode==4 ? Phase(30,22,1,1) : Phase(30,22,2,mode);
+         records.open("predictions.bin",std::ios::binary);
+         assert(records);
+     }

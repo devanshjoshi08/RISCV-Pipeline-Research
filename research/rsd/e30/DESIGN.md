@@ -1,0 +1,3 @@
+# E30 · Guarded GEHL cross-check
+
+Retain the same conditional admission, recovery, service ordering and corrected lane gate as E27. Use the fixed E23 wide GEHL implementation with four 256-entry signed four-bit tables, threshold four, lengths 0, 2, 8, 30. Use all 26 RV32 binaries at the default memory policy. Match raw 30, phase 31, fixed run 35 and backward count 36. Compare the new code with the same raw GEHL, then with 35 and 36, and with compact TAGE under raw and phase history. Report observed cycles and sensitivity excluding matmult-int. GEHL uses the prediction model in the core, with no independent GEHL synthesis or critical-path comparison. These runs extend E23 and are not a separate holdout.

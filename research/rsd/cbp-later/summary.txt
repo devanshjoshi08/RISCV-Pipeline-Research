@@ -1,0 +1,39 @@
+| Group | Raw 30 | Phase | No age | Period one |
+|---|---:|---:|---:|---:|
+| int | 944,472 / 15,386 | 941,379 / 15,363 | 945,319 / 15,427 | 945,586 / 15,468 |
+| fp | 445,605 / 6,845 | 445,163 / 6,745 | 446,484 / 6,861 | 445,631 / 6,789 |
+| media | 568,100 / 9,384 | 570,942 / 9,440 | 568,816 / 9,404 | 571,577 / 9,560 |
+| compress | 886,977 / 9,171 | 876,402 / 9,149 | 876,713 / 9,118 | 876,402 / 9,149 |
+| infra | 551,025 / 7,936 | 548,835 / 7,865 | 548,027 / 7,851 | 550,476 / 7,923 |
+| web | 1,131,842 / 20,606 | 1,130,495 / 21,032 | 1,133,441 / 20,666 | 1,136,415 / 20,848 |
+
+Total conditional branches per policy 1763490
+Measured conditional branches per policy 1473354
+Mode 30 totals 4,528,021 cycles and 69,328 errors (5.777333 MPKI)
+Mode 31 totals 4,513,216 cycles and 69,594 errors (5.799500 MPKI)
+Mode 32 totals 4,518,800 cycles and 69,327 errors (5.777250 MPKI)
+Mode 33 totals 4,526,087 cycles and 69,737 errors (5.811417 MPKI)
+31 vs 30 cycles -0.27379% W/T/L 5/0/1 leave-one-out -0.42788% to -0.08907% net misses +266 miss W/T/L 4/0/2
+  109,304 differing histories, net errors at different histories -354, at equal histories +620
+31 vs 32 cycles -0.08152% W/T/L 4/0/2 leave-one-out -0.17233% to -0.01433% net misses +267 miss W/T/L 2/0/4
+  91,279 differing histories, net errors at different histories -384, at equal histories +651
+31 vs 33 cycles -0.24686% W/T/L 5/1/0 leave-one-out -0.29616% to -0.19195% net misses -143 miss W/T/L 4/1/1
+  96,047 differing histories, net errors at different histories -304, at equal histories +161
+32 vs 30 cycles -0.19243% W/T/L 2/0/4 leave-one-out -0.27018% to +0.00165% net misses -1 miss W/T/L 2/0/4
+33 vs 30 cycles -0.02699% W/T/L 2/0/4 leave-one-out -0.15431% to +0.20770% net misses +409 miss W/T/L 3/0/3
+Including all warm-up instructions
+31 vs 30 full_cycles -0.26334% W/T/L 5/0/1 leave-one-out -0.39174% to -0.11840% net misses +196 miss W/T/L 4/0/2
+31 vs 32 full_cycles -0.09131% W/T/L 4/0/2 leave-one-out -0.16784% to -0.00275% net misses +228 miss W/T/L 2/0/4
+31 vs 33 full_cycles -0.20888% W/T/L 5/1/0 leave-one-out -0.25060% to -0.11897% net misses -109 miss W/T/L 4/1/1
+Earlier and later window changes versus raw 30
+int +0.18883% cycles -57 errors / -0.32748% cycles -23 errors
+fp +0.09621% cycles -10 errors / -0.09919% cycles -100 errors
+media -0.01657% cycles -49 errors / +0.50026% cycles +56 errors
+compress +0.17867% cycles +99 errors / -1.19225% cycles -22 errors
+infra +0.10881% cycles -34 errors / -0.39744% cycles -71 errors
+web -1.18598% cycles -280 errors / -0.11901% cycles +426 errors
+pending 1 12
+peak 36 508
+min_delay 11 11
+max_delay 451 20177
+tail_cycles 15 236

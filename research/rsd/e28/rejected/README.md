@@ -1,0 +1,1 @@
+Unusable first pass. The 256-row generator retained a 32-bit shift by 32 in the longest-bank fold. Clang warned on both instantiations. These initial two outputs have undefined behavior and are excluded. The repaired generator widens before shifting, treats warnings as errors in run.sh, and reruns the whole grid.

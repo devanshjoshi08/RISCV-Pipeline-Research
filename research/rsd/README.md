@@ -1,8 +1,12 @@
 # RSD branch prediction experiments
 
-[Dashboard](DASHBOARD.md) · [Decision](DECISION.md) · [Research plan](PLAN.md) · [Earlier results](RESULTS.md) · [Literature](literature/literature.md) · [Workloads](workloads/README.md)
+[Dashboard](DASHBOARD.md) · [E18–E30 decision](DISCOVERY.md) · [Earlier decision](DECISION.md) · [Research plan](PLAN.md) · [Earlier results](RESULTS.md) · [Literature](literature/literature.md) · [Workloads](workloads/README.md)
 
 This worktree is isolated on research/ooo-branch-memory. All new work is under research/rsd. The [archived pilot](preliminary/README.md) remains byte-preserved. No FPGA toolchain is needed.
+
+## Fixed-width history study
+
+The [new research record](DISCOVERY.md) covers E18–E30. [Reproduction and logs](discovery/README.md), [proof](proof/README.md), [SystemVerilog](synthesis/phase.svh), [RSD table](e24/Table.sv), [per-program results](discovery/programs.csv) and [independent check](audit/e30.md) are available. Prefer the corrected E27–E30 comparison when discussing processor performance. The previous branch and memory investigation remains intact.
 
 ## Quick checks
 
@@ -12,7 +16,7 @@ Run from this directory with Python 3.11 or later and checks enabled.
 bash check.sh
 ```
 
-This checks file digests, regenerates the E1 to E17 analyses, and [reads the raw archive](audit/check_archive.py) without extracting it. The check verifies successful exits and register dump structure for 2,085 run directories. For 1,396 E12 to E17 runs it also checks the stored input digests, total cycles and retired instruction counts against the archived tables or trace extracts. The check runs offline with the Python standard library including lzma.
+This verifies both digest lists and the [discovery analyses](discovery/check.sh), regenerates the E1 to E17 analyses, and [reads the raw archive](audit/check_archive.py) without extracting it. The check verifies successful exits and register dump structure for 2,085 run directories. For 1,396 E12 to E17 runs it also checks the stored input digests, total cycles and retired instruction counts against the archived tables or trace extracts. The check runs offline with the Python standard library including lzma.
 
 See the [decision record](DECISION.md), [memory training precedents](literature/priority.md) and [branch predictor precedents](literature/branch-alternatives.md) for the interpretation and open questions.
 

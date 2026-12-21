@@ -40,3 +40,14 @@ python3 -B e17/analyze.py | cmp - e17/analysis.txt
 echo 'E17 component comparisons match.'
 python3 -B audit/check_archive.py | cmp - audit/verified-output.txt
 echo "Raw output archive matches."
+python3 -B - <<'PY'
+from pathlib import Path
+from hashlib import sha256
+rows=Path('discovery/SHA256SUMS').read_text().splitlines()
+for line in rows:
+    digest,name=line.split('  ',1)
+    if sha256(Path(name).read_bytes()).hexdigest()!=digest:
+        raise SystemExit('Changed research record '+name)
+print(len(rows),'additional research records match')
+PY
+bash discovery/check.sh

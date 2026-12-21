@@ -1,17 +1,19 @@
 # RSD branch prediction dashboard
 
-**20 December 2026 · Decision for IEEE Transactions on Computers · Manuscript on hold**
+**20 December 2026 · Bounded contribution validated · IEEE Transactions on Computers manuscript on hold**
 
-**Keep the single-branch experiment as a regression test. Stop developing the redirect filter as the lead contribution.** The strongest remaining question is when a chooser selects the wrong source of branch history and whether interference between branches explains it.
+A 30-bit history can distinguish up to 157 repeating directions and still recover the latest 29 outcomes. The [formal proof](proof/README.md) and [capacity bound](audit/e28.md) establish that 157 is the maximum under the stated recovery conditions. The [prior-art review](literature/e23-priority.md) narrows the claim to this encoding and update rule.
 
-| Status | Evidence |
-|---|---|
-| Reproduced | [One corrected direction](e15/README.md) delayed learning by five or six calls on repeated sort. Restoring the wait bit brought execution back within 0.08% of baseline. |
-| Weak generality | [432 memory-policy tests](e13/README.md) found one small filter win in 24 new comparisons. Across 11 programs, 38 of 528 related contrasts reversed a ranking. None cleared 1% on both sides. |
-| Prior art | [XiangShan, gem5 and PHAST](literature/priority.md) already address suppression or timing of memory-predictor training. Priority for the specific ranking experiment remains open. |
-| Stronger lead | [Matched training](e12/README.md) and [forced component tests](e17/README.md) exposed a chooser slowdown on ud and benefits on slre. Switching whole predictors has little room to help. |
-| Completed | [Clean R0 to E11 replay](logs/replay-full.log) and 1,396 further simulations. [Archive check](audit/verified-output.txt) covers all 2,085 records. No experiments running. |
-| Next | Measure which individual branches lose accuracy when sharing counters. Separate address collisions from delayed updates. |
-| Unresolved | Per-branch cause, unseen inputs, realistic timing and second-core validation. No novel deployable predictor established. |
+| Matched comparison in out-of-order RSD | Cycles, geometric mean | Wins / ties / losses | Direction misses |
+|---|---:|---:|---:|
+| Compact TAGE, 26 programs | **−1.022%** | 12 / 10 / 4 | −4,198 |
+| Same with rotating memory clears | −1.003% | 12 / 9 / 5 | −3,812 |
+| GEHL, 26 programs | **−0.771%** | 15 / 6 / 5 | −2,976 |
 
-[Decision and next test](DECISION.md) · [Plan](PLAN.md) · [Experimental record](RESULTS.md) · [How to reproduce](README.md)
+Each row compares encoded versus raw history with 4,096 predictor bits, equal 30-bit checkpoints and fixed clock. All three gains survive removing any one program. [Independent audit](audit/e30.md) · [Hardware verification](e29/README.md) · [Per-program numbers](discovery/programs.csv)
+
+* **Limits.** A dedicated speculative loop predictor beat the standalone design. Simpler counters beat the GEHL variant. Five sites account for 89% of the transfer error reduction. Later x86 regions regress at the smallest budget. [Full decision](DISCOVERY.md)
+* **Abandoned.** [Redirect filter](PRIOR_DASHBOARD.md), [chooser explanation](e19/README.md), [sparse correction](e20/README.md) and [ten-bit counter](audit/e22.md).
+* **Status.** No jobs pending. [Mapped logic](synthesis/FULL.md) adds an estimated 0.96% area. Integrated timing and longer independent RISC-V runs remain the next tests before broadening the claim.
+
+[Plan](PLAN.md) · [Reproduction and logs](discovery/README.md) · [Checks](check.sh)

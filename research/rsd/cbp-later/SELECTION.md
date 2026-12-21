@@ -1,0 +1,7 @@
+# Later windows, fixed before extraction
+
+On 20 December 2026 select exactly architectural instructions 2,400,001 through 4,800,000 inclusive from each of the six original CBP 2025 members. Restart the simulator and predictor on these complete instruction records. Allow 400,000 instructions to warm up, then measure the next 2,000,000 through EOF with the same final completion convention as the first test. There is no overlap with the previous windows. These are later parts of the same applications, so the comparison is a sensitivity check and carries no independent-program claim.
+
+Use the [frozen E23](../e23/FREEZE.md) 4,096-bit CompactTage with history width 30, identical low-32-bit byte PC, conditional-only histories and CBP execution callbacks throughout. Include raw 30, phase with suffix length 22 and period two, period two with age disabled, and the period-one saturating control. The comparisons follow the first timing test with paired geometric-mean cycle changes and summed direction errors. Include all gains, losses and ties and report leave-one-out sensitivity. No tuning against these later windows.
+
+Use the cached 24 MiB XZ prefix for each group. If it is short, fetch only the following range to reach at most 48,000,000 total compressed bytes per group. Record any incomplete extraction or simulation failures. No member or case substitutions and no shortening windows after viewing results.

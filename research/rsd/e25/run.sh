@@ -1,0 +1,13 @@
+#!/usr/bin/env bash
+set -euo pipefail
+here=$(cd "$(dirname "$0")" && pwd)
+w=$1
+old=$2
+extra=$3
+extended=$4
+unseen=$5
+run_grid() {
+  python3 -B "$here/../e22/run.py" "$w/e25a" "$w/$1" "$old" "$extra" "$2" --cohort "$3" --grid "$4" --jobs "${JOBS:-4}" | tee "$w/$1.log"
+}
+run_grid loopsDev "$extended" all cl30,cl31,xl30,xl31
+run_grid loopsNew "$unseen" extra cl30,cl31,xl30,xl31,ct30,ct31

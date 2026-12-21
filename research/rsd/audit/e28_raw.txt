@@ -1,0 +1,77 @@
+Cap 157 required outputs 1073741824
+Cap 158 required outputs 1073741828
+All 1024 short/long outputs witnessed, proof source hashes match.
+Checked 1920 input rows and 552 small-table anchors.
+All 144 aggregate contrasts and best-case deletions verified.
+Each line gives phase minus raw, wins/ties/losses, mean and median MPKI, leave-one-out MPKI, then phase minus no-age, fixed, packed, raw plus loop and phase plus loop minus raw plus loop.
+RV26 4096 0 -4148 14/12/0 -0.45113 -0.01052 [-0.46917,-0.33026] -4175 -400 -26051 +5688 -239
+RV26 4096 16 -4199 15/11/0 -0.45817 -0.01052 [-0.47649,-0.33707] -4335 -510 -26101 +5558 -297
+RV26 8128 0 -4356 15/11/0 -0.48225 -0.06343 [-0.50154,-0.36323] -4461 -820 -23943 +5106 -735
+RV26 8128 16 -4418 15/11/0 -0.49286 -0.06843 [-0.51258,-0.37376] -4511 -860 -23782 +5082 -778
+RV26 16192 0 -4150 14/11/1 -0.44438 -0.00705 [-0.46392,-0.32324] -4283 -1543 -23831 +5297 -434
+RV26 16192 16 -4173 14/11/1 -0.44520 -0.00705 [-0.46870,-0.32358] -4316 -1580 -23718 +5312 -428
+RV8 4096 0 -2988 6/2/0 -0.92589 -0.35399 [-1.05815,-0.56202] -2968 -659 -5860 +1044 +213
+RV8 4096 16 -2997 6/2/0 -0.92920 -0.35458 [-1.06195,-0.56399] -3005 -721 -5856 +975 +231
+RV8 8128 0 -2827 6/2/0 -0.89060 -0.22169 [-1.01783,-0.52388] -2954 -688 -5838 +1037 -39
+RV8 8128 16 -2840 6/2/0 -0.89522 -0.22749 [-1.02311,-0.52734] -2958 -687 -5772 +1038 -53
+RV8 16192 0 -2881 6/2/0 -0.90283 -0.26295 [-1.03180,-0.53567] -2886 -892 -6018 +1038 +82
+RV8 16192 16 -2911 6/2/0 -0.91062 -0.28143 [-1.04071,-0.54275] -2924 -922 -5948 +1037 +88
+first20 4096 0 -2703 5/11/4 -0.05406 +0.00000 [-0.06383,-0.02181] -1672 +1270 -18666 -9051 -901
+first20 4096 16 -2658 5/11/4 -0.05316 +0.00000 [-0.06263,-0.02139] -1608 +1356 -18278 -9514 -904
+first20 8128 0 -2900 5/10/5 -0.05800 +0.00000 [-0.06638,-0.02080] -1206 -1341 -24512 +100 -1286
+first20 8128 16 -2983 6/10/4 -0.05966 +0.00000 [-0.06884,-0.02137] -1313 -1297 -24514 +50 -1241
+first20 16192 0 -2671 8/11/1 -0.05342 +0.00000 [-0.05657,-0.01737] -795 -1250 -30843 +1623 -199
+first20 16192 16 -2819 9/11/0 -0.05638 +0.00000 [-0.05935,-0.01945] -856 -1322 -30914 +1515 -289
+paired18 4096 0 -1365 4/11/3 -0.03033 +0.00000 [-0.03280,-0.01981] -1661 +1267 -19319 -6299 -393
+paired18 4096 16 -1333 4/11/3 -0.02962 +0.00000 [-0.03233,-0.01906] -1625 +1395 -18929 -6688 -419
+paired18 8128 0 -1002 4/10/4 -0.02227 +0.00000 [-0.02953,-0.01127] -1127 -740 -24475 -133 -498
+paired18 8128 16 -1009 4/10/4 -0.02242 +0.00000 [-0.03049,-0.01144] -1152 -691 -24473 -147 -446
+paired18 16192 0 -841 7/11/0 -0.01869 +0.00000 [-0.01979,-0.00748] -832 -1622 -30115 +689 +71
+paired18 16192 16 -906 7/11/0 -0.02013 +0.00000 [-0.02132,-0.00901] -851 -1657 -30119 +640 +0
+later18 4096 0 +781 3/9/6 +0.01736 +0.00000 [-0.00120,+0.02899] -507 -1862 -19523 -9409 +169
+later18 4096 16 +753 3/8/7 +0.01673 +0.00000 [-0.00221,+0.02800] -668 -1884 -19453 -9942 +185
+later18 8128 0 -580 7/8/3 -0.01289 +0.00000 [-0.02125,-0.00362] -513 -1306 -26775 +451 -41
+later18 8128 16 -540 7/8/3 -0.01200 +0.00000 [-0.02082,-0.00256] -466 -1255 -26855 +433 -86
+later18 16192 0 -647 7/8/3 -0.01438 +0.00000 [-0.01920,-0.00489] -820 -2446 -38446 +1899 -326
+later18 16192 16 -686 7/8/3 -0.01524 +0.00000 [-0.02075,-0.00572] -861 -2494 -38370 +1835 -351
+Paired earliest and latest at 4096 delay 0
+600.perlbench_s 29 0 vs no age 0 vs fixed 35
+602.gcc_s 0 85 vs no age 206 vs fixed -104
+603.bwaves_s 0 832 vs no age 338 vs fixed -1333
+605.mcf_s 6 0 vs no age 0 vs fixed -46
+607.cactuBSSN_s 0 0 vs no age 0 vs fixed 0
+619.lbm_s 18 9 vs no age 9 vs fixed 295
+620.omnetpp_s 0 0 vs no age 0 vs fixed -268
+621.wrf_s 0 -15 vs no age -52 vs fixed 105
+623.xalancbmk_s -204 -270 vs no age 5 vs fixed -907
+625.x264_s 0 7 vs no age 7 vs fixed 64
+627.cam4_s -496 -451 vs no age -277 vs fixed -44
+638.imagick_s 0 0 vs no age 0 vs fixed 0
+641.leela_s -195 520 vs no age -807 vs fixed -240
+644.nab_s 0 0 vs no age 0 vs fixed -4
+648.exchange2_s 0 0 vs no age 0 vs fixed 617
+649.fotonik3d_s 0 0 vs no age 0 vs fixed 0
+654.roms_s 0 0 vs no age 0 vs fixed 0
+657.xz_s -523 64 vs no age 64 vs fixed -32
+Paired earliest and latest at 4096 delay 16
+600.perlbench_s 41 2 vs no age 5 vs fixed 36
+602.gcc_s 0 85 vs no age 223 vs fixed -128
+603.bwaves_s 0 847 vs no age 318 vs fixed -1265
+605.mcf_s 5 0 vs no age 0 vs fixed -46
+607.cactuBSSN_s 0 0 vs no age 0 vs fixed 0
+619.lbm_s 18 9 vs no age 9 vs fixed 295
+620.omnetpp_s 0 0 vs no age 0 vs fixed -271
+621.wrf_s 0 -18 vs no age -55 vs fixed 101
+623.xalancbmk_s -241 -271 vs no age 11 vs fixed -938
+625.x264_s 0 1 vs no age 1 vs fixed 62
+627.cam4_s -500 -437 vs no age -275 vs fixed -36
+638.imagick_s 0 0 vs no age 0 vs fixed 0
+641.leela_s -133 472 vs no age -968 vs fixed -260
+644.nab_s 0 0 vs no age 0 vs fixed -5
+648.exchange2_s 0 0 vs no age 0 vs fixed 602
+649.fotonik3d_s 0 0 vs no age 0 vs fixed 0
+654.roms_s 0 0 vs no age 0 vs fixed 0
+657.xz_s -523 63 vs no age 63 vs fixed -31
+spec checked region choices and payload hashes 20 redecoded True
+late checked region choices and payload hashes 18 redecoded True
+Single-region programs ['628.pop2_s', '631.deepsjeng_s']

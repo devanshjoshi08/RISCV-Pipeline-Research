@@ -1,0 +1,15 @@
+E27 validated runs 182
+E29 validated runs 234
+E30 validated runs 104
+E29 matched E27 reads 35198564
+E29 matched E27 conditional 3242332
+Matched instructions 8630221
+Matched retired conditionals 1621166
+E29 rotating clear events 950684
+guard raw-to-phase memory changed 6 expint,fdct,huffbench,picojpeg,qrduino,sglib-combined
+guard losses bubblesort,matmult-int,sglib-combined,tarfind
+clear raw-to-phase memory changed 8 cover,expint,huffbench,matmult-int,picojpeg,qrduino,sglib-combined,stringsearch1
+clear losses bubblesort,ctl-stack,sglib-combined,slre,tarfind
+gehl raw-to-phase memory changed 9 ctl-stack,expint,fdct,picojpeg,qrduino,recursion,sglib-combined,tarfind,ud
+gehl losses ctl-stack,dijkstra,nsichneu,recursion,stringsearch1
+Matched discovery results 75
