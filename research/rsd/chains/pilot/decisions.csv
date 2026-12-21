@@ -1,0 +1,11 @@
+metric,test,extra,ticks,groups,passes
+frontier,pure_ticks,0,2820888,0,0
+loads,match,229558,2820888,2,0
+loads,both,25845,2820888,0,0
+leverage,best_extra,314857,2820888,5,1
+leverage,group_extra,365162,2820888,4,1
+leverage,greedy_extra,734476,2820888,6,1
+credit,merge_vs_terminal,55348,2820888,3,0
+credit,merge_vs_oldest,270756,2820888,5,1
+credit,merge_vs_longest,32381,2820888,2,0
+credit,merge_vs_plain,13778,2820888,5,1
