@@ -1,10 +1,10 @@
 # Fixed-width history research archive
 
-Start at the [dashboard](DASHBOARD.md), [experiment ledger](LOG.md) or [outside review](referee/README.md). This directory holds the research record. There is no journal manuscript here.
+Start at the [dashboard](DASHBOARD.md), the [interactive results](results.html), [experiment ledger](LOG.md) or [outside review](referee/README.md). This directory holds the research record. There is no journal manuscript here.
 
 ## Recheck without downloads
 
-From this directory, run `bash check.sh` with Python 3.10+ and a C++17 compiler supporting UBSan. This verifies hashes, recomputes paired results, reads the original simulation archives, recounts retirement and update events, runs negative controls and reconstitutes seven physical summaries. Run `bash ../check.sh` separately to verify earlier investigations. To repeat the exhaustive state tests and SAT proofs use `bash theory/run.sh` and `bash run/check12.sh` with Yosys available via PATH or YOSYS. The SAT checks require the supplied width specializations. The controlled error sweep can be rebuilt independently with `bash diagnostic/run.sh /absolute/new/output`.
+From this directory, run `bash check.sh` with Python 3.10+ and a C++17 compiler supporting UBSan. This verifies hashes, recomputes paired results, reads the original simulation archives, recounts retirement and update events, runs negative controls and reconstitutes seven physical summaries. The [follow-up](admission/REPRODUCE.md) covers service-side training, [eight more programs](transfer/README.md), the [memory experiments](admission/memory/README.md) and the independent hardware replays. The browser viewer is a self-contained HTML file. Regenerate it with `python3 -B viewer.py >results.html`. Run `bash ../check.sh` separately to verify earlier investigations. To repeat the exhaustive state tests and SAT proofs use `bash theory/run.sh` and `bash run/check12.sh` with Yosys available via PATH or YOSYS. The SAT checks require the supplied width specializations. The controlled error sweep can be rebuilt independently with `bash diagnostic/run.sh /absolute/new/output`.
 
 ## Reproduce the primary experiments
 

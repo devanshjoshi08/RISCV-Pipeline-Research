@@ -53,4 +53,5 @@ same run/attribution.csv run/attribute.py
 same shadow/scores.csv shadow/check.py
 same shadow/report.txt shadow/score.py
 same referee/shadow.txt referee/shadow.py
+bash admission/offline.sh
 echo 'Offline verification complete. See README for new simulations and synthesis.'

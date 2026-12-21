@@ -74,9 +74,10 @@ predictor on this same input is a design sensitivity check. The index
 and threshold were selected after observing the execution.
 
 The [plan](PLAN.md) tests a causal effect of the index policy on this
-pair. Identifying its origin would require tracing the conflicting store
-and load, their survival through redirects, every PC mapping to 14,
-and the first affected issue decision. A targeted search of primary
+pair. Subsequent diagnostic logging identifies the conflicting store
+and load and their recovery. The first instruction delayed by the new
+bit and the full schedule of waiting operations remain unmeasured.
+A targeted search of primary
 papers on prediction cost, timing anomalies, wrong-path effects, memory
 training and simulation bias found no exact external counterpart to
 this two-arm suppression and injection test. That result leaves priority

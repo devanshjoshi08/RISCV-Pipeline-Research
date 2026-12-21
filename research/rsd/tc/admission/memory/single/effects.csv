@@ -1,0 +1,10 @@
+program,model,focus,native_gap,native_miss_gap,suppress_gap,suppress_gap_change,suppress_miss_gap,suppress_sign_flip,suppress_equal_final_sets,inject_gap,inject_gap_change,inject_miss_gap,inject_sign_flip,inject_equal_final_sets,raw_applied,p12_applied,requested
+fdct,ct,599,-3120,-172,-2275,845,-172,0,1,-2759,361,-172,0,1,56441,56441,56441
+picojpeg,ct,450,-3093,-131,-3374,-281,-153,0,0,-4064,-971,-150,0,0,410544,410544,410544
+sglib-combined,ct,37,4297,151,2753,-1544,100,0,0,2591,-1706,27,0,0,122470,122469,122469
+tarfind,cl,627,124,4,124,0,4,0,1,124,0,4,0,1,124297,124299,124297
+jsmn,cl,761,1259,-24,-1852,-3111,-115,1,1,-24,-1283,-91,1,0,78647,78647,78647
+libcsv,ct,447,5596,194,5596,0,194,0,1,5596,0,194,0,1,167102,167102,167102
+picohttp,ct,843,3963,95,11296,7333,391,0,1,-7494,-11457,-334,1,1,173692,173692,173692
+bitcount,cl,832,-2318,-41,-2956,-638,-63,0,0,-2318,0,-41,0,1,219975,219976,219975
+bitonic,ct,524,3964,152,5674,1710,209,0,1,3118,-846,116,0,1,141297,141297,141297

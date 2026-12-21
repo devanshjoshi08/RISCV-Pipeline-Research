@@ -1,0 +1,10 @@
+cohort,program,model,focus,source,first_cycle,force_at,raw_cycles,p12_cycles,delta_direction_misses
+dev,fdct,ct,599,raw,36686,56441,208300,205180,-172
+dev,picojpeg,ct,450,raw,334294,410544,474477,471384,-131
+dev,sglib-combined,ct,37,p12,190736,122469,316696,320993,151
+dev,tarfind,cl,627,raw,166447,124297,293424,293548,4
+new,jsmn,cl,761,raw,109000,78647,1454942,1456201,-24
+new,libcsv,ct,447,raw,145335,167102,446801,452397,194
+new,picohttp,ct,843,raw,161940,173692,483225,487188,95
+transfer,bitcount,cl,832,raw,179800,219975,286063,283745,-41
+transfer,bitonic,ct,524,raw,182128,141297,224009,227973,152

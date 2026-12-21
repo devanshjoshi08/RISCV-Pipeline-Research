@@ -36,3 +36,17 @@ done
 python3 -B admission/memory/effects.py intervention | cmp admission/memory/intervention.csv -
 python3 -B admission/memory/effects.py sensitivity | cmp admission/memory/sensitivity.csv -
 ```
+
+## Other single-index cases
+
+The [independent follow-up](single/README.md) retained every other compact and three-way comparison whose uncensored native final sets differ at exactly one index. It covers nine pairs from the 90-pair scan, selected on the observed outcome. Two rankings change under at least one controlled test. On jsmn with a three-way loop table the cycle difference goes from +1,259 to −1,852 on suppression and −24 on injection. On picohttp with compact TAGE it goes from +3,963 to +11,296 and −7,494 respectively. Seven pairs keep their ordering. Three of 18 forced writes occurred one or two committed instructions after the requested count. The [individual results](single/effects.csv) also show cases where other indices end up different after intervention.
+
+## Clearing the table
+
+The [rotating-clear comparison](sensitivity.csv) includes all 45 application programs. P12's cycle ranking against raw changes sign on 7 programs with compact TAGE and 10 with the three-way loop table. At equal program weights, P12 reduces cycles by 0.476% with ordinary compact TAGE and 0.906% under rotating clears. With the three-way loop control those figures shrink to 0.083% and 0.122%. These aggregates mix development and transfer programs.
+
+On the final eight programs, ordinary compact P12 takes 0.158% more cycles. The corresponding rotating-clear comparison takes 1.658% fewer, or 0.998% fewer after omitting GSM. The earlier eleven regress under both memory policies. The different memory policy is a sensitivity check. Switching to it after seeing these scores would select a favorable test environment.
+
+## Direct observation of the conflict
+
+[Four instrumented replays](trigger/README.md) confirm the actual trigger. Store 0x1ba8 and load 0x2038 access the same halfword. With compact P12 they execute in the same cycle. With three-way raw the load executes three cycles early. Both cases produce a violation and set entry 14. With compact raw and three-way P12 the load executes 22 and four cycles later, respectively. The initial conflicting load is flushed and replayed. Its PC belongs to the observed architectural instruction sequence. These records do not isolate a single responsible direction lookup or the subsequent wait time of every affected load.

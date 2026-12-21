@@ -26,4 +26,5 @@ same memory/divergence.csv python3 -B memory/divergence.py
 same memory/intervention.csv python3 -B memory/effects.py intervention
 same memory/sensitivity.csv python3 -B memory/effects.py sensitivity
 python3 -B memory/single/check.py
+python3 -B memory/trigger/verify_trigger.py
 same ../results.html python3 -B ../viewer.py

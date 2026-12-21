@@ -1,0 +1,5 @@
+program,model,mode,sweep,sha256,cycles,instructions,branch_recoveries,decode_flushes,memory_recoveries,conditional,direction_miss,target_miss,jumps_before_goal,jump_miss_before_goal,unmatched,accepted,serviced,pending,peak,overflow,queued,provider_changed,provider_skipped,updates,disagreements,global_correct,reads,writes
+gsm_dec,ct,38,0,3da528cc35a984bce4e11ab699178e71522ed0dcf90c65fb8f00f37fff0501b1,889103,1146004,952,447,9,212186,799,0,29571,128,0,212493,212493,0,2,0,10268,0,0,0,0,0,1778206,212493
+gsm_dec,cl,30,0,3da528cc35a984bce4e11ab699178e71522ed0dcf90c65fb8f00f37fff0501b1,891205,1146004,1085,461,9,212186,927,0,29571,144,0,212472,212472,0,2,0,10201,0,0,0,0,0,1782410,212472
+gsm_dec,ct,30,0,3da528cc35a984bce4e11ab699178e71522ed0dcf90c65fb8f00f37fff0501b1,877686,1146004,4292,435,7,212186,4145,0,29571,125,0,212454,212454,0,2,0,10007,0,0,0,0,0,1755372,212454
+gsm_dec,cl,38,0,3da528cc35a984bce4e11ab699178e71522ed0dcf90c65fb8f00f37fff0501b1,825374,1146004,917,470,7,212186,751,0,29571,136,0,212482,212482,0,2,0,10650,0,0,0,0,0,1650748,212482
