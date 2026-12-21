@@ -52,7 +52,11 @@ def run(series,source=None):
             for ix,job in enumerate(expected):
                 files=fetch(job)
                 row,_,_=verify.parse(job,files,refs,False)
-                if source:verify.same(rows[ix],row,job)
+                if source:
+                    verify.same(rows[ix],row,job)
+                    # Compare all mode/counter fields, including those absent from the launcher's summaries.
+                    pattern=rb'^EXIT_(?:FALLBACK|TRAIN) .*$'
+                    assert re.findall(pattern,files[-1],re.M)==re.findall(pattern,(src/job/'sim.log').read_bytes(),re.M)
                 kind=b'EXIT_FALLBACK' if fallback else b'EXIT_TRAIN'
                 found=re.findall(rb'^'+kind+rb' (\d+) (\d+) (\d+) (\d+) (\d+)$',files[-1],re.M)
                 if series=='stale':
