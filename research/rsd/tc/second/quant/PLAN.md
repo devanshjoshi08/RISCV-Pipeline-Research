@@ -1,0 +1,7 @@
+# Preserve the raw word and expose fewer ages
+
+The fully encoded long history and projected short view are expensive. Most simple long exits also benefit from a dedicated loop predictor. Test an implementation intended for use when the original 64-bit history must remain literal. Only the 32-bit bank receives a different input on either port. No state or checkpoint changes are allowed. This is an exploratory study on 54 previously examined inputs and 12 variants, not a new holdout.
+
+* Literal removes the partial marker from the cap-63 projection, retaining the 32 native bits unchanged when n < 32. At full matches it uses the unchanged low 24 bits and the original seven XORed countdown bits. Bit 31 always remains literal.
+* Quantized tests eight equally spaced thresholds n ≥ 33+4i. Each true predicate toggles bit 24+i of the 32-bit bank. This preserves all nominal 32-bit inputs through n=32. It distinguishes nine age ranges at a fixed periodic 32-bit suffix, with no arithmetic recurrence. The last range starts at 61. All ages beyond this are deliberately merged.
+* Compare both to raw, ordinary projection and joint, and with full guarded loop enabled to raw with the same loop. Reuse the 13-case data sensitivity protocol and keep the ordinary and loop contrasts separate. Never pool the sensitivity inputs with the 54 applications. Cost each static choice. No tuning of spacing or sign after viewing the results.
