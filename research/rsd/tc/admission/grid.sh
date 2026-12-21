@@ -10,8 +10,8 @@ fresh=$6
 run() {
     local cohort=extra
     if [ "$2" = dev ]; then cohort=all; fi
-    local name=admit_$1_$2
-    EXIT_TRAIN=$1 python3 -B ../run/execute.py "$w/admitted" "$w/$name" "$old" "$extra" "$3" --cohort "$cohort" --grid "$4" --jobs "${JOBS:-3}" |tee "$w/$name.log"
+    local name=train_$1_$2
+    EXIT_TRAIN=$1 python3 -B ../run/execute.py "$w/admission2" "$w/$name" "$old" "$extra" "$3" --cohort "$cohort" --grid "$4" --jobs "${JOBS:-3}" |tee "$w/$name.log"
 }
 if [ "$#" -eq 7 ]; then
     run 0 transfer "$7" ct30,cl30,lp30,ct38,cl38,lp38
