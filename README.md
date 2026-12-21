@@ -1,3 +1,19 @@
+# RISC-V branch prediction and speculative execution
+
+**Research paused for review** · [Research index](research/README.md) · [Current dashboard](research/rsd/handoff/README.md) · [Pipeline and CVA6 archive](results_new/README.md)
+
+| Start here | Contents |
+| --- | --- |
+| [Executive brief](output/pdf/Research-Brief.pdf) | One page on the strongest finding and why the contribution remains open. |
+| [Research handoff](output/pdf/Research-Handoff.pdf) | Seventeen pages of results, counterexamples, architecture diagrams, open questions and reading. |
+| [Partner review kit](output/pdf/Research-Review-Kit.zip) | Both PDFs, a searchable evidence index and offline verification. Extract the ZIP and open `Evidence/index.html`. |
+
+The out-of-order studies examine RSD, SoomRV and CBP 2025. The clearest example is [the GSM decoder](research/rsd/tc/admission/memory/README.md), where changing one learned load wait reversed a branch predictor comparison. The [checks beyond GSM](research/rsd/tc/admission/memory/single/README.md) show why the effect needs further validation. No general processor speedup has been established.
+
+Use the [offline checks](research/README.md#offline-checks) to review the archive. The original FPGA project is preserved below for historical context. Its claims predate the [controlled follow-up studies](results_new/README.md).
+
+---
+
 # Speculative GHR Forwarding: Eliminating Stale Branch-Predictor State in Deep FPGA Pipelines
 
 **Preprint:** [doi.org/10.31224/7181](https://doi.org/10.31224/7181) ([EngrXiv landing page](https://engrxiv.org/preprint/view/7181))
