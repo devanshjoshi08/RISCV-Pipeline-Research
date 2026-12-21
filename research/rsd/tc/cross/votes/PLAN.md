@@ -1,0 +1,5 @@
+# How often does the modified table supply the vote?
+
+The static bound concerns one address and two disconnected immediate counters. It need not predict the behavior of a hierarchical predictor. After seeing the six application results, replay both matched exit and short-window runs for all six programs. Record every TAGE service request, reconstructed history and short-bank key, saved provider and loop vote. Keep all original outputs identical after removing passive records.
+
+For each served branch distinguish regular predictions with matching offset from all other requests. Determine whether the winning bank is one with a changed key and whether its specific flag was active on the training history. Retain loop override and selector limitations. Estimate minor-count and immediate-update errors with ideal private tables by program and packet address. Assess whether gains from partitioning eligible contexts survive a two-bit update on these same streams. These are diagnostics and cannot attribute online accuracy or predict counterfactual timings.
