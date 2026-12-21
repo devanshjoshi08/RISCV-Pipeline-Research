@@ -1,0 +1,4 @@
+design,inputs,outputs,registers,clocks,partial,unannotated_drivers,unused_dff_outputs,dummy_outputs,unused_pc_bits
+raw_serial,272,32,4758,1,0,4900,4757,139,4
+phase_split,272,32,4758,1,0,4900,4757,139,4
+phase12,272,32,4758,1,0,4897,4757,136,4

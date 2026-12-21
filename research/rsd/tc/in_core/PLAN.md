@@ -1,0 +1,5 @@
+# Controlled RSD transfer
+
+Follow-up to the synthetic trace evidence. No population claim. Exercise the same stationary conditional PC 48 episodes with arithmetic generation and a common indirect jump back. Run one T followed by p−1 N at p=1,2,3,4,5,6,12 and n=119 (120 steps, aligned for all). Invert the last bit each episode. Include constant n=93,156,157, beyond saturation p=2 at n=239, and short p=4 at n=19. No exclusions or re-choosing PCs. Measure the whole execution including initialization and cold training. The positive calibration is a medium-length supported repeated multi-outcome sequence. The adverse controls include ordinary loops, an unsupported period, a short episode and a saturated one.
+
+Compare ct30,ct31,ct38,ct39,cl30 with frozen simulation settings at equal storage. Confirm the full conditional PC and outcome trace against the intended sequence and an independent RV32 interpreter, check each register and dynamic work count. Detect a deliberate off-by-one in the accumulated fall-through checksum. Preserve any unexpected reversals. The timing implications of the history update and the dedicated loop control differ.

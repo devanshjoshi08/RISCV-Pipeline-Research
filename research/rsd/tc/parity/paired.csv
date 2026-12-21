@@ -1,0 +1,16 @@
+cohort,variant,reference,n,geo_cycle_pct,wins,ties,losses,delta_cycles,delta_misses,min_omit_pct,max_omit_pct,best,worst
+dev26,base38,base30,26,-0.977608,12,8,6,-66136,-4003,-1.069859,-0.713634,cover,sglib-combined
+dev26,wire38,wire30,26,-0.987188,13,8,5,-65476,-4138,-1.044165,-0.723623,cover,slre
+dev26,wire30,base30,26,-1.713840,13,9,4,-148855,1088,-1.893997,-0.016397,matmult-int,recursion
+dev26,wire38,base38,26,-1.723349,12,6,8,-148195,953,-1.903867,-0.024866,matmult-int,recursion
+dev26,wire38,base30,26,-2.684109,19,3,4,-214331,-3050,-2.901027,-1.042701,matmult-int,recursion
+new11,base38,base30,11,+0.254284,1,0,10,7005,283,+0.155010,+0.423514,anagram,libcsv
+new11,wire38,wire30,11,+0.056426,5,1,5,9884,-608,-0.050718,+0.134279,g723_enc,picohttp
+new11,wire30,base30,11,-0.367368,3,0,8,-52282,-1542,-0.452711,-0.029891,anagram,g723_enc
+new11,wire38,base38,11,-0.564000,8,1,2,-49403,-2433,-0.620765,-0.459588,anagram,lz4
+new11,wire38,base30,11,-0.311150,5,0,6,-42398,-2150,-0.369291,-0.038021,anagram,jsmn
+controlled,base38,base30,12,-0.054629,6,2,4,189,24,-0.816986,+0.123899,p04n119,p12n119
+controlled,wire38,wire30,12,-0.468472,8,2,2,-3140,-150,-1.183056,-0.320793,p01n093,p12n119
+controlled,wire30,base30,12,+0.000000,0,12,0,0,0,+0.000000,+0.000000,p01n093,p01n093
+controlled,wire38,base38,12,-0.414069,4,8,0,-3329,-174,-0.451626,-0.259029,p01n093,p01n119
+controlled,wire38,base30,12,-0.468472,8,2,2,-3140,-150,-1.183056,-0.320793,p01n093,p12n119

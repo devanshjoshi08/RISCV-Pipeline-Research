@@ -1,0 +1,26 @@
+PASS width 2..31 groups=5890 transitions=494760 max_cap=536870942
+baseline age_keys=128 short_aliases=6 phase_keys=4096 full_keys=16384
+parity age_keys=128 short_aliases=0 phase_keys=4096 full_keys=16384
+failed5 age_keys=128 short_aliases=1 phase_keys=4096 full_keys=16384
+fixed5 age_keys=128 short_aliases=0 phase_keys=4096 full_keys=16384
+fixed6 age_keys=128 short_aliases=0 phase_keys=4096 full_keys=16384
+alias baseline detector=12 template=0 n=93 j=0 same_phase=1 truncated=0 body=0x1 exit=0x10000000
+alias failed5 detector=12 template=0 n=93 j=14 same_phase=1 truncated=0 body=0x4000 exit=0x10000000
+alias baseline detector=2 template=0 n=93 j=0 same_phase=1 truncated=0 body=0x1 exit=0x10000000
+alias failed5 detector=2 template=0 n=93 j=14 same_phase=1 truncated=0 body=0x4000 exit=0x10000000
+alias fixed5 detector=2 template=0 n=149 j=11 same_phase=1 truncated=0 body=0x800 exit=0x2000000
+alias fixed6 detector=2 template=0 n=149 j=11 same_phase=1 truncated=0 body=0x800 exit=0x2000000
+alias baseline detector=12 template=1000 n=91 j=9 same_phase=0 truncated=0 body=0x11111311 exit=0x14c44444
+alias parity detector=12 template=1000 n=91 j=9 same_phase=0 truncated=0 body=0x11111311 exit=0x14c44444
+alias fixed6 detector=12 template=100101000000 n=47 j=30 same_phase=0 truncated=0 body=0x3ac25025 exit=0x3bca04a0
+alias fixed5 detector=12 template=100000110000 n=47 j=34 same_phase=0 truncated=0 body=0x12e0c20c exit=0x3c18418
+alias failed5 detector=12 template=101001001000 n=83 j=70 same_phase=0 truncated=0 body=0x7e92292 exit=0x36d24524
+P12 aligned phases=4096 episodes=46374
+P12 same phase pairs=372764 baseline=16 parity=0 failed5=2 fixed5=0 fixed6=0
+P12 different phase, conflicting label pairs=2004012 baseline=74 parity=88 failed5=36 fixed5=28 fixed6=38
+P2 uniform runs pairs=23936 baseline=16 parity=0 failed5=6 fixed5=4 fixed6=4
+alias fixed6 detector=12 template=100 n=93 j=3 same_phase=1 truncated=1 body=0x9249244 exit=0x2b124924
+alias baseline detector=12 template=0100 n=157 j=1 same_phase=1 truncated=1 body=0x22222220 exit=0x8888888
+alias parity detector=12 template=1100 n=156 j=0 same_phase=1 truncated=1 body=0x19999998 exit=0xccccccc
+alias failed5 detector=12 template=001110000000 n=156 j=12 same_phase=1 truncated=1 body=0x701380 exit=0x780380
+alias fixed5 detector=12 template=001110000000 n=156 j=12 same_phase=1 truncated=1 body=0x701380 exit=0x780380

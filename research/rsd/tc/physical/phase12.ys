@@ -1,0 +1,12 @@
+read_verilog -sv ahead.sv split12.sv shell12.sv
+chparam -set NET 4 shell
+synth -top shell -noabc
+check -assert
+dfflibmap -liberty cells.lib
+abc -liberty cells.lib -constr constraints
+clean
+flatten -noscopeinfo
+clean
+stat -liberty cells.lib
+write_json phase12.json
+write_verilog -noattr phase12.v

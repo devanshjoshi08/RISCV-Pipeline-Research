@@ -1,0 +1,8 @@
+PASS finite and mature labels 603 groups 315053 windows 227 groups with new conflicts after M
+PASS seed-dependent limits 1376 groups 1202 require hidden state
+P=2 K_prefixes 4 M_prefixes 4 cold 57 caps padded 157 finite 142
+P=1,2,3,4,5 K_prefixes 52 M_prefixes 52 cold 650 caps padded 157 finite 144
+P=1,2,3,4,6,12 K_prefixes 4096 M_prefixes 4096 cold 38911 caps padded 157 finite 147
+P=1,2,3,4,5,6,7,8,9,10,11,12 K_prefixes 8032 M_prefixes 8032 cold 70360 caps padded 157 finite 148
+P=11,13 K_prefixes 10236 M_prefixes 10238 cold 89082 caps padded 156 finite 148
+M=3 P=2,3 finite age (3,3) from 010. At W=C=4, 0100 gives (3,4) and 0101 gives (4,3).

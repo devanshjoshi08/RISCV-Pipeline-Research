@@ -1,0 +1,10 @@
+design,wire_R_C_scale,cap_violations,slew_violations,setup_period_ps,setup_flagged_pins,hold_slack_ps,hold_flagged_pins,internal_period_ps,internal_flagged_pins,feedback_period_ps,feedback_flagged_pins,restore_period_ps,restore_flagged_pins
+raw_serial,0.8,5,0,2880.396,0,78.372,0,2454.684,0,1891.591,0,1740.448,0
+raw_serial,1.0,15,0,2968.241,1,79.352,0,2515.715,0,1953.749,0,1792.443,0
+raw_serial,1.2,21,3,3056.099,1,80.337,0,2577.131,0,2020.119,0,1848.974,0
+phase_split,0.8,5,2,2831.729,0,77.523,0,2477.768,0,2226.273,0,2145.057,0
+phase_split,1.0,11,2,2918.830,0,78.272,0,2533.448,0,2282.971,0,2195.258,0
+phase_split,1.2,16,4,3008.869,0,78.973,0,2589.608,0,2339.305,0,2249.053,0
+phase12,0.8,6,1,2811.811,0,79.214,0,2478.980,0,2208.473,0,2092.269,0
+phase12,1.0,11,1,2902.834,0,80.321,0,2541.790,0,2260.846,0,2137.968,0
+phase12,1.2,18,3,2995.500,0,81.426,0,2610.032,1,2312.637,0,2184.811,0

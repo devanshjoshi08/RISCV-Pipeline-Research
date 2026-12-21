@@ -1,0 +1,10 @@
+shadow 30 retired=1694191 conditional_hits=1360400 unmarked_fallthroughs=333393 disagree29=1454184 filtered_disagree29=428201 active=43762 raw_errors=59019 p12_errors=58743 P12-raw -276
+shadow 38 retired=1694191 conditional_hits=1361306 unmarked_fallthroughs=332489 disagree29=1452394 filtered_disagree29=416800 active=43955 raw_errors=59835 p12_errors=59302 P12-raw -533
+targets 30 retired=1694191 conditional_hits=1691612 unmarked_fallthroughs=2260 disagree29=471237 filtered_disagree29=457046 active=50459 raw_errors=58498 p12_errors=57707 P12-raw -791
+BTB updates 1935971 taken 1222637 writes 1935971 overflow 0
+targets 38 retired=1694191 conditional_hits=1691603 unmarked_fallthroughs=2265 disagree29=460276 filtered_disagree29=445775 active=49779 raw_errors=58583 p12_errors=58495 P12-raw -88
+BTB updates 1932675 taken 1222207 writes 1932675 overflow 0
+shadow 38 vs shadow 30 leader cycles +0.254284% wins 1 ties 0 miss delta 283
+targets 38 vs targets 30 leader cycles -0.237663% wins 5 ties 1 miss delta -3
+targets 30 vs shadow 30 leader cycles +0.900987% wins 4 ties 0 miss delta -521
+targets 38 vs shadow 38 leader cycles +0.405866% wins 5 ties 0 miss delta -807

@@ -1,0 +1,3 @@
+# RSD wiring sensitivity
+
+Of the two repairs passing the alias test, carry the one requiring no additional XOR inputs to RSD. Keep its specified wiring fixed and use all 37 programs. Compare ct38 and ct30 under the same changed long fold and against the unmodified raw and encoded versions. Test those two controls also on all 12 constructed images. These are exploratory follow-ups, because earlier trace outcomes informed the question. The novel control is in the table model. The routing and RTL equivalence results apply only to the original fold. A benefit that the corresponding raw hash shares is not incremental evidence for encoding.

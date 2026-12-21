@@ -1,0 +1,10 @@
+n,prior_taken,key_hex,fold_hex,index,tag,hit,other,provider,prediction,actual
+156,8,3ffffeff,33f7,63,152,1,0,1,1,1
+156,156,3fbfffff,32ff,51,132,3,2,0,0,0
+157,8,3ffffeff,33f7,63,152,1,0,1,1,1
+157,156,3fbfffff,32ff,51,132,2,1,1,1,1
+157,157,3fffffff,33ff,55,136,3,2,0,0,0
+158,8,3ffffeff,33f7,63,152,1,0,1,1,1
+158,156,3fbfffff,32ff,51,132,2,1,1,1,1
+158,157,3fffffff,33ff,55,136,3,2,0,1,1
+158,158,3fffffff,33ff,55,136,3,2,1,1,0

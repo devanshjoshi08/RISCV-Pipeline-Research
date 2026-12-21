@@ -1,0 +1,10 @@
+design,lib,slew_violations,capacitance_violations,setup_flagged_pins,hold_flagged_pins,internal_flagged_pins,feedback_flagged_pins,restore_flagged_pins
+raw_serial,cells,0,15,1,0,0,0,0
+raw_serial,fast,0,15,1,0,0,0,0
+raw_serial,slow,13,15,1,0,0,0,0
+phase_split,cells,2,11,0,0,0,0,0
+phase_split,fast,1,11,0,0,0,0,0
+phase_split,slow,10,11,0,0,1,0,0
+phase12,cells,1,11,0,0,0,0,0
+phase12,fast,1,11,0,0,0,0,0
+phase12,slow,11,11,0,0,1,0,0

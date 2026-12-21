@@ -1,0 +1,27 @@
+first stock saturation instruction range 3808 35400
+test_n 2926519
+test_nt 1653171
+test_stock_255 2926519
+test_seen_255 75053
+test_unknown_nt 554782
+test_seen_nt_back 307619
+p2_full 422302
+p2_marker 93069
+p2_age 231304
+p2_saturated 190998
+p12_full 829093
+p12_marker 118055
+p12_age 449968
+p12_saturated 379125
+PASS 60 logs P2 stock
+P2 1-vs-0 misses=+67 cycles=+9731 geo=+0.111741% no_drain=+0.111459% flips=0 omit=[+0.067499%,+0.127314%]
+P2 2-vs-0 misses=+31 cycles=-1726 geo=-0.031093% no_drain=-0.031125% flips=0 omit=[-0.099374%,+0.018246%]
+P2 1-vs-2 misses=+36 cycles=+11457 geo=+0.142879% no_drain=+0.142629% flips=0 omit=[+0.099000%,+0.167040%]
+PASS 24 logs P12 stock
+P12 1-vs-0 misses=+59 cycles=+7174 geo=+0.066500% no_drain=+0.066824% flips=0 omit=[-0.005113%,+0.114822%]
+P12 2-vs-0 misses=+8 cycles=+12855 geo=+0.124907% no_drain=+0.124880% flips=0 omit=[+0.058526%,+0.174908%]
+P12 1-vs-2 misses=+51 cycles=-5681 geo=-0.058334% no_drain=-0.057984% flips=0 omit=[-0.079427%,-0.037127%]
+PASS 36 logs P12 causal
+P12-causal 1-vs-0 misses=+16 cycles=-5059 geo=-0.063828% no_drain=-0.064511% flips=0 omit=[-0.107159%,-0.033708%]
+P12-causal 2-vs-0 misses=+18 cycles=+3211 geo=+0.037424% no_drain=+0.036737% flips=0 omit=[+0.010941%,+0.063232%]
+P12-causal 1-vs-2 misses=-2 cycles=-8270 geo=-0.101214% no_drain=-0.101211% flips=0 omit=[-0.133990%,-0.064391%]

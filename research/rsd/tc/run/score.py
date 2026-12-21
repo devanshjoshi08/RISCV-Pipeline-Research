@@ -22,6 +22,7 @@ def group(tag,data):
         pairs.append(('ct38',y))
     pairs+=[('ct31','ct32'),('ct31','cl30'),('cl31','cl30'),('lp31','lp30'),('lp38','lp30'),('lp38','lp31')]
     if 'cl38' in arms:pairs+=[('cl38','cl30'),('cl38','cl31'),('cl38','ct38'),('ct41','ct38')]
+    if 'ct41' in arms:pairs.extend(('ct41',b) for b in ('cl30','cl31','lp30','lp31','lp38','ct35','ct36','ct39'))
     for a,b in pairs:
         diff=[]
         def get(p,k,arm):return int(data[p,arm][k])

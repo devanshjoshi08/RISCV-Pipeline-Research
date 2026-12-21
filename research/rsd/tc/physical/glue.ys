@@ -1,0 +1,11 @@
+read_verilog -sv glue.sv
+synth -top glue -noabc
+check -assert
+dfflibmap -liberty cells.lib
+abc -liberty cells.lib -constr constraints
+clean
+flatten -noscopeinfo
+clean
+stat -liberty cells.lib
+write_json glue.json
+write_verilog -noattr glue.v

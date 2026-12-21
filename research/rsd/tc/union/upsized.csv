@@ -1,0 +1,7 @@
+design,cell,before,after,load_fF
+family_serial,$abc$15560$blif$15560$1309,NOR3_X1,NOR3_X2,16.30569
+family_serial,$abc$15560$blif$15560$186,NOR3_X1,NOR3_X2,16.61565
+family_early,$abc$21881$blif$21881$1268,NOR4_X1,NOR4_X2,15.63952
+family_early,$abc$21881$blif$21881$1471,NOR4_X1,NOR4_X2,15.795
+family_early,$abc$21881$blif$21881$390,NOR3_X1,NOR3_X2,16.75168
+family_early,$abc$21881$blif$21881$513,NOR3_X1,NOR3_X2,16.42974
