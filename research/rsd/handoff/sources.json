@@ -1,0 +1,19 @@
+{
+  "sets": "https://people.csail.mit.edu/emer/media/papers/1990s/1998/1998.06.isca.storesets.pdf",
+  "phast": "https://webs.um.es/aros/papers/pdfs/sskim-hpca24.pdf",
+  "cost": "https://www.ece.lsu.edu/lpeng/papers/jwac11.pdf",
+  "tea": "https://hps.ece.utexas.edu/pub/TEA.pdf",
+  "pip": "https://www.cl.cam.ac.uk/~tmj32/papers/docs/mose25-cbp.pdf",
+  "recycle": "https://cseweb.ucsd.edu/~calder/papers/HPCA-99-Recycle.pdf",
+  "integration": "https://jilp.org/vol3/roth-jilp.pdf",
+  "timing": "https://arxiv.org/pdf/2601.13804",
+  "wrong": "https://webs.um.es/aros/papers/pdfs/brgodala-cal25.pdf",
+  "interaction": "https://www.ece.lsu.edu/tca/papers/fields04interaction.pdf",
+  "seznec": "https://ericrotenberg.wordpress.ncsu.edu/files/2025/06/cbp2025-final37-Seznec.pdf",
+  "micro": "https://doi.org/10.1145/3725843.3762248",
+  "isca": "https://ieeexplore.ieee.org/document/11617854/",
+  "pep": "https://webs.um.es/aros/papers/pdfs/cpepi-ispass26.pdf",
+  "ri": "https://cseweb.ucsd.edu/~jbrown/research-exam/papers/ri.pdf",
+  "select": "https://heirman.net/papers/eyerman2021selflush.pdf",
+  "boom": "https://docs.boom-core.org/en/latest/sections/branch-prediction/backing-predictor.html"
+}

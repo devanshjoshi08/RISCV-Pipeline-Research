@@ -1,0 +1,5 @@
+LATE_FAULT_EVIDENCE branch_resolved=1 branch_retired=0 ghr_update_before_kill=1
+SIGNATURE test=late_fault value=0000000000000013 retired=8 cycles=300 held_ar=0 branch_resolves=1 direction_misses=1
+LATE_FAULT_EVIDENCE branch_resolved=1 branch_retired=0 ghr_update_before_kill=1
+SIGNATURE test=late_fault value=0000000000000013 retired=8 cycles=300 held_ar=0 branch_resolves=1 direction_misses=1
+ARCHITECTURAL MATCH rows=9 signature=('late_fault', '0000000000000013', None)
