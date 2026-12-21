@@ -1,0 +1,7 @@
+# Challenge the optimistic result
+
+The first pass met the unbounded coverage criterion but missed the retention criterion (12,063 of 56,931, 21.19%). Preserve the [first rows](initial/programs.csv) and [initial model](initial/reuse.cc). The first model supplied a per-PC **and address** fallback. Add an explicitly PC-only control trained on eligible events to remove ambiguity.
+
+Both independent review and the main analysis raised the same problem. With the same write and store filters, an address-indexed last load value can cost less storage than the comparison's co-operand plus outcome. It can serve new co-operands as well. At unlimited capacity, and even for delayed feedback with the same training eligibility, this should weakly dominate on hits and saved errors. Compare identical logical entries and also use exactly the predicate's full key and hash as a sanity check. Distinguish an invalidation-checked previous value from one with no store filter. A value design still needs a comparator. Neither model is guaranteed to deliver an early prediction.
+
+For a second sensitivity, require that comparison training was already available at the **current load**, and that the co-operand's last architectural writer preceded that load. This stricter hindsight check excludes co-operand reads after the load, including same-register operands. It can still count a producer whose execution is late or out of order. It is not a live readiness model. Preserve all first-pass data and metrics.
