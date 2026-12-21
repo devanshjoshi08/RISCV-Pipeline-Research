@@ -1,0 +1,3 @@
+# Diagnosis of dropped training
+
+The one-write sensitivity lost 943,463 slow writes and zero repairs. A repair can therefore train even when its corresponding slow write never happened. Separate these effects before interpreting counter sensitivity. Repeat the same single-port schedule, skipping the repair when the initial slow training was lost. Also check a four-bank layout using the low two index bits and an alternative serving the last slow write of a tick (an oracle for bundle order assuming its boundary is known). Preserve both unrestricted repair and linked repair, all eight masks and the originals. No new success criterion or design selection.
