@@ -1,0 +1,12 @@
+a_int sha256 7ae86ad151a3ed869bffe11c4e2d428d65d95b5134b96ad9e479cac0ca5dd1b0
+predictions 310089 warm conditional 16906 seq below 400000 16229 full slow errors 10754
+observed execution callback lag range 11 863 distinct counters 284
+same-counter events sharing a scored read tick 250817 additional same-tick events 77629 execution sequence descents 2843
+delay,index,mode,scored,slow_wrong,early,tail,disagree,fast_wrong,slow_fixes,slow_harms
+2,0,0,293183,10670,0,39,8218,15338,6443,1775
+2,0,1,293183,10670,0,39,17057,22923,14655,2402
+2,0,2,293183,10670,0,39,8299,15305,6467,1832
+2,0,3,293183,10670,0,39,22343,27049,19361,2982
+2,0,4,293183,10670,0,39,8031,15231,6296,1735
+2,0,5,293183,10670,0,39,8727,15633,6845,1882
+Matched all 66 fields across six modes.

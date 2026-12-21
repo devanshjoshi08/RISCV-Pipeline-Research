@@ -1,0 +1,9 @@
+# First integer window, 4,096 bits, PC only, two ticks
+
+[All 66 fields match](result.txt) across slow-only, truth-only, one-step and two-step unconditional repair, weak repair and strong repair, in that order. Weak repair reduced disagreements from 8,218 to 8,031 on this window and reduced fast errors from 15,338 to 15,231. The [decision rule](../PLAN.md) covers both indexes and all windows. This check alone cannot determine it.
+
+Run `python3 -B check.py /path/to/a_int/labels.bin | diff -u result.txt -` here with the original [collector](../collect.py) output and a C++17 compiler. The Python calculation groups observations by counter, sorts a complete timeline for each, and uses signed states −3, −1, 1, 3. Reads precede updates at a tick. Slow training precedes execution updates at equal timestamps, with original prediction order within each class. The [main replay](../replay.cc) is compiled separately for comparison only.
+
+The first 400,000 architectural instructions contain 16,906 conditional predictions per the [independent input manifest](../../../external/reader.csv) and epoch log. Callback sequence IDs include instruction pieces. Cutting at ID 400,000 warms only 16,229 predictions. Retain all 39 missing execution callbacks as scored predictions where applicable and issue no corresponding truth update. Truth recorded during speculation becomes usable for repair only at execution.
+
+The same-tick counts include scheduled events even when a mode ignores them. They describe potential conflicts under a prescribed ordering. The log supplies execution timestamps without an independent within-tick execution order. No execution preceded or tied its own slow training here, leaving those corner cases untested. No finite update bandwidth, speculation feedback or saved cycles are established. A strong-only repair moves a saturated wrong counter to weak with its direction unchanged.
