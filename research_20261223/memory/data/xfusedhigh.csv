@@ -1,0 +1,2 @@
+kernel,n,steps,reads,writes,movstores,sites,final_sha256
+fused,512,9736,3073,0,0,0,cbddc004ba2b7756e6cfd4b447ce535ec881301f9ce93fb7ad8f3d4517e2c6f2

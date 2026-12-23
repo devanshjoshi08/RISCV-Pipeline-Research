@@ -1,0 +1,41 @@
+matches 4 active 363 CDF entries 5947392 retained 235
+top 0 hist 0 n 4
+AR2 ms 5.856 calls 32 speed 1.2910 wins 4
+ARfast ms 5.823 calls 32 speed 1.2833 wins 4
+ARu4 ms 5.859 calls 32 speed 1.2913 wins 4
+minAR ms 5.766 calls 32 speed 1.2711 wins 4
+independent ms 4.759 calls 24.75 speed 1.0456 wins 3
+fresh ms 4.922 calls 25.25 speed 1.0846 wins 3
+joint ms 4.554 calls 23 speed 1.0000 wins 0
+top 0 hist 1 n 4
+AR2 ms 5.915 calls 32 speed 1.1619 wins 4
+ARfast ms 5.934 calls 32 speed 1.1653 wins 4
+ARu4 ms 5.831 calls 32 speed 1.1453 wins 4
+minAR ms 5.777 calls 32 speed 1.1347 wins 4
+independent ms 5.257 calls 27 speed 1.0296 wins 2
+fresh ms 5.573 calls 28.25 speed 1.0903 wins 3
+joint ms 5.104 calls 25 speed 1.0000 wins 0
+top 50 hist 0 n 4
+AR2 ms 5.776 calls 32 speed 1.0433 wins 3
+ARfast ms 5.836 calls 32 speed 1.0542 wins 4
+ARu4 ms 5.771 calls 32 speed 1.0425 wins 4
+minAR ms 5.759 calls 32 speed 1.0403 wins 3
+independent ms 5.670 calls 29 speed 1.0230 wins 3
+fresh ms 5.476 calls 27.75 speed 0.9881 wins 2
+joint ms 5.545 calls 28 speed 1.0000 wins 0
+top 50 hist 1 n 4
+AR2 ms 5.749 calls 32 speed 1.1851 wins 4
+ARfast ms 5.764 calls 32 speed 1.1883 wins 4
+ARu4 ms 5.751 calls 32 speed 1.1855 wins 4
+minAR ms 5.729 calls 32 speed 1.1810 wins 4
+independent ms 5.113 calls 26.75 speed 1.0527 wins 2
+fresh ms 5.071 calls 25.75 speed 1.0451 wins 2
+joint ms 4.869 calls 25 speed 1.0000 wins 0
+top 200 hist 1 n 4
+AR2 ms 5.920 calls 32 speed 1.2680 wins 4
+ARfast ms 5.793 calls 32 speed 1.2409 wins 4
+ARu4 ms 5.827 calls 32 speed 1.2480 wins 4
+minAR ms 5.779 calls 32 speed 1.2377 wins 4
+independent ms 4.820 calls 25 speed 1.0317 wins 3
+fresh ms 5.061 calls 25.5 speed 1.0833 wins 4
+joint ms 4.670 calls 23.75 speed 1.0000 wins 0

@@ -1,0 +1,30 @@
+# Can committed effects expose a damaged dependency graph?
+
+10:01 UTC. The [local checks](../interactions/aliases/checkpoint.md) count violated repetitions under a known Intel register map. Instead, ask which missing connections a trace itself forces in the absence of a trusted map. [Closest prior](../literature/trace_consistency.md). Restrict the hypothesis class to legacy 64-bit Pin GPR ID ranges. Treat full-width roots 3–18 as distinct. Preserve each narrow name's class (low byte, high byte, word or doubleword), then hide its parent. Withhold roots from the extractor and infer implications by consistency. Also score a weaker representation with only root-vs-narrow known. Do not fit a hard-coded correspondence.
+
+Compare two executions of the same memory-address operation or immediate GPR-only flags-producing instruction consumed by the same branch. Changing observations require some changed input. An unchanged latest raw definition means there must have been at least one intervening alias write. With distinct definitions, if both are the same deterministic non-memory instruction, a change requires an alias write after one definition, or an input difference recursively. Union all possible links into one disjunction. Loads, obscure operands, missing state, different control and deep chains terminate analysis. Record the first witness and multiplicity for each disjunction. Use local (depth 0) and propagated (depth 1–4) claims separately. Measure new, unsupported, forced and contradictory constraints against held-out assignments. Stop if the propagation adds only noise.
+
+Premises include a single ordered thread, stable PC semantics, deterministic operations with complete explicit inputs, no changing segment base, well-formed register classes and a stable mapping. Do not infer a direct timing dependence from influence alone. Counterexamples to the premises matter. Existing documented Pin behavior provides an external evaluation key for these legacy traces. This does not newly discover register aliasing as a problem.
+
+## Outcomes · 10:19 UTC
+
+With widths, offsets and per-class uniqueness known, the five SPEC17 plus two graph pilot traces force no roots despite 59,403 dynamic violations. The two other-format negative controls bring no positive evidence. Among 95 SPEC17 windows and 23 graph windows combined, 348,236 direct contradictions become 436,344 with propagation. There are 499 different clauses, 158 after subsumption. The exact forced set grows from 20 to 23 of 52, matching the external table in every case. Ignoring class restrictions leaves 15 and 17. SPEC17 by itself gives 17 and 23 with classes. Graph by itself gives 0 and 2. [Assignments](summary.csv). A separate one-hot encoding matched the SPEC counts and assignments, as did a separate extraction. Automated proof of alias identities on arbitrary traces would require stronger premises.
+
+**Transfer.** Build partial maps only from the SPEC17 solutions, leaving every unknown ID distinct. The trusted layout is removed in its entirety at compile time. This is an out-of-suite application of known rules on graph inputs previously used for simulation diagnostics. Use the [byte-aware reference](../correction/map.cc), not timing, as the evaluation key. Over 23,188,416 instructions, 3,463,285 records should change. Local inference reproduces 87.57% of those changes, and propagation 92.82%. The latter adds 93.31% of the missing producer edges and drops 98.45% of the spurious ones compared with the full map. Its exact changed-edge-set recall averaged per applicable trace is 88.64%. Six corrected traces are byte-identical to the reference, one unchanged PageRank included. No added edge was absent from both raw and reference, nor was a common edge lost. Such safety is empirical. A hidden partial writer can invalidate this property elsewhere. [Panel](transfer.csv).
+
+**Timing.** Using the same raw and remapped no-prefetch and [bounded prefetch](../valid/README.md) configurations, carry over earlier results only at matching input digests, and execute new digests once for each configuration. Report prefetch IPC changes relative to the equally remapped no-prefetch arm. The full map shifts the measured prefetch gain by over one percentage point in 12/19 known graph cases. Propagation matches all 12 signs but can miss magnitude severely. On the serial Danisch case the change is +5.11 points under the full map and +0.27 inferred. Across the 18 nonzero shifts one tiny change has the opposite sign. Mean absolute error including the zero shift is 0.576 points (local 0.909). [Digest reuse and timings](timing.csv), [table](results.txt). These are sensitivity measurements in a particular imperfect simulator.
+
+**Counterexamples.** A change of x86 preserved ZF after BT and an undefined BSF destination can both create misleading clauses under plausible operand projections. [Independent instruction challenges and solver](../literature/congruence/). Removing producers that also write flags leaves all 23, while also excluding risky flag sinks reduces this to nine. Only nine assignments survive every single-program omission in the original pass. Two aliases important to triangle counting no longer follow without either GCC or Xalan. These caveats prevent claiming a general, plug-in trace repair. The inference relies on a fixed ID family and has been checked against a known map. That map remains preferable when available.
+
+Run from the research directory after [inputs](../inputs/README.md), [guarded binaries](../valid/README.md) and graph timings. No solver installation outside scratch is required.
+
+```sh
+python3.14 -m pip install --disable-pip-version-check --no-deps --only-binary=:all: --target scratch/congruence/lib z3-solver==4.15.4.0
+python3 -B congruence/run.py
+python3 -B congruence/run.py other
+python3.14 -B congruence/infer.py pilot >congruence/pilot_summary.csv
+python3.14 -B congruence/infer.py >congruence/summary.csv
+python3.14 -B congruence/transfer.py
+python3.14 -B congruence/time_graph.py
+python3 -B congruence/aggregate.py >congruence/results.txt
+```

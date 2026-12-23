@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/Users/satya_anandh/Developer/RISCV-Pipeline-Research/research_20261223/audit/zig_transfer.py", line 62, in <module>
+    if __name__=='__main__':main()
+                            ~~~~^^
+  File "/Users/satya_anandh/Developer/RISCV-Pipeline-Research/research_20261223/audit/zig_transfer.py", line 61, in main
+    for p in [5,6]:one(t,exe,n,spec,ref,p)
+                   ~~~^^^^^^^^^^^^^^^^^^^^
+  File "/Users/satya_anandh/Developer/RISCV-Pipeline-Research/research_20261223/audit/zig_transfer.py", line 33, in one
+    if proc.returncode:raise RuntimeError(proc.returncode,proc.stdout[-1400:])
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: (-6, '[VMEM] WARNING: physical memory size is smaller than virtual memory size.\n\n*** ChampSim Multicore Out-of-Order Simulator ***\nWarmup Instructions: 500000\nSimulation Instructions: 1000000\nNumber of CPUs: 1\nPage size: 4096\nCore 0: /Users/satya_anandh/Developer/RISCV-Pipeline-Research/research_20261223/scratch/timed/whiskey.trace\n L1D Berti prefetcher\nAssertion failed: (match(pa)), function lookup, file high_page.hh, line 19.\nOff-chip DRAM Size: 64 GiB Channels: 1 Width: 64-bit Data Rate: 4807 MT/s\n')

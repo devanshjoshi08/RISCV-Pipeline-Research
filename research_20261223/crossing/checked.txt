@@ -1,0 +1,18 @@
+distance 137 224 loops with verified S0/S1 gap, encoding, loop entry and branch, and identical other operations
+distance 223 224 loops with verified S0/S1 gap, encoding, loop entry and branch, and identical other operations
+address 17 128 loops with verified S0/S1 gap, encoding, loop entry and branch, and identical other operations
+d h median across 32 forms, ns per iteration, early adjacent
+1 0 0.578 1.239
+1 63 10.582 5.039
+1 64 3.870 3.877
+5 0 1.176 1.400
+5 63 15.110 15.391
+5 64 15.291 8.818
+address 71 128 loops with verified S0/S1 gap, encoding, loop entry and branch, and identical other operations
+d h median across 32 forms, ns per iteration, early adjacent
+1 0 0.573 1.235
+1 63 10.497 5.004
+1 64 3.823 3.823
+5 0 1.169 1.387
+5 63 15.108 15.382
+5 64 15.286 6.077

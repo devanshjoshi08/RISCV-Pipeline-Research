@@ -1,0 +1,4 @@
+case,mode,seed,entries,n,hits,miss,target,ntmiss,tkmiss,tage,hitwrites,misswrites,replays,bim,bimneg,banks,ways,matches,changed,attempt,install,busy,full,reads
+benchbase-tpcc,solo,-1,4096,301192,120574,1315,17541,772,543,1417,6072,0,17541,0,0,17541,35082,16496,26,1045,993,52,0,0
+dacapo-spring,solo,-1,4096,424200,203891,8492,4414,4891,3601,10261,35515,0,4414,0,0,4414,8828,1071,39,3343,3272,71,0,0
+nodeapp-nodeapp,solo,-1,4096,357989,185405,2860,12836,1634,1226,3249,13352,0,12836,0,0,12836,25672,9955,67,2881,2785,96,0,0

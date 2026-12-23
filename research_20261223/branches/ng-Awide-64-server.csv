@@ -1,0 +1,4 @@
+trace,delay,scale,seed,mode,total,ref,miss,changed,attempts,covered,banned,writes,depthsum,digest
+dacapo-spring,64,2,-1,0,424200,11418,11418,0,9287,0,0,48279,711496,a73349209bb5167a
+dacapo-spring,64,2,-1,1,424200,11418,11264,3528,9185,6173,13345,46268,701869,434d6a3f1065592e
+dacapo-spring,64,2,-1,12,424200,11418,11396,3134,9333,4181,5969,47831,715193,c8e71071aec124fb

@@ -1,0 +1,5 @@
+2 2 1 48 96 ok unmodified fallback errors 47 0.0718214377534855 expectation only errors 47 0.14161637850811748
+2 2 4 48 240 ok unmodified fallback errors 48 0.0862388870343059 expectation only errors 48 0.18010291595197256
+3 2 3 36 360 ok unmodified fallback errors 36 0.05379550593690976 expectation only errors 36 0.12707496817329156
+3 3 2 24 144 ok unmodified fallback errors 24 0.06415240751234758 expectation only errors 24 0.13262960744446903
+4 2 3 20 400 ok unmodified fallback errors 20 0.029168148739103925 expectation only errors 20 0.06015803878782801

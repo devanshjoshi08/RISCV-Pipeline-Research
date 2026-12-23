@@ -1,0 +1,12 @@
+metric,value
+instances,68077
+same_stack_no_store_no_raw_write,62137
+changed_effective_address,62137
+single_esi_write,62137
+distinct_stack,1
+possible_stack_overwrites,0
+distinct_producer,68077
+possible_producer_overwrites,0
+distinct_consumer,37499
+possible_consumer_overwrites,0
+distinct_stores,2

@@ -1,0 +1,63 @@
+
+pilot
+case, CPI change % nopref and baseline, speedup raw/full/last/byte%, diff pp, overflow, SP alias, split reads
+GMS-gms.triangle_count.soc 27.038 12.315 41.616 60.18 60.18 60.18 18.564 0 0 0
+627.cam4_s-573B 0.0 0.0 0.007 0.007 0.007 0.007 0.0 0 0 0
+602.gcc_s-734B -0.037 0.545 254.264 252.211 252.211 252.211 -2.053 0 0 12450
+605.mcf_s-472B 0.0 0.603 135.257 140.937 140.937 133.846 -1.411 0 0 1151
+657.xz_s-56B 0.015 0.001 15.026 15.038 15.043 15.043 0.016 0 0 0
+644.nab_s-5853B 8.119 7.054 20.272 21.468 21.468 21.468 1.196 0 0 13933
+600.perlbench_s-210B 14.785 11.318 4.318 7.593 7.534 7.567 3.249 0 0 19011
+GAP-bfs 0.23 0.587 276.304 274.971 274.971 274.971 -1.334 0 0 4
+
+graph
+case, CPI change % nopref and baseline, speedup raw/byte%, diff pp, overflow, SP alias, split reads
+GMS-gms.k_clique_count_set_based.soc 1.034 1.289 3.741 3.48 -0.261 0 0 2220
+GMS-gms.k_clique_list_danisch_edge_parallel.soc 0.162 1.168 7.509 6.44 -1.069 0 0 0
+GMS-gms.k_clique_list_danisch_node_parallel.soc 0.836 1.065 9.327 9.079 -0.248 0 0 0
+GMS-gms.k_clique_list_danisch_serial.soc 16.85 11.311 2.665 7.774 5.108 0 0 4785
+GMS-gms.k_clique_star_list.soc 6.122 2.377 9.015 13.002 3.988 0 0 0
+GMS-gms.maximal_clique_enum_bron_kerbosch.soc 11.915 7.399 12.757 17.498 4.741 0 0 0
+GMS-gms.subgraphiso_vf2_sequential.soc 10.663 8.847 4.694 6.442 1.747 0 0 5070
+Ligra-ligra_BFSCC.com 0.944 -1.286 64.431 68.145 3.714 0 0 1
+Ligra-ligra_BellmanFord.com -0.501 0.24 179.98 177.91 -2.07 0 0 0
+Ligra-ligra_CF.com 13.114 3.429 35.782 48.496 12.715 0 0 3636
+Ligra-ligra_Components 3.053 0.487 64.0 68.188 4.188 0 0 0
+Ligra-ligra_Components.com -0.093 -0.002 202.554 202.279 -0.275 0 0 0
+Ligra-ligra_MIS.com -0.093 -0.456 201.145 202.244 1.099 0 0 0
+Ligra-ligra_PageRank.com 0.0 0.0 44.899 44.899 0.0 0 0 0
+Ligra-ligra_PageRankDelta.com 2.71 2.667 51.187 51.25 0.064 0 0 0
+Ligra-ligra_Radii.com 0.002 0.048 193.336 193.202 -0.135 0 0 0
+Ligra-ligra_Triangle.com 19.172 2.077 96.437 129.334 32.897 0 0 0
+
+triangle
+prf,early, no-prefetch Δ cycles, baseline Δ cycles, speedup raw/byte, Δ pp, added branch block per 1k instructions
+288 0 513802 165239 41.616 60.18 18.564 604.4 194.3
+288 1 57227 13651 47.123 50.981 3.858 57.96 11.34
+192 0 426387 159862 47.539 60.18 12.641 501.67 187.98
+512 0 549886 165259 38.929 60.18 21.251 646.92 194.18
+
+triangle2
+prf,early, no-prefetch Δ cycles, baseline Δ cycles, speedup raw/byte, Δ pp, added branch block per 1k instructions
+288 0 511233 172802 45.926 63.24 17.315 601.28 203.11
+288 1 53535 13329 48.633 52.19 3.558 60.48 13.01
+
+ip_gms
+prf,early, no-prefetch Δ cycles, baseline Δ cycles, speedup raw/byte, Δ pp, added branch block per 1k instructions
+288 0 634176 254053 41.519 60.706 19.188 746.14 298.99
+288 1 30964 10382 47.012 48.655 1.643 39.47 11.89
+
+ip_ligra
+prf,early, no-prefetch Δ cycles, baseline Δ cycles, speedup raw/byte, Δ pp, added branch block per 1k instructions
+288 0 297108 12999 66.588 113.468 46.88 344.87 14.93
+288 1 235156 7780 69.791 109.22 39.43 174.69 14.31
+
+ip_cf
+prf,early, no-prefetch Δ cycles, baseline Δ cycles, speedup raw/byte, Δ pp, added branch block per 1k instructions
+288 0 185754 35400 30.75 45.18 14.43 218.68 41.64
+288 1 199145 51352 31.639 45.883 14.244 109.28 28.47
+
+ip_dan
+prf,early, no-prefetch Δ cycles, baseline Δ cycles, speedup raw/byte, Δ pp, added branch block per 1k instructions
+288 0 102282 99253 10.832 8.176 -2.656 129.66 115.88
+288 1 51199 43537 8.353 10.129 1.776 23.98 18.2

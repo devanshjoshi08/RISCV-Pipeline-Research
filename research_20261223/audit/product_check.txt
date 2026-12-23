@@ -1,0 +1,19 @@
+example Q_i=(1/2,1/2), P_i=(3/4,1/4)
+adaptive_target_difference [((0, 0, 0), '-3/160'), ((0, 0, 1), '1/320'), ((0, 1, 0), '1/64')]
+subset (0, 1) same 11/16 bound 11/16
+subset (1, 2) same 211/320 bound 11/16
+subset (0, 2) same 211/320 bound 11/16
+both_options 21254
+child_projection_checks 15394
+different_trees 80
+exact_boundary 9339
+joint_atoms 65379
+left_only_deficit 5539
+nodes 9234
+positive_all_three 2579
+right_only_deficit 5419
+trees_2 3697
+trees_3 1458
+trees_random 360
+zero_p_deficit 15665
+zero_q_surplus 15072

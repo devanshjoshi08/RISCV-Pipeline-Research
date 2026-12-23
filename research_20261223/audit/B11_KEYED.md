@@ -1,0 +1,3 @@
+# B11 random controls
+
+Chosen during native member 1 transfer. Use members 0 and 1, chunk 0, all six domains, with the same warmup and candidate definition as B11_PROTOCOL. Compare opposite vs plain only. Keep the existing predictor policy except replace the native RNG in both arms using an independently implemented common draw per (0-based architectural macro ordinal, phase, source site, draw within site) and two prespecified seed integers 0 and 1. The mixer and coordinates agree with the fixed-FIFO branch agent for a timing comparison. This intervention does not estimate the native seed distribution. Record per-workload and pooled net error gains and cycle gains by seed, and how much any result depends on web. Preserve failed and neutral tests.

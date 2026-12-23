@@ -1,0 +1,4 @@
+rejections=174 sites=992 eval_rows=1976
+bits=0 check=23822336 diff=22913744 max_abs=0.000139236
+Assertion failed: (diff==0), function run, file forward.cc, line 164.
+run.sh: line 7: 89971 Abort trap: 6           VECLIB_MAXIMUM_THREADS=1 "$dst"/forward

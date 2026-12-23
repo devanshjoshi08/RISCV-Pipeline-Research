@@ -1,0 +1,146 @@
+from pathlib import Path
+p=Path(__file__).parent
+s=(p/'graph.cc').read_text()
+s=s[:s.index('constexpr int warm')]+'''constexpr int warm=256,measure=1536,rounds=warm+measure;
+constexpr int lens[]={12,24,36,44,56,80,112};
+constexpr int tails[]={-1,16,36};
+'''+s[s.index('constexpr int nl'):s.index('struct Job')]
+s+=r"""
+struct Traffic{I mask,offset,kind;};
+constexpr int patterns=6;
+const char* pname[]={"small","large","slowblock","fastblock","coin","rare"};
+const char* cname[]={"plain","yield","exp","wfe","blind","class","blindDSB","classDSB","plainMonitor","sham"};
+constexpr int nc=size(cname);
+struct Job{
+    int trial,pat,fn,method;
+    double ns=0,hit=0,wait=0; unsigned r0=0,r1=0,s0=0,s1=0;
+};
+struct Expected{U sum;I last;};
+template<int c> __attribute__((noinline)) void client(U*req,U*resp,const Traffic *events,U seq,Expected expected,Job &j){
+    atomic_ref<U> request(*req),response(*resp);
+    I next=0;
+    U sum=0;
+    int w[]={28,28};
+    int total=0,first=0;
+    Clock::time_point start;
+    j.s0=cpu();
+    for(int k=0;k<rounds;k++,seq++){
+        if(k==warm){first=total=0;start=Clock::now();}
+        auto e=events[k];
+        I begin=e.offset+(next&e.mask);
+        request.store(((2*seq+1)<<32)|begin,memory_order_release);
+        U word;
+        U expectedtag=2*seq+2;
+        if constexpr(c==3){
+            // Arm monitor path. A write racing the check can set an event.
+            asm volatile("sevl\n1: wfe\n ldaxr %0,[%1]\n cmp %2,%0,lsr #32\n b.ne 1b\n clrex"
+              :"=&r"(word):"r"(resp),"r"(expectedtag):"cc","memory");
+        }else if constexpr(c<3){
+            if constexpr(c==0){
+                do{word=response.load(memory_order_acquire);}while(word>>32!=expectedtag);
+            }else{
+                int gap=1;
+                while(((word=response.load(memory_order_acquire))>>32)!=expectedtag){
+                    if constexpr(c==1)asm volatile("yield":::"memory");
+                    if constexpr(c==2){
+                        int g=gap;gap=min(32,2*gap);
+                        asm volatile("1: subs %w0,%w0,#1\n b.ne 1b":"+r"(g)::"cc","memory");
+                    }
+                }
+            }
+        }else{
+            unsigned index=(c==5||c==7)?e.kind:(c==9?(k&1):0);
+            int delay=w[index];
+            U *ptr=resp;
+            if constexpr(c!=8){
+                U x=begin;
+                if constexpr(c==6||c==7)
+                    asm volatile("dsb ish\n ldr %0,[%1]":"=r"(x):"r"(req):"memory");
+                int count=delay;
+                asm volatile(
+                    "1: mul %0,%0,%2\n mul %0,%0,%2\n"
+                    "mul %0,%0,%2\n mul %0,%0,%2\n"
+                    "subs %w1,%w1,#1\n b.ne 1b"
+                    :"+&r"(x),"+&r"(count):"r"(U(214013)):"cc","memory");
+                asm volatile("eor %0,%1,%2\n eor %0,%0,%2":"=&r"(ptr):"r"(ptr),"r"(x):"memory");
+            }
+            atomic_ref<U> ack(*ptr);
+            word=ack.load(memory_order_acquire);
+            bool hit=word>>32==expectedtag;
+            while(word>>32!=expectedtag)word=ack.load(memory_order_acquire);
+            first+=hit;total+=delay;
+            w[index]=clamp(delay+(hit?-1:5),1,160);
+        }
+        sum+=I(word);next=I(word)+41;
+    }
+    j.ns=chrono::duration<double,nano>(Clock::now()-start).count()/measure;
+    j.s1=cpu();
+    j.hit=double(first)/measure;j.wait=double(total)/measure;
+    assert(sum==expected.sum&&next==expected.last);
+}
+using Client=void(*)(U*,U*,const Traffic*,U,Expected,Job&);
+template<size_t...J>constexpr auto clients(index_sequence<J...>){return array<Client,sizeof...(J)>{client<J>...};}
+constexpr auto calls=clients(make_index_sequence<nc>{});
+int main(int argc,char **argv){
+    assert(argc==3);
+    unsigned seed=atoi(argv[1]),trials=atoi(argv[2]);
+    assert(trials<=32);
+    constexpr int small=4096,large=65536;
+    mt19937 g(seed);
+    vector<I> tab(small+large),inverse(tab.size()),values(tab.size());
+    for(auto [offset,n]:{pair{0,small},pair{small,large}}){
+        auto it=values.begin()+offset;
+        for(int i=0;i<n;i++)it[i]=i+offset;
+        shuffle(it,it+n,g);
+        for(int i=0;i<n;i++){tab[it[i]]=it[(i+1)%n];inverse[it[i]]=i;}
+    }
+    vector<Traffic> pat[patterns];
+    for(int r=0;r<patterns;r++)
+        for(int k=0;k<rounds;k++){
+            bool big[]={false,true, bool((k/192)&1),bool((k/12)&1),bool(g()&1),g()%10==0};
+            pat[r].push_back(big[r]?Traffic{large-1,small,1}:Traffic{small-1,0,0});
+        }
+    Expected correct[patterns][nl];
+    for(int r=0;r<patterns;r++)for(int j=0;j<nl;j++){
+        I next=0;U sum=0;
+        for(auto e:pat[r]){
+            I begin=e.offset+(next&e.mask);
+            I got=values[e.offset+((inverse[begin]+lens[j])&e.mask)];
+            next=got+41;sum+=got;
+        }
+        correct[r][j]={sum,next};
+    }
+    vector<Job> jobs;
+    for(unsigned t=0;t<trials;t++){
+        auto start=jobs.size();
+        for(int r=0;r<patterns;r++)for(int f=0;f<nl*nt;f++){
+            if(tails[f%nt]>lens[f/nt])continue;
+            for(int c=0;c<nc;c++){
+                if(tails[f%nt]!=-1&&c!=0&&c!=5)continue;
+                jobs.push_back({int(t),r,f,c});
+            }
+        }
+        shuffle(jobs.begin()+start,jobs.end(),g);
+    }
+    U *req=page+(g()%48)*16,*resp=req+256;
+    thread consumer([&]{
+        U seq=0;
+        for(auto &j:jobs){
+            j.r0=cpu();
+            funcs[j.fn](req,resp,tab.data(),seq);
+            j.r1=cpu();
+            seq+=rounds;
+        }
+    });
+    U seq=0;
+    for(auto &j:jobs){
+        calls[j.method](req,resp,pat[j.pat].data(),seq,correct[j.pat][j.fn/nt],j);
+        seq+=rounds;
+    }
+    consumer.join();
+    puts("seed,trial,pattern,steps,tail,method,ns,hit,wait,r0,r1,s0,s1");
+    for(auto &j:jobs)
+       printf("%u,%d,%s,%d,%d,%s,%.5f,%.5f,%.5f,%u,%u,%u,%u\n",seed,j.trial,pname[j.pat],lens[j.fn/nt],tails[j.fn%nt],cname[j.method],j.ns,j.hit,j.wait,j.r0,j.r1,j.s0,j.s1);
+}
+"""
+(p/'mix.cc').write_text(s)

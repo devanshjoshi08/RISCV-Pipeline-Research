@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/Users/satya_anandh/Developer/RISCV-Pipeline-Research/research_20261223/audit/tape_trajectory.py", line 138, in <module>
+    if __name__=='__main__':main()
+                            ~~~~^^
+  File "/Users/satya_anandh/Developer/RISCV-Pipeline-Research/research_20261223/audit/tape_trajectory.py", line 112, in main
+    check(r.returncode==0,(trace,kind,seed,r.stdout[-1000:]))
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/satya_anandh/Developer/RISCV-Pipeline-Research/research_20261223/audit/cbp_probe.py", line 18, in check
+    if not ok:raise ValueError(msg)
+              ^^^^^^^^^^^^^^^^^^^^^
+ValueError: ('web_0_0', 'record', 0, ' (TAGE 943007)  (LOOP 1408)  (SC 104398) TAGE_SIZE:1048813\nPerceptron size: 310110\nArbiter size: 272\nIDIOT size: 63022 bits\n  of which: IDIOT_FOR size: 2759 bits\n            IDIOT_ASCIZ size: 24295 bits\nuop_tracker size: 149899 bits\n')

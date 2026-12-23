@@ -1,0 +1,8 @@
+sample,errors_base_gap,errors_trial_gap,errors_movement,errors_base_winner,errors_trial_winner,errors_reversed,cycles_base_gap,cycles_trial_gap,cycles_movement,cycles_base_winner,cycles_trial_winner,cycles_reversed,branches,pip_base_errors,pip_trial_errors,pip_base_cycles,pip_trial_cycles,pip_error_delta,pip_cycle_delta,pip_changed,pip_added,pip_repaired,runlts_base_errors,runlts_trial_errors,runlts_base_cycles,runlts_trial_cycles,runlts_error_delta,runlts_cycle_delta,runlts_changed,runlts_added,runlts_repaired
+compress_0_2,-571,-621,-50,pip,pip,0,-1208,1828,3036,pip,runlts,1,141958,3596,3558,880877,881256,-38,379,562,262,300,4167,4179,882085,879428,12,-2657,610,311,299
+int_0_2,-1351,-1403,-52,pip,pip,0,-5422,-6589,-1167,pip,pip,0,321054,9321,9309,1018529,1017619,-12,-910,676,332,344,10672,10712,1023951,1024208,40,257,1068,554,514
+fp_0_2,159,159,0,runlts,runlts,0,4200,4200,0,runlts,runlts,0,109086,6275,6275,443800,443800,0,0,0,0,0,6116,6116,439600,439600,0,0,0,0,0
+infra_0_2,531,488,-43,runlts,runlts,0,4958,4954,-4,runlts,runlts,0,257834,2728,2697,452584,451924,-31,-660,393,181,212,2197,2209,447626,446970,12,-656,434,223,211
+media_0_2,229,236,7,runlts,runlts,0,4375,4491,116,runlts,runlts,0,118443,2590,2609,307871,308622,19,751,377,198,179,2361,2373,303496,304131,12,635,440,226,214
+web_0_2,113,128,15,runlts,runlts,0,1383,-1467,-2850,runlts,pip,1,564795,3766,3763,1177587,1173760,-3,-3827,451,224,227,3653,3635,1176204,1175227,-18,-977,448,215,233
+@pooled,-890,-1013,-123,pip,pip,0,8286,7417,-869,runlts,runlts,0,1513170,28276,28211,4281248,4276981,-65,-4267,2459,1197,1262,29166,29224,4272962,4269564,58,-3398,3000,1529,1471

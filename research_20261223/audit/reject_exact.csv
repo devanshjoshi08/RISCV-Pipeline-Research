@@ -1,0 +1,3 @@
+N,width,marginals,paths,tested,accepted,nonfirst,fallback,tie,candidate_zero,unobserved_zero_q,plain_reject,cond_reject
+3,2,312,2808,3876,2249,509,559,527,1101,978,1203,1239
+4,3,1920,51840,82020,45624,13395,6216,11654,24516,20844,28944,29697

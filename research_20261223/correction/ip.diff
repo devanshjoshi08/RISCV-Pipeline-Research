@@ -1,0 +1,21 @@
+--- monitor/ooo_cpu.cc
++++ ip/ooo_cpu.cc
+@@ -503,10 +503,14 @@
+ void O3_CPU::do_scheduling(ooo_model_instr& instr)
+ {
+   // Mark register dependencies
+-  for (auto& src_reg : instr.source_registers) {
+-    // rename source register
+-    src_reg = reg_allocator.rename_src_register(src_reg);
+-  }
++  std::size_t kept=0;
++  for (auto src_reg : instr.source_registers) {
++    const auto physical=reg_allocator.rename_src_register(src_reg);
++    if (src_reg != champsim::REG_INSTRUCTION_POINTER) {
++      instr.source_registers[kept++]=physical;
++    }
++  }
++  instr.source_registers.resize(kept);
+ 
+   for (auto& dreg : instr.destination_registers) {
+     // rename destination register

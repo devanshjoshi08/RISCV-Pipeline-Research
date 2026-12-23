@@ -1,0 +1,4 @@
+1 12 ok forgetful 0 worst TV 0.0
+2 12 ok forgetful 12 worst TV 0.018520344665294022
+3 12 ok forgetful 12 worst TV 0.03865988287913552
+4 12 ok forgetful 12 worst TV 0.06658197572345238

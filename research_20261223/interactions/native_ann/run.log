@@ -1,0 +1,15 @@
+score.hh: OK
+build.cpp: OK
+search.cpp: OK
+stats.py: OK
+compile.sh: OK
+time.sh: OK
+protocol.md: OK
+extract.sh: OK
+cache.txt: OK
+sift.tmp: OK
+fashion.tmp: OK
+verified dim=128 cases=196608 split bytes 64+64
+passed queries=192 mode checks=12 x 3
+verified dim=784 cases=24576 split bytes 400+392
+passed queries=96 mode checks=12 x 3

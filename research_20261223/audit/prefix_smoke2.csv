@@ -1,0 +1,5 @@
+profile,trace,policy,input_sha256,stock,bare,seed,stride,quota,macro,cond,errors,eligible,offered,skips,trial,prod_ld,prod_z,measured_trials,pairs,same,flip,flip_same,flip_early,proxy,proxy_same,feature_diff,chosen_diff,side_diff,decoded_pairs,memory_pairs,uncertain,positive,negative,hot,hot_flip
+csc,compress_0_0,0,e52f305cdb477c9342440d93b480622f044cc774f88fbe5912ce465e9103261c,0,0,2341,137,64,2400000,208887,7304,11218,64,0,64,10,9,64,787,787,0,0,0,787,787,1,0,0,638,0,0,0,0,64,0
+csc,compress_0_0,2,e52f305cdb477c9342440d93b480622f044cc774f88fbe5912ce465e9103261c,0,0,2341,137,64,2400000,208887,7305,11218,64,0,64,10,9,64,787,787,0,0,0,0,0,0,0,0,635,0,0,0,0,64,0
+ball,compress_0_0,0,e52f305cdb477c9342440d93b480622f044cc774f88fbe5912ce465e9103261c,0,0,2341,137,64,2400000,208887,7410,11218,64,0,64,10,9,64,787,787,0,0,0,787,787,0,0,0,635,0,0,0,0,64,0
+ball,compress_0_0,2,e52f305cdb477c9342440d93b480622f044cc774f88fbe5912ce465e9103261c,0,0,2341,137,64,2400000,208887,7428,11218,64,0,64,10,9,64,787,787,0,0,0,0,0,0,0,0,633,0,0,0,0,64,0

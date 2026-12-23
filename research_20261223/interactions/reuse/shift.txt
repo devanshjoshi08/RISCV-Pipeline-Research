@@ -1,0 +1,6 @@
+2 3 0 tv 0 root cut 1 local 1.0 0.5 marginal 1.0 1.0
+2 3 1/1000 tv 0 root cut 499/500 local 1.0 0.501 marginal 1.0 0.999501
+3 4 0 tv 0 root cut 1 local 1.0 0.33333333 0.11111111 marginal 1.0 1.0 1.0
+3 4 1/1000 tv 0 root cut 997/1000 local 1.0 0.33533333 0.11377778 marginal 1.0 0.99867067 0.99734266
+2 6 0 tv 0 root cut 1 local 1.0 0.5 0.25 0.125 0.0625 marginal 1.0 1.0 1.0 1.0 1.0
+2 6 1/1000 tv 0 root cut 499/500 local 1.0 0.501 0.2515 0.12675 0.064375 marginal 1.0 0.999501 0.9990025 0.99825574 0.99750911

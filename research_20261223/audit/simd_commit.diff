@@ -1,0 +1,48 @@
+--- probes/large/lib/uarchsim.cc
++++ held/large/lib/uarchsim.cc
+@@ -38,6 +38,7 @@
+ #include "uarchsim.h"
+ #include "parameters.h"
+ #include "cbp_probe.h"
++#include "simd_defer.hh"
+ 
+ //uarchsim_t::uarchsim_t():window(WINDOW_SIZE),
+ uarchsim_t::uarchsim_t()
+@@ -391,6 +392,7 @@
+    static uint8_t piece = UINT8_MAX;
+    //static uint64_t prev_pc = 0xdeadbeef;
+    piece = (piece == UINT8_MAX) ? 0 : (piece + 1);
++   holdback::queue.start(piece);
+    //prev_pc = inst->pc;
+ 
+    {
+@@ -501,6 +503,7 @@
+ 
+    // Schedule an execution lane. -> earliest an execution lane is available
+    const uint64_t observed_ready=exec_cycle;
++   holdback::queue.check(inst,RF,observed_ready);
+    if (inst->is_load || inst->is_store) {
+       if (ldst_lanes) exec_cycle = ldst_lanes->schedule(exec_cycle);
+    }
+@@ -635,11 +638,13 @@
+       if (inst->D.log_reg != RFZERO)
+       {
+          squash = (pred.speculate && (pred.predicted_value != inst->D.value));         
+-         RF[inst->D.log_reg] = ((pred.speculate && (pred.predicted_value == inst->D.value)) ? fetch_cycle : exec_cycle);
++         assert(!pred.speculate);
++         holdback::queue.submit(RF,inst->D.log_reg,!inst->D.is_int,exec_cycle);
+          activity_observed = true;
+       }
+    }
+ 
++   if(inst->is_last_piece)holdback::queue.publish(RF);
+    // Update SQ byte timestamps.
+    if (inst->is_store) {
+       uint64_t data_cache_cycle;
+@@ -944,5 +949,6 @@
+    // Branch Prediction Measurements
+    BP.output(num_inst);
+    window_audit::report(cycle);
++   holdback::queue.report();
+    BP.output_periodic_info(num_insts_per_epoch, num_cycles_per_epoch);
+ }

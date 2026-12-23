@@ -1,0 +1,3 @@
+rejections=174 sites=992 eval_rows=1976
+bits=0 check=23822336 diff=0 max_abs=0
+bits=6 check=23822336 diff=0 max_abs=0

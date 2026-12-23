@@ -1,0 +1,7 @@
+case,tag,bw,floor,load,issued,memoryMismatch,young,shape,different,doneBeforeStore,useBeforeStore,useBeforeStoreUntracked,transfer,knownChange,doneBeforeSource,useBeforeSource,useBeforeData,useBeforeChangedSource,useBeforeChangedData,crossHitUseChanged,clash,clashEarly,clashUse,useEarlierStage,transfer64,change64
+706.stockfish_r.sp1,0,0,0,237166,200694,0,110546,5484,5080,331,327,87,4009,3162,244,240,135,175,76,0,1,0,0,84,1531,1188
+706.stockfish_r.sp1,1,2,0,237166,200536,0,110546,5484,5080,368,365,73,4009,3162,295,292,199,263,172,0,0,0,0,173,1531,1188
+708.sqlite_r.sp1,0,0,0,242352,190287,0,103527,5302,4047,294,292,259,1848,1685,126,126,114,112,100,9,99,0,0,112,926,680
+708.sqlite_r.sp1,1,2,0,242352,190306,0,103527,5302,4047,367,367,333,1848,1685,196,196,195,181,180,0,0,0,0,181,926,680
+734.vpr_r.sp0,0,0,0,179242,159966,0,39120,7645,6485,80,80,0,7440,3552,80,80,32,1,0,0,0,0,0,1,3272,1018
+734.vpr_r.sp0,1,2,0,179242,160001,0,39120,7645,6485,16,16,0,7440,3552,16,16,7,1,1,0,0,0,0,1,3272,1018

@@ -1,0 +1,10 @@
+bad 5 3 1/243 [((0, 0, 0, 1, 1), Fraction(23, 243), Fraction(8, 81)), ((0, 1, 0, 1, 1), Fraction(5, 243), Fraction(4, 243))]
+amb-last (Fraction(1, 243), Fraction(620, 243), Fraction(1, 1))
+all (Fraction(0, 1), Fraction(413, 162), Fraction(268, 81))
+all-last (Fraction(0, 1), Fraction(413, 162), Fraction(59, 27))
+amb-end2 (Fraction(1, 243), Fraction(620, 243), Fraction(8, 27))
+bad 6 7 31/4374 [((0, 0, 0, 0, 0, 0), Fraction(25, 4374), Fraction(4, 729)), ((0, 0, 0, 0, 0, 1), Fraction(25, 2187), Fraction(8, 729)), ((0, 0, 0, 0, 1, 0), Fraction(25, 2187), Fraction(8, 729))]
+amb-last (Fraction(2, 243), Fraction(21995, 8748), Fraction(953, 729))
+all (Fraction(0, 1), Fraction(3673, 1458), Fraction(9061, 2187))
+all-last (Fraction(0, 1), Fraction(3673, 1458), Fraction(733, 243))
+amb-end2 (Fraction(19, 2187), Fraction(5501, 2187), Fraction(1504, 2187))

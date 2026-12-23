@@ -1,0 +1,19 @@
+condition 24 prompt_exact True max_voice_abs 0.0
+shape 24 88 9 1024
+mask_bos_match 19008
+future_perturb 0.0 suffix_changes 430848
+wrong_pos_shift1 0.3737548589706421
+case 0 given abs_max 0.00011444091796875 abs_mean 1.783763218554668e-05 top1flips 0 tv_max 1.412535585930379e-05 tv_mean 4.731544796773724e-06 extra_mass_max 1.0 eos_max 1.0 extra_top50 8
+case 0 manual abs_max 0.00011444091796875 abs_mean 1.783763218554668e-05 top1flips 0 tv_max 1.412535585930379e-05 tv_mean 4.731544796773724e-06 extra_mass_max 1.0 eos_max 1.0 extra_top50 8
+case 1 given abs_max 9.918212890625e-05 abs_mean 1.3245362424640916e-05 top1flips 0 tv_max 1.0605464482442416e-05 tv_mean 4.618190343554487e-06 extra_mass_max 1.0 eos_max 1.0 extra_top50 7
+case 2 given abs_max 0.00017547607421875 abs_mean 2.0340447008493356e-05 top1flips 0 tv_max 9.739014086007359e-06 tv_mean 4.678564023707742e-06 extra_mass_max 1.0 eos_max 1.0 extra_top50 10
+case 3 given abs_max 0.0001068115234375 abs_mean 1.385642281093169e-05 top1flips 0 tv_max 8.496170453637873e-06 tv_mean 4.658611227912583e-06 extra_mass_max 1.0 eos_max 1.0 extra_top50 7
+shape 24 88 9 1024
+mask_bos_match 19008
+future_perturb 0.0 suffix_changes 430848
+wrong_pos_shift1 0.4615282714366913
+case 0 given abs_max 0.0001220703125 abs_mean 1.7488961020717397e-05 top1flips 0 tv_max 8.529920432073616e-06 tv_mean 4.85715305834471e-06 extra_mass_max 1.0 eos_max 1.0 extra_top50 8
+case 0 manual abs_max 0.0001220703125 abs_mean 1.7488961020717397e-05 top1flips 0 tv_max 8.529920432073616e-06 tv_mean 4.85715305834471e-06 extra_mass_max 1.0 eos_max 1.0 extra_top50 8
+case 1 given abs_max 0.000186920166015625 abs_mean 1.7090991605073214e-05 top1flips 0 tv_max 8.077900218776423e-06 tv_mean 4.8642135836914285e-06 extra_mass_max 1.0 eos_max 1.0 extra_top50 11
+case 2 given abs_max 0.000133514404296875 abs_mean 1.636996603338048e-05 top1flips 0 tv_max 8.937678205145587e-06 tv_mean 4.750602531485199e-06 extra_mass_max 1.0 eos_max 1.0 extra_top50 10
+case 3 given abs_max 0.0001068115234375 abs_mean 1.3149362530384678e-05 top1flips 0 tv_max 1.2356437588126433e-05 tv_mean 4.733686090226258e-06 extra_mass_max 1.0 eos_max 1.0 extra_top50 7

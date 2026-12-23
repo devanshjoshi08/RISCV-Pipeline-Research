@@ -1,0 +1,2 @@
+dim,tree,first,second,biasSecond,refFirst,refSecond,sdotFirst,sdotSecond,bestFull,bestSDOT,denseGap,sparseGap,guard
+896,2,13,11,1.42389678955,21.2575550079,19.8336524963,21.2575569153,19.8336658478,13,11,5.72204589844e-06,-5.72204589844e-06,0.0328278051954

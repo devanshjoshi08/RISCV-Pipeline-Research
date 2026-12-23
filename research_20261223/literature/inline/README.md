@@ -1,0 +1,15 @@
+# Caller continuation after a short routine
+
+**Status** — Park. The basic storage mechanism has a close predecessor. A tiny direct-call variant is sparse in two suites. These are packet counts, with no timing, power or IPC claim.
+
+[US5197131A](https://patents.google.com/patent/US5197131A/en) already switches instruction-buffer regions on call and reverses on return to reuse the caller's instructions. [US5276882A](https://patents.google.com/patent/US5276882A/en) inserts a pseudo branch record at callee entry to predict the location of the return instruction. [US11099850B2](https://patents.google.com/patent/US11099850B2/en) describes compact BTB entries for return presence without address storage. Predicting a fixed return location for branchless leaves offers weak differentiation.
+
+After preparing [edge inputs](../../frontend/SCREEN.md), run `python3 run.py > counts.csv` then `python3 report.py`. Input edge hashes must match the team's saved frontend census. Compare aligned 32-byte and 64-byte packets in observed streams ending in taken edges. The reset rule ignores discontinuities as opportunities. Streams count if their terminal taken branch follows 500k warmup. An incomplete final stream is omitted. GTrace OTHER edges are optimistically treated as calls given [observed push/pop witnesses](../../branches/checkpoints.md). A successful return must be within 1–15 bytes after the latest live call PC. A tail occurs when the continuation uses the same aligned packet as that call. A circular call-depth buffer overwrites on deeper calls and steps back on return. LRU consults all successive packets and assumes arbitrary fully associative membership. Correct-path only. No costs charged for selecting the packet, permissions, invalidations, byte alignment, multiple unresolved branches or partial retained packet size.
+
+| Suite | 32B packets | Tails | Retained in 4 slots | Extra beyond 4 LRU | Combined 4+4 hits | 8 LRU hits | Tiny pairs/KI |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| LLBP | 10,332,804 | 890,333 | 855,073 | 415,607 | 2,789,046 | 3,374,304 | 1.873 |
+| GTrace v2 | 5,204,415 | 228,120 | 221,840 | 144,239 | 1,014,098 | 1,584,922 | 0.008 |
+| SPEC26 | 3,412,235 | 210,404 | 203,152 | 137,760 | 739,617 | 997,450 | 0.402 |
+
+Combined means ordinary LRU hits plus additional return packets supplied by the stack when the LRU misses. Generic retention wins at 64B too. The tiny direct-call screen learns an unlimited mapping by callee entry after two executions ending at the same return, no other branches, in the first packet. The paired column counts matched returns with a retained-location opportunity, a fitting caller continuation and at most five callee instructions. It does not imply all packets fit a single decode group. Unmatched calls lost through discontinuities or truncation make this unsuitable as a precision estimate. Do not interpret predicted-good counts as a deployable predictor. Energy comparisons would also have to distinguish a small RAS-indexed structure from generic tag lookups.

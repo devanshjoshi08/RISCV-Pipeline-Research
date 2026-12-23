@@ -1,0 +1,5 @@
+# Integer sampler stress test
+
+Independent lane keys 1,4,6,9 and random seed 577891+239×lane+top withheld from the original binary rank panel. Fixed horizons of 32. Compare matching AR2 dispatch four, prefix lookup AR2 dispatch four and an unrolled four-step prefix lookup. Preserve exact output hashes across these controls. Compare binary joint against independent and fresh suffix. Include terminal and output-copy costs. Use the fastest direct per lane in addition to individual matched means. Shuffle arms within cases. Cross cached prefix source (full vs truncation) with current law (all vs top 50), then evaluate intermediate top 200 with top-50 prefix. Each law warms on lane 11, omitted. One noisy sweep for falsification. Skip top 200 if the GPU window ends.
+
+Use replay.py on lanes 1,4 for the original history-law combinations to inspect all evaluated target CDFs, including stale suffixes, against a separate AR2 launch with NumPy int64 integer apportionment. Compare ranks and returned tickets against Python arbitrary precision algebra, and match final committed cache slices and timing hashes. Validity applies to the observed trajectories.

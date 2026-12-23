@@ -1,0 +1,5 @@
+case,skip,prf,early,config,common,new_order,raw_order,added_fetch_decode,added_decode_execute,added_total,more_50,less_50,aligned_events_sha
+Ligra-ligra_CF.com,0,288,0,1C.fullBW.nopref,7098,7098,7098,0,185880,185880,986,397,1d609945a9c1a8eee927420b6e99db465c49d46a1efaf09b0b48f0df47d802d3
+Ligra-ligra_CF.com,0,288,0,1C.fullBW.baseline,7098,7098,7098,0,35396,35396,318,228,1d609945a9c1a8eee927420b6e99db465c49d46a1efaf09b0b48f0df47d802d3
+Ligra-ligra_CF.com,0,288,1,1C.fullBW.nopref,7102,7102,7102,92886,0,92886,0,0,08801a6493e0317cae4a64772a7b51f282be6e4322e56b6acad8b6070391f8a7
+Ligra-ligra_CF.com,0,288,1,1C.fullBW.baseline,7102,7102,7102,24202,0,24202,0,0,08801a6493e0317cae4a64772a7b51f282be6e4322e56b6acad8b6070391f8a7

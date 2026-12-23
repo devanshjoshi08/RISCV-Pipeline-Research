@@ -1,0 +1,8 @@
+64 0 {'ar1': 'da596f0b1957a8f8', 'ar2': 'da596f0b1957a8f8', 'joined': 'da596f0b1957a8f8', 'serial': 'da596f0b1957a8f8', 'serial2': 'da596f0b1957a8f8', 'furthest': 'da596f0b1957a8f8'}
+64 1 {'ar1': '356f24859d40704b', 'ar2': '356f24859d40704b', 'joined': '356f24859d40704b', 'serial': '356f24859d40704b', 'serial2': '356f24859d40704b', 'furthest': '356f24859d40704b'}
+64 2 {'ar1': 'bbe75be19bd7573e', 'ar2': '38d605d3a92a2f47', 'joined': 'b55e4099b4e9eec2', 'serial': 'b55e4099b4e9eec2', 'serial2': 'b55e4099b4e9eec2', 'furthest': 'b55e4099b4e9eec2'}
+64 3 {'ar1': '52a6cff3b1410355', 'ar2': '629bc900de636794', 'joined': '0dd0f793da647a41', 'serial': '4fe4505b14516113', 'serial2': '0dd0f793da647a41', 'furthest': '13b1197c4f589635'}
+128 0 {'ar1': 'dfd604c87f969204', 'ar2': 'dfd604c87f969204', 'joined': 'dfd604c87f969204', 'serial': 'dfd604c87f969204', 'serial2': 'dfd604c87f969204', 'furthest': 'dfd604c87f969204'}
+128 1 {'ar1': '9c3ab29f8ee9d20c', 'ar2': '5dd9f8ffcdbbc4d4', 'joined': '5dd9f8ffcdbbc4d4', 'serial': '5dd9f8ffcdbbc4d4', 'serial2': '5dd9f8ffcdbbc4d4', 'furthest': '5dd9f8ffcdbbc4d4'}
+128 2 {'ar1': 'a178cb84a72f4450', 'ar2': '9c28c7476346874b', 'joined': '094b02b10ad1abaf', 'serial': '094b02b10ad1abaf', 'serial2': '094b02b10ad1abaf', 'furthest': '094b02b10ad1abaf'}
+128 3 {'ar1': 'ce534b2516e90d1a', 'ar2': '6cfd0ad09e03d68a', 'joined': '1928b01ee8e6a51c', 'serial': '1928b01ee8e6a51c', 'serial2': '1928b01ee8e6a51c', 'furthest': '1928b01ee8e6a51c'}

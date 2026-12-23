@@ -1,0 +1,12 @@
+target after (1,2) 0 BV Bernoulli 11/4
+  carry TV 0 NFE 3 draws 0
+  all TV 0 NFE 3 draws 7/2
+  up-last TV 0 NFE 3 draws 1
+  amb-last TV 0 NFE 3 draws 0
+  amb-end2 TV 0 NFE 3 draws 0
+target after (1,2) 1 BV Bernoulli 11/4
+  carry TV 0 NFE 5/2 draws 0
+  all TV 0 NFE 5/2 draws 3
+  up-last TV 0 NFE 5/2 draws 1
+  amb-last TV 0 NFE 5/2 draws 0
+  amb-end2 TV 0 NFE 5/2 draws 0

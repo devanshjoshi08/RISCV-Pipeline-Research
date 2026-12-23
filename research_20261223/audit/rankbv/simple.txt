@@ -1,0 +1,6 @@
+defaults 1 0 changes [('q', '', 0), ('p', '', 2), ('p', '0', 2), ('p', '1', 1), ('p', '01', 1), ('p', '11', 2), ('p', '110', 3)]
+result (Fraction(1, 243), Fraction(499, 243), Fraction(112, 81), [((0, 0, 1, 1, 1), Fraction(107, 243), Fraction(4, 9)), ((0, 1, 0, 1, 1), Fraction(19, 243), Fraction(2, 27))])
+defaults 1 2 changes [('q', '', 0), ('p', '1', 1), ('p', '01', 1), ('p', '110', 3)]
+result (Fraction(1, 243), Fraction(500, 243), Fraction(86, 81), [((0, 0, 0, 1, 0), Fraction(5, 81), Fraction(16, 243)), ((0, 1, 0, 1, 0), Fraction(5, 243), Fraction(4, 243))])
+defaults 1 1 changes [('q', '', 0), ('p', '', 2), ('p', '0', 2), ('p', '00', 2), ('p', '11', 2), ('p', '000', 2), ('p', '001', 2), ('p', '110', 3)]
+result (Fraction(1, 486), Fraction(1057, 486), Fraction(53, 81), [((0, 0, 0, 0, 0), Fraction(11, 162), Fraction(16, 243)), ((0, 0, 0, 1, 0), Fraction(5, 162), Fraction(8, 243))])

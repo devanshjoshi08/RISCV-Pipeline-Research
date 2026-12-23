@@ -1,0 +1,5 @@
+name,path,url,start,end,total,sha256
+benchbase-wikipedia,benchbase-wikipedia.0-48.gzprefix,https://zenodo.org/records/13133243/files/benchbase-wikipedia.champsim.trace.gz,0,50331648,1609958648,8d7489b492706c0e2228cec68cbdfd0a54e6a94a9ee7b8f1a2e0176fdaf6024e
+dacapo-spring,dacapo-spring.0-48.gzprefix,https://zenodo.org/records/13133243/files/dacapo-spring.champsim.trace.gz,0,50331648,1596220971,d05020bb603641638d6cadb9811de1f9d246b69e9c5dba32008c2e23ab007459
+nodeapp-nodeapp,nodeapp-nodeapp.0-48.gzprefix,https://zenodo.org/records/13133243/files/nodeapp-nodeapp.champsim.trace.gz,0,50331648,2337914224,d7bb7e7bc30ba32d3b8bafc28bbc44b7941da705e17dc5aa3ed109409f3941cd
+whiskey,whiskey.0-48.gzprefix,https://zenodo.org/records/13133243/files/whiskey.426708.champsim.trace.gz,0,50331648,606621122,8c50e4c38a350a92506d9d6516d592f4609d31ffcef32ccbdb538a6f82d8a1f5

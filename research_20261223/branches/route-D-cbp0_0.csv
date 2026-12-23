@@ -1,0 +1,6 @@
+case,mode,packed,seed,hit_train,hit_wrong_longest,hit_wrong_tsc,hit_accepted,hit_writes,hit_resets,target_train,target_wrong_longest,target_wrong_tsc,target_accepted,target_writes,target_resets,hidden_train,hidden_wrong_longest,hidden_wrong_tsc,hidden_accepted,hidden_writes,hidden_resets
+web_0_0,30,1,0,317978,5249,3872,3872,19031,0,36,29,29,29,172,0,0,0,0,0,0,0
+web_0_0,31,1,0,317978,5566,3899,3899,19464,0,36,29,11,11,70,0,0,0,0,0,0,0
+web_0_0,41,1,0,317978,4999,3835,4999,22890,0,36,29,28,29,175,0,0,0,0,0,0,0
+web_0_0,42,1,0,317978,4999,3814,4999,22890,0,36,29,29,29,175,0,0,0,0,0,0,0
+web_0_0,45,1,0,317978,5246,3818,3818,18882,0,36,29,29,29,172,0,0,0,0,0,0,0

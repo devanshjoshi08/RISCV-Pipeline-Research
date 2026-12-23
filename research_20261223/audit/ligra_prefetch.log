@@ -1,0 +1,124 @@
+In file included from /Users/satya_anandh/Developer/RISCV-Pipeline-Research/research_20261223/audit/tmpce73ybao/cpu.cc:17:
+In file included from inc/ooo_cpu.h:37:
+In file included from inc/champsim.h:25:
+In file included from inc/extent.h:28:
+In file included from inc/util/units.h:24:
+In file included from /opt/homebrew/include/fmt/core.h:8:
+/opt/homebrew/include/fmt/base.h:2712:61: warning: 'operator const fmt::basic_string_view<char> &' is deprecated [-Wdeprecated-declarations]
+ 2712 |   FMT_CONSTEVAL FMT_ALWAYS_INLINE fstring(const S& s) : str(s) {
+      |                                                             ^
+inc/deadlock.h:55:24: note: in instantiation of function template specialization 'fmt::fstring<unsigned long long &, bool &, bool &, bool &, bool &, bool &, int &, unsigned long &, long &>::fstring<fmt::fstring<unsigned long long, bool, bool, bool, bool, bool, int, unsigned long, long>, 0>' requested here
+   55 |     return fmt::format(fmtstr, args...);
+      |                        ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__type_traits/invoke.h:87:10: note: in instantiation of function template specialization 'champsim::range_print_deadlock(const std::deque<ooo_model_instr> &, std::string, detail::fmtstr_type<std::deque<ooo_model_instr, std::allocator<ooo_model_instr>>, (lambda at /Users/satya_anandh/Developer/RISCV-Pipeline-Research/research_20261223/audit/tmpce73ybao/cpu.cc:832:21) &>, (lambda at /Users/satya_anandh/Developer/RISCV-Pipeline-Research/research_20261223/audit/tmpce73ybao/cpu.cc:832:21) &)::(anonymous class)::operator()<unsigned long long, bool, bool, bool, bool, bool, int, unsigned long, long>' requested here
+   87 |   return __builtin_invoke(std::forward<_Args>(__args)...);
+      |          ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/tuple:1380:34: note: in instantiation of function template specialization 'std::__invoke<const (lambda at inc/deadlock.h:54:19) &, unsigned long long, bool, bool, bool, bool, bool, int, unsigned long, long>' requested here
+ 1380 |     _LIBCPP_NOEXCEPT_RETURN(std::__invoke(std::forward<_Fn>(__f), std::get<_Id>(std::forward<_Tuple>(__t))...))
+      |                                  ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/tuple:1373:50: note: expanded from macro '_LIBCPP_NOEXCEPT_RETURN'
+ 1373 |         noexcept(noexcept(__VA_ARGS__)) { return __VA_ARGS__; }
+      |                                                  ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/tuple:1384:34: note: in instantiation of function template specialization 'std::__apply_tuple_impl<const (lambda at inc/deadlock.h:54:19) &, std::tuple<unsigned long long, bool, bool, bool, bool, bool, int, unsigned long, long>, 0UL, 1UL, 2UL, 3UL, 4UL, 5UL, 6UL, 7UL, 8UL>' requested here
+ 1384 |     _LIBCPP_NOEXCEPT_RETURN(std::__apply_tuple_impl(
+      |                                  ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/tuple:1373:27: note: expanded from macro '_LIBCPP_NOEXCEPT_RETURN'
+ 1373 |         noexcept(noexcept(__VA_ARGS__)) { return __VA_ARGS__; }
+      |                           ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/tuple:1383:55: note: in instantiation of exception specification for 'apply<const (lambda at inc/deadlock.h:54:19) &, std::tuple<unsigned long long, bool, bool, bool, bool, bool, int, unsigned long, long>>' requested here
+ 1383 | inline _LIBCPP_HIDE_FROM_ABI constexpr decltype(auto) apply(_Fn&& __f, _Tuple&& __t)
+      |                                                       ^
+inc/deadlock.h:64:17: note: in instantiation of function template specialization 'std::apply<const (lambda at inc/deadlock.h:54:19) &, std::tuple<unsigned long long, bool, bool, bool, bool, bool, int, unsigned long, long>>' requested here
+   64 |     return std::apply(unpacker, packing_func(entry));
+      |                 ^
+inc/deadlock.h:69:62: note: in instantiation of function template specialization 'champsim::range_print_deadlock(const std::deque<ooo_model_instr> &, std::string, detail::fmtstr_type<std::deque<ooo_model_instr, std::allocator<ooo_model_instr>>, (lambda at /Users/satya_anandh/Developer/RISCV-Pipeline-Research/research_20261223/audit/tmpce73ybao/cpu.cc:832:21) &>, (lambda at /Users/satya_anandh/Developer/RISCV-Pipeline-Research/research_20261223/audit/tmpce73ybao/cpu.cc:832:21) &)::(anonymous class)::operator()<ooo_model_instr>' requested here
+   69 |     fmt::print("[{:s}] entry: {:>3} {:s}\n", kind_name, j++, formatter(entry));
+      |                                                              ^
+/Users/satya_anandh/Developer/RISCV-Pipeline-Research/research_20261223/audit/tmpce73ybao/cpu.cc:845:13: note: in instantiation of function template specialization 'champsim::range_print_deadlock<std::deque<ooo_model_instr>, (lambda at /Users/satya_anandh/Developer/RISCV-Pipeline-Research/research_20261223/audit/tmpce73ybao/cpu.cc:832:21) &>' requested here
+  845 |   champsim::range_print_deadlock(IFETCH_BUFFER, "cpu" + std::to_string(cpu) + "_IFETCH", instr_fmt, instr_pack);
+      |             ^
+/opt/homebrew/include/fmt/base.h:2728:3: note: 'operator const fmt::basic_string_view<char> &' has been explicitly marked deprecated here
+ 2728 |   FMT_DEPRECATED operator const string_view&() const { return str; }
+      |   ^
+/opt/homebrew/include/fmt/base.h:241:28: note: expanded from macro 'FMT_DEPRECATED'
+  241 | #  define FMT_DEPRECATED [[deprecated]]
+      |                            ^
+/opt/homebrew/include/fmt/base.h:2712:61: warning: 'operator const fmt::basic_string_view<char> &' is deprecated [-Wdeprecated-declarations]
+ 2712 |   FMT_CONSTEVAL FMT_ALWAYS_INLINE fstring(const S& s) : str(s) {
+      |                                                             ^
+inc/deadlock.h:55:24: note: in instantiation of function template specialization 'fmt::fstring<unsigned long long &, champsim::address_slice<champsim::static_extent<64, 0>> &, bool &, long &, std::string &>::fstring<fmt::fstring<unsigned long long, champsim::address_slice<champsim::static_extent<64, 0>>, bool, long, std::string>, 0>' requested here
+   55 |     return fmt::format(fmtstr, args...);
+      |                        ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__type_traits/invoke.h:87:10: note: in instantiation of function template specialization 'champsim::range_print_deadlock(const std::vector<std::optional<LSQ_ENTRY>> &, std::string, detail::fmtstr_type<std::vector<std::optional<LSQ_ENTRY>, std::allocator<std::optional<LSQ_ENTRY>>>, (lambda at /Users/satya_anandh/Developer/RISCV-Pipeline-Research/research_20261223/audit/tmpce73ybao/cpu.cc:854:18) &>, (lambda at /Users/satya_anandh/Developer/RISCV-Pipeline-Research/research_20261223/audit/tmpce73ybao/cpu.cc:854:18) &)::(anonymous class)::operator()<unsigned long long, champsim::address_slice<champsim::static_extent<64, 0>>, bool, long, std::string>' requested here
+   87 |   return __builtin_invoke(std::forward<_Args>(__args)...);
+      |          ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/tuple:1380:34: note: in instantiation of function template specialization 'std::__invoke<const (lambda at inc/deadlock.h:54:19) &, unsigned long long, champsim::address_slice<champsim::static_extent<64, 0>>, bool, long, std::string>' requested here
+ 1380 |     _LIBCPP_NOEXCEPT_RETURN(std::__invoke(std::forward<_Fn>(__f), std::get<_Id>(std::forward<_Tuple>(__t))...))
+      |                                  ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/tuple:1373:50: note: expanded from macro '_LIBCPP_NOEXCEPT_RETURN'
+ 1373 |         noexcept(noexcept(__VA_ARGS__)) { return __VA_ARGS__; }
+      |                                                  ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/tuple:1384:34: note: in instantiation of function template specialization 'std::__apply_tuple_impl<const (lambda at inc/deadlock.h:54:19) &, std::tuple<unsigned long long, champsim::address_slice<champsim::static_extent<64, 0>>, bool, long, std::string>, 0UL, 1UL, 2UL, 3UL, 4UL>' requested here
+ 1384 |     _LIBCPP_NOEXCEPT_RETURN(std::__apply_tuple_impl(
+      |                                  ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/tuple:1373:27: note: expanded from macro '_LIBCPP_NOEXCEPT_RETURN'
+ 1373 |         noexcept(noexcept(__VA_ARGS__)) { return __VA_ARGS__; }
+      |                           ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/tuple:1383:55: note: in instantiation of exception specification for 'apply<const (lambda at inc/deadlock.h:54:19) &, std::tuple<unsigned long long, champsim::address_slice<champsim::static_extent<64, 0>>, bool, long, std::string>>' requested here
+ 1383 | inline _LIBCPP_HIDE_FROM_ABI constexpr decltype(auto) apply(_Fn&& __f, _Tuple&& __t)
+      |                                                       ^
+inc/deadlock.h:64:17: note: in instantiation of function template specialization 'std::apply<const (lambda at inc/deadlock.h:54:19) &, std::tuple<unsigned long long, champsim::address_slice<champsim::static_extent<64, 0>>, bool, long, std::string>>' requested here
+   64 |     return std::apply(unpacker, packing_func(entry));
+      |                 ^
+inc/deadlock.h:69:62: note: in instantiation of function template specialization 'champsim::range_print_deadlock(const std::vector<std::optional<LSQ_ENTRY>> &, std::string, detail::fmtstr_type<std::vector<std::optional<LSQ_ENTRY>, std::allocator<std::optional<LSQ_ENTRY>>>, (lambda at /Users/satya_anandh/Developer/RISCV-Pipeline-Research/research_20261223/audit/tmpce73ybao/cpu.cc:854:18) &>, (lambda at /Users/satya_anandh/Developer/RISCV-Pipeline-Research/research_20261223/audit/tmpce73ybao/cpu.cc:854:18) &)::(anonymous class)::operator()<std::optional<LSQ_ENTRY>>' requested here
+   69 |     fmt::print("[{:s}] entry: {:>3} {:s}\n", kind_name, j++, formatter(entry));
+      |                                                              ^
+/Users/satya_anandh/Developer/RISCV-Pipeline-Research/research_20261223/audit/tmpce73ybao/cpu.cc:870:13: note: in instantiation of function template specialization 'champsim::range_print_deadlock<std::vector<std::optional<LSQ_ENTRY>>, (lambda at /Users/satya_anandh/Developer/RISCV-Pipeline-Research/research_20261223/audit/tmpce73ybao/cpu.cc:854:18) &>' requested here
+  870 |   champsim::range_print_deadlock(LQ, "cpu" + std::to_string(cpu) + "_LQ", lq_fmt, lq_pack);
+      |             ^
+/opt/homebrew/include/fmt/base.h:2728:3: note: 'operator const fmt::basic_string_view<char> &' has been explicitly marked deprecated here
+ 2728 |   FMT_DEPRECATED operator const string_view&() const { return str; }
+      |   ^
+/opt/homebrew/include/fmt/base.h:241:28: note: expanded from macro 'FMT_DEPRECATED'
+  241 | #  define FMT_DEPRECATED [[deprecated]]
+      |                            ^
+/opt/homebrew/include/fmt/base.h:2712:61: warning: 'operator const fmt::basic_string_view<char> &' is deprecated [-Wdeprecated-declarations]
+ 2712 |   FMT_CONSTEVAL FMT_ALWAYS_INLINE fstring(const S& s) : str(s) {
+      |                                                             ^
+inc/deadlock.h:55:24: note: in instantiation of function template specialization 'fmt::fstring<unsigned long long &, champsim::address_slice<champsim::static_extent<64, 0>> &, bool &, long &, std::vector<unsigned long long> &>::fstring<fmt::fstring<unsigned long long, champsim::address_slice<champsim::static_extent<64, 0>>, bool, long, std::vector<unsigned long long>>, 0>' requested here
+   55 |     return fmt::format(fmtstr, args...);
+      |                        ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__type_traits/invoke.h:87:10: note: in instantiation of function template specialization 'champsim::range_print_deadlock(const std::deque<LSQ_ENTRY> &, std::string, detail::fmtstr_type<std::deque<LSQ_ENTRY, std::allocator<LSQ_ENTRY>>, (lambda at /Users/satya_anandh/Developer/RISCV-Pipeline-Research/research_20261223/audit/tmpce73ybao/cpu.cc:863:18) &>, (lambda at /Users/satya_anandh/Developer/RISCV-Pipeline-Research/research_20261223/audit/tmpce73ybao/cpu.cc:863:18) &)::(anonymous class)::operator()<unsigned long long, champsim::address_slice<champsim::static_extent<64, 0>>, bool, long, std::vector<unsigned long long>>' requested here
+   87 |   return __builtin_invoke(std::forward<_Args>(__args)...);
+      |          ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/tuple:1380:34: note: in instantiation of function template specialization 'std::__invoke<const (lambda at inc/deadlock.h:54:19) &, unsigned long long, champsim::address_slice<champsim::static_extent<64, 0>>, bool, long, std::vector<unsigned long long>>' requested here
+ 1380 |     _LIBCPP_NOEXCEPT_RETURN(std::__invoke(std::forward<_Fn>(__f), std::get<_Id>(std::forward<_Tuple>(__t))...))
+      |                                  ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/tuple:1373:50: note: expanded from macro '_LIBCPP_NOEXCEPT_RETURN'
+ 1373 |         noexcept(noexcept(__VA_ARGS__)) { return __VA_ARGS__; }
+      |                                                  ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/tuple:1384:34: note: in instantiation of function template specialization 'std::__apply_tuple_impl<const (lambda at inc/deadlock.h:54:19) &, std::tuple<unsigned long long, champsim::address_slice<champsim::static_extent<64, 0>>, bool, long, std::vector<unsigned long long>>, 0UL, 1UL, 2UL, 3UL, 4UL>' requested here
+ 1384 |     _LIBCPP_NOEXCEPT_RETURN(std::__apply_tuple_impl(
+      |                                  ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/tuple:1373:27: note: expanded from macro '_LIBCPP_NOEXCEPT_RETURN'
+ 1373 |         noexcept(noexcept(__VA_ARGS__)) { return __VA_ARGS__; }
+      |                           ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/tuple:1383:55: note: in instantiation of exception specification for 'apply<const (lambda at inc/deadlock.h:54:19) &, std::tuple<unsigned long long, champsim::address_slice<champsim::static_extent<64, 0>>, bool, long, std::vector<unsigned long long>>>' requested here
+ 1383 | inline _LIBCPP_HIDE_FROM_ABI constexpr decltype(auto) apply(_Fn&& __f, _Tuple&& __t)
+      |                                                       ^
+inc/deadlock.h:64:17: note: in instantiation of function template specialization 'std::apply<const (lambda at inc/deadlock.h:54:19) &, std::tuple<unsigned long long, champsim::address_slice<champsim::static_extent<64, 0>>, bool, long, std::vector<unsigned long long>>>' requested here
+   64 |     return std::apply(unpacker, packing_func(entry));
+      |                 ^
+inc/deadlock.h:69:62: note: in instantiation of function template specialization 'champsim::range_print_deadlock(const std::deque<LSQ_ENTRY> &, std::string, detail::fmtstr_type<std::deque<LSQ_ENTRY, std::allocator<LSQ_ENTRY>>, (lambda at /Users/satya_anandh/Developer/RISCV-Pipeline-Research/research_20261223/audit/tmpce73ybao/cpu.cc:863:18) &>, (lambda at /Users/satya_anandh/Developer/RISCV-Pipeline-Research/research_20261223/audit/tmpce73ybao/cpu.cc:863:18) &)::(anonymous class)::operator()<LSQ_ENTRY>' requested here
+   69 |     fmt::print("[{:s}] entry: {:>3} {:s}\n", kind_name, j++, formatter(entry));
+      |                                                              ^
+/Users/satya_anandh/Developer/RISCV-Pipeline-Research/research_20261223/audit/tmpce73ybao/cpu.cc:871:13: note: in instantiation of function template specialization 'champsim::range_print_deadlock<std::deque<LSQ_ENTRY>, (lambda at /Users/satya_anandh/Developer/RISCV-Pipeline-Research/research_20261223/audit/tmpce73ybao/cpu.cc:863:18) &>' requested here
+  871 |   champsim::range_print_deadlock(SQ, "cpu" + std::to_string(cpu) + "_SQ", sq_fmt, sq_pack);
+      |             ^
+/opt/homebrew/include/fmt/base.h:2728:3: note: 'operator const fmt::basic_string_view<char> &' has been explicitly marked deprecated here
+ 2728 |   FMT_DEPRECATED operator const string_view&() const { return str; }
+      |   ^
+/opt/homebrew/include/fmt/base.h:241:28: note: expanded from macro 'FMT_DEPRECATED'
+  241 | #  define FMT_DEPRECATED [[deprecated]]
+      |                            ^
+3 warnings generated.

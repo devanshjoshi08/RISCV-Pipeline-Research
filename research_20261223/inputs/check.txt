@@ -1,0 +1,10 @@
+spec26_prefix 14
+spec26_phase2 12
+spec26_compilers 2
+server_prefix 14
+server_long 4
+gtrace_v2_prefix 12
+gtrace_last 12
+Graph_prefix 23
+SPEC17 95
+CBP25 6 groups 1547000000 source bytes 18 members 52 windows 124800000 macros

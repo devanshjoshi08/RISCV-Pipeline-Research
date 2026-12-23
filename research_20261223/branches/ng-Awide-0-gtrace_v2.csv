@@ -1,0 +1,4 @@
+trace,delay,scale,seed,mode,total,ref,miss,changed,attempts,covered,banned,writes,depthsum,digest
+sierra.a.3,0,2,-1,0,307386,6904,6904,0,6359,0,0,39405,492293,f5930479ffa82ee8
+sierra.a.3,0,2,-1,1,307386,6904,6447,2057,6238,2862,9674,37816,488747,d3339268dcb18a54
+sierra.a.3,0,2,-1,12,307386,6904,6768,1778,6499,1226,3649,39687,503230,d482f75c3e13df4d

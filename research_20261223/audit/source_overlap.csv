@@ -1,0 +1,15 @@
+left,right,blocks,matched,diverse,diverse_matched
+gtrace_v2_charlie,server_charlie,2914,0,2584,0
+server_charlie,gtrace_v2_charlie,4392,0,1057,0
+gtrace_v2_delta,server_delta,3256,15,2492,0
+server_delta,gtrace_v2_delta,1344,3,1040,0
+gtrace_v2_merced,server_merced,3028,0,2876,0
+server_merced,gtrace_v2_merced,2864,0,2796,0
+gtrace_v2_whiskey,server_whiskey,3068,0,3060,0
+server_whiskey,gtrace_v2_whiskey,2619,0,2574,0
+gtrace_v2_sierra.a.3,gtrace_v2_sierra.a.4,3000,410,2106,3
+gtrace_v2_sierra.a.4,gtrace_v2_sierra.a.3,2069,101,1585,0
+gtrace_v2_sierra.a.3,gtrace_v2_sierra.a.6,3000,430,2106,3
+gtrace_v2_sierra.a.6,gtrace_v2_sierra.a.3,3260,784,2467,4
+gtrace_v2_sierra.a.4,gtrace_v2_sierra.a.6,2069,185,1585,84
+gtrace_v2_sierra.a.6,gtrace_v2_sierra.a.4,3260,714,2467,434

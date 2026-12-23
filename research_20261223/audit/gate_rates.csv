@@ -1,0 +1,3 @@
+trace,gate_calls,gate_pass,pass_alloc,depth_calls,depth_far,parity_high,parity_high_far,age_spec,age_spec_inc,loop_calls,loop_allow,loop_way0,loop_way1,loop_way2,loop_way3
+int_0_0,299223,9224,63,8922,2165,4489,1078,267,30,2160,540,139,118,139,144
+web_0_0,549385,17178,17,7688,1893,3850,958,5374,683,6797,1758,451,428,463,416

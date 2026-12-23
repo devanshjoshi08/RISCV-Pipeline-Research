@@ -1,0 +1,18 @@
+# Independent finite law and direct schedule
+
+See PLAN.md for the disjoint four-text pilot. From this directory verify pretrial.sha256 and use sh suite.sh to repeat the check and paired runs with the existing model cache. Capture outputs separately if preserving the archived timing. Use python3 -B score.py for score.txt. Additional numerical checks and one opportunistic n512 comparison used bounds.py and scout.py via MLX_ENABLE_TF32=0 UV_OFFLINE=1 sh ../../order/python.sh program.py. The shared fused code passed producer.sha256 under ../../interactions. All tests used an Apple M5 and MLX 0.32.1. No benchmark quality or common canonical softmax claim.
+
+The finite distribution is determined by integerized masses within 99 tiles then 512 positions within a chosen tile, each with one fresh 24-bit ticket. check.py exposes actual GPU bins in SIMD lane order. On 1,280 rows spanning n128 and n256 at three completion fractions, independent integer scan reproduces all token choices. GPU confidence, clamped to [1,2²⁴], matches its exposed float input after rounding. Relative to FP64 raw softmax on the same logits, 72 confidences differed by at most six tickets. Every 16- and 32-row projection agrees with the corresponding rows of dense in those states. Separate spot tests at 256 through 1,024 also agree, including widths 64 and 96. This is a shape-specific observation, particularly given failures at width eight in a [different packed test](../mdlm/RESULTS.md).
+
+A guard that stops before projecting every active position requires more than nonnegative confidence. For a skipped key E and ticket weight w≤2²⁴, the computed weighted clock must be at least the computed lower bound E/2²⁴ in the actual GPU arithmetic. The certificate uses strict inequality and the next raw key. Direct variable division and division by that constant were not bitwise equivalent even when w=2²⁴. Device differences of two to four ulps favored the bound. bounds.py tests every FP32 mantissa in [1,2) at twelve top-end weights and every integer weight at four keys, plus six million random checks in check.py. No inequality violation found. This does not certify other backends or exceptional values. A conservative implementation can clamp each weighted clock to at least its computed lower bound in both dense and guarded policies.
+
+The alternative dense path maintains a packed index list, swaps its winner with the last active index, masks stale padding with a large clock and breaks weighted-clock ties by raw priority. It dispatches asynchronously every eight events and reads all outputs once. Exact raw ties need a common deterministic tie rule for a universal trajectory guarantee. All measured output and trace hashes agreed, including token, position and confidence. The original comparison uses a full argsort and host read every 32 events. The new timing changes both factors, with no attribution to either one individually.
+
+| Length | Compared to | First 16 | First 32 |
+|---|---|---:|---:|
+| 128 | Shared original dense | 1.068× | 1.029× |
+| 128 | Faster dense per case | 0.977× | 0.942× |
+| 256 | Shared original dense | 1.116× | 1.160× |
+| 256 | Faster dense per case | 0.981× | 1.019× |
+
+These are geometric ratios over four texts and one random tape per text. Choosing the faster of the two direct measurements per case favors direct. At n256, two of the three guard32 wins were below one percent. In one n512 holdout, packed dense took 9.437s with 76,800 projected rows, guard32 10.946s with 13,168 rows. The latter required 356 synchronizations. Work reduction survives, robust latency improvement remains unestablished. No bandwidth or energy counters were measured.

@@ -1,0 +1,2 @@
+fresh random rejection requirements 71 shared row 2340 ordinary positions [2344, 2345, 2346, 2347, 2348, 2349, 2350, 2351, 2352, 2353]
+event lower bound 0.9913699334491213 direct event probability 1.953125e-30 TV lower bound 0.9913699334491213

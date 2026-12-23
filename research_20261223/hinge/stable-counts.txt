@@ -1,0 +1,12 @@
+hinge/graph18289.12.csv 3559 3648
+hinge/graph18289.16.csv 3268 3648
+hinge/graph19770.12.csv 3543 3648
+hinge/graph19770.16.csv 3497 3648
+hinge/graph71098.12.csv 3535 3648
+hinge/graph71098.16.csv 3500 3648
+hinge/pulse137762.csv 25571 26208
+hinge/pulse50998.csv 25753 26208
+hinge/pulse91751.csv 25279 26208
+hinge/quiet50094.csv 6014 6120
+hinge/quiet71211.csv 6010 6120
+hinge/quiet99543.csv 5998 6120

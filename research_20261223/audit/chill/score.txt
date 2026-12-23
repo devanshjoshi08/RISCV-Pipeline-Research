@@ -1,0 +1,29 @@
+total stable 9216 8878
+groups Counter({(1, 1, 1, 1): 9196, (1, 0, 1, 1): 2, (1, 1, 0, 0): 2, (1, 0, 0, 0): 2, (0, 0, 0, 0): 2, (0, 1, 0, 0): 2, (0, 1, 1, 1): 2, (1, 1, 1, 0): 2, (1, 1, 0, 1): 2, (0, 0, 1, 0): 1, (0, 0, 0, 1): 1, (0, 1, 1, 0): 1, (1, 0, 0, 1): 1})
+coin 24 adaptive_ns 121.419 base 132.229 fixed 119.751 frozen 117.351 grid 119.005
+coin 44 adaptive_ns 151.544 base 175.687 fixed 149.238 frozen 146.023 grid 146.023
+coin 56 adaptive_ns 170.586 base 192.681 fixed 168.036 frozen 166.233 grid 167.317
+coin 112 adaptive_ns 258.884 base 278.035 fixed 257.568 frozen 257.27 grid 257.501
+fastblock 24 adaptive_ns 121.229 base 133.219 fixed 117.621 frozen 118.313 grid 119.941
+fastblock 44 adaptive_ns 152.045 base 176.039 fixed 148.261 frozen 146.511 grid 144.911
+fastblock 56 adaptive_ns 169.881 base 191.745 fixed 166.396 frozen 165.229 grid 166.314
+fastblock 112 adaptive_ns 262.139 base 279.487 fixed 260.268 frozen 260.105 grid 261.203
+rare 24 adaptive_ns 109.796 base 112.345 fixed 109.321 frozen 107.842 grid 108.616
+rare 44 adaptive_ns 129.042 base 156.684 fixed 123.576 frozen 122.64 grid 120.28
+rare 56 adaptive_ns 140.991 base 166.002 fixed 136.312 frozen 135.064 grid 133.301
+rare 112 adaptive_ns 198.798 base 223.592 fixed 192.681 frozen 192.885 grid 190.769
+slowblock 24 adaptive_ns 121.202 base 132.894 fixed 120.185 frozen 118.937 grid 119.032
+slowblock 44 adaptive_ns 150.716 base 174.628 fixed 146.471 frozen 146.674 grid 145.86
+slowblock 56 adaptive_ns 168.796 base 190.321 fixed 164.971 frozen 165.703 grid 163.235
+slowblock 112 adaptive_ns 252.062 base 271.077 fixed 245.85 frozen 248.752 grid 245.117
+all 16 {'bestBase': 1.1178, 'plain': 1.1245, 'wfe': 1.1206, 'blind': 1.0845, 'classDSB': 0.9995, 'sham': 1.0939, 'prior': 1.0564, 'fixed': 0.9796, 'freeze': 0.9741, 'oracleGrid': 0.9719}
+slowblock 4 {'bestBase': 1.1141, 'plain': 1.1207, 'wfe': 1.1157, 'blind': 1.0125, 'classDSB': 1.0011, 'sham': 1.0277, 'prior': 1.0024, 'fixed': 0.979, 'freeze': 0.9807, 'oracleGrid': 0.9723}
+fastblock 4 {'bestBase': 1.1124, 'plain': 1.1166, 'wfe': 1.1137, 'blind': 1.1272, 'classDSB': 0.9975, 'sham': 1.1517, 'prior': 1.0218, 'fixed': 0.9794, 'freeze': 0.976, 'oracleGrid': 0.9793}
+coin 4 {'bestBase': 1.1125, 'plain': 1.1207, 'wfe': 1.1192, 'blind': 1.1609, 'classDSB': 1.0019, 'sham': 1.1601, 'prior': 1.1642, 'fixed': 0.9877, 'freeze': 0.9745, 'oracleGrid': 0.9797}
+rare 4 {'bestBase': 1.1326, 'plain': 1.1403, 'wfe': 1.134, 'blind': 1.044, 'classDSB': 0.9974, 'sham': 1.0427, 'prior': 1.0445, 'fixed': 0.9722, 'freeze': 0.9651, 'oracleGrid': 0.9564}
+474021 all 16 {'bestBase': 1.1183, 'plain': 1.1294, 'wfe': 1.1234, 'blind': 1.0874, 'classDSB': 0.9995, 'sham': 1.0952, 'prior': 1.0575, 'fixed': 0.9777, 'freeze': 0.9785, 'oracleGrid': 0.9756}
+773321 all 16 {'bestBase': 1.1194, 'plain': 1.1264, 'wfe': 1.1223, 'blind': 1.0815, 'classDSB': 0.9994, 'sham': 1.0913, 'prior': 1.0559, 'fixed': 0.9803, 'freeze': 0.9768, 'oracleGrid': 0.9742}
+578912 all 16 {'bestBase': 1.1128, 'plain': 1.1247, 'wfe': 1.1229, 'blind': 1.0896, 'classDSB': 1.0005, 'sham': 1.1006, 'prior': 1.0612, 'fixed': 0.9847, 'freeze': 0.972, 'oracleGrid': 0.9728}
+150865 all 16 {'bestBase': 1.108, 'plain': 1.1216, 'wfe': 1.1154, 'blind': 1.0846, 'classDSB': 1.002, 'sham': 1.0908, 'prior': 1.0554, 'fixed': 0.9778, 'freeze': 0.9643, 'oracleGrid': 0.9664}
+stable
+all 16 {'bestBase': 1.1173, 'plain': 1.1245, 'wfe': 1.1199, 'blind': 1.0839, 'classDSB': 0.9993, 'sham': 1.0935, 'prior': 1.0555, 'fixed': 0.9791, 'freeze': 0.9736, 'oracleGrid': 0.9719}

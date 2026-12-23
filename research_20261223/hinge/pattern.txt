@@ -1,0 +1,49 @@
+A,B,C 480 240 read
+1 per pulse 39.54 54 48
+17 per pulse 34.99 54 50
+51 per pulse 24.82 54 50
+23 per pulse 28.4 54 50
+254 per pulse 26.6 54 51
+255 per pulse 34.02 54 53
+A,B,C 480 240 L1
+1 per pulse 38.9 54 49
+17 per pulse 33.77 54 44
+51 per pulse 26.65 54 47
+23 per pulse 27.91 54 47
+254 per pulse 23.28 54 47
+255 per pulse 31.72 54 48
+A,B,C 480 240 L2
+1 per pulse -2.43 54 19
+17 per pulse -1.96 54 16
+51 per pulse 0.0 54 26
+23 per pulse -0.41 54 21
+254 per pulse -0.54 54 17
+255 per pulse -0.69 54 20
+A,B,C 480 240 own
+1 per pulse 53.87 54 45
+17 per pulse 50.7 54 46
+51 per pulse 37.07 54 49
+23 per pulse 41.46 54 48
+254 per pulse 30.46 54 50
+255 per pulse 45.98 54 48
+A,B,C 480 144 read
+1 per pulse -13.34 54 18
+17 per pulse -16.6 54 8
+51 per pulse -14.77 54 7
+23 per pulse -14.24 54 12
+254 per pulse -15.81 54 2
+255 per pulse -15.4 54 2
+A,B,C 0 216 own
+1 per pulse -18.39 54 20
+17 per pulse -24.98 54 13
+51 per pulse -24.09 54 10
+23 per pulse -26.12 54 9
+254 per pulse -25.72 54 10
+255 per pulse -26.49 54 5
+A,B,C 0 216 L1
+1 per pulse 0.64 54 32
+17 per pulse 3.5 54 31
+51 per pulse 1.1 54 35
+23 per pulse 0.85 54 30
+254 per pulse 0.16 54 30
+255 per pulse 0.87 54 37

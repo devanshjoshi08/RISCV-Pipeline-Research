@@ -1,0 +1,9 @@
+# Can cumulative folds replace the raw recovery buffer?
+
+At 10:52 UTC. Independent alternative to [periodic anchors](../branches/residue_min.py). For an ordered B-bit symbol stream, let H mean a bitwise XOR fold at each of several widths, with the newest symbol at low indices. R rotates all folds toward older positions. Group K consecutive symbols into W[g], encoded newest to oldest. At each boundary retain only P[g], the folded contribution of the entire stream preceding group g. Then
+
+    P[g+1] = R^(BK) P[g] XOR H(W[g]).
+
+If BK ≤ the joint fold rank, a pair of adjacent P records determines the entire raw word. If larger, retain selected systematic raw bits too. Any lagged fold of length n is P(t) XOR R^(Bn) P(t−n) using the proper lane within the group. Resolve/squash repairs the partial current group before advancing. This algebra is standard linear prefix computation. The research question is whether *a single physical encoding* can cheaply replace both a raw ring for expiring symbols and a checkpoint archive for all lengths. Claims would require a design beating shared taps + sparse anchors and raw recomputation after charging **all** reads, alignment and inverse logic.
+
+Start with the 28-length predictor. Evaluate inverse complexity, number of distinct aligned records, steering and storage. A NAND gate estimate alone is insufficient. Test another concrete geometry, arbitrary groups, valid oldest predecessor, squash, corrupted uncommitted tail, repeated wrap and conditional invocation only if cost is plausible. Prior [BADGR](https://pharm.ece.wisc.edu/papers/badgr_iccd16.pdf), [XiangShan](https://github.com/OpenXiangShan/XiangShan/blob/1b10e2b03539c004eadbf8e69a580e8c5169ddd9/src/main/scala/xiangshan/frontend/bpu/history/phr/Phr.scala#L216-L223) and [other searches](../literature/fold.md).

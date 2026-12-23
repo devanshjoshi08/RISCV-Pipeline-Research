@@ -1,0 +1,2 @@
+name,pc,samples,trainT,candidates,bits,guard,literal,imm,wide,add,swap,seen,bad,valid,possible,errors,firstErr,branchErr,viaOld,viaData,correctOld,correctData,applyOld,applyData
+fp_1_0,fffff0d55ef8,7795,4978,4,8704,8,4,-1,0,0,0,39539,12602,39539,39539,0,0,0,12539,15180,12539,15180,2329,2625

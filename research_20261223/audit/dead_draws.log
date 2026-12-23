@@ -1,0 +1,61 @@
+Traceback (most recent call last):
+  File "/Users/satya_anandh/Developer/RISCV-Pipeline-Research/research_20261223/audit/draw_panel.py", line 66, in <module>
+    if __name__=='__main__':main()
+                            ~~~~^^
+  File "/Users/satya_anandh/Developer/RISCV-Pipeline-Research/research_20261223/audit/draw_panel.py", line 51, in main
+    t=Path(t);lib=t/'base';libbuild(source_root()/'large',lib,engine)
+                           ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/satya_anandh/Developer/RISCV-Pipeline-Research/research_20261223/audit/panel.py", line 28, in libbuild
+    make(['make','-C','lib','-j1'],d)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/satya_anandh/Developer/RISCV-Pipeline-Research/research_20261223/audit/prefix_probe.py", line 13, in make
+    if p.returncode:raise RuntimeError(p.stdout[-4400:])
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError:           %llu
+uarchsim.cc:917:35: warning: format specifies type 'unsigned long' but the argument has type 'uint64_t' (aka 'unsigned long long') [-Wformat]
+  917 |    printf("cycles       = %lu\n", cycle);
+      |                           ~~~     ^~~~~
+      |                           %llu
+uarchsim.cc:918:35: warning: format specifies type 'unsigned long' but the argument has type 'uint64_t' (aka 'unsigned long long') [-Wformat]
+  918 |    printf("CycWP        = %lu\n", cycles_on_wrong_path);
+      |                           ~~~     ^~~~~~~~~~~~~~~~~~~~
+      |                           %llu
+In file included from uarchsim.cc:30:
+In file included from /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/sstream:323:
+In file included from /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__ostream/basic_ostream.h:19:
+In file included from /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__locale_dir/num.h:19:
+In file included from /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__locale_dir/check_grouping.h:14:
+In file included from /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/ios:228:
+In file included from /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__locale:28:
+In file included from /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/string:654:
+In file included from /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/string_view:221:
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__fwd/string_view.h:22:41: warning: 'char_traits<fmt::detail::arg_formatter<std::back_insert_iterator<fmt::detail::buffer<char>>, char>>' is deprecated: char_traits<T> for T not equal to char, wchar_t, char8_t, char16_t or char32_t is non-standard and is provided for a temporary period. It will be removed in a future release, so please migrate off of it. [-Wdeprecated-declarations]
+   22 | template <class _CharT, class _Traits = char_traits<_CharT> >
+      |                                         ^
+../lib/spdlog/fmt/bundled/core.h:292:26: note: in instantiation of default argument for 'basic_string_view<fmt::detail::arg_formatter<std::back_insert_iterator<fmt::detail::buffer<char>>, char>>' required here
+  292 | template <typename Char> using std_string_view = std::basic_string_view<Char>;
+      |                          ^~~~~
+../lib/spdlog/fmt/bundled/core.h:382:50: note: in instantiation of template type alias 'std_string_view' requested here
+  382 |                                       S, detail::std_string_view<Char>>::value)>
+      |                                                  ^
+../lib/spdlog/fmt/bundled/core.h:268:41: note: expanded from macro 'FMT_ENABLE_IF'
+  268 | #define FMT_ENABLE_IF(...) enable_if_t<(__VA_ARGS__), int> = 0
+      |                                         ^
+../lib/spdlog/fmt/bundled/format.h:3464:50: note: in instantiation of template class 'fmt::basic_string_view<fmt::detail::arg_formatter<std::back_insert_iterator<fmt::detail::buffer<char>>, char>>' requested here
+ 3464 |   return vformat_to<af>(std::back_inserter(buf), to_string_view(format_str),
+      |                                                  ^
+../lib/spdlog/fmt/bundled/format.h:3464:10: note: while substituting deduced template arguments into function template 'vformat_to' [with Char = af]
+ 3464 |   return vformat_to<af>(std::back_inserter(buf), to_string_view(format_str),
+      |          ^
+../lib/spdlog/fmt/bundled/format-inl.h:1408:11: note: in instantiation of function template specialization 'fmt::detail::vformat_to<char>' requested here
+ 1408 |   detail::vformat_to(buffer, format_str, args);
+      |           ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__fwd/string.h:24:8: note: 'char_traits<fmt::detail::arg_formatter<std::back_insert_iterator<fmt::detail::buffer<char>>, char>>' has been explicitly marked deprecated here
+   24 | struct _LIBCPP_DEPRECATED_(
+      |        ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__config:555:53: note: expanded from macro '_LIBCPP_DEPRECATED_'
+  555 | #      define _LIBCPP_DEPRECATED_(m) __attribute__((__deprecated__(m)))
+      |                                                     ^
+32 warnings and 1 error generated.
+make: *** [uarchsim.o] Error 1
+

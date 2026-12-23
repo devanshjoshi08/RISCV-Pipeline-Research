@@ -1,0 +1,18 @@
+compress_0_0 full 5847 0 0 0 0 0 24 315 486
+compress_0_0 small 5845 2 552 17136 15830 -790 24 315 485
+Traceback (most recent call last):
+  File "/Users/satya_anandh/Developer/RISCV-Pipeline-Research/research_20261223/audit/b11_budget.py", line 88, in <module>
+    if __name__=='__main__':capacity()
+                            ~~~~~~~~^^
+  File "/Users/satya_anandh/Developer/RISCV-Pipeline-Research/research_20261223/audit/b11_budget.py", line 82, in capacity
+    r=paired(x,y,mode)
+  File "/Users/satya_anandh/Developer/RISCV-Pipeline-Research/research_20261223/audit/b11_budget.py", line 51, in paired
+    elif mode=='compact':measure(raw,body,stats)
+                         ~~~~~~~^^^^^^^^^^^^^^^^
+  File "/Users/satya_anandh/Developer/RISCV-Pipeline-Research/research_20261223/audit/b11.py", line 65, in measure
+    check(y['filtered']==y['matches']-(y['notstrict']if y['mode']=='strict' else 0)if y['mode']!='plain'else not y['filtered'],y)
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/satya_anandh/Developer/RISCV-Pipeline-Research/research_20261223/audit/cbp_probe.py", line 18, in check
+    if not ok:raise ValueError(msg)
+              ^^^^^^^^^^^^^^^^^^^^^
+ValueError: {'recomputed': 250233, 'pcs': 361, 'verified': 167439, 'attempts': 4471, 'candidates': 9760, 'matches': 268, 'filtered': 340, 'changed_alloc': 130, 'penalty': 3, 'weaken': 10, 'replacement': 327, 'samecycle': 0, 'younger': 0, 'notstrict': 4, 'written': 8938, 'depthsum': 193713, 'aged': 0, 'first': 817387, 'first_pc': 281474437630156, 'earliest': 803, 'stream_hash': '2b00cb253bd74d83452784581d9269f0a98cfeace533139f8b2a7d7dc9c6f9a5', 'start': 563954, 'cycles': 633367, 'mode': 'opposite', 'pc_hits': 167307, 'pc_alias': 0, 'pc_evictions': 132, 'concurrent': 59891, 'max_callbacks': 16, 'peak_pending': 126, 'multiple_live': 164194, 'cycles_with_callbacks': 107548, 'same_set': 16703, 'same_pc': 16454, 'false_reject': 73, 'missed_reject': 1, 'branches': 167459, 'errors': 5850, 'saved': 346, 'lost': 351, 'net': -5, 'first_diff': 1785}

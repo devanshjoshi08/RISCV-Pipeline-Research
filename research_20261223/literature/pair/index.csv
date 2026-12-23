@@ -1,0 +1,13 @@
+trace,pc,occurrences,unknown_index,nonzero_index,distinct_index,distinct_halves,unaligned_base,adjacent_pair,base_distinct
+media_0_0.gz,4480,52,0,0,1,0,52,0,2
+media_0_0.gz,4484,52,0,0,1,0,52,52,2
+media_0_1.gz,4480,45,0,0,1,0,45,0,3
+media_0_1.gz,4484,45,0,0,1,0,45,45,3
+media_0_2.gz,4480,57,0,0,1,0,57,0,2
+media_0_2.gz,4484,57,0,0,1,0,57,57,2
+media_1_0.gz,4480,43,0,0,1,0,43,0,2
+media_1_0.gz,4484,43,0,0,1,0,43,43,2
+media_1_1.gz,4480,43,0,0,1,0,43,0,3
+media_1_1.gz,4484,43,0,0,1,0,43,43,3
+media_1_2.gz,4480,58,0,0,1,0,58,0,2
+media_1_2.gz,4484,58,0,0,1,0,58,58,2

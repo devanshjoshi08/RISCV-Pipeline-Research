@@ -1,0 +1,2 @@
+name,n,cycles,branches,miss,res,cost,delayed,zero,late,latezero,exposed,avail,available,saved
+706.stockfish_r.sp2,133334,57043,9468,756,21529,15439,9507,102,175,15,463,20017,333,18430

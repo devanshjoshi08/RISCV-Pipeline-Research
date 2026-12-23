@@ -1,0 +1,10 @@
+width horizon top 2 32 50
+policy n calls meanSE columns edited/repair retained/eligible changed-heads/eligible benefit_of_block SE wins ties losses
+joint-fresh 12 30.417 0.313 59.917 7.512 0.0 7.549 2.917 0.557 11 0 1
+tree-fresh 12 28.083 0.499 55.5 3.838 0.0 7.571 0.583 0.596 7 1 4
+heads-heads 12 29.333 0.355 57.667 3.274 0.0 4.588 1.833 0.423 10 1 1
+joint-shared 12 31.083 0.229 61.25 7.442 0.0 5.55 3.583 0.484 12 0 0
+tree-heads 12 27.917 0.379 54.917 3.773 0.004 4.771 0.417 0.288 7 2 3
+tree-shared 12 27.667 0.541 54.5 4.251 0.0 5.541 0.167 0.626 7 1 4
+tree-tree 12 27.75 0.305 54.667 3.939 0.015 4.783 0.25 0.552 5 3 4
+block-keep 12 27.5 0.435 54.083 3.96 0.019 4.838 0 0.0 0 12 0

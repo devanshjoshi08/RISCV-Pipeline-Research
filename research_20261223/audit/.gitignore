@@ -1,0 +1,7 @@
+.cbp_external/
+cbp_sources/
+__pycache__/
+anchor_events/
+anchor_web/
+pip_streams/
+tmp*/

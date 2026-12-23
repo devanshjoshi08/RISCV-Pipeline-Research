@@ -1,0 +1,6 @@
+38deab2f0be1e85d13c75692fd7347155ef2aadfa14f709e78e4c3129d734445  RESIDENCY_PROTOCOL.md
+45cbe99d952cc2fcb3f2aefdf699f6c8a56b2493cd200ad11be3d7f745986f5e  residency.cc
+99fec113853293ca1a660ff5e133d37a5379c7d78cc98178afb0bc98c82edf6b  residency.py
+be9c1140e1b8115179bc6cfdd4b602e2b6ed349549815dd444f7a8095e8083d1  ../inputs/cbp_windows.csv
+cf4eb38506365dcfad6c38a0d5f65bfa4f1c2731685718d55f92a3ca97c41d82  ../inputs/spec26_prefix.csv
+7302d7e661ba79485ec73d79e699f6c9508bd000403acff74d2ac237ba5c82f8  ../frontier/cut/model.hh

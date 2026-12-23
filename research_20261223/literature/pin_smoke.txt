@@ -1,0 +1,8 @@
+3.22_4.0 is_branch=1 taken=1 conditional=1 NOT_BRANCH=0
+4.4_4.5 is_branch=1 taken=0 conditional=0 NOT_BRANCH=1
+RAX_to_RAX same_phys=1 consumer_ready=0 ISA_wait=1
+EAX_to_RAX same_phys=0 consumer_ready=1 ISA_wait=1
+RAX_to_EAX same_phys=0 consumer_ready=1 ISA_wait=1
+AL_to_AH same_phys=0 consumer_ready=1 ISA_wait=0
+AL_to_AX same_phys=0 consumer_ready=1 ISA_wait=1
+RAX_then_EAX_to_RAX stale=1 consumer_ready=0 ISA_wait=0

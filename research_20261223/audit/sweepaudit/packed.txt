@@ -1,0 +1,14 @@
+model.hh 3391f4776e78b00db2e3c838bfb28344f9f938e9665ae6a71b50c178d4ea8b89
+policy.hh 99779c91c2644158f45c83f4d45e20752d9e9d7d07fdd1b6da3b3a9dcd177a5b
+run.cc 45e07bd7c6d8e6c38e7a16df98f67ac614cc1e946a80dac4febd7516b0ece781
+../cohort/product.hh 96deced0028462974bf4e0282db4a7468a1860653b5dc499057d88d619d5e9c6
+<stdin>:119:29: warning: unqualified call to 'std::move' [-Wunqualified-std-cast-call]
+  119 |             tests.push_back(move(w));
+      |                             ^
+      |                             std::
+1 warning generated.
+tick 0 columns 80 logits 1310720 unequal 0
+tick 1 columns 80 logits 1310720 unequal 0
+tick 9 columns 80 logits 1310720 unequal 0
+tick 17 columns 80 logits 1310720 unequal 0
+matched all metrics and token digest: 20 trajectories in distinct policy order and batch size

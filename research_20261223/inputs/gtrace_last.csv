@@ -1,0 +1,13 @@
+name,path,url,start,end,total,sha256
+arizona,arizona.-1.0-24.gzprefix,https://traces.rbera.com/dpc4/gtrace_v2/arizona/arizona_0005.champsim.gz,0,25165824,2197678136,db2d4f855deb0bea1c07620ff14a48ca4cb0b0a61395764b512a6b5e8654d93c
+bravo,bravo.-1.0-24.gzprefix,https://traces.rbera.com/dpc4/gtrace_v2/bravo/bravo.a_0002.champsim.gz,0,25165824,4998758256,5e2b0bf30da68cab0368ff4da1f9dd721509ce5226b4658653cc4488763ae74e
+charlie,charlie.-1.0-24.gzprefix,https://traces.rbera.com/dpc4/gtrace_v2/charlie/charlie_0021.champsim.gz,0,25165824,2245362656,1bc1de7ff0a8f6b36b58b04e457081f31efbc74b08c3102d078b7f08d9c30733
+delta,delta.-1.0-24.gzprefix,https://traces.rbera.com/dpc4/gtrace_v2/delta/delta_0003.champsim.gz,0,25165824,2337858768,c762c02a9983947a190f17b84aaf0356f4ababe7b56c97f4bff8aef12261884e
+merced,merced.-1.0-24.gzprefix,https://traces.rbera.com/dpc4/gtrace_v2/merced/merced_0088.champsim.gz,0,25165824,2539407091,48eb2d68284beecc483b540c77f4e91cb816c5207a0da3b80eea79f0cefac491
+sierra.a.3,sierra.a.3.-1.0-24.gzprefix,https://traces.rbera.com/dpc4/gtrace_v2/sierra.a.3/sierra.a.3_0016.champsim.gz,0,25165824,5348108378,06d8bb2cb6c00117d6a9b98896f478ee25d1727249f66d3fe510da5f23de7569
+sierra.a.4,sierra.a.4.-1.0-24.gzprefix,https://traces.rbera.com/dpc4/gtrace_v2/sierra.a.4/sierra.a.4_0023.champsim.gz,0,25165824,5191272114,1665775d4064adef329a905ec9ac4be02680c37edf9465afe9dce18cf2752070
+sierra.a.6,sierra.a.6.-1.0-24.gzprefix,https://traces.rbera.com/dpc4/gtrace_v2/sierra.a.6/sierra.a.6_0017.champsim.gz,0,25165824,5831939845,c8286f8c7ad1270ab7d843747b4f94626829ac5b9d4d54931aa782435f0c2b7c
+tahoe,tahoe.-1.0-24.gzprefix,https://traces.rbera.com/dpc4/gtrace_v2/tahoe/tahoe_0039.champsim.gz,0,25165824,4105187789,26c999d4452dd16ee6688d62fe371714c55c8d9d17afb72847c07f820e7311cf
+tango,tango.-1.0-24.gzprefix,https://traces.rbera.com/dpc4/gtrace_v2/tango/tango_0050.champsim.gz,0,25165824,3230352471,867ac6fe6b3c5e6144ccfeb9038310eb481850bc3435f66c5cbbd8d441c4275d
+whiskey,whiskey.-1.0-24.gzprefix,https://traces.rbera.com/dpc4/gtrace_v2/whiskey/whiskey_0001.champsim.gz,0,25165824,2966440655,702bd5aa8c208414a715086b6b4934c348da2f2d916c8d3b83fd213efdeea0a2
+yankee,yankee.-1.0-24.gzprefix,https://traces.rbera.com/dpc4/gtrace_v2/yankee/yankee_0082.champsim.gz,0,25165824,2620041873,0075a9006ea0df277ae99d1f623c28c2d79e48b13d083d6c91282d5e651904cb

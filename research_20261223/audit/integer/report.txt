@@ -1,0 +1,32 @@
+trial.csv 0 1 4 joint calls 25
+ARu4 wins 4 delta waves 7 ratio 1.1453 
+independent wins 2 delta waves 2 ratio 1.0296 
+fresh wins 3 delta waves 3.25 ratio 1.0903 
+trial.csv 0 0 4 joint calls 23
+ARu4 wins 4 delta waves 9 ratio 1.2913 
+independent wins 3 delta waves 1.75 ratio 1.0456 
+fresh wins 3 delta waves 2.25 ratio 1.0846 
+trial.csv 50 1 4 joint calls 25
+ARu4 wins 4 delta waves 7 ratio 1.1855 
+independent wins 2 delta waves 1.75 ratio 1.0527 
+fresh wins 2 delta waves 0.75 ratio 1.0451 
+trial.csv 50 0 4 joint calls 28
+ARu4 wins 4 delta waves 4 ratio 1.0425 
+independent wins 3 delta waves 1 ratio 1.023 
+fresh wins 2 delta waves -0.25 ratio 0.9881 
+trial.csv 200 1 4 joint calls 23.75
+ARu4 wins 4 delta waves 8.25 ratio 1.248 
+independent wins 3 delta waves 1.25 ratio 1.0317 
+fresh wins 4 delta waves 1.75 ratio 1.0833 
+confirm.csv 0 0 12 joint calls 21.916666666666668
+ARu4 wins 12 delta waves 10.083 ratio 1.3608 [1.2687, 1.4596]
+independent wins 12 delta waves 4.333 ratio 1.1755 [1.1009, 1.2552]
+fresh wins 11 delta waves 3 ratio 1.1434 [1.0505, 1.2445]
+confirm.csv 50 1 12 joint calls 27.166666666666668
+ARu4 wins 9 delta waves 4.833 ratio 1.0765 [1.0064, 1.1515]
+independent wins 7 delta waves 0.5 ratio 0.9913 [0.9375, 1.0482]
+fresh wins 4 delta waves -0.417 ratio 0.9845 [0.9306, 1.0415]
+confirm.csv 200 1 12 joint calls 25.666666666666668
+ARu4 wins 9 delta waves 6.333 ratio 1.1155 [1.0279, 1.2106]
+independent wins 7 delta waves 1.083 ratio 1.0167 [0.9361, 1.1042]
+fresh wins 9 delta waves 1.583 ratio 1.058 [0.9682, 1.156]

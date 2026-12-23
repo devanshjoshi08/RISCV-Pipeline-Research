@@ -1,0 +1,7 @@
+model,words,drop0,offsets,unpaired_residues,banks_1frame,banks_adjacent,live_groups,min_anchor_colors
+NG,142,0,32,71,71,142,17,18
+NG,142,1,31,71,71,142,17,18
+xs0,34,0,8,8 14 15 17 19 20 26,17,34,10,12
+xs0,34,1,7,8 14 15 17 19 20 26,17,34,10,12
+xs2,34,0,10,17,17,34,10,12
+xs2,34,1,9,17,17,34,10,12

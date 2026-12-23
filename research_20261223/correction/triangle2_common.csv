@@ -1,0 +1,5 @@
+case,skip,prf,early,config,common,new_order,raw_order,added_fetch_decode,added_decode_execute,added_total,more_50,less_50,aligned_events_sha
+GMS-gms.triangle_count.soc,1008192,288,0,1C.fullBW.nopref,40665,40665,40665,63,511022,511085,2406,727,87bb3430be23767083ddf8271ffcc7f6cc1695d8d6209da66155d2ccb694b000
+GMS-gms.triangle_count.soc,1008192,288,0,1C.fullBW.baseline,40664,40664,40665,122,172530,172652,246,193,cdef09018263e1c91bf9b41413feef42509910893d9efb2fe430037740165477
+GMS-gms.triangle_count.soc,1008192,288,1,1C.fullBW.nopref,40683,40694,40683,51366,0,51366,0,0,abb2407176432ce6d50924dcb5042f8581b64809b5f57bd7f68cc26d9ec3680d
+GMS-gms.triangle_count.soc,1008192,288,1,1C.fullBW.baseline,40694,40694,40694,11059,0,11059,0,0,24d77bf876691aabb71786d32610aa8bfd2f81e63f44cae6795a3074f681090d

@@ -1,0 +1,6 @@
+/scratch/
+**/__pycache__/
+**/*.dSYM/
+
+# Temporary checkpoint and input cache reconstructed by audit/gauss/inputs.py.
+/audit/gauss/cache/

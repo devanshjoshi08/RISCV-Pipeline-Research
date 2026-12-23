@@ -1,0 +1,2 @@
+dim 784 n 8192 minNorm 525936 maxNorm 33228693 need 18 got 18 grouped 32 symbols in 11 groups
+verified 40960 digest 2073828503331822161

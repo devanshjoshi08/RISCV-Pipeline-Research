@@ -1,0 +1,2 @@
+checks {'prefix': 348, 'bonus': 299, 'rows': 1355, 'steps': 1200, 'proposal': 1007, 'reflected': 40, 'quantile': 4, 'orthogonal': 4, 'stop': 5}
+max_abs {'prefix': 0.0, 'bonus': 1.9317880628477724e-14, 'proposal': 1.9095836023552692e-14, 'reflected': 1.709743457922741e-14, 'quantile': 9.103828801926284e-15, 'orthogonal': 1.7319479184152442e-14, 'stop': 4.6629367034256575e-15}

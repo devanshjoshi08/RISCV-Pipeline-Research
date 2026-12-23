@@ -1,0 +1,4 @@
+lane,k,mode,limit,n,ms,waves,regular,regular_misses,regular_changes,proposals,lag_slots,stale,stale_accept,stale_changes,global_proposals,cpu_ms
+15,4,2,4,32,444.7433330351487,11,8,3,5,25,9,3,2,1,0,273.4589169267565
+15,4,1,4,32,749.2215000092983,15,7,5,18,28,13,8,5,11,0,446.1120853666216
+15,4,4,4,32,1176.8647499848157,22,6,4,32,20,14,16,2,110,46,679.7104992438108

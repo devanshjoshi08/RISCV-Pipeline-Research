@@ -1,0 +1,116 @@
+--- a/lib/resource_schedule.cc
++++ b/lib/resource_schedule.cc
+@@ -39,26 +39,15 @@
+ }
+ 
+ void resource_schedule::resize(uint64_t new_depth) {
+-   uint64_t old_depth;
+-   uint64_t *old;
+-   uint64_t increments;
+-   uint64_t i;
+-
+-   old_depth = depth;
+-   old = sched;
+-
+-   increments = (new_depth/SCHED_DEPTH_INCREMENT);
+-   if (new_depth % SCHED_DEPTH_INCREMENT)
+-      increments++;
+-   depth = increments*SCHED_DEPTH_INCREMENT;
+-   assert(depth >= new_depth);
+-
+-   sched = new uint64_t[depth];
+-   for (i = 0; i < old_depth; i++)
+-      sched[i] = old[i];
+-   for (i = old_depth; i < depth; i++)
+-      sched[i] = 0;
+-
++   const uint64_t old_depth = depth;
++   uint64_t *old = sched;
++   assert(depth!=0 && (depth & (depth-1))==0);
++   while(depth<new_depth)depth*=2;
++   sched = new uint64_t[depth]();
++   for(uint64_t offset=0;offset<old_depth;offset++){
++      const uint64_t absolute=base_cycle+offset;
++      sched[MOD_S(absolute,depth)] = old[MOD_S(absolute,old_depth)];
++   }
+    delete[] old;
+ }
+ 
+--- a/lib/uarchsim.cc
++++ b/lib/uarchsim.cc
+@@ -174,14 +174,14 @@
+    }
+    if (inst->B.valid) {
+       assert(inst->B.log_reg < RFSIZE);
+-      if(inst->A.log_reg != RFZERO)
++      if(inst->B.log_reg != RFZERO)
+       {
+           exec_cycle = MAX(exec_cycle, RF[inst->B.log_reg]);
+       }
+    }
+    if (inst->C.valid) {
+       assert(inst->C.log_reg < RFSIZE);
+-      if(inst->A.log_reg != RFZERO)
++      if(inst->C.log_reg != RFZERO)
+       {
+           exec_cycle = MAX(exec_cycle, RF[inst->C.log_reg]);
+       }
+@@ -480,20 +480,21 @@
+    }
+    if (inst->B.valid) {
+       assert(inst->B.log_reg < RFSIZE);
+-      if(inst->A.log_reg != RFZERO)
++      if(inst->B.log_reg != RFZERO)
+       {
+           exec_cycle = MAX(exec_cycle, RF[inst->B.log_reg]);
+       }
+    }
+    if (inst->C.valid) {
+       assert(inst->C.log_reg < RFSIZE);
+-      if(inst->A.log_reg != RFZERO)
++      if(inst->C.log_reg != RFZERO)
+       {
+           exec_cycle = MAX(exec_cycle, RF[inst->C.log_reg]);
+       }
+    }
+ 
+    // Schedule an execution lane. -> earliest an execution lane is available
++   const uint64_t observed_ready=exec_cycle;
+    if (inst->is_load || inst->is_store) {
+       if (ldst_lanes) exec_cycle = ldst_lanes->schedule(exec_cycle);
+    }
+@@ -502,6 +503,7 @@
+       if (alu_lanes) exec_cycle = alu_lanes->schedule(exec_cycle);
+    }
+ 
++   const uint64_t observed_issue=exec_cycle;
+    const uint64_t agen_cycle = is_mem(inst->insn_class) ? (exec_cycle + 1) : UINT64_MAX;
+ 
+    if (inst->is_load) {
+@@ -778,6 +780,26 @@
+        BP.update_cycles_on_wrong_path(fetch_cycle - predict_cycle);
+    }
+ 
++   {
++#ifdef NDEBUG
++#error Keep assertions enabled
++#endif
++       static FILE *file=fopen("timing.bin","wb");
++       auto reg=[](auto &operand)->uint64_t{return operand.valid?operand.log_reg:255;};
++       uint64_t fields=reg(inst->A)|(reg(inst->B)<<8)|(reg(inst->C)<<16)|(reg(inst->D)<<24)
++                      |(uint64_t(inst->insn_class)<<32)|(uint64_t(piece)<<40)
++                      |(uint64_t(inst->is_last_piece)<<48)|(uint64_t(inst->is_load)<<49)
++                      |(uint64_t(inst->is_store)<<50)|(uint64_t(br_mispred)<<51)
++                      |(uint64_t(is_cond_br(inst->insn_class)&&_current_execute_info.taken.value())<<52);
++       const uint64_t mem=(inst->is_load||inst->is_store)?inst->addr:0;
++       uint64_t length=(inst->is_load||inst->is_store)?inst->size:0;
++       assert(length<256 && exec_cycle<=UINT32_MAX && fetch_cycle<=UINT32_MAX);
++       uint64_t row[]={inst->pc,fields|(length<<56),mem,inst->D.valid?inst->D.value:0,
++                       (predict_cycle<<32)|exec_cycle,(observed_ready<<32)|observed_issue,
++                       br_mispred?(fetch_cycle-predict_cycle):0};
++       size_t ok=file?fwrite(row,sizeof(row),1,file):0;
++       assert(ok==1);
++   }
+    if(is_branch)
+    {
+        bool predicted_taken = false;

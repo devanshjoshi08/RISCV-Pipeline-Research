@@ -1,0 +1,7 @@
+# Ambiguous aliasing on an Apple M5
+
+Primary comparison uses an identical two-store assembly loop under runtime zero and nonzero high-word deltas. The first store places an incremented 64-bit recurrence value at base, the second stores that value plus a fixed runtime delta to base or base+8, then the next recurrence loads base. A hash of the low 32 bits selects the second address. Delta is 0 or 2^32, so both runs have identical byte addresses, control flow and low halves. Keep low-word increments below overflow. Check final output and memory against an independent integer recurrence.
+
+Compare always-alias, never-alias and varying-alias conditions for short and long hash chains. Include second-store data from the very same register and same value reconstructed by integer add, load base represented by the first store's register or a different register, and a low 32-bit load unaffected by high changes. Use randomized condition order, warm each condition before measurement, one thread, 15 repetitions at 100,000 iterations, report medians and paired ratios. Time in ns per recurrence. CPU affinity and clocks are uncontrolled. A timing difference neither identifies a specific circuit nor implies a real application speedup.
+
+Mechanism background includes [Apple Silicon Explained](https://dhschall.github.io/AArch64-Explore/cpu/load-acceleration/) and Apple's [PC-linked zero-cycle load patent](https://patents.google.com/patent/US12288070B1/en).

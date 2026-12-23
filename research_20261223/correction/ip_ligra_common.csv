@@ -1,0 +1,5 @@
+case,skip,prf,early,config,common,new_order,raw_order,added_fetch_decode,added_decode_execute,added_total,more_50,less_50,aligned_events_sha
+Ligra-ligra_Triangle.com,0,288,0,1C.fullBW.nopref,5974,5974,5974,3309,289834,293143,2310,1115,fc3cd9cbf8e7b2d89971a55bce6ccc526f3b03b8734a7182fc9a5159a723966a
+Ligra-ligra_Triangle.com,0,288,0,1C.fullBW.baseline,5974,5974,5974,1250,11437,12687,482,445,fc3cd9cbf8e7b2d89971a55bce6ccc526f3b03b8734a7182fc9a5159a723966a
+Ligra-ligra_Triangle.com,0,288,1,1C.fullBW.nopref,5975,5975,5975,148489,0,148489,0,0,40ae3dd9e9cc54b02bbec08734eb661a7688e23bba30aa08b31a9ad1517d014a
+Ligra-ligra_Triangle.com,0,288,1,1C.fullBW.baseline,5975,5975,5975,12165,0,12165,0,0,40ae3dd9e9cc54b02bbec08734eb661a7688e23bba30aa08b31a9ad1517d014a

@@ -1,0 +1,19 @@
+transport.cc:79:26: warning: unqualified call to 'std::move' [-Wunqualified-std-cast-call]
+   79 |         blocks.push_back(move(g));
+      |                          ^
+      |                          std::
+transport.cc:84:18: warning: unqualified call to 'std::move' [-Wunqualified-std-cast-call]
+   84 |         Vec allk=move(l.k),allv=move(l.v);
+      |                  ^
+      |                  std::
+transport.cc:84:33: warning: unqualified call to 'std::move' [-Wunqualified-std-cast-call]
+   84 |         Vec allk=move(l.k),allv=move(l.v);
+      |                                 ^
+      |                                 std::
+3 warnings generated.
+failures 388 of 2048
+layer 6
+layer 12
+layer 18
+layer 24
+checked 2097152 unchanged targets max_abs 0

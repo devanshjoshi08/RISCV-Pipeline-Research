@@ -1,0 +1,6 @@
+trace,depth,ref_last,ref_unique,ref_data,total,dropped,inconsistent_inputs,shrunk,little_bad,little_last,little_unique,little_data,little_models,little_require_last,wide_bad,wide_last,wide_unique,wide_data,wide_models,wide_require_last,fixed_bad,fixed_last,fixed_unique,fixed_data,fixed_models,fixed_require_last
+706.stockfish_r.sp2,1,46678,46678,50481,71709,0,0,0,0,49371,49371,50481,8132,0,0,40023,40023,50481,9029,0,0,40023,40023,50481,9029,0
+707.ntest_r.sp0,1,7094,7088,12646,25516,9,0,0,0,7109,7103,12646,3396,0,0,7094,7088,12646,3545,0,0,7094,7088,12646,3545,0
+708.sqlite_r.sp0,1,8415,7707,9909,48483,0,0,0,0,8415,7707,9909,6935,0,0,7725,7017,9909,7559,0,0,7725,7017,9909,7559,0
+727.cppcheck_r.sp2,1,36,36,36,18202,0,0,0,0,36,36,36,2214,0,0,0,0,36,2529,0,0,0,0,36,2529,0
+777.zstd_r.sp0,1,37971,12944,37971,56817,0,0,0,0,37971,12944,37971,2744,0,0,32854,12944,30356,2920,0,0,32854,12944,30356,2920,0

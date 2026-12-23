@@ -1,0 +1,5 @@
+every 3-vertex directed graph, every score in [0,2], all legal integer bounds {'queries': 41472, 'visited': 49440, 'mandatory': 40560, 'weak_id': 23352, 'top1': 25608}
+random vertices 4 {'visited': 1012, 'mandatory': 839, 'weak_id': 641, 'top1': 484, 'queries': 750}
+random vertices 7 {'queries': 750, 'visited': 2537, 'mandatory': 2088, 'weak_id': 1854, 'top1': 889}
+random vertices 15 {'visited': 7404, 'mandatory': 5964, 'weak_id': 5790, 'top1': 1453, 'queries': 750}
+random vertices 25 {'visited': 13873, 'mandatory': 10829, 'weak_id': 10654, 'top1': 1742, 'queries': 750}

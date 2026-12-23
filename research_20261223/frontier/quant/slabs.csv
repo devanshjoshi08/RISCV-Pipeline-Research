@@ -1,0 +1,5 @@
+model,layer,tensor,shard,dtype,rows,cols,row0,offset,length,key,sha256
+q14,4,model.layers.4.mlp.down_proj.weight,model-00002-of-00008.safetensors,BF16,128,17408,1920,423400864,4456448,slab.q14.4.1920.bf16,dea32cf43224dbede204024c2b05c837761974db3e2541308617129f14364ba4
+q14,4,model.layers.4.mlp.down_proj.weight,model-00002-of-00008.safetensors,BF16,128,17408,3840,490247584,4456448,slab.q14.4.3840.bf16,44a060774846b572110aae61b4959e87f74f65696f754b34e47354149faacdbb
+q14,20,model.layers.20.mlp.down_proj.weight,model-00004-of-00008.safetensors,BF16,128,17408,1920,3065896416,4456448,slab.q14.20.1920.bf16,0a6b7fd7e14de5a1c91a1782cbe1e187ee868910c2d84d23859d4b665bbdbd3b
+q14,35,model.layers.35.mlp.down_proj.weight,model-00007-of-00008.safetensors,BF16,128,17408,1920,1084024800,4456448,slab.q14.35.1920.bf16,98e0056778f956f276557c8f38928827e1bc79bcffa7d1fa31e06315a6af83c4

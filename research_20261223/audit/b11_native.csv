@@ -1,0 +1,1 @@
+trace,mode,input_sha256,stream_hash,start,branches,errors,cycles,saved,lost,net,cycles_saved,first_diff,recomputed,pcs,verified,attempts,candidates,matches,filtered,changed_alloc,penalty,weaken,replacement,samecycle,younger,notstrict,written,depthsum,aged,first,first_pc,earliest

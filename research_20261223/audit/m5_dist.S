@@ -1,0 +1,17007 @@
+
+.globl _m5_dist_0
+.p2align 8
+_m5_dist_0:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    nop
+.p2align 5
+1:
+    str x3,[x1]
+    add x16,x0,x7
+
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 1
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr x3,[x0]
+    nop
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_1
+.p2align 8
+_m5_dist_1:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    nop
+.p2align 5
+1:
+    str x3,[x1]
+    ldr x16,[x5]
+
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 1
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr x3,[x0]
+    nop
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_2
+.p2align 8
+_m5_dist_2:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    nop
+.p2align 5
+1:
+    str x3,[x1]
+    add x16,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 1
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr x3,[x0]
+    nop
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_3
+.p2align 8
+_m5_dist_3:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    nop
+.p2align 5
+1:
+    str x3,[x1]
+    ldr x16,[x5]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 1
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr x3,[x0]
+    nop
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_4
+.p2align 8
+_m5_dist_4:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    nop
+.p2align 5
+1:
+    str x3,[x1]
+    add x16,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 1
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr x3,[x0]
+    nop
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_5
+.p2align 8
+_m5_dist_5:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    nop
+.p2align 5
+1:
+    str x3,[x1]
+    ldr x16,[x5]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 1
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr x3,[x0]
+    nop
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_6
+.p2align 8
+_m5_dist_6:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    nop
+.p2align 5
+1:
+    str x3,[x1]
+    add x16,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 1
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr x3,[x0]
+    nop
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_7
+.p2align 8
+_m5_dist_7:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    nop
+.p2align 5
+1:
+    str x3,[x1]
+    ldr x16,[x5]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 1
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr x3,[x0]
+    nop
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_8
+.p2align 8
+_m5_dist_8:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    nop
+.p2align 5
+1:
+    str x3,[x1]
+    add x16,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 1
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr x3,[x0]
+    nop
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_9
+.p2align 8
+_m5_dist_9:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    nop
+.p2align 5
+1:
+    str x3,[x1]
+    ldr x16,[x5]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 1
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr x3,[x0]
+    nop
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_10
+.p2align 8
+_m5_dist_10:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    nop
+.p2align 5
+1:
+    str x3,[x1]
+    add x16,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 1
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr x3,[x0]
+    nop
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_11
+.p2align 8
+_m5_dist_11:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    nop
+.p2align 5
+1:
+    str x3,[x1]
+    ldr x16,[x5]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 1
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr x3,[x0]
+    nop
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_12
+.p2align 8
+_m5_dist_12:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    nop
+.p2align 5
+1:
+    str x3,[x1]
+    add x16,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 1
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr x3,[x0]
+    nop
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_13
+.p2align 8
+_m5_dist_13:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    nop
+.p2align 5
+1:
+    str x3,[x1]
+    ldr x16,[x5]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 1
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr x3,[x0]
+    nop
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_14
+.p2align 8
+_m5_dist_14:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    nop
+.p2align 5
+1:
+    str x3,[x1]
+    add x16,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 1
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr x3,[x0]
+    nop
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_15
+.p2align 8
+_m5_dist_15:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    nop
+.p2align 5
+1:
+    str x3,[x1]
+    ldr x16,[x5]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 1
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr x3,[x0]
+    nop
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_16
+.p2align 8
+_m5_dist_16:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    nop
+.p2align 5
+1:
+    str x3,[x1]
+    add x16,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 1
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr x3,[x0]
+    nop
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_17
+.p2align 8
+_m5_dist_17:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    nop
+.p2align 5
+1:
+    str x3,[x1]
+    ldr x16,[x5]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 1
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr x3,[x0]
+    nop
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_18
+.p2align 8
+_m5_dist_18:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    nop
+.p2align 5
+1:
+    str x3,[x1]
+    add x16,x0,x7
+
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 1
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr x3,[x0]
+    nop
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_19
+.p2align 8
+_m5_dist_19:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    nop
+.p2align 5
+1:
+    str x3,[x1]
+    ldr x16,[x5]
+
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 1
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr x3,[x0]
+    nop
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_20
+.p2align 8
+_m5_dist_20:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    nop
+.p2align 5
+1:
+    str x3,[x1]
+    add x16,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#32]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#40]
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 1
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr x3,[x0]
+    nop
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_21
+.p2align 8
+_m5_dist_21:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    nop
+.p2align 5
+1:
+    str x3,[x1]
+    ldr x16,[x5]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#32]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#40]
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 1
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr x3,[x0]
+    nop
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_22
+.p2align 8
+_m5_dist_22:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    nop
+.p2align 5
+1:
+    str x3,[x1]
+    add x16,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#32]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#40]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#48]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#56]
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 1
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr x3,[x0]
+    nop
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_23
+.p2align 8
+_m5_dist_23:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    nop
+.p2align 5
+1:
+    str x3,[x1]
+    ldr x16,[x5]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#32]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#40]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#48]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#56]
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 1
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr x3,[x0]
+    nop
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_24
+.p2align 8
+_m5_dist_24:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    nop
+.p2align 5
+1:
+    str x3,[x1]
+    add x16,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#32]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#40]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#48]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#56]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#64]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#72]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#80]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#88]
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 1
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr x3,[x0]
+    nop
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_25
+.p2align 8
+_m5_dist_25:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    nop
+.p2align 5
+1:
+    str x3,[x1]
+    ldr x16,[x5]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#32]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#40]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#48]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#56]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#64]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#72]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#80]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#88]
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 1
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr x3,[x0]
+    nop
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_26
+.p2align 8
+_m5_dist_26:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    nop
+.p2align 5
+1:
+    str x3,[x1]
+    add x16,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#32]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#40]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#48]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#56]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#64]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#72]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#80]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#88]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#96]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#104]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#112]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#120]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#128]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#136]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#144]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#152]
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 1
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr x3,[x0]
+    nop
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_27
+.p2align 8
+_m5_dist_27:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    nop
+.p2align 5
+1:
+    str x3,[x1]
+    ldr x16,[x5]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#32]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#40]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#48]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#56]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#64]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#72]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#80]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#88]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#96]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#104]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#112]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#120]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#128]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#136]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#144]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#152]
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 1
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr x3,[x0]
+    nop
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_28
+.p2align 8
+_m5_dist_28:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    nop
+.p2align 5
+1:
+    str x3,[x1]
+    add x16,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#32]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#40]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#48]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#56]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#64]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#72]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#80]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#88]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#96]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#104]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#112]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#120]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#128]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#136]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#144]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#152]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#160]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#168]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#176]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#184]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#192]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#200]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#208]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#216]
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 1
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr x3,[x0]
+    nop
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_29
+.p2align 8
+_m5_dist_29:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    nop
+.p2align 5
+1:
+    str x3,[x1]
+    ldr x16,[x5]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#32]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#40]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#48]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#56]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#64]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#72]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#80]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#88]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#96]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#104]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#112]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#120]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#128]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#136]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#144]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#152]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#160]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#168]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#176]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#184]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#192]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#200]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#208]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#216]
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 1
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr x3,[x0]
+    nop
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_30
+.p2align 8
+_m5_dist_30:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    nop
+.p2align 5
+1:
+    str x3,[x1]
+    add x16,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#32]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#40]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#48]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#56]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#64]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#72]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#80]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#88]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#96]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#104]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#112]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#120]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#128]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#136]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#144]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#152]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#160]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#168]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#176]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#184]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#192]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#200]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#208]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#216]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#224]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#232]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#240]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#248]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#256]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#264]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#272]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#280]
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 1
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr x3,[x0]
+    nop
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_31
+.p2align 8
+_m5_dist_31:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    nop
+.p2align 5
+1:
+    str x3,[x1]
+    ldr x16,[x5]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#32]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#40]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#48]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#56]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#64]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#72]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#80]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#88]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#96]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#104]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#112]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#120]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#128]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#136]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#144]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#152]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#160]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#168]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#176]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#184]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#192]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#200]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#208]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#216]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#224]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#232]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#240]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#248]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#256]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#264]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#272]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#280]
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 1
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr x3,[x0]
+    nop
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_32
+.p2align 8
+_m5_dist_32:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    nop
+.p2align 5
+1:
+    str x3,[x1]
+    add x16,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#32]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#40]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#48]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#56]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#64]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#72]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#80]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#88]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#96]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#104]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#112]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#120]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#128]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#136]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#144]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#152]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#160]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#168]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#176]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#184]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#192]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#200]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#208]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#216]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#224]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#232]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#240]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#248]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#256]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#264]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#272]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#280]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#288]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#296]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#304]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#312]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#320]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#328]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#336]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#344]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#352]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#360]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#368]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#376]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#384]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#392]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#400]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#408]
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 1
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr x3,[x0]
+    nop
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_33
+.p2align 8
+_m5_dist_33:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    nop
+.p2align 5
+1:
+    str x3,[x1]
+    ldr x16,[x5]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#32]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#40]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#48]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#56]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#64]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#72]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#80]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#88]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#96]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#104]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#112]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#120]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#128]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#136]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#144]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#152]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#160]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#168]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#176]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#184]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#192]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#200]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#208]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#216]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#224]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#232]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#240]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#248]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#256]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#264]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#272]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#280]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#288]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#296]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#304]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#312]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#320]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#328]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#336]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#344]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#352]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#360]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#368]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#376]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#384]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#392]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#400]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#408]
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 1
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr x3,[x0]
+    nop
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_34
+.p2align 8
+_m5_dist_34:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    nop
+.p2align 5
+1:
+    str x3,[x1]
+    add x16,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#32]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#40]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#48]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#56]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#64]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#72]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#80]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#88]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#96]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#104]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#112]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#120]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#128]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#136]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#144]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#152]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#160]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#168]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#176]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#184]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#192]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#200]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#208]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#216]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#224]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#232]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#240]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#248]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#256]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#264]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#272]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#280]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#288]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#296]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#304]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#312]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#320]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#328]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#336]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#344]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#352]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#360]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#368]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#376]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#384]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#392]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#400]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#408]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#416]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#424]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#432]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#440]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#448]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#456]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#464]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#472]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#480]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#488]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#496]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#504]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#512]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#520]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#528]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#536]
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 1
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr x3,[x0]
+    nop
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_35
+.p2align 8
+_m5_dist_35:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    nop
+.p2align 5
+1:
+    str x3,[x1]
+    ldr x16,[x5]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#32]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#40]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#48]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#56]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#64]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#72]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#80]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#88]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#96]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#104]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#112]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#120]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#128]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#136]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#144]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#152]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#160]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#168]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#176]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#184]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#192]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#200]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#208]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#216]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#224]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#232]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#240]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#248]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#256]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#264]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#272]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#280]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#288]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#296]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#304]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#312]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#320]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#328]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#336]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#344]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#352]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#360]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#368]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#376]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#384]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#392]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#400]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#408]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#416]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#424]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#432]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#440]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#448]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#456]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#464]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#472]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#480]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#488]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#496]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#504]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#512]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#520]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#528]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#536]
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 1
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr x3,[x0]
+    nop
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_36
+.p2align 8
+_m5_dist_36:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    fmov d0,x3
+.p2align 5
+1:
+    str d0,[x1]
+    add x16,x0,x7
+
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 1
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr d0,[x0]
+    fmov x3,d0
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_37
+.p2align 8
+_m5_dist_37:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    fmov d0,x3
+.p2align 5
+1:
+    str d0,[x1]
+    ldr d2,[x5]
+
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 1
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr d0,[x0]
+    fmov x3,d0
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_38
+.p2align 8
+_m5_dist_38:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    fmov d0,x3
+.p2align 5
+1:
+    str d0,[x1]
+    add x16,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 1
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr d0,[x0]
+    fmov x3,d0
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_39
+.p2align 8
+_m5_dist_39:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    fmov d0,x3
+.p2align 5
+1:
+    str d0,[x1]
+    ldr d2,[x5]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 1
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr d0,[x0]
+    fmov x3,d0
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_40
+.p2align 8
+_m5_dist_40:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    fmov d0,x3
+.p2align 5
+1:
+    str d0,[x1]
+    add x16,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 1
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr d0,[x0]
+    fmov x3,d0
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_41
+.p2align 8
+_m5_dist_41:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    fmov d0,x3
+.p2align 5
+1:
+    str d0,[x1]
+    ldr d2,[x5]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 1
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr d0,[x0]
+    fmov x3,d0
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_42
+.p2align 8
+_m5_dist_42:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    fmov d0,x3
+.p2align 5
+1:
+    str d0,[x1]
+    add x16,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 1
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr d0,[x0]
+    fmov x3,d0
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_43
+.p2align 8
+_m5_dist_43:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    fmov d0,x3
+.p2align 5
+1:
+    str d0,[x1]
+    ldr d2,[x5]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 1
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr d0,[x0]
+    fmov x3,d0
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_44
+.p2align 8
+_m5_dist_44:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    fmov d0,x3
+.p2align 5
+1:
+    str d0,[x1]
+    add x16,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 1
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr d0,[x0]
+    fmov x3,d0
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_45
+.p2align 8
+_m5_dist_45:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    fmov d0,x3
+.p2align 5
+1:
+    str d0,[x1]
+    ldr d2,[x5]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 1
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr d0,[x0]
+    fmov x3,d0
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_46
+.p2align 8
+_m5_dist_46:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    fmov d0,x3
+.p2align 5
+1:
+    str d0,[x1]
+    add x16,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 1
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr d0,[x0]
+    fmov x3,d0
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_47
+.p2align 8
+_m5_dist_47:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    fmov d0,x3
+.p2align 5
+1:
+    str d0,[x1]
+    ldr d2,[x5]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 1
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr d0,[x0]
+    fmov x3,d0
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_48
+.p2align 8
+_m5_dist_48:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    fmov d0,x3
+.p2align 5
+1:
+    str d0,[x1]
+    add x16,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 1
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr d0,[x0]
+    fmov x3,d0
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_49
+.p2align 8
+_m5_dist_49:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    fmov d0,x3
+.p2align 5
+1:
+    str d0,[x1]
+    ldr d2,[x5]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 1
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr d0,[x0]
+    fmov x3,d0
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_50
+.p2align 8
+_m5_dist_50:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    fmov d0,x3
+.p2align 5
+1:
+    str d0,[x1]
+    add x16,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 1
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr d0,[x0]
+    fmov x3,d0
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_51
+.p2align 8
+_m5_dist_51:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    fmov d0,x3
+.p2align 5
+1:
+    str d0,[x1]
+    ldr d2,[x5]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 1
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr d0,[x0]
+    fmov x3,d0
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_52
+.p2align 8
+_m5_dist_52:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    fmov d0,x3
+.p2align 5
+1:
+    str d0,[x1]
+    add x16,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 1
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr d0,[x0]
+    fmov x3,d0
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_53
+.p2align 8
+_m5_dist_53:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    fmov d0,x3
+.p2align 5
+1:
+    str d0,[x1]
+    ldr d2,[x5]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 1
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr d0,[x0]
+    fmov x3,d0
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_54
+.p2align 8
+_m5_dist_54:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    fmov d0,x3
+.p2align 5
+1:
+    str d0,[x1]
+    add x16,x0,x7
+
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 1
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr d0,[x0]
+    fmov x3,d0
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_55
+.p2align 8
+_m5_dist_55:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    fmov d0,x3
+.p2align 5
+1:
+    str d0,[x1]
+    ldr d2,[x5]
+
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 1
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr d0,[x0]
+    fmov x3,d0
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_56
+.p2align 8
+_m5_dist_56:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    fmov d0,x3
+.p2align 5
+1:
+    str d0,[x1]
+    add x16,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#32]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#40]
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 1
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr d0,[x0]
+    fmov x3,d0
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_57
+.p2align 8
+_m5_dist_57:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    fmov d0,x3
+.p2align 5
+1:
+    str d0,[x1]
+    ldr d2,[x5]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#32]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#40]
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 1
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr d0,[x0]
+    fmov x3,d0
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_58
+.p2align 8
+_m5_dist_58:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    fmov d0,x3
+.p2align 5
+1:
+    str d0,[x1]
+    add x16,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#32]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#40]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#48]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#56]
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 1
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr d0,[x0]
+    fmov x3,d0
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_59
+.p2align 8
+_m5_dist_59:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    fmov d0,x3
+.p2align 5
+1:
+    str d0,[x1]
+    ldr d2,[x5]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#32]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#40]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#48]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#56]
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 1
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr d0,[x0]
+    fmov x3,d0
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_60
+.p2align 8
+_m5_dist_60:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    fmov d0,x3
+.p2align 5
+1:
+    str d0,[x1]
+    add x16,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#32]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#40]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#48]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#56]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#64]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#72]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#80]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#88]
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 1
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr d0,[x0]
+    fmov x3,d0
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_61
+.p2align 8
+_m5_dist_61:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    fmov d0,x3
+.p2align 5
+1:
+    str d0,[x1]
+    ldr d2,[x5]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#32]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#40]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#48]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#56]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#64]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#72]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#80]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#88]
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 1
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr d0,[x0]
+    fmov x3,d0
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_62
+.p2align 8
+_m5_dist_62:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    fmov d0,x3
+.p2align 5
+1:
+    str d0,[x1]
+    add x16,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#32]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#40]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#48]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#56]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#64]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#72]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#80]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#88]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#96]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#104]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#112]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#120]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#128]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#136]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#144]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#152]
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 1
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr d0,[x0]
+    fmov x3,d0
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_63
+.p2align 8
+_m5_dist_63:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    fmov d0,x3
+.p2align 5
+1:
+    str d0,[x1]
+    ldr d2,[x5]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#32]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#40]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#48]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#56]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#64]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#72]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#80]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#88]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#96]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#104]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#112]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#120]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#128]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#136]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#144]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#152]
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 1
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr d0,[x0]
+    fmov x3,d0
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_64
+.p2align 8
+_m5_dist_64:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    fmov d0,x3
+.p2align 5
+1:
+    str d0,[x1]
+    add x16,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#32]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#40]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#48]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#56]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#64]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#72]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#80]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#88]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#96]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#104]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#112]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#120]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#128]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#136]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#144]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#152]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#160]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#168]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#176]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#184]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#192]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#200]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#208]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#216]
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 1
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr d0,[x0]
+    fmov x3,d0
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_65
+.p2align 8
+_m5_dist_65:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    fmov d0,x3
+.p2align 5
+1:
+    str d0,[x1]
+    ldr d2,[x5]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#32]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#40]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#48]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#56]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#64]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#72]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#80]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#88]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#96]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#104]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#112]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#120]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#128]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#136]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#144]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#152]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#160]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#168]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#176]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#184]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#192]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#200]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#208]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#216]
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 1
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr d0,[x0]
+    fmov x3,d0
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_66
+.p2align 8
+_m5_dist_66:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    fmov d0,x3
+.p2align 5
+1:
+    str d0,[x1]
+    add x16,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#32]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#40]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#48]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#56]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#64]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#72]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#80]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#88]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#96]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#104]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#112]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#120]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#128]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#136]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#144]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#152]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#160]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#168]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#176]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#184]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#192]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#200]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#208]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#216]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#224]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#232]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#240]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#248]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#256]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#264]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#272]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#280]
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 1
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr d0,[x0]
+    fmov x3,d0
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_67
+.p2align 8
+_m5_dist_67:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    fmov d0,x3
+.p2align 5
+1:
+    str d0,[x1]
+    ldr d2,[x5]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#32]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#40]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#48]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#56]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#64]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#72]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#80]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#88]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#96]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#104]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#112]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#120]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#128]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#136]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#144]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#152]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#160]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#168]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#176]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#184]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#192]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#200]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#208]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#216]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#224]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#232]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#240]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#248]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#256]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#264]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#272]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#280]
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 1
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr d0,[x0]
+    fmov x3,d0
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_68
+.p2align 8
+_m5_dist_68:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    fmov d0,x3
+.p2align 5
+1:
+    str d0,[x1]
+    add x16,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#32]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#40]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#48]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#56]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#64]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#72]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#80]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#88]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#96]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#104]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#112]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#120]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#128]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#136]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#144]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#152]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#160]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#168]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#176]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#184]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#192]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#200]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#208]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#216]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#224]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#232]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#240]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#248]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#256]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#264]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#272]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#280]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#288]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#296]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#304]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#312]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#320]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#328]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#336]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#344]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#352]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#360]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#368]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#376]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#384]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#392]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#400]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#408]
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 1
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr d0,[x0]
+    fmov x3,d0
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_69
+.p2align 8
+_m5_dist_69:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    fmov d0,x3
+.p2align 5
+1:
+    str d0,[x1]
+    ldr d2,[x5]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#32]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#40]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#48]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#56]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#64]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#72]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#80]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#88]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#96]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#104]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#112]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#120]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#128]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#136]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#144]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#152]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#160]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#168]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#176]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#184]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#192]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#200]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#208]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#216]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#224]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#232]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#240]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#248]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#256]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#264]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#272]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#280]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#288]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#296]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#304]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#312]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#320]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#328]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#336]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#344]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#352]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#360]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#368]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#376]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#384]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#392]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#400]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#408]
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 1
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr d0,[x0]
+    fmov x3,d0
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_70
+.p2align 8
+_m5_dist_70:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    fmov d0,x3
+.p2align 5
+1:
+    str d0,[x1]
+    add x16,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#32]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#40]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#48]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#56]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#64]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#72]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#80]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#88]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#96]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#104]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#112]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#120]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#128]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#136]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#144]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#152]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#160]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#168]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#176]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#184]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#192]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#200]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#208]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#216]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#224]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#232]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#240]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#248]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#256]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#264]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#272]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#280]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#288]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#296]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#304]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#312]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#320]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#328]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#336]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#344]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#352]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#360]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#368]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#376]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#384]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#392]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#400]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#408]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#416]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#424]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#432]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#440]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#448]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#456]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#464]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#472]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#480]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#488]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#496]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#504]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#512]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#520]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#528]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#536]
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 1
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr d0,[x0]
+    fmov x3,d0
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_71
+.p2align 8
+_m5_dist_71:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    fmov d0,x3
+.p2align 5
+1:
+    str d0,[x1]
+    ldr d2,[x5]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#32]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#40]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#48]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#56]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#64]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#72]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#80]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#88]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#96]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#104]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#112]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#120]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#128]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#136]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#144]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#152]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#160]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#168]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#176]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#184]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#192]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#200]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#208]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#216]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#224]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#232]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#240]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#248]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#256]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#264]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#272]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#280]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#288]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#296]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#304]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#312]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#320]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#328]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#336]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#344]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#352]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#360]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#368]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#376]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#384]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#392]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#400]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#408]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#416]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#424]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#432]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#440]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#448]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#456]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#464]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#472]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#480]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#488]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#496]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#504]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#512]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#520]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#528]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#536]
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 1
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr d0,[x0]
+    fmov x3,d0
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_72
+.p2align 8
+_m5_dist_72:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    nop
+.p2align 5
+1:
+    str x3,[x1]
+    add x16,x0,x7
+
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 5
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr x3,[x0]
+    nop
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_73
+.p2align 8
+_m5_dist_73:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    nop
+.p2align 5
+1:
+    str x3,[x1]
+    ldr x16,[x5]
+
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 5
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr x3,[x0]
+    nop
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_74
+.p2align 8
+_m5_dist_74:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    nop
+.p2align 5
+1:
+    str x3,[x1]
+    add x16,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 5
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr x3,[x0]
+    nop
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_75
+.p2align 8
+_m5_dist_75:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    nop
+.p2align 5
+1:
+    str x3,[x1]
+    ldr x16,[x5]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 5
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr x3,[x0]
+    nop
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_76
+.p2align 8
+_m5_dist_76:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    nop
+.p2align 5
+1:
+    str x3,[x1]
+    add x16,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 5
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr x3,[x0]
+    nop
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_77
+.p2align 8
+_m5_dist_77:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    nop
+.p2align 5
+1:
+    str x3,[x1]
+    ldr x16,[x5]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 5
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr x3,[x0]
+    nop
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_78
+.p2align 8
+_m5_dist_78:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    nop
+.p2align 5
+1:
+    str x3,[x1]
+    add x16,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 5
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr x3,[x0]
+    nop
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_79
+.p2align 8
+_m5_dist_79:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    nop
+.p2align 5
+1:
+    str x3,[x1]
+    ldr x16,[x5]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 5
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr x3,[x0]
+    nop
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_80
+.p2align 8
+_m5_dist_80:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    nop
+.p2align 5
+1:
+    str x3,[x1]
+    add x16,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 5
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr x3,[x0]
+    nop
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_81
+.p2align 8
+_m5_dist_81:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    nop
+.p2align 5
+1:
+    str x3,[x1]
+    ldr x16,[x5]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 5
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr x3,[x0]
+    nop
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_82
+.p2align 8
+_m5_dist_82:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    nop
+.p2align 5
+1:
+    str x3,[x1]
+    add x16,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 5
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr x3,[x0]
+    nop
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_83
+.p2align 8
+_m5_dist_83:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    nop
+.p2align 5
+1:
+    str x3,[x1]
+    ldr x16,[x5]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 5
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr x3,[x0]
+    nop
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_84
+.p2align 8
+_m5_dist_84:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    nop
+.p2align 5
+1:
+    str x3,[x1]
+    add x16,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 5
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr x3,[x0]
+    nop
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_85
+.p2align 8
+_m5_dist_85:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    nop
+.p2align 5
+1:
+    str x3,[x1]
+    ldr x16,[x5]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 5
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr x3,[x0]
+    nop
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_86
+.p2align 8
+_m5_dist_86:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    nop
+.p2align 5
+1:
+    str x3,[x1]
+    add x16,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 5
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr x3,[x0]
+    nop
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_87
+.p2align 8
+_m5_dist_87:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    nop
+.p2align 5
+1:
+    str x3,[x1]
+    ldr x16,[x5]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 5
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr x3,[x0]
+    nop
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_88
+.p2align 8
+_m5_dist_88:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    nop
+.p2align 5
+1:
+    str x3,[x1]
+    add x16,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 5
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr x3,[x0]
+    nop
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_89
+.p2align 8
+_m5_dist_89:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    nop
+.p2align 5
+1:
+    str x3,[x1]
+    ldr x16,[x5]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 5
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr x3,[x0]
+    nop
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_90
+.p2align 8
+_m5_dist_90:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    nop
+.p2align 5
+1:
+    str x3,[x1]
+    add x16,x0,x7
+
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 5
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr x3,[x0]
+    nop
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_91
+.p2align 8
+_m5_dist_91:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    nop
+.p2align 5
+1:
+    str x3,[x1]
+    ldr x16,[x5]
+
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 5
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr x3,[x0]
+    nop
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_92
+.p2align 8
+_m5_dist_92:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    nop
+.p2align 5
+1:
+    str x3,[x1]
+    add x16,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#32]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#40]
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 5
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr x3,[x0]
+    nop
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_93
+.p2align 8
+_m5_dist_93:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    nop
+.p2align 5
+1:
+    str x3,[x1]
+    ldr x16,[x5]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#32]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#40]
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 5
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr x3,[x0]
+    nop
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_94
+.p2align 8
+_m5_dist_94:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    nop
+.p2align 5
+1:
+    str x3,[x1]
+    add x16,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#32]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#40]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#48]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#56]
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 5
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr x3,[x0]
+    nop
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_95
+.p2align 8
+_m5_dist_95:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    nop
+.p2align 5
+1:
+    str x3,[x1]
+    ldr x16,[x5]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#32]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#40]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#48]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#56]
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 5
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr x3,[x0]
+    nop
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_96
+.p2align 8
+_m5_dist_96:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    nop
+.p2align 5
+1:
+    str x3,[x1]
+    add x16,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#32]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#40]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#48]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#56]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#64]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#72]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#80]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#88]
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 5
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr x3,[x0]
+    nop
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_97
+.p2align 8
+_m5_dist_97:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    nop
+.p2align 5
+1:
+    str x3,[x1]
+    ldr x16,[x5]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#32]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#40]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#48]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#56]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#64]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#72]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#80]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#88]
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 5
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr x3,[x0]
+    nop
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_98
+.p2align 8
+_m5_dist_98:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    nop
+.p2align 5
+1:
+    str x3,[x1]
+    add x16,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#32]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#40]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#48]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#56]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#64]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#72]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#80]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#88]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#96]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#104]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#112]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#120]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#128]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#136]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#144]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#152]
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 5
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr x3,[x0]
+    nop
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_99
+.p2align 8
+_m5_dist_99:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    nop
+.p2align 5
+1:
+    str x3,[x1]
+    ldr x16,[x5]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#32]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#40]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#48]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#56]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#64]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#72]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#80]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#88]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#96]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#104]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#112]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#120]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#128]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#136]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#144]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#152]
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 5
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr x3,[x0]
+    nop
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_100
+.p2align 8
+_m5_dist_100:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    nop
+.p2align 5
+1:
+    str x3,[x1]
+    add x16,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#32]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#40]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#48]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#56]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#64]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#72]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#80]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#88]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#96]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#104]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#112]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#120]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#128]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#136]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#144]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#152]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#160]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#168]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#176]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#184]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#192]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#200]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#208]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#216]
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 5
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr x3,[x0]
+    nop
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_101
+.p2align 8
+_m5_dist_101:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    nop
+.p2align 5
+1:
+    str x3,[x1]
+    ldr x16,[x5]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#32]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#40]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#48]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#56]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#64]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#72]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#80]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#88]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#96]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#104]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#112]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#120]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#128]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#136]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#144]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#152]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#160]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#168]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#176]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#184]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#192]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#200]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#208]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#216]
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 5
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr x3,[x0]
+    nop
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_102
+.p2align 8
+_m5_dist_102:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    nop
+.p2align 5
+1:
+    str x3,[x1]
+    add x16,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#32]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#40]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#48]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#56]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#64]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#72]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#80]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#88]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#96]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#104]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#112]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#120]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#128]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#136]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#144]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#152]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#160]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#168]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#176]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#184]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#192]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#200]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#208]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#216]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#224]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#232]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#240]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#248]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#256]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#264]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#272]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#280]
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 5
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr x3,[x0]
+    nop
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_103
+.p2align 8
+_m5_dist_103:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    nop
+.p2align 5
+1:
+    str x3,[x1]
+    ldr x16,[x5]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#32]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#40]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#48]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#56]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#64]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#72]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#80]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#88]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#96]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#104]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#112]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#120]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#128]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#136]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#144]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#152]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#160]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#168]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#176]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#184]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#192]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#200]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#208]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#216]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#224]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#232]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#240]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#248]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#256]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#264]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#272]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#280]
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 5
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr x3,[x0]
+    nop
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_104
+.p2align 8
+_m5_dist_104:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    nop
+.p2align 5
+1:
+    str x3,[x1]
+    add x16,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#32]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#40]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#48]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#56]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#64]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#72]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#80]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#88]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#96]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#104]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#112]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#120]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#128]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#136]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#144]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#152]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#160]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#168]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#176]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#184]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#192]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#200]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#208]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#216]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#224]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#232]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#240]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#248]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#256]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#264]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#272]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#280]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#288]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#296]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#304]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#312]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#320]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#328]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#336]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#344]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#352]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#360]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#368]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#376]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#384]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#392]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#400]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#408]
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 5
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr x3,[x0]
+    nop
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_105
+.p2align 8
+_m5_dist_105:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    nop
+.p2align 5
+1:
+    str x3,[x1]
+    ldr x16,[x5]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#32]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#40]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#48]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#56]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#64]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#72]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#80]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#88]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#96]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#104]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#112]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#120]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#128]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#136]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#144]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#152]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#160]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#168]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#176]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#184]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#192]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#200]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#208]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#216]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#224]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#232]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#240]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#248]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#256]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#264]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#272]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#280]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#288]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#296]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#304]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#312]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#320]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#328]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#336]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#344]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#352]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#360]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#368]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#376]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#384]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#392]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#400]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#408]
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 5
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr x3,[x0]
+    nop
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_106
+.p2align 8
+_m5_dist_106:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    nop
+.p2align 5
+1:
+    str x3,[x1]
+    add x16,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#32]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#40]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#48]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#56]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#64]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#72]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#80]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#88]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#96]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#104]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#112]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#120]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#128]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#136]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#144]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#152]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#160]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#168]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#176]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#184]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#192]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#200]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#208]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#216]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#224]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#232]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#240]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#248]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#256]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#264]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#272]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#280]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#288]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#296]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#304]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#312]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#320]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#328]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#336]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#344]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#352]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#360]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#368]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#376]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#384]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#392]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#400]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#408]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#416]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#424]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#432]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#440]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#448]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#456]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#464]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#472]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#480]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#488]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#496]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#504]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#512]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#520]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#528]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#536]
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 5
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr x3,[x0]
+    nop
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_107
+.p2align 8
+_m5_dist_107:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    nop
+.p2align 5
+1:
+    str x3,[x1]
+    ldr x16,[x5]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#32]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#40]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#48]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#56]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#64]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#72]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#80]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#88]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#96]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#104]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#112]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#120]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#128]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#136]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#144]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#152]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#160]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#168]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#176]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#184]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#192]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#200]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#208]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#216]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#224]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#232]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#240]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#248]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#256]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#264]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#272]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#280]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#288]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#296]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#304]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#312]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#320]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#328]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#336]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#344]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#352]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#360]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#368]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#376]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#384]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#392]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#400]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#408]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#416]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#424]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#432]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#440]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#448]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#456]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#464]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#472]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#480]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#488]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#496]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#504]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#512]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#520]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#528]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#536]
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 5
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr x3,[x0]
+    nop
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_108
+.p2align 8
+_m5_dist_108:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    fmov d0,x3
+.p2align 5
+1:
+    str d0,[x1]
+    add x16,x0,x7
+
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 5
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr d0,[x0]
+    fmov x3,d0
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_109
+.p2align 8
+_m5_dist_109:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    fmov d0,x3
+.p2align 5
+1:
+    str d0,[x1]
+    ldr d2,[x5]
+
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 5
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr d0,[x0]
+    fmov x3,d0
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_110
+.p2align 8
+_m5_dist_110:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    fmov d0,x3
+.p2align 5
+1:
+    str d0,[x1]
+    add x16,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 5
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr d0,[x0]
+    fmov x3,d0
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_111
+.p2align 8
+_m5_dist_111:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    fmov d0,x3
+.p2align 5
+1:
+    str d0,[x1]
+    ldr d2,[x5]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 5
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr d0,[x0]
+    fmov x3,d0
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_112
+.p2align 8
+_m5_dist_112:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    fmov d0,x3
+.p2align 5
+1:
+    str d0,[x1]
+    add x16,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 5
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr d0,[x0]
+    fmov x3,d0
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_113
+.p2align 8
+_m5_dist_113:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    fmov d0,x3
+.p2align 5
+1:
+    str d0,[x1]
+    ldr d2,[x5]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 5
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr d0,[x0]
+    fmov x3,d0
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_114
+.p2align 8
+_m5_dist_114:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    fmov d0,x3
+.p2align 5
+1:
+    str d0,[x1]
+    add x16,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 5
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr d0,[x0]
+    fmov x3,d0
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_115
+.p2align 8
+_m5_dist_115:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    fmov d0,x3
+.p2align 5
+1:
+    str d0,[x1]
+    ldr d2,[x5]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 5
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr d0,[x0]
+    fmov x3,d0
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_116
+.p2align 8
+_m5_dist_116:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    fmov d0,x3
+.p2align 5
+1:
+    str d0,[x1]
+    add x16,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 5
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr d0,[x0]
+    fmov x3,d0
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_117
+.p2align 8
+_m5_dist_117:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    fmov d0,x3
+.p2align 5
+1:
+    str d0,[x1]
+    ldr d2,[x5]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 5
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr d0,[x0]
+    fmov x3,d0
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_118
+.p2align 8
+_m5_dist_118:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    fmov d0,x3
+.p2align 5
+1:
+    str d0,[x1]
+    add x16,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 5
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr d0,[x0]
+    fmov x3,d0
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_119
+.p2align 8
+_m5_dist_119:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    fmov d0,x3
+.p2align 5
+1:
+    str d0,[x1]
+    ldr d2,[x5]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 5
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr d0,[x0]
+    fmov x3,d0
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_120
+.p2align 8
+_m5_dist_120:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    fmov d0,x3
+.p2align 5
+1:
+    str d0,[x1]
+    add x16,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 5
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr d0,[x0]
+    fmov x3,d0
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_121
+.p2align 8
+_m5_dist_121:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    fmov d0,x3
+.p2align 5
+1:
+    str d0,[x1]
+    ldr d2,[x5]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 5
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr d0,[x0]
+    fmov x3,d0
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_122
+.p2align 8
+_m5_dist_122:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    fmov d0,x3
+.p2align 5
+1:
+    str d0,[x1]
+    add x16,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 5
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr d0,[x0]
+    fmov x3,d0
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_123
+.p2align 8
+_m5_dist_123:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    fmov d0,x3
+.p2align 5
+1:
+    str d0,[x1]
+    ldr d2,[x5]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 5
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr d0,[x0]
+    fmov x3,d0
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_124
+.p2align 8
+_m5_dist_124:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    fmov d0,x3
+.p2align 5
+1:
+    str d0,[x1]
+    add x16,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 5
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr d0,[x0]
+    fmov x3,d0
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_125
+.p2align 8
+_m5_dist_125:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    fmov d0,x3
+.p2align 5
+1:
+    str d0,[x1]
+    ldr d2,[x5]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 5
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr d0,[x0]
+    fmov x3,d0
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_126
+.p2align 8
+_m5_dist_126:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    fmov d0,x3
+.p2align 5
+1:
+    str d0,[x1]
+    add x16,x0,x7
+
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 5
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr d0,[x0]
+    fmov x3,d0
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_127
+.p2align 8
+_m5_dist_127:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    fmov d0,x3
+.p2align 5
+1:
+    str d0,[x1]
+    ldr d2,[x5]
+
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 5
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr d0,[x0]
+    fmov x3,d0
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_128
+.p2align 8
+_m5_dist_128:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    fmov d0,x3
+.p2align 5
+1:
+    str d0,[x1]
+    add x16,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#32]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#40]
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 5
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr d0,[x0]
+    fmov x3,d0
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_129
+.p2align 8
+_m5_dist_129:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    fmov d0,x3
+.p2align 5
+1:
+    str d0,[x1]
+    ldr d2,[x5]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#32]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#40]
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 5
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr d0,[x0]
+    fmov x3,d0
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_130
+.p2align 8
+_m5_dist_130:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    fmov d0,x3
+.p2align 5
+1:
+    str d0,[x1]
+    add x16,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#32]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#40]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#48]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#56]
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 5
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr d0,[x0]
+    fmov x3,d0
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_131
+.p2align 8
+_m5_dist_131:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    fmov d0,x3
+.p2align 5
+1:
+    str d0,[x1]
+    ldr d2,[x5]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#32]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#40]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#48]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#56]
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 5
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr d0,[x0]
+    fmov x3,d0
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_132
+.p2align 8
+_m5_dist_132:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    fmov d0,x3
+.p2align 5
+1:
+    str d0,[x1]
+    add x16,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#32]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#40]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#48]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#56]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#64]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#72]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#80]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#88]
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 5
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr d0,[x0]
+    fmov x3,d0
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_133
+.p2align 8
+_m5_dist_133:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    fmov d0,x3
+.p2align 5
+1:
+    str d0,[x1]
+    ldr d2,[x5]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#32]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#40]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#48]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#56]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#64]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#72]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#80]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#88]
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 5
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr d0,[x0]
+    fmov x3,d0
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_134
+.p2align 8
+_m5_dist_134:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    fmov d0,x3
+.p2align 5
+1:
+    str d0,[x1]
+    add x16,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#32]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#40]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#48]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#56]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#64]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#72]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#80]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#88]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#96]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#104]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#112]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#120]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#128]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#136]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#144]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#152]
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 5
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr d0,[x0]
+    fmov x3,d0
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_135
+.p2align 8
+_m5_dist_135:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    fmov d0,x3
+.p2align 5
+1:
+    str d0,[x1]
+    ldr d2,[x5]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#32]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#40]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#48]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#56]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#64]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#72]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#80]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#88]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#96]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#104]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#112]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#120]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#128]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#136]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#144]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#152]
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 5
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr d0,[x0]
+    fmov x3,d0
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_136
+.p2align 8
+_m5_dist_136:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    fmov d0,x3
+.p2align 5
+1:
+    str d0,[x1]
+    add x16,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#32]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#40]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#48]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#56]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#64]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#72]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#80]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#88]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#96]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#104]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#112]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#120]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#128]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#136]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#144]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#152]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#160]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#168]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#176]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#184]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#192]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#200]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#208]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#216]
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 5
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr d0,[x0]
+    fmov x3,d0
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_137
+.p2align 8
+_m5_dist_137:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    fmov d0,x3
+.p2align 5
+1:
+    str d0,[x1]
+    ldr d2,[x5]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#32]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#40]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#48]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#56]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#64]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#72]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#80]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#88]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#96]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#104]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#112]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#120]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#128]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#136]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#144]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#152]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#160]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#168]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#176]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#184]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#192]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#200]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#208]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#216]
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 5
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr d0,[x0]
+    fmov x3,d0
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_138
+.p2align 8
+_m5_dist_138:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    fmov d0,x3
+.p2align 5
+1:
+    str d0,[x1]
+    add x16,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#32]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#40]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#48]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#56]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#64]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#72]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#80]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#88]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#96]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#104]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#112]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#120]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#128]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#136]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#144]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#152]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#160]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#168]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#176]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#184]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#192]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#200]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#208]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#216]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#224]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#232]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#240]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#248]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#256]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#264]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#272]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#280]
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 5
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr d0,[x0]
+    fmov x3,d0
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_139
+.p2align 8
+_m5_dist_139:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    fmov d0,x3
+.p2align 5
+1:
+    str d0,[x1]
+    ldr d2,[x5]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#32]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#40]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#48]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#56]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#64]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#72]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#80]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#88]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#96]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#104]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#112]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#120]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#128]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#136]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#144]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#152]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#160]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#168]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#176]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#184]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#192]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#200]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#208]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#216]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#224]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#232]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#240]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#248]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#256]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#264]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#272]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#280]
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 5
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr d0,[x0]
+    fmov x3,d0
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_140
+.p2align 8
+_m5_dist_140:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    fmov d0,x3
+.p2align 5
+1:
+    str d0,[x1]
+    add x16,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#32]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#40]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#48]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#56]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#64]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#72]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#80]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#88]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#96]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#104]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#112]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#120]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#128]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#136]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#144]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#152]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#160]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#168]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#176]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#184]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#192]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#200]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#208]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#216]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#224]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#232]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#240]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#248]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#256]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#264]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#272]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#280]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#288]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#296]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#304]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#312]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#320]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#328]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#336]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#344]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#352]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#360]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#368]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#376]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#384]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#392]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#400]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#408]
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 5
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr d0,[x0]
+    fmov x3,d0
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_141
+.p2align 8
+_m5_dist_141:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    fmov d0,x3
+.p2align 5
+1:
+    str d0,[x1]
+    ldr d2,[x5]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#32]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#40]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#48]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#56]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#64]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#72]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#80]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#88]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#96]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#104]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#112]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#120]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#128]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#136]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#144]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#152]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#160]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#168]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#176]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#184]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#192]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#200]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#208]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#216]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#224]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#232]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#240]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#248]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#256]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#264]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#272]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#280]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#288]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#296]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#304]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#312]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#320]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#328]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#336]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#344]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#352]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#360]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#368]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#376]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#384]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#392]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#400]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#408]
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 5
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr d0,[x0]
+    fmov x3,d0
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_142
+.p2align 8
+_m5_dist_142:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    fmov d0,x3
+.p2align 5
+1:
+    str d0,[x1]
+    add x16,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#32]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#40]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#48]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#56]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#64]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#72]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#80]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#88]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#96]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#104]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#112]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#120]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#128]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#136]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#144]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#152]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#160]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#168]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#176]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#184]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#192]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#200]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#208]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#216]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#224]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#232]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#240]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#248]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#256]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#264]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#272]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#280]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#288]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#296]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#304]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#312]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#320]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#328]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#336]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#344]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#352]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#360]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#368]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#376]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#384]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#392]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#400]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#408]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#416]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#424]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#432]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#440]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#448]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#456]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#464]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#472]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#480]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#488]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#496]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#504]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#512]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#520]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#528]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#536]
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 5
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr d0,[x0]
+    fmov x3,d0
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret
+
+
+.globl _m5_dist_143
+.p2align 8
+_m5_dist_143:
+    movz w8,#0x352d
+    movk w8,#0x7feb,lsl #16
+    fmov d0,x3
+.p2align 5
+1:
+    str d0,[x1]
+    ldr d2,[x5]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#32]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#40]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#48]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#56]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#64]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#72]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#80]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#88]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#96]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#104]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#112]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#120]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#128]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#136]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#144]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#152]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#160]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#168]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#176]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#184]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#192]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#200]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#208]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#216]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#224]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#232]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#240]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#248]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#256]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#264]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#272]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#280]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#288]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#296]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#304]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#312]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#320]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#328]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#336]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#344]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#352]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#360]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#368]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#376]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#384]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#392]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#400]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#408]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#416]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#424]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#432]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#440]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#448]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#456]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#464]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#472]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#480]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#488]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#496]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#504]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#512]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#520]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#528]
+    add x17,x0,x7
+    add x17,x0,x7
+    add x17,x0,x7
+    str x3,[x0,#536]
+    add x12,x3,x2
+    eor w11,w3,w6
+.rept 5
+    eor w11,w11,w11,lsr #16
+    mul w11,w11,w8
+.endr
+    eor w11,w11,w11,lsr #15
+    and w11,w11,#0xffff
+    cmp x11,x4
+    cset x11,hs
+    add x11,x0,x11,lsl #3
+    str x12,[x11]
+    ldr d0,[x0]
+    fmov x3,d0
+    subs x6,x6,#1
+    b.ne 1b
+    mov x0,x3
+    ret

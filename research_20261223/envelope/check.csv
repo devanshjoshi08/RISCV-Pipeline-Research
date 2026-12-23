@@ -1,0 +1,12 @@
+measure,value
+Wzero,396
+cases,1946
+degenerate_known,144
+empty,415
+faces,2323
+feasible,2065
+max_steps,5
+multi_hidden,646
+nonprefix,539
+queries,5528
+feasible_bits_sha256,67fd7117c891cbc13971efb36f1daa33c252ed90c8b719611b567c2521c4346d

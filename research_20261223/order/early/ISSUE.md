@@ -1,0 +1,3 @@
+# Early timing is historical only
+
+The pre-benchmark hashes match the copied code. The initial compiled integer CDF converted uncorrected cumulative counts to float then divided by the last count, scaled by 2²⁴ and rounded. Fused arithmetic can cause a few tickets of error in the endpoint. Even bit-identical verification and direct targets can then have the wrong total. Do not use the timing as validated until it is repeated after guaranteeing proper endpoints and monotonicity. The original headers and data are retained here and the next run uses different filenames. See the independent audit lane.

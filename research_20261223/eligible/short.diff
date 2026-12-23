@@ -1,0 +1,76 @@
+--- model.cc
++++ expanded.cc
+@@ -7,9 +7,10 @@
+ int allocs=0;
+ }
+ #include "../branches/refbp.h"
++#include "seed.hh"
+ namespace vis {
+-enum Policy{BOTH,HITS,SPLIT,BASE,ALL,PC,REPLAY,EARLY,VERIFY,COUNT};
+-enum Action:uint8_t{SKIP,TRAIN,TAG,SMALL};
++enum Policy{BOTH,HITS,SPLIT,BASE,ALL,PC,REPLAY,EARLY,VERIFY,ONE,ONE_PC,ONE_ZERO,ONE_BIM,ONE_WEAK,COUNT};
++enum Action:uint8_t{SKIP,TRAIN,TAG,SMALL,SINGLE};
+ struct E {
+     u64 pc,target,btb;
+     u32 id,fetch,done,service;
+@@ -25,6 +26,9 @@
+     size_t head=0,nctx=0;
+     u64 stream=0,wpath=0,snap=0;
+     vector<E> rec;
++    vector<brief::Suffix> saved;
++    unsigned nshort=0,short_max=0;
++    bool validate=getenv("V_CHECK")!=nullptr;
+     vector<unsigned> map_id,wait;
+     Sim(){
+        assert(begin<end&&slots&&policy<COUNT);
+@@ -33,11 +37,19 @@
+        random_mode=get("V_RNG",4);seed_key=get("V_SEED",0);
+        choices.setup();bp.setup();Seed=seed_key;
+        assert(btable[0].hyst==int(!getenv("STRONG_NT")));
++       if(getenv("V_WEAK_T")){
++          for(unsigned i=0;i<(1u<<LOGB);i++){btable[i].pred=1;btable[i].hyst=0;}
++       }
+     }
+     void apply(E&e,unsigned t){
+        assert(!e.service);
+        if(e.id>=begin)assert(e.done&&e.done+lat<=t);
+-       if(e.action==SMALL){
++       if(e.action==SINGLE){
++           assert(nshort>0&&e.y&&!e.btb);--nshort;
++           auto s=saved[map_id[e.id]];
++           int mode=policy==ONE_ZERO?3:policy==ONE_BIM?1:policy==ONE_WEAK?2:0;
++           brief::repair(bp,e.pc<<2,s,mode,e.id>=begin&&e.id<end);
++       }else if(e.action==SMALL){
+            bp.BI=((e.pc<<2)^e.pc)&((1u<<LOGB)-1);
+            bp.getbim();bp.baseupdate(e.y);
+        }else if(e.action!=SKIP){
+@@ -87,7 +99,16 @@
+              if(policy==BOTH)e.action=TRAIN;
+              if(policy==SPLIT||policy==PC||policy==VERIFY)e.action=TAG;
+              if(policy==BASE)e.action=SMALL;
+-          }else if(policy==PC)e.action=SMALL;
++             if(policy>=ONE)e.action=SINGLE;
++          }else if(policy==PC||policy==ONE_PC)e.action=SMALL;
++       }
++       if(policy>=ONE){
++          saved.emplace_back();
++          if(e.action==SINGLE){
++             saved.back()=brief::capture(bp);
++             if(validate)brief::check(bp,pc,saved.back());
++             ++nshort;short_max=max(short_max,nshort);
++          }
+        }
+        if(hit||eager){
+            e.pre=bp.predict(id,0,pc);e.hbank=bp.HitBank;e.raw=bp.tage_pred;nctx++;
+@@ -117,6 +138,11 @@
+        assert(fwrite(rec.data(),sizeof(E),rec.size(),f)==rec.size());assert(!fclose(f));
+        ofstream summary(getenv("V_STATS"));
+        summary<<count<<','<<warm_count<<','<<rec.size()<<','<<wait.size()<<','<<head<<','<<peak<<','<<peak_ctx<<','<<nctx<<','<<allocs<<','<<hex<<stream<<','<<wpath<<'\n';
++       if(auto p=getenv("V_DETAIL")){
++          ofstream trace(p);auto&z=brief::stats;
++          trace<<short_max<<','<<nshort<<','<<z.total<<','<<z.match<<','<<z.write<<','<<z.busy<<','<<z.avoid<<'\n';
++          assert(trace.good());
++       }
+        assert(summary.good());bp.terminate();
+     }
+ };

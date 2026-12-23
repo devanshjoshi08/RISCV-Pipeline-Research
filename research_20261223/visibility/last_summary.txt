@@ -1,0 +1,88 @@
+
+ last 12 cases roi=47407832 hits=3982075 hidden=4053562 target=73845
+mode misses nt_misses tage alloc_req delta_vs_split wins ties drop1_min max median_pct delta_mpki delta_pct_with_target
+both 126062 74458 127574 10077 6606 10 0 5312 6667 6.149 0.13934 3.3045
+hits 124136 58027 130322 0 4680 10 0 3945 4713 3.496 0.09872 2.3639
+split 119456 63715 124610 29924 0 0 12 0 0 0.0 0.0 0.0
+base 121875 64643 127202 0 2419 11 0 1963 2438 1.628 0.05103 1.2359
+split_alloc 119461 63711 124473 30455 5 4 4 -37 54 0.0 0.00011 0.0026
+all 116914 57830 120947 33796 -2542 0 0 -2536 -2105 -2.28 -0.05362 -1.3326
+pc_hidden 117062 59053 122005 32777 -2394 2 0 -2432 -1943 -2.077 -0.0505 -1.254
+split_gate 118902 63521 123673 30462 -554 4 0 -565 -412 -0.325 -0.01169 -0.2874
+case targets errors(both) saved_vs_both vs_hits vs_base vs_all
+gtrace_last/arizona 29 7267 -61 -33 -19 -23
+gtrace_last/bravo 9330 9023 849 730 323 -269
+gtrace_last/charlie 1059 7617 147 230 55 -79
+gtrace_last/delta 2 4567 -16 -3 1 -6
+gtrace_last/merced 6205 16858 1294 362 390 -146
+gtrace_last/sierra.a.3 12703 5582 581 343 297 -359
+gtrace_last/sierra.a.4 10762 17957 775 559 267 -251
+gtrace_last/sierra.a.6 8582 2056 130 178 108 -89
+gtrace_last/tahoe 6726 16222 424 656 91 -206
+gtrace_last/tango 6142 9791 639 735 456 -296
+gtrace_last/whiskey 6568 13557 914 505 218 -381
+gtrace_last/yankee 5737 15565 930 418 232 -437
+
+ last_strong 12 cases roi=47407832 hits=3982075 hidden=4053562 target=73845
+mode misses nt_misses tage alloc_req delta_vs_split wins ties drop1_min max median_pct delta_mpki delta_pct_with_target
+both 124324 67725 129611 21676 6052 11 0 4974 6054 4.835 0.12766 3.054
+hits 127246 55304 134134 0 8974 11 0 7688 8989 6.466 0.18929 4.4627
+split 118272 58586 123291 33518 0 0 12 0 0 0.0 0.0 0.0
+all 117924 56193 122361 35518 -348 4 0 -371 -264 -0.371 -0.00734 -0.1815
+pc_hidden 117973 57215 123281 34604 -299 2 1 -307 -182 -0.204 -0.00631 -0.1559
+case targets errors(both) saved_vs_both vs_hits vs_base vs_all
+gtrace_last/arizona 29 7313 51 76 - 23
+gtrace_last/bravo 9330 9021 949 1286 - -37
+gtrace_last/charlie 1059 7482 6 235 - -24
+gtrace_last/delta 2 4581 -2 -15 - 2
+gtrace_last/merced 6205 16410 879 770 - 11
+gtrace_last/sierra.a.3 12703 5358 695 796 - -50
+gtrace_last/sierra.a.4 10762 18092 1078 1127 - -55
+gtrace_last/sierra.a.6 8582 1971 85 291 - -9
+gtrace_last/tahoe 6726 16269 402 1143 - -78
+gtrace_last/tango 6142 9533 532 1208 - 5
+gtrace_last/whiskey 6568 13326 804 1105 - -52
+gtrace_last/yankee 5737 14968 573 952 - -84
+
+ last_native 12 cases roi=47407832 hits=3982075 hidden=4053562 target=73845
+mode misses nt_misses tage alloc_req delta_vs_split wins ties drop1_min max median_pct delta_mpki delta_pct_with_target
+both 125850 74444 127235 10111 6452 12 0 5306 6450 5.979 0.1361 3.2309
+hits 124336 57968 130654 0 4938 12 0 4122 4929 3.698 0.10416 2.4917
+split 119398 63775 124369 29922 0 0 12 0 0 0.0 0.0 0.0
+all 116907 57807 121073 33772 -2491 1 1 -2557 -2023 -1.976 -0.05254 -1.3059
+pc_hidden 117196 59157 122195 32684 -2202 2 0 -2260 -1845 -2.265 -0.04645 -1.1526
+case targets errors(both) saved_vs_both vs_hits vs_base vs_all
+gtrace_last/arizona 29 7229 2 60 - 66
+gtrace_last/bravo 9330 8942 815 816 - -267
+gtrace_last/charlie 1059 7545 40 175 - -33
+gtrace_last/delta 2 4598 14 9 - 0
+gtrace_last/merced 6205 16783 1146 427 - -168
+gtrace_last/sierra.a.3 12703 5532 536 369 - -375
+gtrace_last/sierra.a.4 10762 17956 787 564 - -219
+gtrace_last/sierra.a.6 8582 2061 141 195 - -96
+gtrace_last/tahoe 6726 16272 510 785 - -196
+gtrace_last/tango 6142 9886 586 603 - -468
+gtrace_last/whiskey 6568 13526 939 554 - -357
+gtrace_last/yankee 5737 15520 936 381 - -378
+
+ last16 12 cases roi=47407832 hits=4183181 hidden=3892289 target=34012
+mode misses nt_misses tage alloc_req delta_vs_split wins ties drop1_min max median_pct delta_mpki delta_pct_with_target
+both 135367 77923 136891 9278 7093 11 0 5802 7154 5.122 0.14962 4.1877
+hits 133937 61808 139808 0 5663 10 0 4623 5696 3.326 0.11945 3.3719
+split 128274 67133 133346 27370 0 0 12 0 0 0.0 0.0 0.0
+base 130894 67945 135927 0 2620 11 0 2151 2639 1.805 0.05527 1.5888
+all 125962 61099 130112 28704 -2312 1 0 -2339 -1855 -1.493 -0.04877 -1.4452
+pc_hidden 125815 62261 130328 28361 -2459 2 0 -2497 -1960 -1.944 -0.05187 -1.5385
+case targets errors(both) saved_vs_both vs_hits vs_base vs_all
+gtrace_last/arizona 29 7267 -61 -33 -19 -23
+gtrace_last/bravo 4468 10687 1053 1040 469 -242
+gtrace_last/charlie 866 7692 135 180 33 -87
+gtrace_last/delta 2 4572 12 -3 4 27
+gtrace_last/merced 5421 17506 1291 359 344 -93
+gtrace_last/sierra.a.3 3165 6945 697 701 437 -338
+gtrace_last/sierra.a.4 5287 19326 886 695 344 -330
+gtrace_last/sierra.a.6 766 2501 126 61 43 -27
+gtrace_last/tahoe 2219 17138 387 794 167 -99
+gtrace_last/tango 2568 10939 711 668 299 -224
+gtrace_last/whiskey 5180 14426 1004 718 331 -419
+gtrace_last/yankee 4041 16368 852 483 168 -457

@@ -1,0 +1,17 @@
+clean 2 4 2
+3 4 2 26 fails {'up': (('up', (1, 1, 1), (0,), (1, 0, 1), (2, 1)), Counter({(1, 0): 4, (0, 0): 2})), 'amb': (('amb', (1, 1, 1), (0,), (1, 0, 1), (2, 1)), Counter({(1, 0): 4, (0, 0): 2}))}
+  amb-last (Fraction(0, 1), Fraction(53, 27), Fraction(8, 27))
+  up-last (Fraction(0, 1), Fraction(53, 27), Fraction(8, 27))
+  all-last (Fraction(0, 1), Fraction(53, 27), Fraction(28, 27))
+4 4 2 7 fails {'amb': (('amb', (0, 0, 0), (1,), (1, 0, 1), (3, 2)), Counter({(0, 0): 1, (0, 1): 1}))}
+  amb-last (Fraction(0, 1), Fraction(23, 16), Fraction(1, 8))
+  up-last (Fraction(0, 1), Fraction(23, 16), Fraction(5, 16))
+  all-last (Fraction(0, 1), Fraction(23, 16), Fraction(1, 2))
+3 5 2 0 fails {'amb': (('amb', (1, 1, 0, 1), (1, 0), (1, 0, 1), (2, 2)), Counter({(1, 0): 4, (1, 1): 4, (0, 0): 2, (0, 1): 2}))}
+  amb-last (Fraction(0, 1), Fraction(46, 27), Fraction(2, 9))
+  up-last (Fraction(0, 1), Fraction(46, 27), Fraction(34, 81))
+  all-last (Fraction(0, 1), Fraction(46, 27), Fraction(40, 81))
+3 5 3 0 fails {'up': (('up', (1, 1, 1, 0), (0,), (1, 1, 0, 2), (2, 1, 1)), Counter({(0, 0, 0): 2})), 'amb': (('amb', (1, 1, 1, 0), (0,), (1, 1, 0, 2), (2, 1, 1)), Counter({(0, 0, 0): 2}))}
+  amb-last (Fraction(0, 1), Fraction(77, 27), Fraction(52, 81))
+  up-last (Fraction(0, 1), Fraction(77, 27), Fraction(68, 81))
+  all-last (Fraction(0, 1), Fraction(77, 27), Fraction(140, 81))

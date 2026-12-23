@@ -1,0 +1,4 @@
+../scratch/traces/cbp/int_1_0.gz 1684 33890 0 free 23 26 27 28 29 30
+../scratch/traces/cbp/int_1_1.gz 1694 33719 0 free 23 26 27 28 29 30
+../scratch/traces/cbp/int_1_2.gz 1687 32629 0 free 23 26 27 28 29 30
+../scratch/traces/cbp/int_2_0.gz 1608 34673 0 free 23 26 27 28 29 30

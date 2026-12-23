@@ -1,0 +1,7 @@
+case,tag,bw,floor,load,issued,memoryMismatch,young,shape,different,doneBeforeStore,useBeforeStore,useBeforeStoreUntracked,transfer,knownChange,doneBeforeSource,useBeforeSource,useBeforeData,useBeforeChangedSource,useBeforeChangedData,crossHitUseChanged,clash,clashEarly,clashUse,useEarlierStage,transfer64,change64
+708.sqlite_r.sp0,0,0,0,269204,220203,0,97250,5121,4618,231,230,222,3872,435,8,8,0,8,0,0,5,0,0,8,16,16
+708.sqlite_r.sp0,1,2,0,269204,220059,0,97250,5121,4618,223,222,222,3872,435,0,0,0,0,0,0,0,0,0,0,16,16
+729.abc_r.sp0,0,0,0,226779,219246,0,21411,394,362,0,0,0,328,4,0,0,0,0,0,0,10,0,0,0,0,0
+729.abc_r.sp0,1,2,0,226779,219285,0,21411,394,362,0,0,0,328,4,0,0,0,0,0,0,0,0,0,0,0,0
+777.zstd_r.sp0,0,0,0,316144,306768,0,9717,2,2,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+777.zstd_r.sp0,1,2,0,316144,306769,0,9717,2,2,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0

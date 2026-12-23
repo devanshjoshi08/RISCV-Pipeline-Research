@@ -1,0 +1,3 @@
+trace,delay,scale,seed,mode,total,ref,miss,changed,attempts,covered,banned,writes,depthsum,digest
+web_0_0,64,0,-1,0,376539,4403,4403,0,3677,0,0,16086,284083,8c9d3befa2ba37aa
+web_0_0,64,0,-1,12,376539,4403,4363,1966,3644,1909,3088,15820,281605,a4d70d54b621fdb5

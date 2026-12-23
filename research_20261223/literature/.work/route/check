@@ -1,0 +1,43 @@
+base all Counter({'miss': 97747, 'ihit': 16870, 'cold': 1863})
+base late Counter({'miss': 38237, 'immediate': 22287, 'pg8': 19312, 'line8': 18823, 'pg4': 17665, 'line4': 17444, 'pg1': 12485, 'line1': 12301, 'ihit': 5188, 'pred_pg': 318, 'page_only4': 221})
+   btb Counter({'miss': 17543, 'pg4': 10342, 'line4': 10337, 'immediate': 9002, 'ihit': 1597, 'page_only4': 5})
+   dir Counter({'miss': 1708, 'pg4': 1004, 'line4': 982, 'ihit': 452, 'immediate': 173, 'page_only4': 22})
+   ind Counter({'miss': 6444, 'immediate': 5179, 'pg4': 2852, 'line4': 2690, 'ihit': 840, 'page_only4': 162})
+   ret Counter({'miss': 12532, 'immediate': 7925, 'pg4': 3467, 'line4': 3435, 'ihit': 2298, 'page_only4': 32})
+   direct Counter({'miss': 10, 'immediate': 8, 'ihit': 1, 'pg4': 0, 'line4': 0, 'page_only4': 0})
+wide all Counter({'miss': 59403, 'cold': 1863, 'ihit': 1231})
+wide late Counter({'miss': 25696, 'immediate': 15198, 'pg8': 12800, 'line8': 12502, 'pg4': 11730, 'line4': 11434, 'pg1': 8286, 'line1': 8190, 'ihit': 577, 'page_only4': 296, 'pred_pg': 212})
+huge_hi all Counter({'miss': 39132, 'ihit': 4725, 'cold': 1456})
+huge_hi late Counter({'miss': 16058, 'immediate': 10739, 'pg8': 10135, 'line8': 10028, 'pg4': 9245, 'line4': 9098, 'pg1': 6281, 'line1': 6052, 'ihit': 1120, 'pred_pg': 239, 'page_only4': 147})
+huge all Counter({'miss': 54, 'cold': 52, 'ihit': 0})
+huge late Counter({'miss': 37, 'immediate': 37, 'ihit': 0, 'pred_pg': 0, 'pg1': 0, 'line1': 0, 'pg4': 0, 'line4': 0, 'pg8': 0, 'line8': 0, 'page_only4': 0})
+v both Counter({'miss': 97747, 'any': 29050, 'ihit': 16870})
+capacity full first last latest_same any
+8 10622 10286 10516 3335 10913
+11 13006 12153 12633 3845 12900
+12 13657 12784 13456 4020 13681
+16 16689 14910 16040 4588 16520
+22 20670 17112 18911 5452 20629
+24 21984 17468 19611 5603 21704
+32 25903 18799 21279 6052 24642
+44 30809 19167 22018 6213 27803
+48 32782 19174 22026 6214 28335
+64 38823 19176 22033 6215 29032
+88 46793 19176 22033 6215 29050
+96 48853 19176 22033 6215 29050
+128 55762 19176 22033 6215 29050
+v 1 Counter({'miss': 38237, 'any': 9564, 'ihit': 5188})
+capacity full first last latest_same any
+8 3291 3279 3316 927 3594
+11 4011 3753 3808 1042 4165
+12 4178 3903 3992 1074 4348
+16 5034 4602 4736 1296 5035
+22 6163 5485 5742 1643 6303
+24 6741 5631 5995 1731 6812
+32 7986 6178 6678 1961 7866
+44 9800 6308 6925 1992 9072
+48 10473 6313 6929 1992 9294
+64 12799 6313 6933 1992 9552
+88 15726 6313 6933 1992 9564
+96 16488 6313 6933 1992 9564
+128 18799 6313 6933 1992 9564

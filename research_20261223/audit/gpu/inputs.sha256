@@ -1,0 +1,12 @@
+8c717c3816f1b8f86f74c8064dfd82856e3e3cdc1310b566ef53fb4b009d9626  ../../frontier/music/device_loop.py
+d5fa2731537404901b70a1f16caf1849c8aad7c528449ed657325700f1e96296  ../../frontier/music/device.py
+53898dd87518a0bf12dd8b1844a39ecb603a9ccd9ffc95518067de12483ebfe7  ../../frontier/music/core.metal
+54b1213c52a7c51ac0d296a80e706dbe87608735e326fe4cd5cc2bd9d0a8d6b0  ../../frontier/music/resolve.metal
+155f6bd390a7bcab30a6bf2b7b78db15a12913736adb7ad25a0db01cf598ed4f  ../../frontier/music/update.metal
+8c9eff54207cd8041a0ad1a0129d4b9ac52838c90dffde918c642b8bb3fd65e2  ../../frontier/music/devcheck.py
+17676ccad0af4fa5361f2c051aad32b249014381a70f1e131450ca54a52e5efd  ../../frontier/music/compiled.py
+9ff9121a9c636307043c557b851aa3dea9bcb32e45caf45d234dd25781cb18e9  ../../frontier/music/metal.py
+7a8bd1897035a900009b82297308bec0f81096beae3e6933746e8f1188bab38f  ../../frontier/music/tickets.py
+a0c6be80524754b9bd56a9d9a0ac97c6c72b1f6d87a7bcf48cd0793313eac256  ../../frontier/music/live.py
+11be206f34ecad2b3920e82dbd1da0833e611f0696dd3f2366d47ff52e47d8f9  ../../frontier/music/work/hierarchy
+81ab45ecb6133a1fb7fc488cb8dcc7634d109600d8fe6b18c597afe8bc168736  ../../frontier/music/work/weights.tsv

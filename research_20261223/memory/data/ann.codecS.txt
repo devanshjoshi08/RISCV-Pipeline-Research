@@ -1,0 +1,2 @@
+dim 128 n 65536 minNorm 256451 maxNorm 261230 need 13 got 13 grouped 26 symbols in 13 groups
+verified 327680 digest 17386734573793744905

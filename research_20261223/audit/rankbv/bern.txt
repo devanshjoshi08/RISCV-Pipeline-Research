@@ -1,0 +1,4 @@
+binary witness 33/16
+three-label example (Fraction(0, 1), Fraction(2, 1), Fraction(3, 2)) 2
+reverse example (Fraction(0, 1), Fraction(2, 1), Fraction(3, 2)) 2
+tests 210 NFE differences 10 low (-0.07407407407407407, 137, '56/27', '58/27') high (0.05555555555555555, 132, '64/27', '125/54')

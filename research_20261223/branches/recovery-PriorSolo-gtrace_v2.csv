@@ -1,0 +1,4 @@
+case,mode,seed,entries,n,hits,miss,target,ntmiss,tkmiss,tage,hitwrites,misswrites,replays,bim,bimneg,banks,ways,matches,changed,attempt,install,busy,full,reads
+bravo,solo,-1,4096,261448,114858,4270,4094,2160,2110,4884,21762,0,4094,0,0,4094,8188,834,32,3260,3236,24,0,0
+sierra.a.3,solo,-1,4096,307386,74987,3775,9381,1869,1906,4635,18999,0,9381,0,0,9381,18762,5773,52,3608,3553,55,0,0
+tango,solo,-1,4096,287161,97166,6025,5630,2944,3081,6567,30450,0,5630,0,0,5630,11260,2862,66,2768,2690,78,0,0

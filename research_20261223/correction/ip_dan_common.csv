@@ -1,0 +1,5 @@
+case,skip,prf,early,config,common,new_order,raw_order,added_fetch_decode,added_decode_execute,added_total,more_50,less_50,aligned_events_sha
+GMS-gms.k_clique_list_danisch_serial.soc,0,288,0,1C.fullBW.nopref,1358,1358,1358,-6503,116716,110213,1257,0,7477c37a0e2acd8bba221a0c3ba561e5da51278346a7e89016a1b0bb9963a36e
+GMS-gms.k_clique_list_danisch_serial.soc,0,288,0,1C.fullBW.baseline,1358,1358,1358,-870,99371,98501,1344,0,7477c37a0e2acd8bba221a0c3ba561e5da51278346a7e89016a1b0bb9963a36e
+GMS-gms.k_clique_list_danisch_serial.soc,0,288,1,1C.fullBW.nopref,1358,1359,1358,20350,0,20350,0,0,7477c37a0e2acd8bba221a0c3ba561e5da51278346a7e89016a1b0bb9963a36e
+GMS-gms.k_clique_list_danisch_serial.soc,0,288,1,1C.fullBW.baseline,1358,1359,1358,15435,0,15435,0,0,7477c37a0e2acd8bba221a0c3ba561e5da51278346a7e89016a1b0bb9963a36e

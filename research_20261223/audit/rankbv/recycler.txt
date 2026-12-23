@@ -1,0 +1,9 @@
+simple all 0 37/18 65/27 37/18 37/18
+simple all-last 0 37/18 46/27 37/18 37/18
+simple amb-last 1/243 500/243 22/27 37/18 37/18
+simple prefix 0 37/18 98/81 37/18 37/18
+problems 213 NFE differs from Bernoulli 3
+all wrong 0 NFE differs from whole 7 draws 1.5036002847976586
+all-last wrong 0 NFE differs from whole 7 draws 0.7801153656550068
+amb-last wrong 3 NFE differs from whole 10 draws 0.3200360519401417
+prefix wrong 0 NFE differs from whole 7 draws 0.38177766210747566

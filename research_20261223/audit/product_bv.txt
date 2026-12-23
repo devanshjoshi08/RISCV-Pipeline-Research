@@ -1,0 +1,10 @@
+draft ((0,), (0,)) BV_tau (Fraction(2, 5), Fraction(1, 10), Fraction(1, 2)) aug_tau (Fraction(1, 2), 0, Fraction(1, 2))
+draft ((0,), (2,)) BV_tau (Fraction(4, 5), Fraction(1, 5), 0) aug_tau (Fraction(3, 4), Fraction(1, 4), 0)
+always_stop_on_fallback 1071
+conditional_different_classic 1227
+conditional_different_trees 313
+dead_prefix 833
+draft_paths 3820
+emitted_support 6055
+models 900
+unreachable_mismatch 416

@@ -1,0 +1,8 @@
+path,local,sha256
+LICENSE,src/LICENSE,63f519e15726f4c4f830bd958f694c84fecb4e0a4cacc527d2696bb71ef95ada
+src/xnnpack/assembly.h,src/xnnpack/assembly.h,872ff3e6d390d86d8d912b983201ab4a22a8d0fcc65714a50e076ee1b1f45d0a
+src/f32-gemm/gen/f32-gemm-1x8-minmax-asm-aarch64-neonfma-cortex-a75.S,src/f32-gemm/gen/f32-gemm-1x8-minmax-asm-aarch64-neonfma-cortex-a75.S,3514f746757cad6318951b6a653add34d26856b062f25b51fa813aa47ad7c2fd
+src/f32-gemm/gen/f32-gemm-4x8-minmax-asm-aarch64-neonfma-cortex-a75.S,src/f32-gemm/gen/f32-gemm-4x8-minmax-asm-aarch64-neonfma-cortex-a75.S,2565f52b2145f5b0be347049c2c55986aef42f3ad1a61682d278901013a0f51c
+src/f32-gemm/gen/f32-gemm-6x8-minmax-asm-aarch64-neonfma-cortex-a75.S,src/f32-gemm/gen/f32-gemm-6x8-minmax-asm-aarch64-neonfma-cortex-a75.S,5ed386c8d6b4d55b85f820c7a2e86282e3165d56f11738a945d08786d61a9fde
+src/f32-gemm/gen/f32-gemm-4x16-minmax-asm-aarch64-neonfma-ld128.S,src/f32-gemm/gen/f32-gemm-4x16-minmax-asm-aarch64-neonfma-ld128.S,5d4fd872a2943163640741503cbf6b09133a2e6a1d397098bdcde76143dbd594
+src/f32-gemm/gen/f32-gemm-1x16-minmax-asm-aarch64-neonfma-ld128.S,src/f32-gemm/gen/f32-gemm-1x16-minmax-asm-aarch64-neonfma-ld128.S,072122f667bc1838bf4eed516a8756eabb36358e3c92679b22331ddcca383478

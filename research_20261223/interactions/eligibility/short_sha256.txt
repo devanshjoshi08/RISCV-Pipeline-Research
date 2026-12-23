@@ -1,0 +1,7 @@
+80bf6aeecebd2a4693215fb164b3239b30d7a054fd4e7463e86df43977c92e3f  ../scratch/eligible/short/tango_9.bp
+5bfbb2691b6eeddfbe2cde8d70e93ff9722ba1dd1c2b0fa7036a8e2496e79cc1  ../scratch/eligible/short/tango_9.hit
+9b35013992d3114885f350a765950ddad7c348ae6294b7f4690963e334dd95fc  ../scratch/eligible/short/tango_9.detail
+1ee667ee4a839698b97708b2d8c2f106912a8c10ac5be42fc16f732f51e5eb06  ../scratch/eligible/short/tango_10.bp
+ab911f8001e10678fcc16033b2989adbe5bc090195b096f8901ed7cd335d8341  ../scratch/eligible/short/tango_10.hit
+3a6d19bd7422a07dd820645c1716dab065492622b2a82e55534b927cca92883b  ../scratch/eligible/short/tango_10.detail
+441cf6a4f756ca38e93911866a7f42a235a612623c557c2e8ee78de398d4027c  ../eligible/seed.hh

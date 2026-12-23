@@ -1,0 +1,7 @@
+model,lanes,words,width,offsets,frame_bits,direct_mux,direct_depth,bank_mux,bank_depth
+NG,all,142,40,32,1280,28920,8,18760,8
+NG,drop0,142,40,31,1240,28760,8,18600,8
+xs0,all,34,16,8,128,2080,6,1344,6
+xs0,drop0,34,16,7,112,2016,6,1296,6
+xs2,all,34,16,10,160,2128,6,1392,6
+xs2,drop0,34,16,9,144,2064,6,1344,6

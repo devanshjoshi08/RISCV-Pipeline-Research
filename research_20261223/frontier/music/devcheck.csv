@@ -1,0 +1,5 @@
+kind,trials,rows,input_diff,state_diff,ind_diff,tree_diff
+unscaled,128,416,0,0,0,0
+sparse,128,416,0,0,0,0
+tiny,128,416,0,0,0,0
+same,128,416,0,0,0,0

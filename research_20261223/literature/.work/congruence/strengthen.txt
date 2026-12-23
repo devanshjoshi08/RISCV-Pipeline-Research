@@ -1,0 +1,7 @@
+generated original [{'links': '10.29 10.38'}, {'links': '7.29 7.38'}] => {}
+generated + support [{'mask': 0, 'depth': 1, 'links': '8.29 8.38 10.29', 'left': 6, 'right': 11, 'origin': '10.38', 'earlier': 5, 'later': 10}, {'mask': 0, 'depth': 1, 'links': '7.38 8.29 8.38', 'left': 6, 'right': 11, 'origin': '7.29', 'earlier': 5, 'later': 10}] => {29: 10, 38: 7}
+representatives 763 new clauses 532
+scope 0 add 532 base 23 expanded 24 new 60=11
+scope 1 add 482 base 23 expanded 24 new 60=11
+scope 2 add 469 base 9 expanded 12 new 27=10 50=5 67=13
+scope 3 add 422 base 9 expanded 12 new 27=10 50=5 67=13

@@ -1,0 +1,81 @@
+Panel, change in prefetch IPC %, pref speedup raw/byte %, diff pp, old diff, change in diff
+GMS-gms.triangle_count.soc -10.8736 41.6095 60.3372 18.7277 18.5643 0.1634
+627.cam4_s-573B 0.0 0.0072 0.0072 0.0 0.0 0.0
+602.gcc_s-734B -0.5422 254.2637 252.2111 -2.0526 -2.0526 0.0
+605.mcf_s-472B 0.7023 131.9411 133.57 1.629 -1.4106 3.0395
+657.xz_s-56B -0.0006 15.0264 15.0428 0.0164 0.0164 0.0
+644.nab_s-5853B -6.6156 20.2778 21.4402 1.1624 1.1962 -0.0338
+600.perlbench_s-210B -10.1671 4.3178 7.567 3.2491 3.2491 0.0
+GAP-bfs -0.5833 276.3045 274.9708 -1.3336 -1.3336 0.0
+GMS-gms.k_clique_count_set_based.soc -1.2663 3.7434 3.4888 -0.2546 -0.2613 0.0067
+GMS-gms.k_clique_list_danisch_edge_parallel.soc -0.8766 7.4459 6.6761 -0.7698 -1.0691 0.2993
+GMS-gms.k_clique_list_danisch_node_parallel.soc -0.583 9.3063 9.5775 0.2712 -0.2481 0.5193
+GMS-gms.k_clique_list_danisch_serial.soc -10.1616 2.6653 7.7738 5.1084 5.1084 0.0
+GMS-gms.k_clique_star_list.soc -2.4509 9.0644 12.9043 3.8399 3.9877 -0.1478
+GMS-gms.maximal_clique_enum_bron_kerbosch.soc -6.9693 11.9458 16.5531 4.6073 4.7414 -0.1341
+GMS-gms.subgraphiso_vf2_sequential.soc -8.1277 4.6945 6.4418 1.7473 1.7473 0.0
+Ligra-ligra_BFSCC.com 1.3023 64.4313 68.1454 3.714 3.714 0.0
+Ligra-ligra_BellmanFord.com 0.031 179.2236 177.9096 -1.3139 -2.0702 0.7563
+Ligra-ligra_CF.com -3.4876 35.9196 48.3824 12.4629 12.7146 -0.2518
+Ligra-ligra_Components -3.0621 68.5164 68.3431 -0.1733 4.1878 -4.3611
+Ligra-ligra_Components.com 0.0016 202.5544 202.2791 -0.2753 -0.2753 0.0
+Ligra-ligra_MIS.com 0.458 201.145 202.2443 1.0993 1.0993 0.0
+Ligra-ligra_PageRank.com 0.0 44.8987 44.8987 0.0 0.0 0.0
+Ligra-ligra_PageRankDelta.com -1.2456 49.7831 51.9262 2.1431 0.0637 2.0794
+Ligra-ligra_Radii.com -0.0475 193.3365 193.2018 -0.1347 -0.1347 0.0
+Ligra-ligra_Triangle.com -1.724 95.8498 129.3743 33.5245 32.8969 0.6275
+graph 17 over 1pp 9 under -1pp 1 range -1.313917832069933 33.52446650929491
+pilot 8 over 1pp 4 under -1pp 2 range -2.0525599368623944 18.72770395331959
+Timing arm, PRF, early flag, Δ cycles nopref and prefetch, raw speedup, byte speedup, difference, Δ blocked pre-transfer and post-transfer cycles
+triangle 288 0 513802 163703 41.61 60.337 18.728 396 163214
+triangle 288 1 57227 9805 46.187 50.632 4.445 8905 0
+triangle 192 0 426387 158260 47.525 60.337 12.812 154 158131
+triangle 512 0 549886 163648 38.915 60.337 21.422 214 163459
+triangle2 288 0 511233 166794 45.461 63.435 17.974 118 166515
+triangle2 288 1 53535 9379 48.175 52.361 4.186 8508 0
+ip_gms 288 0 634176 247336 41.471 61.42 19.948 556 246256
+ip_gms 288 1 30964 3028 46.636 49.426 2.79 1623 0
+ip_ligra 288 0 297108 16307 66.907 112.67 45.763 3038 14280
+ip_ligra 288 1 235156 18322 72.026 107.988 35.962 9344 0
+ip_cf 288 0 185754 43950 31.447 44.64 13.192 0 43788
+ip_cf 288 1 199145 55520 32.627 46.252 13.625 15007 0
+ip_dan 288 0 102282 99253 10.832 8.176 -2.656 -870 99371
+ip_dan 288 1 51199 43537 8.353 10.129 1.776 15466 0
+phase boundary sierra.a.3 change in warm fetched -5 change in warm conditional overlap -2
+native issued 782 of 20841 wins 4 speedup 0.2116 wins 5 drop1 0.1712 0.2437
+case saved_dir_errors saved_issued saved_direction_done saved_target_done direction_span target_span cycles LLCmiss speedup%
+arizona 3 3 3 0 980 -803 1661 -3 0.3736
+sierra.a.3 253 253 252 0 18786 -2100 5307 -117 0.1848
+tango 340 338 338 -16 14051 -12 3341 -7 0.1793
+whiskey -22 -15 -15 0 -6026 622 1234 -5 0.0836
+merced 205 203 203 -1 15262 -1047 8716 -7 0.237
+phase boundary sierra.a.3 change in warm fetched 5 change in warm conditional overlap 2
+feedback issued 734 of 20805 wins 4 speedup 0.243 wins 4 drop1 0.1456 0.3417
+case saved_dir_errors saved_issued saved_direction_done saved_target_done direction_span target_span cycles LLCmiss speedup%
+arizona -26 -25 -25 0 -2538 2273 -672 3 -0.1509
+sierra.a.3 284 284 284 -1 18087 718 1158 26 0.0404
+tango 313 311 311 -19 3417 -3965 11800 9 0.6335
+whiskey 17 18 18 0 14606 -272 5532 -6 0.3744
+merced 147 146 146 2 5380 -1237 11760 117 0.3196
+bank issued 19 of 20805 wins 3 speedup 0.226 wins 4 drop1 0.0937 0.2854
+phase boundary sierra.a.3 change in warm fetched 5 change in warm conditional overlap 2
+paid issued 730 of 20805 wins 4 speedup 0.1193 wins 4 drop1 0.0681 0.1545
+case saved_dir_errors saved_issued saved_direction_done saved_target_done direction_span target_span cycles LLCmiss speedup%
+arizona -19 -18 -18 0 -2535 2342 -95 0 -0.0214
+sierra.a.3 276 275 275 0 24284 -1174 286 -65 0.01
+tango 307 305 305 -19 13314 -3430 6066 24 0.3246
+whiskey 22 17 17 0 9728 -1236 3936 -32 0.2661
+merced 152 151 151 1 -7350 216 651 62 0.0179
+phase boundary sierra.a.3 change in warm fetched 5 change in warm conditional overlap 2
+within19 issued 711 of 20786 wins 3 speedup -0.1064 wins 1 drop1 -0.186 -0.011
+pc issued 633 of 20805 wins 4 speedup 0.164 wins 3 drop1 0.0199 0.3147
+phase boundary sierra.a.3 change in warm fetched 10 change in warm conditional overlap 4
+same issued 30 of 20805 wins 2 speedup 0.0982 wins 3 drop1 0.0032 0.1557
+phase boundary sierra.a.3 change in warm fetched 5 change in warm conditional overlap 2
+vs_pc issued 101 of 20172 wins 3 speedup 0.0789 wins 3 drop1 -0.1041 0.2039
+case saved_dir_errors saved_issued saved_direction_done saved_target_done direction_span target_span cycles LLCmiss speedup%
+arizona -12 -11 -11 0 -2360 2100 -1390 3 -0.3121
+sierra.a.3 62 63 64 0 -7484 -46 3851 20 0.1343
+tango 48 48 48 -7 4540 -1423 3401 -14 0.1826
+whiskey 4 8 8 0 29177 -775 12032 41 0.8142
+merced -7 -7 -7 1 -13258 -1389 -15476 -1 -0.4199

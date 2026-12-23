@@ -1,0 +1,6 @@
+failures 970 of 4096
+layer 6
+layer 12
+layer 18
+layer 24
+checked 2097152 unchanged targets max_abs 0

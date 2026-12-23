@@ -1,0 +1,90 @@
+/Users/satya_anandh/Developer/RISCV-Pipeline-Research/research_20261223/audit/tmp8xn31lt8/sample.cc:90:43: warning: unqualified call to 'std::move' [-Wunqualified-std-cast-call]
+   90 |     for(int l=0;l<EXIT;l++)h=layer(l,base,move(h));
+      |                                           ^
+      |                                           std::
+/Users/satya_anandh/Developer/RISCV-Pipeline-Research/research_20261223/audit/tmp8xn31lt8/sample.cc:132:12: warning: unqualified call to 'std::move' [-Wunqualified-std-cast-call]
+  132 |     auto h=move(mid);
+      |            ^
+      |            std::
+/Users/satya_anandh/Developer/RISCV-Pipeline-Research/research_20261223/audit/tmp8xn31lt8/sample.cc:133:41: warning: unqualified call to 'std::move' [-Wunqualified-std-cast-call]
+  133 |     for(int l=EXIT;l<NL;l++)h=layer(l,0,move(h));
+      |                                         ^
+      |                                         std::
+3 warnings generated.
+cache/smol.binary.tree 0 root relative 0
+cache/smol.binary.tree 1 root relative 0
+cache/smol.binary.tree 2 root relative 0
+cache/smol.binary.tree 3 root relative 0
+cache/smol.binary.tree 4 root relative 0
+cache/smol.binary.tree 5 root relative 0
+cache/smol.binary.tree 6 root relative 0
+cache/smol.binary.tree 7 root relative 0
+cache/smol.binary.tree 8 root relative 0
+cache/smol.binary.tree 9 root relative 0
+cache/smol.binary.tree 10 root relative 0
+cache/smol.binary.tree 11 root relative 0
+cache/smol.binary.tree 12 root relative 0
+cache/smol.binary.tree 13 root relative 0
+cache/smol.binary.tree 14 root relative 0
+cache/smol.binary.tree 15 root relative 0
+cache/smol.latebinary.tree 0 root relative 0
+cache/smol.latebinary.tree 1 root relative 0
+cache/smol.latebinary.tree 2 root relative 0
+cache/smol.latebinary.tree 3 root relative 0
+cache/smol.latebinary.tree 4 root relative 0
+cache/smol.latebinary.tree 5 root relative 0
+cache/smol.latebinary.tree 6 root relative 0
+cache/smol.latebinary.tree 7 root relative 0
+cache/smol.latebinary.tree 8 root relative 0
+cache/smol.latebinary.tree 9 root relative 0
+cache/smol.latebinary.tree 10 root relative 0
+cache/smol.latebinary.tree 11 root relative 0
+cache/smol.latebinary.tree 12 root relative 0
+cache/smol.latebinary.tree 13 root relative 0
+cache/smol.latebinary.tree 14 root relative 0
+cache/smol.latebinary.tree 15 root relative 0
+/Users/satya_anandh/Developer/RISCV-Pipeline-Research/research_20261223/audit/tmpj4sutatl/sample.cc:90:43: warning: unqualified call to 'std::move' [-Wunqualified-std-cast-call]
+   90 |     for(int l=0;l<EXIT;l++)h=layer(l,base,move(h));
+      |                                           ^
+      |                                           std::
+/Users/satya_anandh/Developer/RISCV-Pipeline-Research/research_20261223/audit/tmpj4sutatl/sample.cc:132:12: warning: unqualified call to 'std::move' [-Wunqualified-std-cast-call]
+  132 |     auto h=move(mid);
+      |            ^
+      |            std::
+/Users/satya_anandh/Developer/RISCV-Pipeline-Research/research_20261223/audit/tmpj4sutatl/sample.cc:133:41: warning: unqualified call to 'std::move' [-Wunqualified-std-cast-call]
+  133 |     for(int l=EXIT;l<NL;l++)h=layer(l,0,move(h));
+      |                                         ^
+      |                                         std::
+3 warnings generated.
+cache/qwen.binary.tree 0 root relative 0
+cache/qwen.binary.tree 1 root relative 0
+cache/qwen.binary.tree 2 root relative 0
+cache/qwen.binary.tree 3 root relative 0
+cache/qwen.binary.tree 4 root relative 0
+cache/qwen.binary.tree 5 root relative 0
+cache/qwen.binary.tree 6 root relative 0
+cache/qwen.binary.tree 7 root relative 0
+cache/qwen.binary.tree 8 root relative 0
+cache/qwen.binary.tree 9 root relative 0
+cache/qwen.binary.tree 10 root relative 0
+cache/qwen.binary.tree 11 root relative 0
+cache/qwen.binary.tree 12 root relative 0
+cache/qwen.binary.tree 13 root relative 0
+cache/qwen.binary.tree 14 root relative 0
+cache/qwen.binary.tree 15 root relative 0
+cache/qwen.latebinary.tree 0 root relative 0
+cache/qwen.latebinary.tree 1 root relative 0
+cache/qwen.latebinary.tree 2 root relative 0
+cache/qwen.latebinary.tree 3 root relative 0
+cache/qwen.latebinary.tree 4 root relative 0
+cache/qwen.latebinary.tree 5 root relative 0
+cache/qwen.latebinary.tree 6 root relative 0
+cache/qwen.latebinary.tree 7 root relative 0
+cache/qwen.latebinary.tree 8 root relative 0
+cache/qwen.latebinary.tree 9 root relative 0
+cache/qwen.latebinary.tree 10 root relative 0
+cache/qwen.latebinary.tree 11 root relative 0
+cache/qwen.latebinary.tree 12 root relative 0
+cache/qwen.latebinary.tree 13 root relative 0
+cache/qwen.latebinary.tree 14 root relative 0
+cache/qwen.latebinary.tree 15 root relative 0

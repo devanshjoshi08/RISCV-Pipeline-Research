@@ -1,0 +1,17 @@
+1 bad {'carry': 1, 'changed': 1, 'all': 0, 'up-last': 0, 'amb-last': 0, 'amb-two': 0, 'amb-end2': 0}
+26 bad {'carry': 5, 'changed': 13, 'all': 0, 'up-last': 0, 'amb-last': 0, 'amb-two': 3, 'amb-end2': 0}
+51 bad {'carry': 6, 'changed': 26, 'all': 0, 'up-last': 0, 'amb-last': 0, 'amb-two': 3, 'amb-end2': 0}
+76 bad {'carry': 7, 'changed': 42, 'all': 0, 'up-last': 0, 'amb-last': 0, 'amb-two': 3, 'amb-end2': 0}
+101 bad {'carry': 9, 'changed': 61, 'all': 0, 'up-last': 0, 'amb-last': 0, 'amb-two': 3, 'amb-end2': 0}
+126 bad {'carry': 10, 'changed': 84, 'all': 0, 'up-last': 0, 'amb-last': 0, 'amb-two': 3, 'amb-end2': 0}
+151 bad {'carry': 13, 'changed': 108, 'all': 0, 'up-last': 0, 'amb-last': 0, 'amb-two': 3, 'amb-end2': 0}
+176 bad {'carry': 17, 'changed': 130, 'all': 0, 'up-last': 0, 'amb-last': 0, 'amb-two': 6, 'amb-end2': 0}
+201 bad {'carry': 21, 'changed': 155, 'all': 0, 'up-last': 0, 'amb-last': 0, 'amb-two': 9, 'amb-end2': 0}
+num 210
+carry bad 24 nfe 2.342441 rank_resets 0.0 first (0, 4, 4, False, '1/16')
+changed bad 164 nfe 2.311971 rank_resets 0.716956 first (0, 4, 4, False, '29/256')
+all bad 0 nfe 2.33931 rank_resets 1.478132 first None
+up-last bad 0 nfe 2.33931 rank_resets 0.514535 first None
+amb-last bad 0 nfe 2.33931 rank_resets 0.309741 first None
+amb-two bad 11 nfe 2.341734 rank_resets 0.109238 first (2, 6, 4, False, '1/128')
+amb-end2 bad 0 nfe 2.33931 rank_resets 0.212858 first None

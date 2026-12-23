@@ -1,0 +1,65 @@
+index,pc,mnemonic,operands,input,output,zf,cf,taken,read_address
+0,0x101d96,mov,"rax, 0",,10,0,0,0,0x0
+1,0x101d9d,mov,"rbx, 0",,7,0,0,0,0x0
+2,0x101da4,mov,"rdx, 0",,8,0,0,0,0x0
+3,0x101dab,mov,"rcx, 0xc",,9,0,0,0,0x0
+4,0x101db2,lea,"ax, [rcx]",9,29,0,0,0,0x0
+5,0x101db5,lea,"bx, [rdx]",8,38,0,0,0,0x0
+6,0x101db8,mov,"rdi, qword ptr [rax + 0x400000]",10,3,0,0,0,0x40000c
+7,0x101dbf,dec,rcx,9,9 25,0,0,0,0x0
+8,0x101dc2,jne,0x101db2,25 26,26,0,0,1,0x0
+9,0x101db2,lea,"ax, [rcx]",9,29,0,0,0,0x0
+10,0x101db5,lea,"bx, [rdx]",8,38,0,0,0,0x0
+11,0x101db8,mov,"rdi, qword ptr [rax + 0x400000]",10,3,0,0,0,0x40000b
+12,0x101dbf,dec,rcx,9,9 25,0,0,0,0x0
+13,0x101dc2,jne,0x101db2,25 26,26,0,0,1,0x0
+14,0x101db2,lea,"ax, [rcx]",9,29,0,0,0,0x0
+15,0x101db5,lea,"bx, [rdx]",8,38,0,0,0,0x0
+16,0x101db8,mov,"rdi, qword ptr [rax + 0x400000]",10,3,0,0,0,0x40000a
+17,0x101dbf,dec,rcx,9,9 25,0,0,0,0x0
+18,0x101dc2,jne,0x101db2,25 26,26,0,0,1,0x0
+19,0x101db2,lea,"ax, [rcx]",9,29,0,0,0,0x0
+20,0x101db5,lea,"bx, [rdx]",8,38,0,0,0,0x0
+21,0x101db8,mov,"rdi, qword ptr [rax + 0x400000]",10,3,0,0,0,0x400009
+22,0x101dbf,dec,rcx,9,9 25,0,0,0,0x0
+23,0x101dc2,jne,0x101db2,25 26,26,0,0,1,0x0
+24,0x101db2,lea,"ax, [rcx]",9,29,0,0,0,0x0
+25,0x101db5,lea,"bx, [rdx]",8,38,0,0,0,0x0
+26,0x101db8,mov,"rdi, qword ptr [rax + 0x400000]",10,3,0,0,0,0x400008
+27,0x101dbf,dec,rcx,9,9 25,0,0,0,0x0
+28,0x101dc2,jne,0x101db2,25 26,26,0,0,1,0x0
+29,0x101db2,lea,"ax, [rcx]",9,29,0,0,0,0x0
+30,0x101db5,lea,"bx, [rdx]",8,38,0,0,0,0x0
+31,0x101db8,mov,"rdi, qword ptr [rax + 0x400000]",10,3,0,0,0,0x400007
+32,0x101dbf,dec,rcx,9,9 25,0,0,0,0x0
+33,0x101dc2,jne,0x101db2,25 26,26,0,0,1,0x0
+34,0x101db2,lea,"ax, [rcx]",9,29,0,0,0,0x0
+35,0x101db5,lea,"bx, [rdx]",8,38,0,0,0,0x0
+36,0x101db8,mov,"rdi, qword ptr [rax + 0x400000]",10,3,0,0,0,0x400006
+37,0x101dbf,dec,rcx,9,9 25,0,0,0,0x0
+38,0x101dc2,jne,0x101db2,25 26,26,0,0,1,0x0
+39,0x101db2,lea,"ax, [rcx]",9,29,0,0,0,0x0
+40,0x101db5,lea,"bx, [rdx]",8,38,0,0,0,0x0
+41,0x101db8,mov,"rdi, qword ptr [rax + 0x400000]",10,3,0,0,0,0x400005
+42,0x101dbf,dec,rcx,9,9 25,0,0,0,0x0
+43,0x101dc2,jne,0x101db2,25 26,26,0,0,1,0x0
+44,0x101db2,lea,"ax, [rcx]",9,29,0,0,0,0x0
+45,0x101db5,lea,"bx, [rdx]",8,38,0,0,0,0x0
+46,0x101db8,mov,"rdi, qword ptr [rax + 0x400000]",10,3,0,0,0,0x400004
+47,0x101dbf,dec,rcx,9,9 25,0,0,0,0x0
+48,0x101dc2,jne,0x101db2,25 26,26,0,0,1,0x0
+49,0x101db2,lea,"ax, [rcx]",9,29,0,0,0,0x0
+50,0x101db5,lea,"bx, [rdx]",8,38,0,0,0,0x0
+51,0x101db8,mov,"rdi, qword ptr [rax + 0x400000]",10,3,0,0,0,0x400003
+52,0x101dbf,dec,rcx,9,9 25,0,0,0,0x0
+53,0x101dc2,jne,0x101db2,25 26,26,0,0,1,0x0
+54,0x101db2,lea,"ax, [rcx]",9,29,0,0,0,0x0
+55,0x101db5,lea,"bx, [rdx]",8,38,0,0,0,0x0
+56,0x101db8,mov,"rdi, qword ptr [rax + 0x400000]",10,3,0,0,0,0x400002
+57,0x101dbf,dec,rcx,9,9 25,0,0,0,0x0
+58,0x101dc2,jne,0x101db2,25 26,26,0,0,1,0x0
+59,0x101db2,lea,"ax, [rcx]",9,29,0,0,0,0x0
+60,0x101db5,lea,"bx, [rdx]",8,38,0,0,0,0x0
+61,0x101db8,mov,"rdi, qword ptr [rax + 0x400000]",10,3,0,0,0,0x400001
+62,0x101dbf,dec,rcx,9,9 25,0,0,0,0x0
+63,0x101dc2,jne,0x101db2,25 26,26,1,0,0,0x0

@@ -1,0 +1,17 @@
+example mode exact_TV mean_calls row2_survival_given_row1_correction
+copy fused 0 11/6 5/8
+copy posterior 0 142/75 89/200
+copy fresh 0 49/25 49/200
+copy old 3/50 1571/840 18/35
+copy wrong_post 3/68 1505/816 161/272
+copy leaked_row 3/50 11/6 125/236
+invert fused 0 2 5/8
+invert posterior 0 97/50 89/200
+invert fresh 0 19/10 49/200
+invert old 3/50 8303/4200 18/35
+invert wrong_post 3/68 535/272 161/272
+invert leaked_row 3/50 97/50 125/236
+nonzero_TV_in_36_fixed_models_width 2 {'fused': 0, 'posterior': 0, 'fresh': 0, 'old': 36, 'wrong_post': 0, 'leaked_row': 0}
+mean_calls_fused_vs_posterior {'same': 36}
+nonzero_TV_in_36_fixed_models_width 3 {'fused': 0, 'posterior': 0, 'fresh': 0, 'old': 36, 'wrong_post': 36, 'leaked_row': 20}
+mean_calls_fused_vs_posterior {'better': 17, 'same': 10, 'worse': 9}

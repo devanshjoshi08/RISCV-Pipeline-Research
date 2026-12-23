@@ -1,0 +1,17 @@
+recycle TV 0 gap 3/64 stats {'wave_histories': 2, 'paths': 14, 'full_fail': 2, 'depth': 2, 'reused': 1, 'reused_full_fail': 1, 'marginal_gap': 1}
+emitted first correction 0 1/2
+retained 0 0 q(first zero) 1/2 q(next zero) 3/4 weight 3/8
+retained 0 1 q(first zero) 1/2 q(next zero) 3/4 weight 1/8
+retained 1 0 q(first zero) 1/2 q(next zero) 1/4 weight 1/32
+retained 1 0 q(first zero) 1/2 q(next zero) 3/4 weight 9/32
+retained 1 1 q(first zero) 1/2 q(next zero) 1/4 weight 3/32
+retained 1 1 q(first zero) 1/2 q(next zero) 3/4 weight 3/32
+accepted two rows local 29/32 marginal 1
+joint kernel matches False causally revealed matches True
+redraft TV 0 gap 0 stats {'wave_histories': 2, 'paths': 12, 'full_fail': 1, 'depth': 2}
+standard TV 5/96 gap 0 stats {'wave_histories': 3, 'paths': 12, 'full_fail': 3, 'depth': 3, 'causal_fail': 2, 'reused': 2, 'reused_full_fail': 2}
+first control discrepancy (0, 0, 1) 11/96 target 3/32
+blind TV 5/96 gap 0 stats {'wave_histories': 3, 'paths': 12, 'full_fail': 3, 'depth': 3, 'causal_fail': 2, 'reused': 2, 'reused_full_fail': 2}
+first control discrepancy (0, 0, 1) 11/96 target 3/32
+rebased TV 0 gap 0 stats {'wave_histories': 2, 'paths': 12, 'full_fail': 2, 'depth': 2, 'reused': 1, 'reused_full_fail': 1}
+done

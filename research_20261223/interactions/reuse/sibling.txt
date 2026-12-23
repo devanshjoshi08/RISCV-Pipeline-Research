@@ -1,0 +1,21 @@
+base
+all 1 calls 3/2 accepts 77/32 TV 0 gap 3/64 extra_rows 0 activated 0
+first None calls 3/2 accepts 77/32 TV 0 gap 3/64 extra_rows 0 activated 0
+later None calls 3/2 accepts 157/64 TV 0 gap 0 extra_rows 1/4 activated 1/4
+last None calls 3/2 accepts 157/64 TV 0 gap 0 extra_rows 1/4 activated 1/4
+all 2 calls 3/2 accepts 157/64 TV 0 gap 0 extra_rows 1/4 activated 1/4
+all None calls 3/2 accepts 157/64 TV 0 gap 0 extra_rows 1/4 activated 1/4
+binary_shift
+all 1 calls 23/8 accepts 65/16 TV 0 gap 49/16 extra_rows 0 activated 0
+first None calls 23/8 accepts 65/16 TV 0 gap 49/16 extra_rows 0 activated 0
+later None calls 2 accepts 5 TV 0 gap 0 extra_rows 4 activated 4
+last None calls 23/8 accepts 33/8 TV 0 gap 3 extra_rows 1 activated 1
+all 2 calls 2 accepts 5 TV 0 gap 0 extra_rows 4 activated 4
+all None calls 2 accepts 5 TV 0 gap 0 extra_rows 4 activated 4
+ternary_shift
+all 1 calls 8/3 accepts 19/9 TV 0 gap 14/9 extra_rows 0 activated 0
+first None calls 8/3 accepts 19/9 TV 0 gap 14/9 extra_rows 0 activated 0
+later None calls 2 accepts 3 TV 0 gap 0 extra_rows 4 activated 2
+last None calls 8/3 accepts 7/3 TV 0 gap 4/3 extra_rows 2 activated 1
+all 2 calls 22/9 accepts 187/81 TV 0 gap 92/81 extra_rows 14/9 activated 14/9
+all None calls 2 accepts 3 TV 0 gap 0 extra_rows 4 activated 2

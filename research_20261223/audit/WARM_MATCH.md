@@ -1,0 +1,5 @@
+# Follow-up after exact control
+
+Nominally 184 warm stop inversions changed detailed timing by 15,767 cycles. Suppressing every random action while preserving all draws made the ROI and completed miss records identical, with 1,377 differing warm forecast timestamps. All three nominal warm random actions had matching event IDs in both arms, so an antecedent schedule interaction must be distinguished from drift of later relative RNG assignments.
+
+Execute predeclared common-demand coupling now. Arm B's Pythia LOAD exploration draw and flag are reused by a matching dynamic instruction ID, PC and VA. Duplicates require separate handling. Keep unmatched and PREFETCH assignments from native ordinal RNG. Run exact B self-replay. Add one post hoc control enabling all natural detailed exploration and suppressing only exploration actions seen by Pythia during fast warmup, consuming draws regardless. Compare canonical detailed JSON, event SHA and exact conditional counts. Record first distinct Pythia event and first distinct physical address, and compare the same three warm exploration ordinals with natural actions. No workload sweep.

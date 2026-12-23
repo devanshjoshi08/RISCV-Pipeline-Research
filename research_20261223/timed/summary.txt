@@ -1,0 +1,33 @@
+key3 issued 726 of 20788 wins 4 speedup 0.2254 wins 4 drop1 0.1282 0.3548
+case saved_dir_errors saved_issued saved_direction_done saved_target_done direction_span target_span cycles LLCmiss speedup%
+arizona -26 -25 -25 0 -1345 409 3 1 0.0007
+sierra.a.3 276 275 275 -1 25672 1070 7249 61 0.2533
+tango 307 305 305 -19 16937 -2475 10239 30 0.5511
+whiskey 19 18 18 0 -279 -1149 -4310 -45 -0.2904
+merced 154 153 153 2 26552 23 22580 40 0.6155
+bank issued 39 of 20788 wins 3 speedup -0.0428 wins 2 drop1 -0.1244 0.0259
+paid issued 726 of 20788 wins 4 speedup 0.0765 wins 2 drop1 -0.0421 0.1433
+case saved_dir_errors saved_issued saved_direction_done saved_target_done direction_span target_span cycles LLCmiss speedup%
+arizona -19 -18 -18 0 -1552 400 -114 1 -0.0256
+sierra.a.3 267 267 267 0 19833 1216 -2087 -30 -0.0727
+tango 303 301 301 -19 15562 -3075 2255 14 0.1209
+whiskey 23 17 17 0 -6713 -1359 -2826 -33 -0.1906
+merced 160 159 159 1 38603 -394 20264 57 0.552
+within19 issued 687 of 20749 wins 3 speedup 0.1194 wins 4 drop1 0.0761 0.1854
+pc issued 611 of 20788 wins 4 speedup 0.1091 wins 2 drop1 0.001 0.1475
+same issued 20 of 20788 wins 2 speedup -0.0966 wins 1 drop1 -0.124 -0.0634
+vs_pc issued 115 of 20177 wins 4 speedup 0.1162 wins 4 drop1 0.0209 0.2179
+case saved_dir_errors saved_issued saved_direction_done saved_target_done direction_span target_span cycles LLCmiss speedup%
+arizona -12 -11 -11 0 -189 290 15 1 0.0034
+sierra.a.3 55 55 56 0 700 74 8526 10 0.2979
+tango 46 46 46 -7 3061 -22 9265 30 0.4987
+whiskey 5 8 8 0 4302 -544 -4296 -12 -0.2895
+merced 17 17 17 1 5839 184 2660 -12 0.0725
+phase boundary sierra.a.3 change in warm fetched -2 change in warm conditional overlap -1
+native issued 752 of 20878 wins 4 speedup 0.0154 wins 4 drop1 -0.0374 0.1658
+case saved_dir_errors saved_issued saved_direction_done saved_target_done direction_span target_span cycles LLCmiss speedup%
+arizona 2 2 2 0 90 247 674 1 0.1519
+sierra.a.3 257 257 256 0 15941 283 4462 128 0.1555
+tango 309 309 309 -15 8315 -2652 -10971 -40 -0.5837
+whiskey -16 -12 -12 -1 -9029 -1959 3357 53 0.2272
+merced 197 196 196 2 19496 -718 4731 -65 0.1286

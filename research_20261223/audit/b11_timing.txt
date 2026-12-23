@@ -1,0 +1,30 @@
+base_span median 1467.0 total 14675
+base_miss_span median 47.0 total 648
+pair_span median 1700.5 total 23445
+pair_miss_span median 52.0 total 832
+expected_med median 912.0 total 10752
+expected_avg median 2096.0 total 26282
+expected_cap median 1210.0 total 14998
+base_span expected_med 7
+base_span expected_avg 3
+base_span expected_cap 6
+pair_span expected_med 9
+pair_span expected_avg 4
+pair_span expected_cap 8
+paired_invert 7
+error_invert 7
+0 full errors=28944 cycles=3121302 saved=0 lost=0 net=0 cycles_saved=0 charge=1606696 saved_charge=0 lost_charge=0 shared_charge_diff=0 saved64=0 lost64=0
+1 full errors=51406 cycles=4063843 saved=0 lost=0 net=0 cycles_saved=0 charge=2544737 saved_charge=0 lost_charge=0 shared_charge_diff=0 saved64=0 lost64=0
+* full errors=80350 cycles=7185145 saved=0 lost=0 net=0 cycles_saved=0 charge=4151433 saved_charge=0 lost_charge=0 shared_charge_diff=0 saved64=0 lost64=0
+0 small errors=28957 cycles=3118682 saved=2177 lost=2190 net=-13 cycles_saved=2620 charge=1601744 saved_charge=94360 lost_charge=94550 shared_charge_diff=5142 saved64=53220 lost64=52879
+1 small errors=51427 cycles=4066687 saved=5166 lost=5187 net=-21 cycles_saved=-2844 charge=2549522 saved_charge=234277 lost_charge=237681 shared_charge_diff=-1381 saved64=140491 lost64=141261
+* small errors=80384 cycles=7185369 saved=7343 lost=7377 net=-34 cycles_saved=-224 charge=4151266 saved_charge=328637 lost_charge=332231 shared_charge_diff=3761 saved64=193711 lost64=194140
+0 compact errors=28921 cycles=3119803 saved=2709 lost=2673 net=36 cycles_saved=-1121 charge=1606636 saved_charge=105488 lost_charge=114035 shared_charge_diff=3655 saved64=64352 lost64=65358
+   filtered=7961 matches=7790 false_reject=1232 missed_reject=1061 verified=1188963 pc_hits=1073509 pc_alias=1365 pc_evictions=115453 concurrent=390729 multiple_live=1168760 same_set=64098 same_pc=55660 16 511
+1 compact errors=51451 cycles=4063895 saved=5549 lost=5573 net=-24 cycles_saved=2792 charge=2541261 saved_charge=254190 lost_charge=240633 shared_charge_diff=-5296 saved64=149697 lost64=147170
+   filtered=6818 matches=7574 false_reject=1103 missed_reject=1859 verified=1255328 pc_hits=1032834 pc_alias=858 pc_evictions=222452 concurrent=428277 multiple_live=1223010 same_set=115049 same_pc=110242 16 193
+* compact errors=80372 cycles=7183698 saved=8258 lost=8246 net=12 cycles_saved=1671 charge=4147897 saved_charge=359678 lost_charge=354668 shared_charge_diff=-1641 saved64=214049 lost64=212528
+   filtered=14779 matches=15364 false_reject=2335 missed_reject=2920 verified=2444291 pc_hits=2106343 pc_alias=2223 pc_evictions=337905 concurrent=819006 multiple_live=2391770 same_set=179147 same_pc=165902 16 511
+0 compact_full errors=28921 cycles=3119803 saved=2752 lost=2729 net=23 cycles_saved=1499 charge=1606636 saved_charge=107661 lost_charge=111499 shared_charge_diff=3898 saved64=65145 lost64=65400
+1 compact_full errors=51451 cycles=4063895 saved=5487 lost=5532 net=-45 cycles_saved=-52 charge=2541261 saved_charge=240177 lost_charge=228652 shared_charge_diff=-8049 saved64=146792 lost64=144623
+* compact_full errors=80372 cycles=7183698 saved=8239 lost=8261 net=-22 cycles_saved=1447 charge=4147897 saved_charge=347838 lost_charge=340151 shared_charge_diff=-4151 saved64=211937 lost64=210023

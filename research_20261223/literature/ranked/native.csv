@@ -1,0 +1,5 @@
+kind,model_pairs,tickets,diagonal,offdiagonal,max_ticks
+binary,24,6144,8,6136,37
+ternary,12,2916,325,2591,29
+hetero,12,4320,70,4250,41
+wide,512,13388,1166,12222,45

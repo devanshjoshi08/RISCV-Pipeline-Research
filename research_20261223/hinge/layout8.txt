@@ -1,0 +1,68 @@
+clusters [((1, 1, 1, 1), 13220), ((0, 0, 0, 0), 7), ((1, 1, 1, 0), 5), ((1, 1, 0, 1), 5)]
+times, ns/item in specialized loops. class hit rate. ratios >1 favor the named variant vs best conventional comparator.
+small n plain yield exp wfe blind class blindDSB classDSB sham classHit% server16 server36 class16 class36
+small 12 124.3 124.3 127.1 123.0 121.0 121.7 122.6 124.8 122.0 83 124.3 124.3 121.7 121.7
+small 24 126.3 127.9 124.7 125.7 125.4 122.1 123.6 124.5 124.1 83 131.7 126.3 131.1 122.1
+small 36 127.9 128.6 124.8 122.3 126.6 122.2 124.9 125.5 124.2 83 148.2 126.0 142.3 125.0
+small 44 180.1 174.6 174.3 174.8 144.2 144.9 139.1 138.7 141.5 83 156.5 133.1 152.7 131.4
+small 56 185.2 185.5 187.8 184.8 153.3 156.3 154.0 150.9 156.8 83 164.0 144.2 167.6 147.9
+small 80 207.5 215.8 210.5 207.1 178.6 184.2 176.9 176.7 179.6 83 194.6 168.8 187.0 170.8
+small 112 243.7 247.0 246.3 242.9 214.4 210.2 215.3 214.8 214.5 83 221.6 203.0 226.6 207.3
+small 7 geomean best traditional / method {'plain': 0.9846, 'yield': 0.979, 'exp': 0.9859, 'wfe': 0.9985, 'blind': 1.0934, 'class': 1.0968, 'blindDSB': 1.1016, 'classDSB': 1.1013, 'sham': 1.0953, 'server16': 1.0177, 'server36': 1.1288, 'class16': 1.0306, 'class36': 1.1318, 'class/blind gain': 1.003}
+wins vs best traditional by >2% {'blind': 4, 'class': 5, 'blindDSB': 4, 'classDSB': 4, 'sham': 4, 'server16': 4, 'server36': 4, 'class16': 4, 'class36': 5, 'class/blind gain': 2}
+large n plain yield exp wfe blind class blindDSB classDSB sham classHit% server16 server36 class16 class36
+large 12 124.5 124.3 122.5 127.4 123.4 121.9 123.5 125.3 123.0 83 124.5 124.5 121.9 121.9
+large 24 181.2 181.2 182.2 179.3 156.9 155.4 155.2 156.2 156.6 83 154.1 181.2 151.9 155.4
+large 36 209.7 213.2 209.3 209.1 184.7 186.6 186.0 185.0 183.9 83 182.1 211.9 180.9 185.0
+large 44 227.5 230.7 229.0 228.5 204.7 203.7 205.8 205.9 204.0 83 200.4 226.8 200.3 204.6
+large 56 256.8 255.9 257.6 253.9 228.8 234.2 234.3 233.9 234.5 83 228.8 253.9 229.6 234.1
+large 80 307.8 311.7 310.0 314.2 289.6 290.9 292.7 291.8 293.2 83 283.5 305.4 288.1 291.9
+large 112 386.7 387.7 386.5 385.5 370.3 371.0 370.6 370.7 371.1 83 356.2 381.7 362.8 370.7
+large 7 geomean best traditional / method {'plain': 0.9938, 'yield': 0.9881, 'exp': 0.9933, 'wfe': 0.9909, 'blind': 1.0836, 'class': 1.0815, 'blindDSB': 1.0777, 'classDSB': 1.0759, 'sham': 1.0796, 'server16': 1.0998, 'server36': 0.9974, 'class16': 1.1007, 'class36': 1.0818, 'class/blind gain': 0.9981}
+wins vs best traditional by >2% {'blind': 6, 'class': 6, 'blindDSB': 6, 'classDSB': 6, 'sham': 6, 'server16': 6, 'server36': 0, 'class16': 6, 'class36': 6, 'class/blind gain': 0}
+slowblock n plain yield exp wfe blind class blindDSB classDSB sham classHit% server16 server36 class16 class36
+slowblock 12 124.6 126.5 122.5 124.4 120.7 121.9 122.8 123.1 122.2 83 124.6 124.6 121.9 121.9
+slowblock 24 155.6 157.7 154.4 154.6 141.3 143.0 143.3 138.2 141.8 83 144.7 155.6 145.4 143.0
+slowblock 36 171.2 172.8 169.9 171.1 156.6 155.9 158.5 158.9 161.9 83 166.4 172.7 165.8 156.4
+slowblock 44 208.1 205.7 206.1 203.0 178.6 175.8 178.2 177.7 179.5 83 180.2 185.0 180.3 173.0
+slowblock 56 224.5 223.8 218.5 226.4 198.0 197.5 199.2 194.6 203.5 83 201.1 206.7 199.8 194.2
+slowblock 80 261.2 266.2 263.0 263.5 243.8 242.0 245.5 240.1 250.2 83 241.4 240.3 240.1 236.5
+slowblock 112 319.9 321.8 320.2 317.1 304.2 293.6 303.1 296.5 313.8 83 293.8 294.5 297.2 292.2
+slowblock 7 geomean best traditional / method {'plain': 0.9868, 'yield': 0.9802, 'exp': 0.9955, 'wfe': 0.9904, 'blind': 1.0776, 'class': 1.0843, 'blindDSB': 1.0697, 'classDSB': 1.0854, 'sham': 1.0564, 'server16': 1.0628, 'server36': 1.0386, 'class16': 1.066, 'class36': 1.0933, 'class/blind gain': 1.0062}
+wins vs best traditional by >2% {'blind': 6, 'class': 6, 'blindDSB': 6, 'classDSB': 6, 'sham': 5, 'server16': 6, 'server36': 4, 'class16': 6, 'class36': 6, 'class/blind gain': 1}
+fastblock n plain yield exp wfe blind class blindDSB classDSB sham classHit% server16 server36 class16 class36
+fastblock 12 126.1 125.4 123.6 123.8 122.1 123.3 122.7 123.3 123.7 83 126.1 126.1 123.3 123.3
+fastblock 24 155.7 154.7 150.5 152.0 147.4 138.4 143.6 138.9 149.5 83 142.4 155.7 140.1 138.4
+fastblock 36 172.3 170.8 169.6 170.4 177.1 157.3 178.8 159.5 183.1 83 169.4 168.3 164.0 157.9
+fastblock 44 203.4 203.4 205.6 205.4 198.7 174.6 199.6 178.7 203.3 83 182.9 182.9 180.7 171.5
+fastblock 56 223.9 222.8 221.0 224.0 232.0 200.4 232.2 199.1 236.3 83 206.1 206.4 202.8 194.9
+fastblock 80 270.2 273.7 265.6 267.3 292.3 244.9 290.9 246.4 295.5 83 248.9 251.5 249.6 242.3
+fastblock 112 324.3 326.8 325.1 327.4 373.3 305.6 372.2 311.2 377.7 83 304.5 315.1 309.4 304.2
+fastblock 7 geomean best traditional / method {'plain': 0.9858, 'yield': 0.9865, 'exp': 0.9981, 'wfe': 0.9921, 'blind': 0.9618, 'class': 1.0819, 'blindDSB': 0.9637, 'classDSB': 1.0731, 'sham': 0.9449, 'server16': 1.0497, 'server36': 1.0306, 'class16': 1.0619, 'class36': 1.0908, 'class/blind gain': 1.1248}
+wins vs best traditional by >2% {'blind': 2, 'class': 6, 'blindDSB': 1, 'classDSB': 6, 'sham': 0, 'server16': 5, 'server36': 4, 'class16': 6, 'class36': 6, 'class/blind gain': 6}
+coin n plain yield exp wfe blind class blindDSB classDSB sham classHit% server16 server36 class16 class36
+coin 12 126.7 126.9 124.1 122.9 124.1 122.6 124.2 121.7 121.9 83 126.7 126.7 122.6 122.6
+coin 24 157.7 153.6 154.2 157.3 151.2 141.3 155.3 140.2 155.1 83 147.7 157.7 145.0 141.3
+coin 36 170.5 171.2 170.3 169.6 185.7 158.1 184.4 158.4 184.1 83 169.6 170.4 164.9 157.3
+coin 44 208.4 203.9 205.0 202.8 205.2 177.8 205.9 176.0 203.4 83 183.0 183.2 181.8 174.2
+coin 56 221.9 226.2 222.6 226.3 236.1 199.7 233.6 195.8 234.5 83 203.4 205.5 203.4 197.1
+coin 80 270.7 269.2 267.7 266.3 296.4 243.4 295.7 245.4 293.0 83 245.7 248.9 246.4 240.5
+coin 112 325.1 327.1 324.9 326.7 378.2 302.8 377.8 300.7 377.8 83 303.3 307.5 305.5 297.4
+coin 7 geomean best traditional / method {'plain': 0.9849, 'yield': 0.9882, 'exp': 0.9948, 'wfe': 0.993, 'blind': 0.9421, 'class': 1.0822, 'blindDSB': 0.9407, 'classDSB': 1.0887, 'sham': 0.946, 'server16': 1.051, 'server36': 1.0348, 'class16': 1.0624, 'class36': 1.093, 'class/blind gain': 1.1487}
+wins vs best traditional by >2% {'blind': 0, 'class': 6, 'blindDSB': 0, 'classDSB': 6, 'sham': 0, 'server16': 5, 'server36': 4, 'class16': 6, 'class36': 6, 'class/blind gain': 6}
+rare n plain yield exp wfe blind class blindDSB classDSB sham classHit% server16 server36 class16 class36
+rare 12 127.2 123.2 123.3 123.7 120.8 122.9 124.1 119.8 122.2 83 127.2 127.2 122.9 122.9
+rare 24 133.0 134.5 129.2 131.2 131.4 130.2 132.6 125.7 133.1 83 137.1 133.0 136.3 130.2
+rare 36 137.0 136.8 135.2 137.9 138.0 128.5 143.9 133.0 142.5 83 147.5 134.0 151.0 129.5
+rare 44 185.7 184.1 179.1 184.2 160.8 148.4 157.8 145.9 158.0 83 157.0 140.6 158.4 142.7
+rare 56 196.2 191.1 193.3 193.4 175.0 166.9 174.1 163.3 173.4 83 176.9 160.0 175.0 157.2
+rare 80 225.8 226.7 218.8 225.9 200.0 196.5 203.9 192.9 204.4 83 203.2 183.4 206.4 186.6
+rare 112 258.1 262.8 262.2 264.4 242.5 233.6 242.6 231.1 242.4 83 241.8 229.0 239.3 225.0
+rare 7 geomean best traditional / method {'plain': 0.9763, 'yield': 0.9812, 'exp': 0.996, 'wfe': 0.9808, 'blind': 1.0483, 'class': 1.0856, 'blindDSB': 1.0373, 'classDSB': 1.1005, 'sham': 1.0407, 'server16': 1.0245, 'server36': 1.0994, 'class16': 1.0264, 'class36': 1.114, 'class/blind gain': 1.0356}
+wins vs best traditional by >2% {'blind': 5, 'class': 5, 'blindDSB': 4, 'classDSB': 6, 'sham': 4, 'server16': 4, 'server36': 4, 'class16': 4, 'class36': 5, 'class/blind gain': 4}
+all n plain yield exp wfe blind class blindDSB classDSB sham classHit% server16 server36 class16 class36
+all 42 geomean best traditional / method {'plain': 0.9854, 'yield': 0.9838, 'exp': 0.9939, 'wfe': 0.9909, 'blind': 1.0327, 'class': 1.0854, 'blindDSB': 1.03, 'classDSB': 1.0874, 'sham': 1.0254, 'server16': 1.0506, 'server36': 1.054, 'class16': 1.0577, 'class36': 1.1006, 'class/blind gain': 1.051}
+wins vs best traditional by >2% {'blind': 23, 'class': 34, 'blindDSB': 21, 'classDSB': 34, 'sham': 19, 'server16': 30, 'server36': 20, 'class16': 32, 'class36': 34, 'class/blind gain': 19}
+mixed n plain yield exp wfe blind class blindDSB classDSB sham classHit% server16 server36 class16 class36
+mixed 28 geomean best traditional / method {'plain': 0.9834, 'yield': 0.984, 'exp': 0.9961, 'wfe': 0.9891, 'blind': 1.0059, 'class': 1.0835, 'blindDSB': 1.0015, 'classDSB': 1.0869, 'sham': 0.9957, 'server16': 1.0469, 'server36': 1.0505, 'class16': 1.054, 'class36': 1.0977, 'class/blind gain': 1.0772}
+wins vs best traditional by >2% {'blind': 13, 'class': 23, 'blindDSB': 11, 'classDSB': 24, 'sham': 9, 'server16': 20, 'server36': 16, 'class16': 22, 'class36': 23, 'class/blind gain': 17}

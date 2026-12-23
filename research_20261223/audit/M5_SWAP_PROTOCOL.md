@@ -1,0 +1,3 @@
+# Branchless layout swap
+
+Compile two otherwise identical executable images. Assign the masking AND to either the early or late operand on a balanced set of loop alignments. Reverse that assignment in image B. Include sham early-only rows. Compare relative-PC-matched timing and verify assembly differences. Dynamic layout may vary with ASLR. Static images use the same conditional trigger count as m5_wait, and randomize which variant receives an early mask first. Measure tails at hits 16, 63 and 64. Primary endpoint remains 63. Use paired process order A–B–B–A and two seeds. Require the majority of crossed row medians exceed 1.25× at 63 before reporting a branchless benefit.

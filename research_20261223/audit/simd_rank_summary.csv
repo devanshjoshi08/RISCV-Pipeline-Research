@@ -1,0 +1,6 @@
+trace,directMissGap,heldMissGap,directCyclesGap,heldCyclesGap,errorsFlip,cyclesFlip,pipChanged,runltsChanged
+media_0_0,105,247,2180,5841,0,0,1458,1390
+fp_2_0,237,264,4981,5602,0,0,989,1012
+compress_0_0,-1292,-1253,-8730,-7701,0,0,911,1050
+web_0_0,298,82,22042,13250,0,0,1734,1926
+pooled,-652,-660,20473,16992,0,0,5092,5378

@@ -1,0 +1,8 @@
+0 raw mean 2.50542 median 1.30498 wins 12 ties 0 worst 0.04361 best 13.17336
+0 96 mean -0.31555 median -0.08913 wins 3 ties 0 worst -1.32593 best 0.08247
+0 105 mean -0.35378 median -0.12766 wins 0 ties 1 worst -1.32593 best 0.0
+0 {'slots': 0, 'rows': 768, 'width': 384, 'stores': 1740748, 'cycles': 5995622, 'blocked': 28364, 'wait': 266057, 'attempts': 567711, 'paired': 520381, 'advanced': 510317, 'rejected': 16653, 'busy': 564444, 'draining': 11987, 'src_drained': 10064, 'dst_drained': 7141, 'appended': 189661, 'payload_rows': 1746541, 'split': 5793, 'unaligned': 34693, 'crosses32': 18190, 'odd': 0, 'split_stalls': 318, 'peak': 768, 'plain_split': 12825, 'plain_rows': 1765159, 'base': 6148563, 'x': 5979521, 'y': 5977309}
+16 raw mean 2.45731 median 1.30498 wins 12 ties 0 worst 0.04361 best 12.59598
+16 96 mean -0.34927 median -0.08913 wins 3 ties 0 worst -1.32593 best 0.08247
+16 105 mean -0.3875 median -0.19476 wins 0 ties 1 worst -1.32593 best 0.0
+16 {'slots': 192, 'rows': 768, 'width': 384, 'stores': 1740748, 'cycles': 6025697, 'blocked': 32563, 'wait': 380283, 'attempts': 567711, 'paired': 520381, 'advanced': 510317, 'rejected': 16653, 'busy': 563590, 'draining': 11987, 'src_drained': 10064, 'dst_drained': 7141, 'appended': 189763, 'payload_rows': 1746541, 'split': 5793, 'unaligned': 34693, 'crosses32': 18190, 'odd': 0, 'split_stalls': 318, 'peak': 768, 'plain_split': 12825, 'plain_rows': 1765159, 'base': 6178973, 'x': 6007309, 'y': 6005097}

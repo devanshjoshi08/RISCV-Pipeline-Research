@@ -1,0 +1,42 @@
+DEPENDENCY
+local 6 identical of 23
+{'n': 23188416, 'changed': 3463285, 'exact': 3032951, 'partial': 145654, 'spurious': 0, 'edge_changed': 3459074, 'edge_exact': 3028740, 'new': 3721882, 'add': 3282892, 'old': 2424877, 'drop': 2387407, 'extra': 0, 'lost': 0}
+exact changed pooled 87.574 mean 84.11
+edge_exact edge_changed pooled 87.559 mean 84.066
+add new pooled 88.205 mean 85.884
+drop old pooled 98.455 mean 94.925
+deep 6 identical of 23
+{'n': 23188416, 'changed': 3463285, 'exact': 3214686, 'partial': 8873, 'spurious': 0, 'edge_changed': 3459074, 'edge_exact': 3210475, 'new': 3721882, 'add': 3472764, 'old': 2424877, 'drop': 2387407, 'extra': 0, 'lost': 0}
+exact changed pooled 92.822 mean 88.684
+edge_exact edge_changed pooled 92.813 mean 88.64
+add new pooled 93.307 mean 89.164
+drop old pooled 98.455 mean 94.925
+TIMING
+name raw byte local deep delta[byte/local/deep] (percentage points)
+GAP-bfs 276.3045 274.9708 274.9708 274.9708 -1.3336 -1.3336 -1.3336
+GMS-gms.k_clique_count_set_based.soc 3.7434 3.4888 3.7433 3.7434 -0.2546 -0.0001 0.0001
+GMS-gms.k_clique_list_danisch_edge_parallel.soc 7.4459 6.6761 7.6043 6.514 -0.7698 0.1584 -0.9319
+GMS-gms.k_clique_list_danisch_node_parallel.soc 9.3063 9.5775 9.8128 9.8262 0.2712 0.5065 0.5198
+GMS-gms.k_clique_list_danisch_serial.soc 2.6653 7.7738 2.9345 2.9345 5.1084 0.2692 0.2692
+GMS-gms.k_clique_star_list.soc 9.0644 12.9043 11.8692 12.6092 3.8399 2.8048 3.5448
+GMS-gms.maximal_clique_enum_bron_kerbosch.soc 11.9458 16.5531 11.4135 17.5447 4.6073 -0.5323 5.5989
+GMS-gms.subgraphiso_vf2_sequential.soc 4.6945 6.4418 4.9771 4.9771 1.7473 0.2826 0.2826
+GMS-gms.triangle_count.soc 41.6095 60.3372 61.6653 60.9847 18.7277 20.0557 19.3752
+Ligra-ligra_BFSCC.com 64.4313 68.1454 68.1454 68.1454 3.714 3.714 3.714
+Ligra-ligra_BellmanFord.com 179.2236 177.9096 177.9096 177.9096 -1.3139 -1.3139 -1.3139
+Ligra-ligra_CF.com 35.9196 48.3824 48.3824 48.3824 12.4629 12.4629 12.4629
+Ligra-ligra_Components 68.5164 68.3431 66.5857 66.5857 -0.1733 -1.9307 -1.9307
+Ligra-ligra_Components.com 202.5544 202.2791 202.2791 202.2791 -0.2753 -0.2753 -0.2753
+Ligra-ligra_MIS.com 201.145 202.2443 202.2443 202.2443 1.0993 1.0993 1.0993
+Ligra-ligra_PageRank.com 44.8987 44.8987 44.8987 44.8987 0.0 0.0 0.0
+Ligra-ligra_PageRankDelta.com 49.7831 51.9262 51.642 51.642 2.1431 1.8589 1.8589
+Ligra-ligra_Radii.com 193.3365 193.2018 193.2018 193.2018 -0.1347 -0.1347 -0.1347
+Ligra-ligra_Triangle.com 95.8498 129.3743 129.3743 129.3743 33.5245 33.5245 33.5245
+local
+all 19 matching sign 16 flipped 2 mean med max abs error 0.9088 0.2353 5.1396
+distinct 18 matching sign 16 flipped 2 mean med max abs error 0.9592 0.2449 5.1396
+over1 12 matching sign 11 flipped 1 mean med max abs error 1.1742 0.1421 5.1396
+deep
+all 19 matching sign 17 flipped 1 mean med max abs error 0.5761 0.1621 4.8393
+distinct 18 matching sign 17 flipped 1 mean med max abs error 0.6081 0.2054 4.8393
+over1 12 matching sign 12 flipped 0 mean med max abs error 0.7102 0.1421 4.8393

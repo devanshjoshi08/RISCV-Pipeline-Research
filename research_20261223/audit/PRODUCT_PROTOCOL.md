@@ -1,0 +1,3 @@
+# Independent adversarial product-coupling checks
+
+Enumerate exact rational product problems on binary and ternary alphabets with zero masses, identical marginals, restricted supports, unequal children, exact-ratio boundaries and asymmetric trees. Build every output joint atom by enumerating proposals and recursive partner choices. Check full target and proposal products, maximal diagonal mass at every individual and tree group, and exact consistency with standalone child couplings. Separately seek counterexamples for non-tree subsets, selection of topology after proposal observation, reused random choices and rollout beyond valid request prefixes. Do not interpret a mathematical result as a speedup.

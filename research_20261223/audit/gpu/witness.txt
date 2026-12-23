@@ -1,0 +1,2 @@
+P(last) 8388609/16777216 heads 1/2 tree 1/2
+absolute difference heads 5.960464477539063e-08 tree 5.960464477539063e-08

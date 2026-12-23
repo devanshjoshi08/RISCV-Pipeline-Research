@@ -1,0 +1,101 @@
+{
+  "trace_records": 8126347,
+  "coordinates": "0-based macro",
+  "A": {
+    "begin": 3734427,
+    "end": 3793418,
+    "total": 2815,
+    "taken": 1411,
+    "outcomes_sha256": "04df00e71ac6e0ae6d0557b2054f4e32e0effa9b43e6fbcfe9dfe78401c926e8",
+    "branch_operands": [
+      [
+        26,
+        0,
+        26,
+        25,
+        0,
+        0
+      ]
+    ],
+    "next_pc": {
+      "0": [
+        "0x21648bf8"
+      ],
+      "1": [
+        "0x21648be0"
+      ]
+    },
+    "previous_load": [
+      [
+        1,
+        "0x21648bf2",
+        2815
+      ]
+    ],
+    "load_regs_known": 0,
+    "distinct_load_addresses": 264,
+    "both_outcomes": 146,
+    "majority_misses_per_address": 1042,
+    "runs_gap_above_24": 380,
+    "end_of_run_after_outcome": [
+      188,
+      191
+    ],
+    "exact_load_stores_in_run": 526,
+    "near_load_stores_in_run": 6816
+  },
+  "B": {
+    "begin": 3818444,
+    "end": 3874604,
+    "total": 2815,
+    "taken": 1411,
+    "outcomes_sha256": "04df00e71ac6e0ae6d0557b2054f4e32e0effa9b43e6fbcfe9dfe78401c926e8",
+    "branch_operands": [
+      [
+        26,
+        0,
+        26,
+        25,
+        0,
+        0
+      ]
+    ],
+    "next_pc": {
+      "0": [
+        "0x21645957"
+      ],
+      "1": [
+        "0x21645940"
+      ]
+    },
+    "previous_load": [
+      [
+        2,
+        "0x2164594e",
+        2815
+      ]
+    ],
+    "load_regs_known": 0,
+    "distinct_load_addresses": 264,
+    "both_outcomes": 146,
+    "majority_misses_per_address": 1042,
+    "runs_gap_above_24": 380,
+    "end_of_run_after_outcome": [
+      188,
+      191
+    ],
+    "exact_load_stores_in_run": 526,
+    "near_load_stores_in_run": 6127
+  },
+  "gap": [
+    81178,
+    82226,
+    84017
+  ],
+  "matching_outcomes": 2815,
+  "ea_intersection": 0,
+  "unique_pairs": 264,
+  "unique_ea_deltas": 264,
+  "run_boundary_disagreement": 0,
+  "distinct_pc_overlap": 30
+}

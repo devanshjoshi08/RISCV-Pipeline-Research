@@ -1,0 +1,41 @@
+
+ server 26 cases roi=59799658 hits=4150918 hidden=4466517 target=129668
+mode misses nt_misses tage alloc_req delta_vs_split wins ties drop1_min max median_pct delta_mpki delta_pct_with_target
+both 140832 84598 145913 10390 6049 24 0 4904 6074 2.708 0.10115 2.2362
+hits 141115 69068 154883 0 6332 22 1 5486 6357 5.192 0.10589 2.3384
+split 134783 73845 141958 37900 0 0 26 0 0 0.0 0.0 0.0
+base 137722 74515 145041 0 2939 21 1 2353 2969 1.825 0.04915 1.0991
+all 132184 67506 138608 40745 -2599 4 0 -2623 -2227 -1.279 -0.04346 -0.9925
+pc_hidden 132236 68553 139471 39666 -2547 4 1 -2615 -2225 -1.059 -0.04259 -0.9725
+pc_hits 141466 66809 156204 0 6683 24 1 5812 6700 4.581 0.11176 2.4648
+late_all 132475 67811 139129 41146 -2308 3 0 -2320 -1997 -0.932 -0.0386 -0.8804
+late_tag 132249 68437 139200 40745 -2534 3 0 -2566 -2222 -1.239 -0.04237 -0.9675
+split_gate 134386 73742 140315 38681 -397 9 2 -445 -260 -0.065 -0.00664 -0.1503
+base_hidden 136383 68072 143396 0 1600 20 0 1230 1802 1.18 0.02676 0.6014
+case targets errors(both) saved_vs_both vs_hits vs_base vs_all
+gtrace_v2/arizona 16 3409 18 81 0 24
+gtrace_v2/bravo 4094 5025 404 696 247 -265
+gtrace_v2/charlie 1937 8780 236 25 41 -192
+gtrace_v2/delta 1277 4756 40 90 117 -156
+gtrace_v2/merced 7748 11936 1145 39 122 -234
+gtrace_v2/sierra.a.3 9381 4940 748 846 586 -372
+gtrace_v2/sierra.a.4 6319 5414 554 471 253 -340
+gtrace_v2/sierra.a.6 4782 2173 292 423 208 -176
+gtrace_v2/tahoe 2 2619 -5 -25 -14 4
+gtrace_v2/tango 5630 7059 602 507 411 -254
+gtrace_v2/whiskey 8 2160 -25 0 9 -5
+gtrace_v2/yankee 959 3454 205 29 56 3
+server/benchbase-tpcc 17541 1496 44 123 95 -43
+server/benchbase-twitter 21049 1363 16 -5 30 -5
+server/benchbase-wikipedia 9257 1094 79 62 68 -30
+server/charlie 5 9652 10 -24 -30 15
+server/dacapo-kafka 183 204 2 111 1 -1
+server/dacapo-spring 4414 9087 225 397 106 -43
+server/dacapo-tomcat 5619 9967 272 831 163 -97
+server/delta 361 1377 5 102 65 -83
+server/merced 303 1795 107 102 42 -6
+server/mwnginxfpm-wiki 1896 8274 140 209 -24 -63
+server/nodeapp-nodeapp 12836 3734 270 285 158 -79
+server/renaissance-finagle-chirper 8671 9597 375 642 184 -110
+server/renaissance-finagle-http 4995 6470 165 310 73 -84
+server/whiskey 385 14997 125 5 -28 -7

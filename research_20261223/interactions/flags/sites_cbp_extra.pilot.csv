@@ -1,0 +1,7 @@
+name,pc,samples,trainT,candidates,bits,guard,literal,imm,wide,add,swap,seen,bad,valid,possible,errors,firstErr,branchErr,viaOld,viaData,correctOld,correctData,applyOld,applyData
+compress_3_0,ffffdfe167fc,646,479,16,10776,1,-1,-1,0,0,0,3679,938,3679,3679,0,0,0,0,0,0,0,0,0
+compress_3_0,ffffdfe18514,1634,0,38,10581,0,0,-1,0,0,0,8074,14,0,0,0,0,0,0,0,0,0,0,0
+compress_3_0,ffffdfe185ec,1649,415,16,5412,1,-1,-1,0,0,0,7788,1914,7788,7788,0,0,0,0,0,0,0,0,0
+compress_3_0,ffffdfe187c0,0,0,0,32767,0,-1,-1,0,0,0,10,0,0,0,0,0,0,0,0,0,0,0,0
+compress_3_0,ffff80001007f398,0,0,0,32767,0,-1,-1,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0
+compress_3_0,ffff8000100fd6b0,0,0,0,32767,0,-1,-1,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0

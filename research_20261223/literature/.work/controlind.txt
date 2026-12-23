@@ -1,0 +1,277 @@
+          The Effects on Branch Prediction when Utilizing Control Independence
+
+
+                                           Chris J. Michael, David M. Koppelman
+                                     Department of Electrical and Computer Engineering
+                                                 Louisiana State University
+                                                Baton Rouge, Louisiana, USA
+                                         cmichael@cct.lsu.edu, koppel@ece.lsu.edu
+
+
+   Abstract—Though current general-purpose processors have         the effect of branch mispredictions by retaining CI instruc-
+several small CPU cores as opposed to a single more com-           tions when squashing [1], [2] or fetching these instructions
+plex core, many algorithms and applications are inherently         in advance when encountering a branch that is difficult
+sequential and so hard to explicitly parallelize. Cores designed
+to handle these problems may exhibit deeper pipelines and          to predict. Though these control independence processors
+wider fetch widths to exploit instruction-level parallelism        (CIPs) are meant to lessen the damage of misprediction, an
+via out-of-order execution. As these parameters increase, so       inherent side-effect of fetching out of order, branch weak-
+does the amount of instructions fetched along an incorrect         ening, reduces realized speedup and is in part responsible
+path when a branch is mispredicted. Some instructions are          for lowering the potential of speedup. Branch weakening is
+fetched regardless of the direction of a branch. In current
+conventional CPUs, these instructions are always squashed          a property of many if not all proposed CIPs. The goal of
+upon branch misprediction and are fetched again shortly            the research is to formally define and identify the causes
+thereafter. Recent research efforts explore lessening the effect   of branch weakening, determine how much weakening is
+of branch mispredictions by retaining these instructions when      avoidable, and offer techniques to help reduce weakening
+squashing or fetching them in advance when encountering            and its impact.
+a branch that is difficult to predict. Though these control
+independent processors are meant to lessen the damage of                                II. P RIOR W ORK
+misprediction, an inherent side-effect of fetching out of order,
+branch weakening, reduces realized speedup and is in part             In the Transparent Control Independence study by Al-
+responsible for lowering potential speedup. This study formally    Zawawi et al. [1], a complex perceptron predictor [3] is used
+defines and works towards identifying the causes of branch         to obtain worthwhile results in branch prediction accuracy.
+weakening. The overall goal of the research is to determine
+how much weakening is avoidable and develop techniques to          Even with this predictor, 10 of 14 benchmarks suffered
+help reduce weakening in control independent processors.           weakening. The worst case caused the number of mispredicts
+                                                                   to rise by about 20%. It is mentioned that the decrease
+  Keywords-computer architecture; pipeline processing; micro-
+processors                                                         in prediction accuracy is due to gaps in the global history
+                                                                   from the CD region. It is also mentioned that the reason the
+                                                                   perceptron predictor is chosen is because it is less affected
+                     I. I NTRODUCTION
+                                                                   by these gaps when compared to other common predictors.
+   Though current general-purpose processors have several             Perhaps the most attention to weakening in recently
+small CPU cores as opposed to a single more complex                proposed mechanisms is given in the Ginger implementation
+core, often all but one of these cores sits idle because           study by Hilton and Roth [2]. In fact, it is mentioned explic-
+many algorithms and applications are inherently sequential         itly that control independence interferes with conventional
+and thus hard to explicitly parallelize. A common research         branch predictors due to weakening: “It would be counter-
+approach involves designing CPUs heterogeneously with              productive if Ginger induced more mispredictions than it
+many different types of cores, some of which may handle            tolerated.”[2] The implementation attempts to resolve weak-
+these sequential codes by aggressively exploiting instruction-     ening using two separate predictor states. The first of these
+level parallelism (ILP). These cores will most likely have         excludes any CD history outcomes from its global history.
+longer pipelines and wider fetch widths to exploit ILP via         In doing so, prediction accuracy is preserved for branches
+out-of-order execution. As these parameters increase, so           not correlated to CD outcomes. To accommodate for cases
+does the number of instructions fetched along an incorrect         where branches may be correlated to these outcomes, a
+path when a branch is mispredicted. Some instructions are          second predictor state is added that uses contiguous global
+fetched regardless of the direction of the branch. These           history. A chooser is used to extract the best prediction of
+are referred to as control independent (CI) instructions. In       the two states. It is said in the study that the table used
+current conventional CPUs, these instructions are always           in the latter predictor can be small because the number of
+squashed upon a branch misprediction and are fetched again         branches that correlate to CD data is small. Overall results
+shortly thereafter. Recent research efforts explore lessening      are given to support this claim but there is no deeper look
+
+
+U.S. Government work not protected by U.S. copyright
+            CD Region                                                                             Table I
+                                                    A Resolves
+                                                                           S ELECTED BASE S NIPPER C ONFIGURATION PARAMETERS
+                    B                    D
+                                                                          Core        8-way superscalar
+        A                    C                  E                F                    512-entry ROB
+                                                                                      20 cycle decode
+                                                                                      8 integer, 4 floating pointALUs
+                             CI Region
+                                                                          Memory      64kiB 8-way 32B line 10 cycle lat L1 ICache
+                                                                                      64kiB 4-way 64B line 1 cycle lat L1 DCache
+            Figure 1.   Example Control Flow of Execution                             8MiB 8-way 64B line 19 cycle lat L2 DCache
+                                                                                      150 cycle minimum memory access latency
+                                                                          Predictor   16-bit GHR
+                                                                                      64kiB entry 2 bits per entry BHT/PHT
+into weakening. It is shown that this scheme only improves
+performance slightly as opposed to using a predictor which
+does not contain CD information in its global history register
+(GHR). In some cases, performance may lower when using               Similarly to insulated weakening, absentee weakening may
+the dual scheme. One interesting result shows that using             occur when a system predictor uses history data to make pre-
+a scheme that excludes CD data from history can actually             dictions. Unlike insulated weakening, however, data crucial
+perform better than the perfect in-order case since there are        to make a correct prediction is missing. In the figure, say
+more useful outcomes that would otherwise not appear in              branch D is highly correlated to B. In a conventional system,
+the global history.                                                  the outcome of B is always available at D’s predict time.
+                                                                     Now consider a CIP where D is seen on the new speculated
+      III. C ONTROL I NDEPENDENCE AND B RANCH                        path ACDE. The history data for B is not observable in this
+                      W EAKENING                                     path and therefore D has nothing to correlate with, causing
+   Figure 1 shows a sample of execution control flow                 absentee weakening. It is difficult to eliminate absentee
+with each node representing a branch. Assume the system              weakening when exploiting control independence, so any CI
+predictor correlates on recent branch outcomes. Branch A             mechanism may be turned off where it occurs to minimize
+is difficult to predict so a CIP may protect it, exploiting          the damage it causes.
+control independence so that the branch’s misprediction has             When employing any CI technique, there may be longer
+less impact on performance. All other branches shown in              predictor update times due to instructions’ speculative exe-
+the figure are predicted with nearly 100% accuracy in the            cution when waiting for a covered branch to resolve. This
+conventional system. The CI and CD regions are marked in             causes predictor tables to update later than they normally
+the figure. Branch C is the first branch independent of A and        would on a conventional system. The increased update lag
+so is called the reconvergence point of A. Also marked on            causes the third type of weakening, delayed-update weak-
+the graph is where the system is fetching when A resolves.           ening. This type of weakening may be avoided by updating
+Assume C is very highly correlated to A. The two common              predictor tables earlier than commit time; for example, the
+program paths in this area of execution are ABCDEF and               first time a branch resolves. However, this does not always
+ACEF. A CIP may fetch similarly to a conventional system             alleviate the damage. Dynamic branch instances in CIPs may
+until A resolves – at that point only the CD region will be          re-execute and re-resolve, changing their branch direction
+squashed and re-fetched as opposed to a conventional system          multiple times before committing. This phenomenon, called
+where all subsequent instructions are squashed. Fetching             vacillation, may cause predictors to update incorrectly.
+then continues where it left off immediately before A re-
+                                                                                         IV. M ETHODOLOGY
+solved.
+   Weakening due to the increase in warm-up time when                   Snipper is a CIP that retains CI instructions when squash-
+exploiting CI, or insulated weakening, may occur when the            ing covered branches [4]. It uses a hardware method of
+system predictor uses global history data to make predic-            detecting and analyzing CD regions and only protects a
+tions. The branch E (which only sees two paths in the                branch when it detects potential for improving performance.
+conventional system at predict time) sees an additional two          Once fetched, instructions remain in the scheduler until
+paths in the CIP, ABCE and ACDE. This is because E is                they commit and are re-executed when necessary. Registers
+fetched before A is resolved mispredicted but is not flushed.        may need to be re-mapped or preserved in Snipper since
+These two additional paths require predictor warm-up and             instructions may be fetched out of order. This is done using
+the additional warm-up mispredicts are considered insulated          special injected instructions that correct register mappings
+weakening. Insulated weakening can be lessened by using              as needed. Branches may be protected and unprotected
+special history update techniques that prevent the speculated        dynamically in execution. Snipper has been configured as
+CIP paths from being observed in the system state.                   shown in Table I. By default, CD global history is used
+   Absentee weakening is caused by correlation data not              to predict CI branches, whether or not the data is correct.
+being available at a post-reconvergent branch’s predict time.        This method was chosen because it outperformed the method
+              1.35                                                                                                                                           2.5
+                                                                            bimodal                                                                                                                                          bimodal
+                                                                              gshare                                                                                                                                           gshare
+                                                                              hybrid                                                                                                                                           hybrid
+               1.3
+                                                                                                                                                               2
+
+
+
+
+                                                                                                   Absolute Increase in Mispredictions per 1k Instructions
+              1.25
+
+
+               1.2                                                                                                                                           1.5
+
+
+
+    Speedup
+              1.15
+                                                                                                                                                               1
+
+               1.1
+
+
+                                                                                                                                                             0.5
+              1.05
+
+
+                1
+                                                                                                                                                               0
+                                                                                                                                                                    bzip    craf      gcc   gzip        pars     two     vpr.p       vpr.r
+                                                                                                                                                                        2        ty                         er      lf        lace        oute
+              0.95
+                     bzip    craf      gcc   gzip      pars     two     vpr.p       vpr.r
+                         2        ty                       er      lf        lace           oute
+                                                                                                                                                             -0.5
+                                             Benchmark                                                                                                                                      Benchmark
+
+
+
+                                                    Figure 2.    Snipper speedup and weakening for several benchmarks
+
+
+
+of leaving the CD outcomes out of the global history. The                                                 adding any CD data to the global history state. There are
+benchmarks studied are those very active in exploiting CI                                                 a couple of reasons why this will not eliminate insulated
+using Snipper of the SPEC CPU 2000 set [5]. Figure 2 shows                                                weakening completely. First, some CIPs, including Snipper,
+results for speedup and weakening in a Snipper system using                                               dynamically protect and un-protect branches and it can not
+bimodal, GShare [6], and bimodal/GShare hybrid predictors.                                                be known before hand where the CD region is. Second,
+As can be seen, weakening is certainly not negligible for                                                 when excluding CD data, the global history may contain
+most of the benchmarks.                                                                                   outcomes farther away from the branch being predicted
+                                                                                                          – these outcomes will not be observed in a conventional
+                               V. A PPROACH
+                                                                                                          system and may hinder prediction accuracy. Aside from
+    If weakened branches can be classified by their cause,                                                these problems, removing CD data from the GHR may
+then the amount of reparable weakening may be measured.                                                   needlessly induce more weakening. For instance, Snipper
+The first plot of Figure 2 shows that substantial speedup is                                              performs better when CD data is inserted in to the GHR
+possible despite weakening, with some benchmarks enjoying                                                 and predictor tables are updated regardless of any protected
+20% or more speedup. But the second plot of the figure                                                    branch being unresolved. The reasons for this behavior are
+shows a substantial amount of weakening, increasing the                                                   currently being researched.
+mispredict rate by 1 misprediction per 1k instructions on
+average across the set. Since the studied system may fetch
+160-512 instructions down a wrong path of a mispredicted                                                     Absentee weakening is perhaps the most difficult to
+branch, this represents over a 10% potential loss of useful                                               measure. To be weakened in this manner, a branch must be
+fetch. Methods to measure the different causes of weakening                                               correlated to data CD of some protected branch. Though
+on a range of predictors will soon be developed, but for now                                              measurement may be difficult, the solution is simple. If
+it is possible to measure delayed-update weakening since it is                                            exploiting CI will induce absentee weakening, don’t do it.
+the only weakening that CIPs using a bimodal predictor are                                                If it turns out that the majority of weakened branches are
+vulnerable to. This is because the bimodal predictor does not                                             absentee, then control independence is unreasonable since
+use any global history information. As shown in Figure 2,                                                 relieving one misprediction is causing another.
+several benchmarks are significantly affected by this type of
+weakening.                                                                                                   In targeting delayed-update weakening, branches must
+    Insulated weakening can be measured by collecting data                                                be updated earlier than commit time. This is not a trivial
+regarding correlated paths of branches. A path of a branch is                                             problem due to branch vacillation. Through comparison of
+the state of the global history register at a dynamic instance                                            several techniques that allow predictors to update before
+of the branch. A correlated path is a path that is highly                                                 commit time, a change method is found to perform best.
+predictable. Each correlated path takes some time to warm-                                                When using this technique, a dynamic branch instance
+up. For example, a path with biased behavior may mispredict                                               updates its predictor entry on its first resolve and additionally
+twice to set the predictor’s saturating counter towards its                                               any other resolve which differs from its last. This helps ease
+bias. By measuring the increase in correlated paths from a                                                the predictor of incorrect updates due to vacillation while
+conventional system to a CIP, one can measure insulated                                                   allowing predictor tables to be updated earlier than commit
+weakening. This type of weakening may be reduced by not                                                   time.
+               0.006
+                                                                                cud-cbi
+                                                                                sud-sbi
+                                                                                                       due to weakening using a bimodal predictor.
+               0.005
+                                                                                 cbi-sbi
+                                                                                                          The first result in the figure shows that even cbi benefits
+                                                                                                       from selectively updating earlier than commit time. The
+               0.004                                                                                   benchmarks benefiting most have three significant common
+                                                                                                       behaviors. First, they usually exhibit a large amount of
+               0.003
+                                                                                                       biased or bistable branches. A bistable branch is one which
+  Difference                                                                                           exhibits long runs of the same outcome. The second common
+               0.002
+                                                                                                       behavior is that branches generally have a long predict-to-
+               0.001                                                                                   commit time. The last is that dynamic instances of a branch
+                                                                                                       will often overlap in execution, exhibiting a “tight-loop”
+                   0
+                        bzip    craf        gcc   gzip    pars     two      vpr.p       vpr.r
+                                                                                                       behavior. In studying branch behaviors it has been found
+                            2          ty                     er       lf        lace           oute
+
+               -0.001
+                                                                                                       that it is these types of branches that benefit from updating
+                                                                                                       earlier than commit time.
+                                                  Benchmark
+                                                                                                          The second result shows how Snipper benefits from the
+Figure 3. Differences in branch prediction ratio for several configurations
+                                                                                                       update chooser. Note that in 6 of the 8 shown cases the
+                                                                                                       benefit is significantly larger than that of the conventional
+                                                                                                       system. This is expected since activating Snipper increases
+                         VI. P RELIMINARY R ESULTS                                                     branch’s predict-to-commit time by about 15 cycles on
+                                                                                                       average from a conventional system. When compared with
+   In order to address delayed-update weakening, several                                               the last result, the alleviation of delayed-update weakening
+special-purpose predictors have been developed which at-                                               can be estimated. For 4 of the benchmarks, the improvement
+tempt to choose the best time to perform an update. Branches                                           of using the update chooser with Snipper surpasses or
+are either updated earlier than commit time to reduce                                                  equalizes the branch prediction ratio to that of a conventional
+delayed-update weakening or updated at commit time to                                                  system. In the cases of crafty, parser, and vpr.route it may be
+prevent incorrect update from vacillation. These predictors,                                           appropriate to assume that most if not all of the weakening
+called flexible update predictors, can be used with any                                                has been overcome since the benefit of the Snipper system
+branch predictor.                                                                                      far surpasses the sum of the conventional benefit and the
+   Of all flexible update predictors developed, the best results                                       weakening. The benchmarks where benefit does not come
+are obtained by using the update chooser. This predictor                                               near the weakening have been examined. The main cause of
+dynamically chooses what prediction time is best. There are                                            this irreparable weakening is either high vacillation rates or
+two core predictor states, identical in every way except that                                          erratic branch behaviors.
+one always updates at change and the other always updates
+at commit. The core predictor is set to be either bimodal,                                                                      R EFERENCES
+GShare, or bimodal/GShare hybrid. A 2-bit chooser table                                                [1] A. S. Al-Zawawi, V. K. Reddy, E. Rotenberg, and H. Akkary,
+similar to the hybrid chooser described in [6] is used to                                                  “Transparent control independence (tci),” in ISCA, 2007, pp.
+                                                                                                           448–459.
+reference the most accurate predictor entry among the two
+states. The predictor will update entries at commit by default                                         [2] A. D. Hilton and A. Roth, “Ginger: control independence using
+and the choice table entry is updated at branch commit time.                                               tag rewriting,” in ISCA ’07: Proceedings of the 34th annual
+This predictor is most direct of all that have been researched                                             international symposium on Computer architecture.        New
+but is also most demanding since it requires an additional                                                 York, NY, USA: ACM, 2007, pp. 436–447.
+table look-up for the chooser and is two times the size of
+                                                                                                       [3] D. A. Jiménez and C. Lin, “Dynamic branch prediction with
+the regular predictor.                                                                                     perceptrons,” in HPCA ’01: Proceedings of the 7th Interna-
+   Call a conventional system using a bimodal predictor                                                    tional Symposium on High-Performance Computer Architec-
+that updates at commit cbi and the same system using                                                       ture. Washington, DC, USA: IEEE Computer Society, 2001,
+a bimodal update chooser predictor cud. Call a Snipper-                                                    p. 197.
+enabled system using a bimodal predictor that updates at                                               [4] “Rsiml,” http://www.ece.lsu.edu/koppel/work/proc.html.
+commit sbi and one using a bimodal update chooser sud.
+The systems are all configured as shown in Table I. Figure 3                                           [5] J. L. Henning, “Spec cpu2000: Measuring cpu performance
+shows differences in branch prediction accuracy for relevant                                               in the new millennium,” Computer, vol. 33, no. 7, pp. 28–35,
+configuration pairs. The first result, cud-cbi, shows the                                                  2000.
+improvement of branch prediction ratio when using an                                                   [6] S. McFarling, “Combining branch predictors,” WRL TN-36,
+update chooser on a conventional system while the second,                                                  1993.
+sud-sbi, shows improvement for Snipper. The final result,
+cbi-sbi, shows the differences in branch prediction ratio
+

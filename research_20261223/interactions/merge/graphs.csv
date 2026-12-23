@@ -1,0 +1,4 @@
+graph,url,bytes,sha256
+cit-HepPh,https://snap.stanford.edu/data/cit-HepPh.txt.gz,1664504,917e77b3344aed33fd2d849443c9512b7c528b9dc87251d4245fb3777bbe4128
+web-Stanford,https://snap.stanford.edu/data/web-Stanford.txt.gz,8908378,49bfc0e366c3028dbd84e8557b09287cbd61051bde29d160c277688c727cb679
+soc-pokec-relationships,https://snap.stanford.edu/data/soc-pokec-relationships.txt.gz,132454730,1a23e0ec8a4e497752125f6b3f01696fea7fcdb696fa61d1e822faf4d0d69b14

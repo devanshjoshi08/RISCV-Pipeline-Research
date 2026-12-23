@@ -1,0 +1,5 @@
+width,dyadic,spatial_masks,ordered_pairs,single_alias,all_disjoint,recoverable,visibility_checks
+8,15,71,142,7,420,244,5112
+16,31,367,734,15,6120,3080,99824
+32,63,1695,3390,31,92752,43152,1789920
+64,127,7359,14718,63,1441440,643872,30613440

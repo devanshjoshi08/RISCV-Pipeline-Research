@@ -1,0 +1,11 @@
+trace,depth,one_ea,measured,bad,unique,exclude_last,must_last,data_last,noise,multi,same_name,exclude_duplicated_slot,dup_total,matches_six_totals
+706.stockfish_r.sp2,0,1281,71709,0,221,221,0,221,0,0,0,0,0,True
+706.stockfish_r.sp2,1,1281,71709,0,46678,46678,0,50481,0,0,0,0,0,True
+707.ntest_r.sp0,0,227,25516,0,10,10,0,10,0,0,9,0,14,True
+707.ntest_r.sp0,1,227,25516,0,7088,7094,0,12646,0,0,9,0,14,True
+708.sqlite_r.sp0,0,295,48483,0,0,708,0,708,0,0,0,0,0,True
+708.sqlite_r.sp0,1,295,48483,0,7707,8415,0,9909,0,0,0,0,0,True
+727.cppcheck_r.sp2,0,76,18202,0,0,0,0,0,0,0,0,0,0,True
+727.cppcheck_r.sp2,1,76,18202,0,36,36,0,36,0,0,0,0,0,True
+777.zstd_r.sp0,0,65,56817,0,0,25027,0,25027,0,0,0,0,0,True
+777.zstd_r.sp0,1,65,56817,0,12944,37971,0,37971,0,0,0,0,0,True

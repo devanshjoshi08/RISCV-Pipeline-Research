@@ -1,0 +1,11 @@
+fdr 15 73 mean measured and exact 3.6024 3.60808871493803 chi2 65.81776
+fdr 40 81 mean measured and exact 2.92554 2.9306684916416668 chi2 79.12804
+fdr 98 99 mean measured and exact 1.9387 1.9430652788443035 chi2 88.36888
+fdr 1 5 mean measured and exact 3.602 3.6 chi2 8.0354
+size pairs 4851
+ternary 2 756 mean fresh bits, info, full rank reset 0.199405 0.132336 0.5
+ternary 3 2100 mean fresh bits, info, full rank reset 0.385508 0.208983 1.2
+ternary 4 4725 mean fresh bits, info, full rank reset 0.458275 0.257245 1.5
+ternary 5 9261 mean fresh bits, info, full rank reset 0.544334 0.290662 1.885714
+ternary 7 27216 mean fresh bits, info, full rank reset 0.656396 0.332309 2.452381
+cases 44058

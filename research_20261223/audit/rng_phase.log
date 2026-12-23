@@ -1,0 +1,15 @@
+web_0_0 latched 0 noop 6326 0 0 0 0 0 equal 0 0 0
+web_0_0 latched 700000 delay 6326 388 446 70313 1647 -2568 event 14946 408963 10392
+web_0_0 latched 1600000 delay 6326 0 0 0 799999 0 equal 0 0 0
+web_0_0 local 0 noop 6255 0 0 0 0 0 equal 0 0 0
+Traceback (most recent call last):
+  File "/Users/satya_anandh/Developer/RISCV-Pipeline-Research/research_20261223/audit/rng_trajectory.py", line 132, in <module>
+    if __name__=='__main__':main()
+                            ~~~~^^
+  File "/Users/satya_anandh/Developer/RISCV-Pipeline-Research/research_20261223/audit/rng_trajectory.py", line 129, in main
+    if strategy=='local':check(z['changed_draws']==0,(trace,mode,z))
+                         ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/satya_anandh/Developer/RISCV-Pipeline-Research/research_20261223/audit/cbp_probe.py", line 18, in check
+    if not ok:raise ValueError(msg)
+              ^^^^^^^^^^^^^^^^^^^^^
+ValueError: ('web_0_0', 'delay', {'base_draws': 583721, 'trial_draws': 582367, 'same_events': 581767, 'unique_events': 2554, 'changed_tokens': 0, 'changed_draws': 374, 'shared_changed_before': 0, 'first_draw_kind': 'event', 'prefix_event_matches': 172052, 'first_draw_query': 700009, 'first_draw_phase': 700106, 'first_draw_phase_other': 700106, 'first_draw_site': 1459})

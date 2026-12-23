@@ -1,0 +1,896 @@
+      int age=b.after(s->when),epoch=b.after(s->change);
+     int t=big;
+#include <cstring>
+    b.outcomes=2*b.outcomes+e.taken;
+   mask=0;
+    if(e.n>=first){
+     Step e{it->second,int(word&2047),int(a.n+1),int(a.n/4),int(a.n/4+16),a.taken,{},{}};
+   if(model==UNBOUNDED)recent.resize(d.pcs);
+    if(m==SELF||m==MIXED){family.include(CLASSIC);family.include(SHAPE);}
+#ifndef WITNESS_LIB
+   reps+=a.pc==a.target;
+      int bits=(int[]){1,2,4,7,12,20,36,64}[j];
+   int vals[]={r,bucket(r),min(31,r),b.last[d],b.last[!d],old-r,bucket(old-r),b.before[d]-r,next-r,bucket(next-r),
+          auto &v=f[j][k];int w=width[k];v=rot(v,5,w)^x.token^rot(out,5*len[j],w);
+        flip++;n2+=r.len>=2;n4+=r.len>=4;n16+=r.len>=16;
+#include <sys/wait.h>
+    return r;
+ else{assert(argc==6);int w=atoi(argv[3]);LargeData d(argv[1],w,atoi(argv[4]),atoi(argv[5]));simulate(d,argv[2],d.first,w,1);}
+       r[j][p]=f;
+#include "branch_io.h"
+ void retire(int n){
+       if(mode==4)live.push(arm.actual,ring);
+     if(useful||switched)queue.push_back(q);
+   if((model==PAIRED||model==UNBOUNDED)&&(same&choice))choice&=same;
+    int shift()const{return step?min(5,int(countr_zero(unsigned(step)))):0;}
+      auto put=[&](int m,int i,int value){v.push(m,a^scramble(551+(i<<16)+u32(value)*4+2*sd+d));};
+ u64 origin,join;int start;
+      ng_reference.update(w.id,0,w.pc,w.y,w.p,w.next);
+ // 128 macros behind the current point. Each arm stops at recurrence or
+     auto&e=d.records[i];
+    assert(idx==P+W);
+   return min(bits,64-n);
+    auto&b=sites[e.pc];b.pc=e.pc;
+struct Step{
+ vector<u8> before(in.records.size());int prior=0;
+#include "macro.h"
+      v.push(CLASSIC,z^scramble(tail(flow,bits))^369);
+     auto&choice=p[SELF_PLUS];choice=p[LOCAL];
+ void init(int first,int boundary){
+           if(idtag){
+            int delta=x.y?gradient[m][1024+z]:-gradient[m][1024-z];
+   for(int j=0;j<MODELS;j++){
+          if(q<0&&control)q=guess(h);
+      ng_reference.TrackOtherInst(pc,(e.type==IJMP||e.type==ICALL||e.type==RET)?2:0,true,target);
+ void matches(int model,const Step&e,int &same,int &opp)const{
+ assert(argc==7);
+ set<int> seen;
+    int size()const{return pos?(sum-pos*low)>>shift():0;}
+   bool miss=g.pred!=e.taken;
+   ghr=ghr*2+t;flow=(flow<<4)^((scramble(b.pc)&14)|t);
+   b.step(++rank,t);
+ bool changed=h.phist!=live.path;
+// B10. Fixed-schedule six-table TAGE surrogate. One-access-per-conditional
+          if(d==K-lane)recent[(g+1)%near].put(n,5,val);
+      auto&e=d.records[i];auto token=q[i];auto p=token.p;
+    for(int m=0;m<MODES;m++)learners.emplace_back(m,cap);
+    while(i){recent[i]=recent[i-1];i--;}recent[0]=&b;
+   p.alt_disagrees=(b[e.bim]>=2)!=p.pred;
+      memmove(in.bytes.data(),in.bytes.data()+in.pos,extra);
+      auto w=q.front();q.pop_front();
+           int delta=vote==e.taken?1:-1;auto&v=score[m];v.changed++;v.raw+=delta;v.high+=delta*(abs(z)>=128);
+#include <zstd.h>
+        int z=l.sum(q.x,prior);
+     for(int j=0;j<W;j++)if(c.src.a[j].len&&(unpack(c.src.a[j].id))!=pc)blind[j].add(c.src.a[j].len,n);
+      auto ret=lzma_code(&s,LZMA_RUN);
+      if(p.pred!=e.actual&&token.mask){
+       e.idx[t]=(((block^fold(h,B[t]))&((1<<B[t])-1))*L)+(word&3);
+   int c=min(31,good)+(var>=minchange&&var>=2?16:0);
+      if(e.type!=COND&&e.type!=JMP)break;
+   if(!width){
+   }else if(path.ends_with("zstprefix")){
+// B8: sparse, dynamic branch occurrence coordinates vs a matched-capacity
+           else{
+     ZSTD_inBuffer source{z.data(),z.size(),0};
+    if(!b.t||e.taken!=(b.outcomes&1))b.run=0;
+struct Symbol {unsigned token,path;};
+        if(e.n>start){alloc++;blocked+=a==-2;overridden+=a>=0&&a!=p.alloc;write+=a>=0;}
+           int z=sum(m,x);bool vote=z>=0;x.alt[m]=vote;
+ static constexpr int lag(int a){return a-(source(a)?len[source(a)-1]:0);}
+          case 0xf280:
+ template<class D> void run(D&d,const char*name,int seed,int gen,int model,vector<u8>&before,int&prior,int start,int width){
+       (void)n;
+    if(mode==11)active=j>=18;
+     state=(state*2+next)&((1<<bits)-1);
+    auto p=bytes.data()+pos;
+inline int magnitude(int x){
+   p.pred=p.src>=0&&p.ctr!=3&&p.ctr!=4?p.ctr>=4:pred;
+    else if(e.pc==arm.join){
+     p[FULL_VAR]=p[CHANGING].conf>choice.conf?p[CHANGING]:choice;
+ int pcs=0;
+  if(shift&&(!clock||shift%reg.low.size()==0))assert(!drift&&prior==miss);
+#include "refbp.h"
+#include <iostream>
+constexpr int S=6,W=16,P=8,B=1<<16;
+   tags[count++&63]=tag(e);history=history*2+e.actual;
+      choices[b][count[b]++]=e.pc;
+ }
+          int delta=p==e.taken?1:-1;
+   drain(timed?issued:u64(e.n));
+ PC& fetch(u64 pc){auto&r=pcs[pc];r.pc=pc;return r;}
+   for(int j=0;j<4;j++)lag[j].offer(p[LOCAL],c.own[j],0,0);
+     auto&c=get(p.src,e);
+       assert(p==550);
+ int limit;
+ unordered_map<u64,PC> pcs;
+    if(e.n>=start){count++;miss+=e.taken!=g.pred;hot+=active;hotmiss+=active&&(e.taken!=g.pred);}
+    auto g=bp.at(e.unfold(),e.n);
+#include <set>
+struct Model{
+           if(e.n<start||vote==base)continue;
+    int prior=(g.pred?1:-1)*(g.confidence==2?420:g.confidence==1?275:176);
+     if(c.own[1])suggest(2*c.own[0]-c.own[1]+acceleration.delta,acceleration.good);
+   BranchInput input(path,width,count);
+    assert(idx==P+3*W);
+            auto&v=b.preference[m][q.bucket];v=clamp(v+(q.base!=q.truth?1:-1),-8,15);
+   int i=s.seen[b];
+    return x<0?64-m:m;
+    Step e{it->second,int(word&2047),int(a.n),int(a.fetch),int(a.execute+2),bool(a.flags&1),{},{}};
+     int bin=g.confidence*2+(g.pred!=r.dir);
+ int miss=0,total=0,alloc=0,write=0,changed=0,blocked=0,overridden=0,separable=0;
+ u64 value[8]={};
+       live=arm.before;
+    Input in(path,width,stop);
+   }else r.len++;
+    if(!delay||pred!=e.taken)drain(INT_MAX-delay);
+               auto&g=b.use[m][x.bucket];
+  T v;assert(pos+sizeof(T)<=bytes.size());memcpy(&v,bytes.data()+pos,sizeof(T));pos+=sizeof(T);return v;
+ int adapt(int model,contrast::Token token,const Step&e,bool score,int seed){
+ u32 data[GROUPS][F];
+    memcpy(&a.addr,p+32,8);a.load=a.addr;
+ vector<u8> low;
+           if(y){roots[r]=roots[0];roots[0]=scan-1;}
+ return answer;
+    miss++;
+ if(arm.live&&idx==arm.start)arm.actual=x;
+struct Learner{
+      if(gen==SHORTEST)return 63;
+// and the random generator's active history remain on the native timeline.
+    for(int n=0;n<stop;n++)observe(in.next());
+          case 0xf0a0:c+=!y;break;
+ unordered_map<int,Offset> markov,path;
+ u64 pc=0,outcomes=0,prevflow=0,sig=0;
+ u128 history=0;
+    assert(idx==P+2*W);
+     if(c.own[1])acceleration.add(2*c.own[0]-c.own[1],n);
+ int pcid,bim,n,fetch,ready;bool actual;
+     if(shift==63&&(g!=CLOCK6||seed))continue;
+       if(r.pick[k].id&&source_policy){
+      continue;
+namespace witness{
+     u64 block=(width?e.pc:e.pc>>2)/4,h=e.history&(~u64(0)>>(64-H[t]));
+       if(lag(a)<=K){x=recent[g%near].at(n,5);n+=5;}
+constexpr int H[T]={2,4,8,16,32,64};
+      ctx.make(q.x,b,g);
+ Predictor(int d,int f):delay(d),start(f){}
+    std::array<unsigned,D+1> tap{};tap[0]=token;
+   else{good=min(63,good+1);var=min(15,var+(x!=prev));}
+  x=(x^(x>>30))*0xbf58476d1ce4e5b9ULL;
+   fflush(nullptr);auto pid=fork();assert(pid>=0);
+// B11. Suffix conflict observed at update using only a delayed, ordered GH
+  unordered_map<u64,int> table;
+ deque<Record> q;
+       e.tag[t]=((block>>B[t])^fold(h,W[t]))&((1<<W[t])-1);
+#include <climits>
+    if(m>=STANDARD&&m<=COMPARE)family.include(m);
+   auto mark=[&](auto&table,int key){
+    if(idx-arm.start>8||e.pc==arm.origin)arm.live=false;
+     e.idx[t]=(((block^fold(h,B[t]))&((1<<B[t])-1))*L)+(word&3);
+          a.put(pos,width[k],F[j][k]);pos+=width[k];
+       bool duplicate=false;for(int i=0;i<n;i++)duplicate|=b.pulses[i].count==x->burst;
+ array<Source,W> a{};
+namespace scope {
+struct Predictor{
+ template<class T>T read(){
+    assert(pos+width+8<=bytes.size());
+      if(q.active)for(int m=0;m<MODES;m++){
+ array<bool,COUNT> disagree{};
+     bool last=bool((history>>(k-1))&1);
+ void add(int x,int y){
+ void vectorize(Record&x,const Site&b,int d,int hit,int conf,bool tage,bool tsc){
+ void update(PC&b,bool t){
+    if(x.active){
+struct Record{
+ int n,bucket,prior;bool active,truth,base;
+inline void before(int idx,u64 pc){
+struct Trial{
+   assert(a.pc);
+enum Generator{CLOCK6,CLOCK15,COUNT6,COUNT15,HASH,SHORTEST};
+ Type type=NONE;
+  while(fread(&a,sizeof(a),1,f)){
+      return p.alloc;
+    b.run++;b.burst=d&&d<=8?b.burst+1:1;b.t=ord;b.gap=d;
+#include <map>
+      return reg.read(n+seed);
+ Vector x;
+   int state=1;
+constexpr int F=24,N=8;
+ if(mode!=7&&mode<9)h.phist=live.path;
+struct LFSR{
+    if(old.type==COND)state[old.pc].seen[old.taken]=eligible;
+       for(int k=0;k<3;k++){
+   int sum=bucket(g.sum/8);
+struct Trial {
+   unordered_map<u64,int> table;
+   for(int j=0;j<8;j++){
+       int d=lag(a);assert(1<=d&&d<=13);auto val=tap[source(a)];
+struct Context{array<int,4> own{};Recent src;u64 ghr=0;};
+  if(current<0||j<0||j>=64||j!=a.visits)return -1;
+    auto&row=longrow[g%live];
+       if(!len||r.len>len)continue;
+   int d=b.h&1,r=b.run;
+// Expand only control records. Fixed-size x86 inputs may be deliberately
+   int mask=0;for(int j=0;j<T;j++)mask|=int(H[j]<=bits)<<j;return mask;
+   return p;
+inline int key(int j){return model.key(j);}
+ int width=atoi(argv[2]),count=atoi(argv[3]),first=atoi(argv[4]),delay=atoi(argv[5]),cap=atoi(argv[6]);
+     own=scramble(own^(u64(c.own[j])<<4)^j);visit(own);
+             f^=rot(symbol(t-1-n-i),5*(n+i),w);
+       u64 bit=u64(1)<<(p&63);
+ template<class F>static void contexts(const Context&c,F visit){
+// used here. Always pass the accepted path of the previous control flow.
+     (last==e.actual?same:opp)|=lengths(common);
+      s.next_out=in.bytes.data()+extra;s.avail_out=available;
+#include "seznec_cbp2025.h"
+    assert(p[8]<2&&p[9]<2);
+ archive::State f{};
+    int i=0;while(i<32&&recent[i]!=&b)i++;
+ static constexpr int live=R,near=R+1,far=R+2;
+   int d=y-x;
+   return countr_zero(unsigned(eligible?eligible:mask));
+       assert(p==550+step*(lane+1));
+     bytes.resize(s.total_out);inflateEnd(&s);
+        for(auto&s:r.start.src.a)if(s.id&&(unpack(s.id))!=pc){
+    mask+=U(1)<<d;
+ Packet lookup(const Step&e,int rnd,int&mask){
+ explicit Input(int width_):width(width_){} // Streaming branch_io.h fills complete records.
+    // Static wiring. Age a at future boundary b is x[b-a], obtained
+        auto&s=c.src.a[j];if(!s.len||(unpack(s.id))==pc)continue;
+using u8=uint8_t;
+       if(!safe()||j<0||j>=c+k+r)return -1;
+ long total=0,error=0,enabled=0,hot=0;u64 flow=0,ghr=0;
+               cell=int16_t(clamp(int(cell)+delta,-512,511));
+         p[LOCAL]={it->second.delta+1,it->second.good,0};
+       if(d!=last){prior=run;run=0;}
+       for(int m=0;m<SIZE;m++)fprintf(f,",%ld",b.gain[m]);fprintf(f,"\n");
+     Trial t;t.run(in,argv[2],g,seed,shift,before,prior);
+ unordered_map<u64,Rule> cross;
+      gate::start(w.id,w.n>=first);
+struct Learned{
+   for(int t=T-1;t>=0;t--){
+ u64 pc=0,target=0,addr=0;
+inline unordered_map<u64,Status> state;
+   while(!queue.empty()&&queue.front().released<=n){
+     rank-b.when,bucket(rank-b.when),rank-b.change,bucket(rank-b.change),rank-b.recent[!d],bucket(rank-b.recent[!d]),
+ static int lengths(int bits){
+    int d=b.t?ord-b.t:0;
+   if(path.ends_with("xz")){
+    int value()const{return pos?(last-low)>>shift():0;}
+   Macro a;
+       q.c=r.start;q.length=r.len;
+static inline u64 scramble(u64 x) {
+ explicit Data(const char*path){
+      assert(extra<size_t(2*width));
+        bool p=z>=0;
+struct Site{
+#include <zlib.h>
+            }
+   in.bytes.resize(1024*1024+width);
+     if(c.own[0])suggest(c.own[0]+trend.delta,trend.good);
+// another, after conventional loop and local pattern controls? No data values.
+inline Fold live;inline array<u8,1024> ring;
+enum Family{COMMON,CLASSIC,SHAPE,PEER,AGES,COUNTS,RELATIVE,GROUPS};
+     if(!rs&&!rf&&!ro)a.type=JMP;
+ static int tag(const Step&e){return scramble(e.pc)&1023;}
+     e.idx[t]=(((block^fold(h,B[t]))&((1<<B[t])-1))*L)+(e.idx[t]&3);
+    q.active=active;q.base=g.pred;
+     auto&c=get(t,e);
+     }else if(p.src>=0&&p.alloc==-1)for(int t=p.src+1;t<T;t++)get(t,e).u=0;
+       int p=0;
+    bool ws=false,wi=false,rs=false,ri=false,rf=false,ro=false;
+     e.tag[t]=((block>>B[t])^fold(h,W[t]))&((1<<W[t])-1);
+// Probe the stronger CBP-NG reference on already held correct-path traces.
+ void push(Source s){
+    if(width==512&&(p[121]&1)){assert(p[120]<=7);a.type=Type(p[120]);}
+       if(i<4)add(u.id^scramble(balance-u.count));
+ for(int a=0;a<count[0];a++)for(int b=0;b<count[1];b++){
+    for(int j:{12,18,24,36,48,60}){
+ void record(int t,const State&F,unsigned token){
+       if(!ok(d)&&h<a.c-1&&ok(h+1)&&h+1<=16)d=h+1;
+          s.raw+=delta;s.activation++;s.hc+=delta*(abs(z)>=128);
+    a.type=types[op];a.load=op==1;
+ assert(argc==3);Data in(argv[1]);
+ for(auto&e:input.ctrl){
+   int window=model==ALL16?16:model==ALL64?64:32;
+    return {archive::reverse(a),b};
+               g=int8_t(clamp(int(g)+(x.base!=x.y?1:-1),-8,15));
+#include "rank_branch.hh"
+    int g=t/K,n=0,f=0;Packed dst;
+   if(!pid){trial(input,argv[2],first,delay,shift,mode,seed,base);fflush(stdout);_exit(0);}
+ unsigned count=0;
+     bool useful=false;
+     int common=countr_zero(u64(history>>k)^u64(history));
+           if(b.use[m][x.bucket]>=3){
+    aging(e.fetch);
+    int pos=0,sum=0,low=256,step=0;
+ if(s.seen[0]<0||s.seen[1]<0)return 0;
+          case 0xf2cc:
+    digest=scramble(digest^((u64(e.n)<<1)+p.pred));
+      }
+ void observe(const Macro&a){
+ long all=0,err=0,flip=0,n2=0,n4=0,n16=0,same=0,hit=0,near=0,unseen=0;
+     else if(!rs&&!ri&&!rf&&ro)a.type=IJMP;
+ void run(const Data&d,const char*name,int gen,int seed,int shift,vector<u8>&before,int &prior){
+ Context c;
+      b.misses+=q.truth!=q.base;
+ auto&b=state[stream->at(uid-1).pc];b.misses=uint16_t((b.misses<<1)+wrong);
+    retire(e.n);
+     if(shift==1&&g>CLOCK15&&seed)continue;
+constexpr int B[T]={7,7,8,8,7,7},W[T]={7,7,8,8,9,9};
+    assert(n==370&&f==45);
+ assert(!munmap(base,input.ncond));
+struct Input{
+#include <sys/mman.h>
+// correct-path history learner. Post-base residual direction via online
+ vector<contrast::Case> recent;
+   if(good<3||var<minchange||abs(delta)>8||x+delta<1||x+delta>8192)return;
+ stream=&trace;mode=mechanism;first=cut;
+// Original source is fetched by content hash together with its MIT license.
+enum Variant{LAST,LOCAL,OTHER,CHANGING,ALL,ALL_VAR,SELF_PLUS,BLIND,BLIND_VAR,SELF_BLIND,FULL,FULL_VAR,COUNT};
+    b.prevflow=flow;b.timestamps[b.freq&31]=ord;b.freq++;
+    for(int k=0;k<MODES;k++){
+ void drain(u64 n){
+    auto&q=queue.back();
+ void update(const Step&e,Packet p){
+     else if(rs&&ri&&ws&&!rf)a.type=ro?ICALL:CALL;
+         bool live=false;
+ Trial(int d,int f,int cap):delay(d),start(f){
+ runs::Predictor r(delay,first);
+       if(!ok(d)){
+#include <cstdint>
+       vectorize(x,b,d,hit,conf,tage,tsc);
+      all++;err+=miss;
+   int index=0;while(index<N&&latest[index]!=&b)index++;
+   if(r.len){
+      auto ret=inflate(&s,Z_NO_FLUSH);
+    add(s.sum);add(magnitude(s.sum));add(b.sig&255);add(b.sig&65535);add(s.pos*2+last);
+static_assert(sizeof(Raw)==24);
+#include <string>
+          if(d==2*K-lane)extra[(g+2)%far].put(f,5,val);
+#include <lzma.h>
+       switch(unsigned(pc&65535)){
+           }
+     low[i]=state&63;
+ static int bank(int mask,int rnd){
+   auto retire=[&](int i){
+   for(auto&s:c.src.a)if(s.id&&unpack(s.id)!=pc)cross[s.id].add(s.len,n);
+     if(p.alloc>=0){
+      put(COUNTS,0,bucket(since));put(COUNTS,1,bucket(total));put(COUNTS,2,(bucket(taken)<<6)+bucket(total-taken));
+   }else ring.matches(model,e,same,opp);
+          gradient[m][z+1024]=int8_t(round((m==WIDE?2:7)*(1.-p)));
+  return x^(x>>31);
+ if(arm.live){
+struct Macro{
+// Study only the path through an allocation mask, not whole-core timing.
+int bucket(int x){
+struct Train{
+              v.net+=delta;v.won+=delta>0;v.lost+=delta<0;
+    if(e.n>=start){
+ void refresh(Site&b){
+      if(it!=table.end()&&it->second.good>=3&&it->second.good>p[LOCAL].conf){
+ Cell tables[T][256*L];u8 b[2048];
+    auto[it,created]=table.emplace(a.pc,pcs);pcs+=created;
+    if(!when||t!=(h&1)){
+      auto&prev=old[e.pcid];
+    drain(e.n);
+ // Optimistic competitor requiring independent access to all required raw
+    for(int j=0;j<D;j++)tap[j+1]=prior(len[j]-1);
+ };
+struct BranchInput{
+ for(int j=0;j<D;j++){
+   size_t front=0;vector<contrast::Token> q(d.records.size());
+   int same=0,opp=0;
+     if(!info.count[0]||!info.count[1])return p.alloc;
+  size_t front=0;vector<Packet> q(d.records.size());vector<Previous> old(d.pcs);
+using namespace std;
+   int old=b.last[d],next=old+old-b.before[d];
+struct Context{
+    const auto&s=b.ep;
+    void reset(){*this=Phase{};}
+    auto*f=fopen(getenv("MARKS_PATH"),"a");assert(f);
+     if(model==ONE)break;
+ int length=0;u64 released=0;
+ array<int,4> history[2]{};
+#include <vector>
+       auto add=[&](int p){positions[m][sizes[m]++]=p;};
+         pairs++;equal+=prev.decision==p.alloc;same+=gap%63==0;
+ long first=0;
+       auto w=width[p],n=len[j];unsigned f=0;
+     r.dir=e.taken;r.len=1;r.begin=e.n;
+    for(int m=0;m<SIZE;m++){
+ int run(int n)const{
+    a.taken=a.type!=NONE&&(a.type==COND||a.type==OTHER?p[9]:true);
+ int timestamps[32]{};
+ array<PC*,N+1> latest{};
+              for(int j=r;j>1;--j)roots[j]=roots[j-1];
+ uint16_t idx[T],tag[T];u64 history=0,pc=0;
+ Input(string path,int w,int count):width(w){
+ while(eligible<idx&&stream->at(eligible).n+192<=e.n){
+    else if(wi){
+    auto read=[&](int perturb){
+           ++r;
+        if(e.n>=start&&p!=g.pred){
+   path[c.ghr&0xffff].add(1,n);
+     if(c.tag==e.tag[t]){
+struct Metrics{
+  int current=a.key(j);
+  u64 digest=0;
+    auto v=pc>>2;unsigned a=(v^(v>>2)^(v>>4)^(target>>1)^y)&31;
+    void update(int d){
+  for(int seed:{0,5,11,17,23,31,39,53}){
+ if(mode<=1)return;
+ Trial(){fill(begin(b),end(b),u8(1));}
+inline Arm arm;inline bool skip=false;
+        auto&l=learners[m];auto&s=l.s;
+   };
+ Reference bp(delay);clocks::Trial trial(delay,first,cap);
+inline long triggers=0,hits=0,dropped=0,changes=0,strong=0,one=0,scope_len=0;
+      for(int m=0;m<MODES;m++){
+    for(int k=0;k<a.nout;k++)a.dst[k]=read<u8>();
+   for(int j=0;j<3;j++)models[j].add((x<<j)>>1,y);
+    if(!delta)return;
+      if(gen==HASH)return int(scramble(scramble(413+seed)^u64(e.n))&63);
+       if(!test)continue;
+    int guess(int j)const{
+    int delta=round(strength*(int(t)-p));
+       if((pc&~U(65535))!=0xfffff0d80000ULL)return;
+     auto ret=ZSTD_initDStream(ctx);assert(!ZSTD_isError(ret));
+ Ring ring;
+    int d=a.guess(h);
+    bool active=e.n>START;
+      put(AGES,0,bucket(rank-s->when));put(AGES,1,bucket(age));put(AGES,2,bucket(epoch));
+      auto s=learners[k].s;
+struct Pulse {u64 id=0,mask=0;int count=0;};
+struct Phase {
+   if(w)assert(bytes.size()==outsize);
+    auto ns=read<u8>();pos+=ns;
+    if(mode==9)active=j>=12&&j%4==0;
+     ZSTD_freeDStream(ctx);
+    int m=abs(x);m=m<12?m:12+int(bit_width(unsigned(m-11)));
+#include <unistd.h>
+inline void begin(const vector<Control>&trace,int mechanism,int cut){
+   if(!r.len||switched){
+struct Periodic{
+ int width;
+ Context start;int begin=0;
+    bool safe()const{return valid&&c>=0&&c<31&&k>=0&&c+k+r<=64&&roots[0]==c+1;}
+   }else{
+    int last=0,run=0,prior=0;u64 words=0;
+     seen[last]=true;
+struct Packet{
+           if(scan<1||scan>32||r>=32){valid=false;break;}
+      int taken=0,total=s->after(b.change,taken),since=s->after(b.when);
+     if(e.n>start){total++;changed+=p.pred!=before[i];miss+=p.pred!=e.actual;}
+// Separate speculative timeline for TAGE. All SC inputs, local histories
+       return key(j);
+ unsigned at(int p,int w)const{
+      auto it=table.find(key);
+ void retire(int t){
+   u64 k=scramble(b.pc);
+ vector<int> taken;
+   for(int j=0;j<F;j++)v.push(SHAPE,k^scramble(318+j)^scramble(u64(vals[j])*2+d));
+ array<Rule,W> blind;
+     inflateEnd(&s);
+#define CONTRAST_LIB
+ vector<u8> before(d.records.size());int prior=0;
+    int idx=0;u64 k=scramble(b.pc),last=b.outcomes&1;
+     contexts(c,[&](u64 key){compressed[key].add(1,n);});
+ vector<Control> ctrl; int count=0,ncond=0,reps=0,self=0;
+     lzma_stream s=LZMA_STREAM_INIT;
+inline int sizes[SIZE]{};
+    if(!shift)before[i]=p.pred;
+       add(u.id^scramble(rel));add(u.id^scramble(rel*2+last));
+    const auto&a=anchor[(t/K)%R];int pos=0,d=t%K;State r{};
+       for(int z=-1024;z<=1024;z++){
+ for(int j=0;j<sizes[i];j++)q+=weights[i][x.ids[positions[i][j]]];
+   int big=model==BIG0?0:model==BIG4?4:-1;
+#ifndef UNTOUCHED
+   for(size_t i=0;i<low.size();i++){
+       for(int j=S;j<D;j++){row.put(p,5,tap[j+1]);p+=5;}
+struct PC{
+int main(int argc,char**argv){
+ u8 nout=0,dst[8]={};
+using u32=uint32_t;
+ int8_t use[SIZE][4]{};
+enum Type:u8{JMP,IJMP,COND,CALL,ICALL,RET,OTHER,NONE};
+          f=rot(a.at(pos,w),5*d,w);pos+=w;
+// On each conditional occurrence of a PC, treat the interval since its
+#include <numeric>
+       low=min(low,d);
+ int n=0,prior=0,bucket=0;Site*b=nullptr;
+ Pulse pulses[S]{};
+   size_t outsize=w?size_t(count+1)*w:128ULL<<20;
+inline Model model;
+#include <unordered_map>
+   ifstream f(path,ios::binary|ios::ate);
+ long off=0,rawg=0,rawb=0,win=0,loss=0,endpoint=0,transfer=0;
+       auto old=in.pos; auto r=ZSTD_decompressStream(ctx,&out,&in);
+   if(big>=0)for(auto&e:d.records){
+    int strength=(family.length<=2?6:family.length<=3?4:2);
+ deque<Train> queue;
+   if(miss){
+      update(e,p);
+    if(x.active){
+struct Phase {
+ void retire(int n){
+        p.alloc=a;
+struct Macro{
+    int n=0,f=0;
+namespace clocks{
+ if(mode<=1)return;
+#include <cmath>
+   int d=y-x;
+       last=d;run++;
+     auto s=score[k];
+    if(h<a.c+a.k){
+      ring.append(e);
+#ifndef UNTOUCHED
+using namespace std;
+#include <array>
+   }else r.len++;
+ if(arm.live){
+   a[0]=s;
+ Vector x;
+     tick++;
+struct Predictor{
+ int rank=0;
+ deque<Record> q;
+     low[i]=state&63;
+ long first=0;
+struct Control{
+    return q;
+struct Site{
+   size_t extra=0;
+ u64 value[8]={};
+           if(idtag){
+      return p.alloc;
+ int limit;
+struct Packet{
+ Macro next(){
+    return z;
+#include <zstd.h>
+           }
+ if(!mode)return;
+namespace phase{
+struct PC{
+    retire(e.n);
+int bucket(int x){
+      all++;err+=miss;
+#include <zlib.h>
+};
+#include "patched.h"
+ unsigned count=0;
+     lzma_end(&s);
+#include <numeric>
+  U mask=0;
+}
+#include <set>
+   int i=s.seen[b];
+#ifndef WITNESS_LIB
+   if(r.len){
+          n+=5;
+       assert(p==550);
+ assert(argc==11);
+           else{
+    if(!(t%K)){
+   for(auto*s:latest){
+           break;
+ Fold before;
+       if(d<=K){
+ u64 pc=0,h=0;
+    fclose(f);
+ void drain(u64 n){
+    x.y=e.taken;
+   mask=0;
+#else
+ Pulse pulses[S]{};
+   return a;
+ array<Source,W> a{};
+   prev=x;
+   if(test){
+inline Trial trial;
+    int d=a.guess(h);
+#include <cstdint>
+   ghr=ghr*2+e.taken;
+struct Epoch{
+   if(width==0){
+ }
+struct LFSR{
+#include <vector>
+       }
+ int timestamps[32]{};
+       if(n==S)break;
+         }
+struct Score{
+#endif
+   bool seen[2]{};
+    miss++;
+  }
+   }else{
+   int state=1;
+ int length=0;
+using U=std::uint64_t;
+      q.pop_front();
+       U mask=0;
+ r.report(argv[6]);
+   return p;
+     age(e.fetch,big);
+          case 0xf288:
+ Methods family;
+using u64=uint64_t;
+   u64 gh=0;
+struct Learned{
+#include <unistd.h>
+ deque<Train> queue;
+   int choice=m&~opp;
+ void retire(int t){
+ array<Rule,W> blind;
+    mask+=U(1)<<d;
+       }else{
+ if(!join)return;
+#ifndef PHASE_LIB
+namespace scope {
+ Reference bp(delay);
+    bool valid=false;
+#include <climits>
+   if(miss){
+inline Model model;
+   if(s.len<2)return;
+   assert(a.pc);
+     for(;;){
+       for(int z=-1024;z<=1024;z++){
+ void aging(int cycle){
+    if(e.actual==p.pred)continue;
+ static int lengths(int bits){
+      queue.pop_front();
+       else{x=extra[g%far].at(f,5);f+=5;}
+        q.disagree[m]=p!=g.pred;
+ if(arm.live&&idx==arm.start)arm.actual=x;
+ Offset trend,acceleration;
+   p.alt_disagrees=(b[e.bim]>=2)!=p.pred;
+     if(model==NEAREST&&seen[last])continue;
+      if(r&&r!=26){a.dst[a.nout++]=r;}
+      u64 z=k^scramble(123+j);
+    auto&b=ctx.fetch(e.pc);
+  for(size_t i=0;i<d.records.size();i++){
+ std::array<u64,(N+63)/64> data{};
+ void include(int c){list[length++]=c;}
+    return index.size()-d;
+    while(n<S)b.pulses[n++]={};
+    void update(int d){
+               auto&g=b.use[m][x.bucket];
+     if(c.tag==e.tag[t]){
+       b.n++;b.err+=base!=e.taken;
+ if(!skip)live.push(x,ring);
+  x=(x^(x>>27))*0x94d049bb133111ebULL;
+    auto &old=stream->at(eligible);
+ vector<Learner> learners;
+    if(e.type==COND)r.at(e,g);
+template<int N>struct Bits{
+      u64 a=k^scramble(s->pc);
+      update(d.records[front],q[front]);front++;
+ Context start;int begin=0;
+    bool active=b.misses>=2;
+int fold(u64 x,int width){
+      int bits=(int[]){1,2,4,7,12,20,36,64}[j];
+    int i=0;while(i<32&&recent[i]!=&b)i++;
+   if(w)assert(bytes.size()==outsize);
+       for(int m=0;m<SIZE;m++){
+    for(int i=0;i<S;i++){
+  auto&reg=(gen==CLOCK6||gen==COUNT6)?s6:s15;
+ bool disagree[MODES]{};
+       if(mode==4)live.push(arm.actual,ring);
+   int big=model==BIG0?0:model==BIG4?4:-1;
+      it->second.offer(p[OTHER],s.len,s.id,0);
+    int q=sum(x,prior);
+   if(c.own[0])markov[c.own[0]].add(1,n);
+ Trial(int d,int f,int cap):delay(d),start(f){
+    void note(U pc,bool y,U n){
+    int delta=round(strength*(int(t)-p));
+      if(miss&&switched){
+   path[c.ghr&0xffff].add(1,n);
+inline int sum(int i,const Record&x){
+     if(shift==1&&g>CLOCK15&&seed)continue;
+       words=(words<<6)|(d&63);sum+=d;pos++;
+    bool pred=ng_reference.predict(serial,0,pc);
+      if(!s||s==&b)continue;
+      if(stop&&count==stop)return false;
+   if(path.ends_with("xz")){
+    auto&e=d.records[i];
+     lzma_stream s=LZMA_STREAM_INIT;
+       return !(mask>>d&1);
+ gate::mode=mode;gate::seed=seed;
+    when=n;recent[t]=n;run++;h=h*2+t;
+      extra=size-in.pos;
+     bytes.resize(s.total_out);inflateEnd(&s);
+      for(int m=0;m<MODES;m++){
+   b[e.bim]=clamp(b[e.bim]+d,0,3);
+   base(5,(g.alternate<<2)+(g.tage<<1)+g.pred);
+ int8_t chosen[COUNT][6]{};
+static inline u64 scramble(u64 x) {
+   BranchInput input(path,width,count);
+     s.next_in=z.data();s.avail_in=z.size();
+ int length=0;u64 released=0;
+ unordered_map<u64,Offset> compressed;
+     int v=c.tag==e.tag[p.src]?c.ctr:p.ctr;
+    bool active=e.n>START;
+     (last==e.actual?same:opp)|=lengths(common);
+ void put(int p,int w,unsigned z){
+    for(auto&[pc,b]:sites)if(b.err>=16){
+    x.active=b.misses>=2&&b.freq>=6;
+    int last=0,run=0,prior=0;u64 words=0;
+ int read(u64 i)const{return low[i%low.size()];}
+    return {archive::reverse(a),b};
+    int lane=t%K,g=t/K;
+struct Pulse {u64 id=0,mask=0;int count=0;};
+     u64 word=width?a.pc:a.pc>>2,block=word/4;
+      b.misses+=q.truth!=q.base;
+    for(int j:{12,18,24,36,48,60}){
+       if(h<a.c-1&&d>16)d=-1;
+ int last[2]{},before[2]{},recent[2]{};
+    auto&q=queue.back();
+      u64 n=clock?e.fetch+3+perturb:i;
+       if(p.src>=0){pred=c.ctr>=4;break;}
+ long count=0,miss=0,hot=0,hotmiss=0;
+ std::array<unsigned,H+C+K-1> raw{};
+   for(size_t i=0;i<d.records.size();i++){
+      if(prev.mask==mask){
+     if(model==ONE)break;
+       for(int j=S;j<D;j++)for(int a=0;a<3;a++){
+     if(!w)assert(ret==Z_STREAM_END);
+    assert(p[8]<2&&p[9]<2);
+     q.released=timed?ready:u64(e.n+delay);
+     for(int t=0;t<T;t++){
+    if(!active)continue;
+ if(arm.live||(mode==5&&!hard))return;
+    std::array<unsigned,D+1> tap{};tap[0]=token;
+    start=first;epoch=boundary;
+        int z=l.sum(q.x,prior);
+   if(!prev||d!=delta){delta=d;good=1;var=0;}
+      in.pos=0; size+=extra;
+   return min(bits,64-n);
+inline const vector<Control>*stream;
+     int bin=g.confidence*2+(g.pred!=r.dir);
+    path=((path<<5)^x.path)&((1u<<27)-1);
+ unordered_map<u64,PC> pcs;
+    for(int m=0;m<SIZE;m++){
+    return dst.recover(t%K);
+         learners[m].train(q.x,q.prior,q.truth);
+constexpr int F=24,N=8;
+    assert(idx==P+2*W);
+ auto drain=[&](int n){
+    if(!has_single_bit(unsigned(mask))&&mask){
+    assert(has_single_bit(unsigned(cap)));
+          if(d>16)return -1;
+struct Symbol {unsigned token,path;};
+ BranchInput(string path,int width,int stop){
+          if(b.preference[m][q.bucket]>=3){
+inline unordered_map<u64,Status> state;
+    static constexpr Type types[]={NONE,NONE,NONE,COND,JMP,IJMP,NONE,NONE,NONE,CALL,ICALL,RET};
+       auto&h=r.history[r.dir];for(int j=3;j>0;j--)h[j]=h[j-1];h[0]=r.len;
+    a.pc=read<u64>();auto op=read<u8>();assert(op<12&&op!=8);
+// B7-R: Does a completed run at one branch reveal a future run length at
+     int m;Packet p=lookup(e,rnd,m);q[i]={p,u8(m),u8(rnd)};
+      if(!consume(available-s.avail_out)||ret==LZMA_STREAM_END||(!s.avail_in&&s.avail_out))break;
+      auto&e=d.records[i];auto token=q[i];auto p=token.p;
+     else if(rs&&ri&&ws&&!rf)a.type=ro?ICALL:CALL;
+const char*model[]={"bias","standard","run","sparse","time","incidence","relative","self","other","mixed"};
+inline void note(U pc,bool taken,U n){model.note(pc,taken,n);}
+        auto&v=l.chosen[k][q.bin];v=clamp(v+(q.miss?1:-1),-8,15);
+      s.next_out=in.bytes.data()+extra;s.avail_out=available;
+       if(!x||x==&b||x->t<b.t||x->burst<2)continue;
+ template<class D> void run(D&d,const char*name,int seed,int gen,int model,vector<u8>&before,int&prior,int start,int width){
+ void offer(Pick&p,int x,u64 id,int minchange)const{
+      put(PEER,0,sd);put(PEER,1,s->h&7);put(PEER,2,bucket(s->run));
+        if(e.n>start){alloc++;blocked+=a==-2;overridden+=a>=0&&a!=p.alloc;write+=a>=0;}
+      if(q.length)l.add(q.c,q.length,unpack(q.id),extended);
+       int row=tick&((1<<B[t])-1),bit=(tick>>B[t])&1;
+     e.idx[t]=(((block^fold(h,B[t]))&((1<<B[t])-1))*L)+(e.idx[t]&3);
+     Witness trial;trial.run(d,name,seed,g,j,before,prior,start,width);
+          auto &v=f[j][k];int w=width[k];v=rot(v,5,w)^x.token^rot(out,5*len[j],w);
+// int_1 f184 site-specific controls. Discovery on member 1 chunk 0.
+     if(model!=NOID&&tags[(count-k)&63]!=id)continue;
+ void record(int t,const State&F,unsigned token){
+    auto v=pc>>2;unsigned a=(v^(v>>2)^(v>>4)^(target>>1)^y)&31;
+       if(i<4)add(u.id^scramble(balance-u.count));
+     u64 block=(width?e.pc:e.pc>>2)/4,h=e.history&(~u64(0)>>(64-H[t]));
+ void matches(int model,const Step&e,int &same,int &opp)const{
+   for(int k=i+1;k<=i+8&&k<int(stream->size());k++){
+struct Context{array<int,4> own{};Recent src;u64 ghr=0;};
+      ng_reference.TrackOtherInst(pc,(e.type==IJMP||e.type==ICALL||e.type==RET)?2:0,true,target);
+      before[h&1]=last[h&1];last[h&1]=run;change=n;run=0;
+// Included within namespace archive. Ordinary outgoing taps x[u-L] plus
+    add(64*balance+s.pos);add(64*excess+a);add(4*excess+int(b.outcomes&3));add(4*balance+int(b.outcomes&3));
+ void vectorize(Record&x,const Site&b,int d,int hit,int conf,bool tage,bool tsc){
+    auto*f=fopen(getenv("MARKS_PATH"),"a");assert(f);
+   if(model==RAND9||model==RAND20)return scramble(scramble(917+seed)^u64(e.n))%100<(model==RAND9?9:20)?-2:p.alloc;
+ auto*base=(u8*)mmap(nullptr,input.ncond,PROT_READ|PROT_WRITE,MAP_SHARED|MAP_ANON,-1,0);assert(base!=MAP_FAILED);
+    unsigned b=(v^(v>>2)^(target>>3))&((1u<<27)-1);
+// previous visit as one emitted symbol. No EAs or instruction distances.
+       b.pulses[n++]={scramble(x->pc),x->outcomes,x->burst};
+    add(s.run);add(magnitude(s.run));add(s.prior);add(s.pos);add(magnitude(s.pos));
+    auto symbol=[&](int i){return i<0?0:raw[i%raw.size()];};
+    a.taken=a.type!=NONE&&(a.type==COND||a.type==OTHER?p[9]:true);
+   for(int j=0;j<F;j++)v.push(SHAPE,k^scramble(318+j)^scramble(u64(vals[j])*2+d));
+   if(x)for(int j:{1,0,2})models[j].offer(p,(x<<j)>>1,id,m);
+        for(auto&s:r.start.src.a)if(s.id&&(unpack(s.id))!=pc){
+    int suggest(int j,const int*actual,int control=0)const{
+using archive::len;using archive::width;using archive::rot;using archive::D;
+     auto suggest=[&](int n,int score){if(n>0&&n<=8192&&score>=3&&score>choice.conf)choice={n,score,0};};
+// logistic SGD, with delayed refresh of the gradient at label availability.
+enum Family{COMMON,CLASSIC,SHAPE,PEER,AGES,COUNTS,RELATIVE,GROUPS};
+  if(shift&&(!clock||shift%reg.low.size()==0))assert(!drift&&prior==miss);
+     contexts(c,[&](u64 key){compressed[key].add(1,n);});
+       if(!ok(d)&&h<a.c-1&&ok(h+1)&&h+1<=16)d=h+1;
+   for(auto&s:c.src.a)if(s.id&&(unpack(s.id))!=pc){
+ LargeData(const char*path,int width,int count,int skip){
+     int next=((state>>(bits-1))^(state>>(bits-2)))&1;
+ Bits<bits-A*5> longrow[live];Bits<370> recent[near];Bits<45> extra[far];
+         p[LOCAL]={it->second.delta+1,it->second.good,0};
+enum Mode{PRIOR,STANDARD,RUN,SPARSE,TIME,INCIDENCE,COMPARE,SELF,OTHER,MIXED,MODES};
+       if(m==WIDE)for(int i=P;i<P+W*5;i++)add(i);
+      if(!consume(available-s.avail_out)||ret==Z_STREAM_END||(!s.avail_in&&s.avail_out))break;
+    while(front<i&&d.records[front].ready<=e.fetch){
+// incoming x[u] supply all writes. Every method works on pre-update states.
+     for(int j=0;j<W;j++)if(c.src.a[j].len&&(unpack(c.src.a[j].id))!=pc)blind[j].add(c.src.a[j].len,n);
+    if(a.type!=NONE){auto t=read<u8>();assert(t<2&&(t||op==3));a.taken=t;a.target=t?read<u64>():a.pc+4;}
+   p[ALL]=p[OTHER].conf>p[LOCAL].conf?p[OTHER]:p[LOCAL];
+    if(idx-arm.start>8||e.pc==arm.origin)arm.live=false;
+     own=scramble(own^(u64(c.own[j])<<4)^j);visit(own);
+      ZSTD_outBuffer out{in.bytes.data()+extra,in.bytes.size()-extra,0};
+      auto prior=source.pos, ret=ZSTD_decompressStream(ctx,&out,&source);
+// Study only the path through an allocation mask, not whole-core timing.
+ auto&s=state[e.pc];bool hard=__builtin_popcount(unsigned(s.misses))>=2;
+     e.idx[t]=(((block^fold(h,B[t]+1))&((1<<(B[t]+1))-1))*L)+(e.idx[t]&3);
+     z_stream s{};assert(inflateInit2(&s,31)==Z_OK);
+ if(mode==6){skip=hard;dropped+=roi&&skip;return;}
+ Macro unfold()const{return Macro{.pc=pc,.target=target,.type=type,.taken=taken};}
+       e.tag[t]=((block>>B[t])^fold(h,W[t]))&((1<<W[t])-1);
+            int delta=x.y?gradient[m][1024+z]:-gradient[m][1024-z];
+    // Discrete lookup approximation to a sigmoid error at scale 128.
+// On each conditional occurrence of a PC, treat the interval since its
+   mark(markov,c.own[0]);mark(path,c.ghr&0xffff);
+      ng_reference.update(w.id,0,w.pc,w.y,w.p,w.next);
+   ghr=ghr*2+t;flow=(flow<<4)^((scramble(b.pc)&14)|t);
+       total++;miss+=pred!=e.taken;prior+=prev!=e.taken;changed+=prev!=pred;
+           if(scan<1||scan>32||r>=32){valid=false;break;}
+// B8: sparse, dynamic branch occurrence coordinates vs a matched-capacity
+    if(width==512&&(p[121]&1)){assert(p[120]<=7);a.type=Type(p[120]);}
+     else if(rs&&!ri&&ws)a.type=RET;else a.type=OTHER;
+  int total=0,miss=0,drift=0,alloc=0,choice=0,flip=0,pairs=0,equal=0,same=0,exact=0,near=0;
+    if(old.type==COND)state[old.pc].seen[old.taken]=eligible;
+    int shift()const{return step?min(5,int(countr_zero(unsigned(step)))):0;}
+    if(choices[0][a]==choices[1][b]&&a+b<best){best=a+b;answer=choices[0][a];}
+     s.next_in=z.data();s.avail_in=z.size();assert(s.avail_in==z.size());
+            auto&v=b.preference[m][q.bucket];v=clamp(v+(q.base!=q.truth?1:-1),-8,15);
+    while(i){recent[i]=recent[i-1];i--;}recent[0]=&b;
+// controls reached between that visit and the next f184.
+// Expand only control records. Fixed-size x86 inputs may be deliberately
+enum Variant{LAST,LOCAL,OTHER,CHANGING,ALL,ALL_VAR,SELF_PLUS,BLIND,BLIND_VAR,SELF_BLIND,FULL,FULL_VAR,COUNT};
+ drain(INT_MAX-delay);assert(ng_reference.pred_time_histories.empty()&&cid==input.ncond&&gate::retries==0);
+    add(d);add(magnitude(d));add(b.gap);add(magnitude(d-b.gap));add(d*2+last);add(s.last);
+   else{good=min(63,good+1);var=min(15,var+(x!=prev));}
+   u64 pc=e.pc;assert(unpack(pc<<1)==pc);auto&r=histories[pc];
+          gradient[m][z+1024]=int8_t(round((m==WIDE?2:7)*(1.-p)));
+     models[(pc<<1)|r.dir].select(r,pc,extended);
+       for(int k=0;k<L;k++)tables[t][row*L+k].u&=~(1<<bit);
+          case 0xf1d0:if(visits&&visits<=64)++carry[visits-1];break;
+     printf("%s,%s,%ld,%ld,%ld,%ld,%ld,%ld,%ld,%ld,%ld,%ld,%ld,%ld,%ld,%ld,%ld,%ld,%ld\n",
+     int r=p[j];rs|=r==6;ri|=r==26;rf|=r==25;ro|=r&&r!=6&&r!=25&&r!=26;
+    for(int j:{8,16,32,48})add(flow&((1ull<<j)-1));
+   u64 x=u64(history);int bits=countr_zero(x^(x>>n));
+   size_t front=0;vector<contrast::Token> q(d.records.size());
+ BranchInput in(argv[1],width,count);if(first<0)first=in.count/3;
+     while(front<i&&d.records[front].ready<=e.fetch)retire(front++);
+              for(int j=r;j>1;--j)roots[j]=roots[j-1];
+    int prior=(g.pred?1:-1)*(g.confidence==2?420:g.confidence==1?275:176);
+ // 128 macros behind the current point. Each arm stops at recurrence or
+               auto&cell=weights[m][x.ids[positions[m][j]]];
+   if(model==CONST16)return ring.run(1)>=15?-2:p.alloc;
+    index.push_back(n);taken.push_back((taken.empty()?0:taken.back())+int(t));
+    for(int n:{4,8,16,32})add(ord-b.timestamps[(b.freq-n)&31]);
+    int size()const{return pos?(sum-pos*low)>>shift():0;}
+    memcpy(&a.pc,p,8);memcpy(&a.target,p+width,8);
+           t.win+=miss;t.loss+=!miss;t.endpoint+=miss&&switched;t.transfer+=miss&&r.pick[k].id!=0;
+           int z=sum(m,x);bool vote=z>=0;x.alt[m]=vote;
+      if(gen==HASH)return int(scramble(scramble(413+seed)^u64(e.n))&63);

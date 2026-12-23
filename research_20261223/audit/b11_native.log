@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "/Users/satya_anandh/Developer/RISCV-Pipeline-Research/research_20261223/audit/b11.py", line 79, in <module>
+    if __name__=='__main__':main()
+                            ~~~~^^
+  File "/Users/satya_anandh/Developer/RISCV-Pipeline-Research/research_20261223/audit/b11.py", line 69, in main
+    d=Path(t)/'sim';libbuild(source_root()/'large',d,engine);predictor(d)
+                                                             ~~~~~~~~~^^^
+  File "/Users/satya_anandh/Developer/RISCV-Pipeline-Research/research_20261223/audit/b11.py", line 30, in predictor
+    alloc=sub(alloc,'                    TICK = 0;','                    ::b11::age(); TICK = 0;')
+  File "/Users/satya_anandh/Developer/RISCV-Pipeline-Research/research_20261223/audit/cbp_probe.py", line 20, in replace_one
+    check(s.count(key)==1,(key,s.count(key)))
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/satya_anandh/Developer/RISCV-Pipeline-Research/research_20261223/audit/cbp_probe.py", line 18, in check
+    if not ok:raise ValueError(msg)
+              ^^^^^^^^^^^^^^^^^^^^^
+ValueError: ('                    TICK = 0;', 2)

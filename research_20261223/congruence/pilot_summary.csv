@@ -1,0 +1,5 @@
+scope,classes,depth,witness_dynamic,distinct,irredundant,forced,wrong_roots,unsupported_dynamic,assignments
+pilot,0,0,58927,30,16,0,0,0,
+pilot,0,4,59403,42,23,0,0,0,
+pilot,1,0,58927,30,16,0,0,0,
+pilot,1,4,59403,42,23,0,0,0,

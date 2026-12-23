@@ -1,0 +1,15 @@
+name,path,url,start,end,total,sha256
+benchbase-tpcc,benchbase-tpcc.0-16.gzprefix,https://zenodo.org/records/13133243/files/benchbase-tpcc.champsim.trace.gz,0,16777216,1934742757,adb5af78b925d0805329da8d1cc7580f1d63d413fa9a92615784409816b8b50d
+benchbase-twitter,benchbase-twitter.0-16.gzprefix,https://zenodo.org/records/13133243/files/benchbase-twitter.champsim.trace.gz,0,16777216,2032111522,bd9abd00d3f19afad0b395f975923c48bcba156b5786df64c73c34db57a6155f
+benchbase-wikipedia,benchbase-wikipedia.0-16.gzprefix,https://zenodo.org/records/13133243/files/benchbase-wikipedia.champsim.trace.gz,0,16777216,1609958648,438c001a9fe502d1e0fc019c3310a8bde04888ea811f3e06d7294e557a556c2f
+charlie,charlie.0-16.gzprefix,https://zenodo.org/records/13133243/files/charlie.1006518.champsim.trace.gz,0,16777216,768888209,6806943c6413694f6ce427aff9cff92fc2c293ba8a59a8520e5b83be63796744
+dacapo-kafka,dacapo-kafka.0-16.gzprefix,https://zenodo.org/records/13133243/files/dacapo-kafka.champsim.trace.gz,0,16777216,2434034555,b9e45c2ce818150481f1e62b3a9bb2dfc43729ab9aaf7e3e89442d5bc4394436
+dacapo-spring,dacapo-spring.0-16.gzprefix,https://zenodo.org/records/13133243/files/dacapo-spring.champsim.trace.gz,0,16777216,1596220971,481a1e3582d7aa621486a3f812b2e1cd58ed2f389d0d1564f475b9d14eaccfc5
+dacapo-tomcat,dacapo-tomcat.0-16.gzprefix,https://zenodo.org/records/13133243/files/dacapo-tomcat.champsim.trace.gz,0,16777216,1759301185,cae152af02e91d51e39a7549a2449169a8f93ec574a5125e0b15a27bfbc96063
+delta,delta.0-16.gzprefix,https://zenodo.org/records/13133243/files/delta.507252.champsim.trace.gz,0,16777216,879113687,5024871ef0a1629340f09b81bdd5ea953df93bd47e71651faeee858b2c387121
+merced,merced.0-16.gzprefix,https://zenodo.org/records/13133243/files/merced.467915.champsim.trace.gz,0,16777216,1826621943,f5009f89c4e899b8ceb17d3d67ef31c7265fe431f68bed4f253b7af16a443450
+mwnginxfpm-wiki,mwnginxfpm-wiki.0-16.gzprefix,https://zenodo.org/records/13133243/files/mwnginxfpm-wiki.champsim.trace.gz,0,16777216,2287272176,c3578cd84824808cfd9809f790e68b26eea29980ebc4c25477df6e2a5162d751
+nodeapp-nodeapp,nodeapp-nodeapp.0-16.gzprefix,https://zenodo.org/records/13133243/files/nodeapp-nodeapp.champsim.trace.gz,0,16777216,2337914224,9549075a01b67175042c4f45f65ab187a6aad19ab2bdef9f71085130d8f6ef8e
+renaissance-finagle-chirper,renaissance-finagle-chirper.0-16.gzprefix,https://zenodo.org/records/13133243/files/renaissance-finagle-chirper.champsim.trace.gz,0,16777216,1548180272,4e525a77f93fdd305cbca82f6967ab7c6e1c1608018625cc2fda6a431339db2c
+renaissance-finagle-http,renaissance-finagle-http.0-16.gzprefix,https://zenodo.org/records/13133243/files/renaissance-finagle-http.champsim.trace.gz,0,16777216,2378831841,86692cc62b61381967ea7dcf05cc363de754171e146325d9190b542e50c43cd5
+whiskey,whiskey.0-16.gzprefix,https://zenodo.org/records/13133243/files/whiskey.426708.champsim.trace.gz,0,16777216,606621122,bf555da9aba8adecb3c9074e92453a90c5cdeab4c359149263722c3d3fe76238

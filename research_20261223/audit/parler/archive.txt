@@ -1,0 +1,2 @@
+0 active 17928 outside50 7648 ties50 1
+50 active 17928 outside50 0 ties50 0

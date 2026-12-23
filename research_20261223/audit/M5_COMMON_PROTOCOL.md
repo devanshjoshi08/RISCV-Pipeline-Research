@@ -1,0 +1,3 @@
+# Same-PC controls for M5 aliasing
+
+A statically biased branch chooses one of two masking operations for a fixed call. Both execute one AND and jump to the same label. Both the store PCs and the load PC remain unchanged across modes. Swap early and late arms across separate function copies and vary loop alignment, load addressing and delay. Include sham pairs where AND uses the same input both ways. Test alias thresholds of 16, 32, 63 and 64 per 64, with 63 the primary endpoint. Verify exact output using the 32-bit recurrence. Branch direction, code alignment and possible predictor context are caveats. Separately rerun unbranched baseline functions with much longer fixed-condition runs, to test adaptation. Do not pool medians across different delay conditions.

@@ -1,0 +1,20 @@
+n 64
+soloAR mean ms 366.758 mean calls 95
+soloJoined mean ms 267.123 mean calls 54.5
+pairAR mean ms 241.236 mean calls 47.5
+pairJoined mean ms 244.675 mean calls 28
+soloAR / soloJoined 1.3736 [1.332, 1.452, 1.389, 1.325]
+soloJoined / pairAR 1.1069 [1.173, 1.047, 1.081, 1.131]
+soloAR / pairAR 1.5205 [1.562, 1.519, 1.502, 1.499]
+pairAR / pairJoined 0.9886 [0.898, 1.034, 1.119, 0.919]
+soloJoined / pairJoined 1.0943 [1.053, 1.083, 1.21, 1.039]
+n 128
+soloAR mean ms 960.64 mean calls 190.5
+soloJoined mean ms 833.405 mean calls 101
+pairAR mean ms 776.275 mean calls 96
+pairJoined mean ms 798.341 mean calls 51
+soloAR / soloJoined 1.1515 [1.119, 1.213, 1.105, 1.172]
+soloJoined / pairAR 1.0736 [1.038, 1.133, 1.076, 1.05]
+soloAR / pairAR 1.2362 [1.161, 1.375, 1.189, 1.231]
+pairAR / pairJoined 0.9739 [1.065, 0.898, 0.933, 1.009]
+soloJoined / pairJoined 1.0456 [1.105, 1.017, 1.004, 1.059]

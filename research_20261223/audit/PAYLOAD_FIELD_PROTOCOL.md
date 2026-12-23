@@ -1,0 +1,3 @@
+# Challenge the load payload oracle
+
+Credit an all-address spatial oracle from the four preceding or following cache lines, plus the last two scalar accesses of the load PC as an optimistic stride predictor with up to eight repeats. Count full-service lead and unrestricted spatial controls, individually and jointly. Distinguish direct versus field-offset content opportunities after removing these. Specifically check whether an entire line around a pointed-to object is inaccessible through ordinary spatial prefetch. Reuse the frozen graph and data. This is a coverage stress test before any predictor development.

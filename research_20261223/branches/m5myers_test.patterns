@@ -1,0 +1,8 @@
+     for(int j=0;j<W;j++){
+   bool switched=r.len>0&&r.dir!=e.taken;
+inline Trial trial;
+    auto &old=stream->at(eligible);
+ explicit LFSR(int bits):low((1<<bits)-1){
+ void push(Symbol x,array<u8,1024>&ring){
+    if(!active)continue;
+ void push(int c,u64 value){

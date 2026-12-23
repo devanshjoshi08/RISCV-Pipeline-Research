@@ -1,0 +1,11 @@
+bd8bffc4195274c1118fcb68d3e5779c62f0cc2a6066375b7950b509bd43518d  ../scratch/eligible/ref.h
+198f3a2177c099682f34f451fb08af1b01f187384d613aa0a003cc6a3848683f  ../scratch/eligible/cpu.cc
+db1a357f3a2a115ec101d450ef03ff1249e01d278f3d6d760e9e02417861bdfa  ../stability/control.hpp
+f06586dff769e8c4d08badc033497f592606588d23dd121ab7cfc0db3b784777  ../scratch/champ/dpc4/btb/basic_btb/basic_btb.cc
+b6a40edbfdaf90c9602ee841715f95642ef55ecbd64a7b01ddc905af2f9e3607  ../scratch/champ/dpc4/btb/basic_btb/direct_predictor.cc
+b5ff9cd78b7ffdfad113720f701662d989fbe855bf920c5bdd3e13bd88529964  ../scratch/champ/dpc4/btb/basic_btb/indirect_predictor.cc
+d4814fc7f4958751a2e491a0b824c4672b569cb987866d12c9a5a8a3a4c168d5  ../scratch/champ/dpc4/btb/basic_btb/return_stack.cc
+a094c983ab2edf426a7a6aa7adcb1b0794f14652491b332e13d52a3bd39699b9  ../scratch/champ/dpc4/btb/basic_btb/basic_btb.h
+94d4ab01eb7e011596c792b20274db8d273b358126ce6b8f922a872d5d7f5bd6  ../scratch/champ/dpc4/btb/basic_btb/direct_predictor.h
+d2c3461a2a77b0ecb617fe08ecd145af7fd09436daac83cdafe8fbac72190104  ../scratch/champ/dpc4/btb/basic_btb/indirect_predictor.h
+1cad2ec6dc913d26138b2b0a0641b478b829915b0696e39f7b8886de5b682e6d  ../scratch/champ/dpc4/btb/basic_btb/return_stack.h

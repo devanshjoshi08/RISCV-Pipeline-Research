@@ -1,0 +1,9 @@
+segment comparison 30720 3.375077994860476e-14
+run w6 2 calls 13.070 vs joint 13.275, paired 0.205 ± 0.024 SE draft ratio max 0.572..0.756
+run w6 3 calls 10.708 vs joint 11.083, paired 0.375 ± 0.034 SE draft ratio max 0.594..0.704
+run w6 4 calls 9.230 vs joint 9.783, paired 0.553 ± 0.045 SE draft ratio max 0.594..0.666
+run w6 8 calls 6.557 vs joint 7.698, paired 1.142 ± 0.069 SE draft ratio max 0.542..0.564
+run w8 2 calls 11.488 vs joint 11.519, paired 0.030 ± 0.003 SE draft ratio max 0.657..0.939
+run w8 3 calls 8.727 vs joint 8.853, paired 0.127 ± 0.012 SE draft ratio max 0.729..0.925
+run w8 4 calls 7.373 vs joint 7.462, paired 0.089 ± 0.007 SE draft ratio max 0.763..0.917
+run w8 8 calls 4.553 vs joint 4.769, paired 0.216 ± 0.016 SE draft ratio max 0.804..0.872

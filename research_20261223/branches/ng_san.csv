@@ -1,0 +1,4 @@
+variant,trace,n,exit,errors,digest,diagnostic
+native,benchbase-tpcc,100000,0,2155,cbb8a04c98e412b0,2096:44: runtime error: shift exponent 53 is too large for 32-bit type 'int' | 2113:44: runtime error: shift exponent 53 is too large for 32-bit type 'int'
+mod32,benchbase-tpcc,100000,0,2155,cbb8a04c98e412b0,
+wide,benchbase-tpcc,100000,0,2138,160dcbaf758c6427,
